@@ -38,17 +38,34 @@ def _salvar_posts(p: dict) -> None:
     salvar_estado("posts", p)
 
 
+def _agendados() -> list[tuple[str, dict]]:
+    """Posts aprovados que ainda vão ao ar, do mais próximo ao mais distante."""
+    fila = [(pid, p) for pid, p in _posts().items() if p.get("status") == "agendado" and p.get("publicar_em")]
+    return sorted(fila, key=lambda x: datetime.fromisoformat(x[1]["publicar_em"]))
+
+
 def _proximo_horario() -> datetime:
+    """Próximo horário de publicação que ainda não tem post agendado (nunca dois no mesmo horário)."""
     agora_ = agora()
+    ocupados = {datetime.fromisoformat(p["publicar_em"]) for _, p in _agendados()}
     horarios = config()["rotina"]["horarios_publicacao"]
-    for dia in range(0, 3):
+    for dia in range(0, 120):
         base = (agora_ + timedelta(days=dia)).date()
         for h in horarios:
             hh, mm = (int(x) for x in h.split(":"))
             t = datetime(base.year, base.month, base.day, hh, mm, tzinfo=fuso())
-            if t > agora_ + timedelta(minutes=5):
+            if t > agora_ + timedelta(minutes=5) and t not in ocupados:
                 return t
     return agora_ + timedelta(hours=1)
+
+
+def _cancelar_agendamento(pid: str, post: dict) -> str:
+    quando = datetime.fromisoformat(post["publicar_em"]) if post.get("publicar_em") else None
+    post["status"] = "descartado"
+    post.pop("publicar_em", None)
+    titulo = html.escape(post.get("pauta", {}).get("titulo", ""))
+    livre = f" O horário de {quando:%d/%m às %H:%M} ficou livre." if quando else ""
+    return f"🗑 Agendamento cancelado: <b>{titulo}</b>.{livre}"
 
 
 def _url_publica(caminho) -> str:
@@ -248,12 +265,21 @@ def _tratar_botao(cb: dict) -> None:
         post.update(status="agendado", publicar_em=quando.isoformat())
         telegram.responder_botao(cb["id"], "Aprovado!")
         telegram.tirar_botoes(msg_id)
-        telegram.enviar_texto(f"✅ Aprovado. Vai ao ar em {quando:%d/%m às %H:%M}.", responder_a=msg_id)
+        telegram.enviar_texto(f"✅ Aprovado. Vai ao ar em {quando:%d/%m às %H:%M}.", [[("🗑 Cancelar agendamento", f"c|{pid}")]],
+                              responder_a=msg_id)
     elif acao == "n":
         post.update(status="agendado", publicar_em=agora().isoformat())
         telegram.responder_botao(cb["id"], "Publicando…")
         telegram.tirar_botoes(msg_id)
         telegram.enviar_texto("⚡ Aprovado para publicar agora. Em alguns minutos estará no ar.", responder_a=msg_id)
+    elif acao == "c":
+        if post.get("status") != "agendado":
+            telegram.responder_botao(cb["id"], "Este post não está mais agendado.")
+            telegram.tirar_botoes(msg_id)
+            return
+        telegram.responder_botao(cb["id"], "Agendamento cancelado.")
+        telegram.tirar_botoes(msg_id)
+        telegram.enviar_texto(_cancelar_agendamento(pid, post), responder_a=msg_id)
     elif acao == "r":
         post["aguardando_instrucao"] = True
         telegram.responder_botao(cb["id"])
@@ -278,6 +304,7 @@ def _tratar_texto(msg: dict) -> None:
             "/usar <i>N</i>: escrevo agora a ideia número N\n"
             "/apagar <i>N</i>: tiro a ideia número N do banco\n"
             "/fila: mostra o que está agendado\n"
+            "/cancelar <i>N</i>: cancela o agendamento número N da /fila\n"
             "/ajuda: esta mensagem\n\n"
             "Dica: comece o assunto com <i>prazo:</i>, <i>polêmica:</i> ou <i>fundamentais:</i> para escolher o quadro. "
             "Sem isso, vai para <i>Seu direito</i>.")
@@ -321,14 +348,32 @@ def _tratar_texto(msg: dict) -> None:
         cmd_pautas()
         return
     if texto.startswith("/fila"):
-        fila = [(pid, p) for pid, p in _posts().items() if p["status"] in ("agendado", "aguardando_aprovacao")]
-        if not fila:
+        agendados = _agendados()
+        pendentes = [p for p in _posts().values() if p.get("status") == "aguardando_aprovacao"]
+        if not agendados and not pendentes:
             telegram.enviar_texto("Fila vazia.")
             return
-        linhas = [f"• {p['status'].replace('_', ' ')}: {html.escape(p['pauta'].get('titulo', ''))}"
-                  + (f" ({datetime.fromisoformat(p['publicar_em']):%d/%m %H:%M})" if p.get("publicar_em") else "")
-                  for _, p in fila]
-        telegram.enviar_texto("\n".join(linhas))
+        linhas = []
+        if agendados:
+            linhas += ["📅 <b>Agendados</b>"]
+            linhas += [f"{n}. {datetime.fromisoformat(p['publicar_em']):%d/%m às %H:%M}: "
+                       f"{html.escape(p['pauta'].get('titulo', ''))}" for n, (_, p) in enumerate(agendados, start=1)]
+            linhas += ["", "Para cancelar um, mande <b>/cancelar N</b> (o número da lista)."]
+        if pendentes:
+            linhas += ["", f"⏳ Aguardando sua aprovação: {len(pendentes)}"]
+        telegram.enviar_texto("\n".join(linhas).strip())
+        return
+    if texto.startswith("/cancelar"):
+        partes = texto.split(maxsplit=1)
+        agendados = _agendados()
+        if len(partes) < 2 or not partes[1].strip().isdigit() or not 1 <= int(partes[1]) <= len(agendados):
+            telegram.enviar_texto("Não achei esse agendamento. Veja os números com /fila.")
+            return
+        pid, _ = agendados[int(partes[1]) - 1]
+        posts = _posts()
+        msg = _cancelar_agendamento(pid, posts[pid])
+        _salvar_posts(posts)
+        telegram.enviar_texto(msg)
         return
     # Instrução de "refazer"
     posts = _posts()
