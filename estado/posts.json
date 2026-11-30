@@ -244,5 +244,26 @@
     "msg_id": 160,
     "publicar_em": "2026-12-03T11:30:00-03:00",
     "aprovado_em": "2026-11-30T20:20:12.778972-03:00"
+  },
+  "P20261130-202108-434b": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:21:09.855776-03:00",
+    "lote": "L20261130-202103-5e17",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "convívio em condomínio custos de manutenção das áreas comuns"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A dúvida é comum: afinal, quem não usa a academia ou a piscina do prédio precisa pagar por esses custos? A regra geral é que sim. Como a manutenção das áreas comuns garante a conservação de todo o patrimônio, a despesa é dividida entre os condôminos. O uso efetivo não altera essa obrigação legal, salvo previsão específica na convenção. Conteúdo informativo. Não substitui consulta a um advogado. #direitoimobiliario #condominio",
+    "imagens": [
+      "publicacoes/P20261130-202108-434b/slide01.png",
+      "publicacoes/P20261130-202108-434b/slide02.png",
+      "publicacoes/P20261130-202108-434b/slide03.png",
+      "publicacoes/P20261130-202108-434b/slide04.png",
+      "publicacoes/P20261130-202108-434b/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-202108-434b/story.png",
+    "msg_id": 170
   }
 }

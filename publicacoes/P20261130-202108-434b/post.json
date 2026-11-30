@@ -1,0 +1,51 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Condomínio",
+      "titulo": "Quem paga a conta das áreas comuns?",
+      "destaque": "áreas comuns?",
+      "subtitulo": "Entenda como a lei divide os custos de manutenção no seu prédio."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral da lei",
+      "corpo": "Segundo o Código Civil, todos os donos de imóveis em condomínio devem pagar pelas despesas de conservação e manutenção. A divisão costuma ser feita com base na fração ideal do terreno de cada unidade, mas a convenção do condomínio pode definir regra diferente."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que entra na conta?",
+      "itens": [
+        "Gastos com limpeza e jardinagem das áreas de uso coletivo.",
+        "Salários e encargos dos funcionários do condomínio.",
+        "Manutenção de elevadores, portões e piscinas."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Uso não isenta o pagamento",
+      "corpo": "Mesmo que você nunca use a piscina, a academia ou o salão de festas, você ainda deve pagar por eles. A obrigação de contribuir com a manutenção vem da propriedade do imóvel, e não do uso efetivo das áreas."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Consulte a convenção do seu condomínio para ver as regras locais.",
+        "Participe das assembleias para acompanhar a votação do orçamento.",
+        "Em caso de cobrança indevida, busque orientação jurídica."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com seus vizinhos."
+    }
+  ],
+  "legenda": "A dúvida é comum: afinal, quem não usa a academia ou a piscina do prédio precisa pagar por esses custos? A regra geral é que sim. Como a manutenção das áreas comuns garante a conservação de todo o patrimônio, a despesa é dividida entre os condôminos. O uso efetivo não altera essa obrigação legal, salvo previsão específica na convenção. Conteúdo informativo. Não substitui consulta a um advogado. #direitoimobiliario #condominio",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a regra exata do Código Civil sobre divisão de despesas condominiais com base na fração ideal e a possibilidade de alteração pela convenção."
+  ],
+  "revisao": [
+    "Slide 2: Adicionada a ressalva de que a convenção do condomínio pode definir regra diferente para a divisão das despesas, conforme o artigo 1334 do Código Civil, evitando generalização indevida.",
+    "Slide 4: Mantido verdadeiro sozinho ao reforçar que a obrigação decorre da propriedade, alinhando-se à regra geral."
+  ],
+  "provedor": "gemini"
+}
