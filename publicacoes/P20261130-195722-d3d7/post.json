@@ -1,0 +1,51 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "BLACK FRIDAY",
+      "titulo": "Direitos essenciais para a Black Friday",
+      "destaque": "Black Friday",
+      "subtitulo": "Saiba o que a lei garante nas suas compras e como evitar armadilhas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que diz a lei",
+      "itens": [
+        "O Código de Defesa do Consumidor protege você em qualquer compra.",
+        "A oferta anunciada vincula o fornecedor e deve ser cumprida exatamente.",
+        "Prevenção contra falsos descontos: o preço anunciado precisa ser respeitado."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Compras online",
+      "itens": [
+        "Você tem até 7 dias para desistir de compras feitas pela internet ou fora da loja física.",
+        "O prazo de arrependimento vale sem precisar justificar o motivo.",
+        "O valor pago deve ser devolvido integralmente, incluindo o frete."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Dicas práticas",
+      "itens": [
+        "Guarde comprovantes de pagamento e prints dos anúncios.",
+        "Monitore os preços com antecedência para ver se o desconto é real.",
+        "Compartilhe este post para ajudar mais consumidores."
+      ],
+      "cta": "Salve este post para consultar na hora das compras."
+    }
+  ],
+  "legenda": "Aproveitar as promoções da Black Friday exige atenção aos seus direitos como consumidor. A lei vale tanto para lojas físicas quanto para a internet, onde o direito de arrependimento garante a desistência em até sete dias sem custo para compras fora da loja física. Fique atento aos preços e guarde todos os comprovantes. Conteúdo informativo. Não substitui consulta a um advogado. #BlackFriday #DireitosDoConsumidor #Consumidor #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Confirmar o prazo de 7 dias previsto no artigo 49 do Código de Defesa do Consumidor para compras fora do estabelecimento comercial."
+  ],
+  "revisao": [
+    "Corrigido o erro de digitação de 'Previdência' para 'Prevenção' no slide 2.",
+    "Ajustado o texto do slide 3 para esclarecer que o prazo de 7 dias vale para compras feitas pela internet ou fora da loja física, conforme o artigo 49 do CDC.",
+    "Ajustada a legenda para detalhar que o direito de arrependimento de sete dias se aplica a compras fora do estabelecimento comercial."
+  ],
+  "provedor": "gemini"
+}

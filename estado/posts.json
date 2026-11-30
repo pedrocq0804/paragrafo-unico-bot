@@ -109,5 +109,25 @@
     ],
     "story": "publicacoes/P20261130-194631-3d81/story.png",
     "msg_id": 77
+  },
+  "P20261130-195722-d3d7": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T19:57:38.443782-03:00",
+    "lote": "L20261130-195717-6cd3",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Black Friday"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Aproveitar as promoções da Black Friday exige atenção aos seus direitos como consumidor. A lei vale tanto para lojas físicas quanto para a internet, onde o direito de arrependimento garante a desistência em até sete dias sem custo para compras fora da loja física. Fique atento aos preços e guarde todos os comprovantes. Conteúdo informativo. Não substitui consulta a um advogado. #BlackFriday #DireitosDoConsumidor #Consumidor #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261130-195722-d3d7/slide01.png",
+      "publicacoes/P20261130-195722-d3d7/slide02.png",
+      "publicacoes/P20261130-195722-d3d7/slide03.png",
+      "publicacoes/P20261130-195722-d3d7/slide04.png"
+    ],
+    "story": "publicacoes/P20261130-195722-d3d7/story.png",
+    "msg_id": 100
   }
 }
