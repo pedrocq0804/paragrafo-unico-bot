@@ -197,5 +197,26 @@
     "msg_id": 139,
     "publicar_em": "2026-12-02T11:30:00-03:00",
     "aprovado_em": "2026-11-30T20:18:39.468721-03:00"
+  },
+  "P20261130-201905-0545": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:19:07.305663-03:00",
+    "lote": "L20261130-201901-4477",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Inventário"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Fazer o inventário pode parecer complicado, mas entender as regras básicas ajuda a evitar multas e atrasos na partilha dos bens da família. A regra geral exige que o processo comece em até sessenta dias após o falecimento. O caminho em cartório é mais rápido, mas exige acordo entre todos e ausência de menores de idade. Se houver divergência ou herdeiro menor, o caminho deve ser judicial. Conteúdo informativo. Não substitui consulta a um advogado. #inventario #direito",
+    "imagens": [
+      "publicacoes/P20261130-201905-0545/slide01.png",
+      "publicacoes/P20261130-201905-0545/slide02.png",
+      "publicacoes/P20261130-201905-0545/slide03.png",
+      "publicacoes/P20261130-201905-0545/slide04.png",
+      "publicacoes/P20261130-201905-0545/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-201905-0545/story.png",
+    "msg_id": 149
   }
 }

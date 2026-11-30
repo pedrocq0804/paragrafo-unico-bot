@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Guia prático",
+      "titulo": "O que fazer no inventário",
+      "destaque": "inventário",
+      "subtitulo": "Entenda como funciona a partilha de bens após o falecimento de alguém."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é o inventário",
+      "corpo": "O inventário é o processo obrigatório para listar todos os bens, dívidas e direitos de quem faleceu. Ele serve para organizar o patrimônio e transferir a propriedade legalmente para os herdeiros."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Prazos importantes",
+      "itens": [
+        "O processo deve começar em até 60 dias da data do falecimento.",
+        "Ultrapassar esse prazo gera multa sobre o imposto a pagar.",
+        "A multa varia conforme a lei de cada estado brasileiro."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Tipos de inventário",
+      "itens": [
+        "Em cartório: rápido, feito por escritura pública, desde que haja acordo e nenhum herdeiro seja menor.",
+        "Na justiça: obrigatório se houver testamento, menor de idade ou desacordo entre os herdeiros."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Reunir a certidão de óbito e os documentos dos bens.",
+        "Contratar um advogado ou defensor público.",
+        "Verificar o imposto estadual aplicável ao caso."
+      ],
+      "cta": "Salve este post para não esquecer os passos e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "Fazer o inventário pode parecer complicado, mas entender as regras básicas ajuda a evitar multas e atrasos na partilha dos bens da família. A regra geral exige que o processo comece em até sessenta dias após o falecimento. O caminho em cartório é mais rápido, mas exige acordo entre todos e ausência de menores de idade. Se houver divergência ou herdeiro menor, o caminho deve ser judicial. Conteúdo informativo. Não substitui consulta a um advogado. #inventario #direito",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir o prazo de abertura do inventário e as regras de multa na legislação do estado do Rio de Janeiro.",
+    "Revisar os requisitos exigidos para a realização do inventário extrajudicial em cartório."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
