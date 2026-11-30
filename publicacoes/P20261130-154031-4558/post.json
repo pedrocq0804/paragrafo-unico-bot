@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ DECIDIU",
+      "titulo": "Salário subiu, a pensão sobe junto?",
+      "destaque": "pensão",
+      "subtitulo": "Entenda por que o aumento na renda nem sempre eleva o valor pago."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra do equilíbrio",
+      "corpo": "A Justiça avalia sempre dois pontos principais na hora de definir os valores: a necessidade de quem recebe e a possibilidade de quem paga. É o chamado binômio necessidade e possibilidade."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona na prática",
+      "itens": [
+        "A pensão pode ser fixada em um percentual sobre o salário.",
+        "Se o salário aumenta, o valor pago sobe de forma automática.",
+        "Mas esse aumento não pode virar um exagero desconectado da realidade."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite da proporção",
+      "corpo": "O Superior Tribunal de Justiça definiu que, se a alta da renda fizer o valor da pensão ultrapassar em muito a real necessidade de quem recebe, o juiz pode limitar esse reajuste para evitar excessos."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Valores de pensão podem ser revistos na Justiça se a situação mudar.",
+        "Nem todo aumento salarial gera reajuste automático integral.",
+        "Cada caso exige análise própria das necessidades reais."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Ganhou um aumento no salário e acha que a pensão vai subir na mesma proporção? O Superior Tribunal de Justiça definiu que não é bem assim. A obrigação alimentar precisa respeitar o equilíbrio entre o que quem paga pode oferecer e o que quem recebe realmente precisa para viver com dignidade. Se a aplicação direta do percentual gerar um valor exagerado e desproporcional para as despesas reais, o juiz pode intervir para limitar o reajuste. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDeFamília #PensãoAlimentícia #Justiça #STJ",
+  "fontes": [
+    "https://conjur.com.br/2026-nov-30/aumento-de-salario-do-pai-nao-impoe-alta-proporcional-da-pensao-alimenticia/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir se a decisão citada do STJ é recente e qual foi o entendimento exato da turma julgadora.",
+    "Verificar se há tese vinculante ou se é decisão isolada aplicável ao caso concreto noticiado."
+  ],
+  "provedor": "gemini"
+}
