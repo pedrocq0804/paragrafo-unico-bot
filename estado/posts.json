@@ -92,7 +92,7 @@
     "story_id": "17994250554116734"
   },
   "P20261130-194631-3d81": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-11-30T19:46:32.345852-03:00",
     "lote": "L20261130-194626-dae3",
     "indice": 0,
@@ -109,6 +109,7 @@
       "publicacoes/P20261130-194631-3d81/slide04.png"
     ],
     "story": "publicacoes/P20261130-194631-3d81/story.png",
-    "msg_id": 77
+    "msg_id": 77,
+    "publicar_em": "2026-12-01T11:30:00-03:00"
   }
 }
