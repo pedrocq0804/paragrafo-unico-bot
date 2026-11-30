@@ -1,6 +1,6 @@
 {
   "P20261130-095316-9c9a": {
-    "status": "agendado",
+    "status": "publicado",
     "criado_em": "2026-11-30T09:53:33.780637-03:00",
     "lote": "L20261130-095130-7161",
     "indice": 2,
@@ -17,6 +17,9 @@
       "publicacoes/P20261130-095316-9c9a/slide04.png"
     ],
     "msg_id": 10,
-    "publicar_em": "2026-11-30T11:30:00-03:00"
+    "publicar_em": "2026-11-30T11:30:00-03:00",
+    "ig_id": "18037971200671250",
+    "link": "https://www.instagram.com/p/DgXoj8CHaQI/",
+    "publicado_em": "2026-11-30T11:36:26.529114-03:00"
   }
 }
