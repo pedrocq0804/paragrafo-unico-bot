@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "Levar comida de fora para o cinema é proibido?",
+      "destaque": "proibido",
+      "subtitulo": "Descubra o que as regras de defesa do consumidor dizem sobre essa prática comum."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Os cinemas costumam proibir a entrada de alimentos comprados em outros lugares, exigindo o consumo exclusivo dos itens vendidos na bomboniere deles. Mas a prática exige atenção."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a defesa do consumidor",
+      "corpo": "Órgãos de defesa do consumidor apontam que obrigar o cliente a comprar apenas no cinema pode configurar venda casada, prática vedada pelo Código de Defesa do Consumidor, desde que seja um produto similar."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Condições importantes",
+      "itens": [
+        "O alimento deve ser similar ao que o cinema vende, como pipoca e refrigerante.",
+        "Comida de lanchonetes completas, como hambúrgueres e pizzas, pode ser barrada pelo cheiro ou embalagem."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Converse educadamente com o atendente e explique seus argumentos.",
+        "Se for impedido injustamente, você pode registrar uma reclamação no Procon do seu estado.",
+        "Guarde o ingresso e os comprovantes caso queira formalizar uma denúncia."
+      ],
+      "cta": "Compartilhe este post com quem ama ir ao cinema."
+    }
+  ],
+  "legenda": "Você já passou pela situação de ter que deixar sua comida na entrada do cinema? O Código de Defesa do Consumidor protege o cidadão contra a chamada venda casada, que acontece quando o estabelecimento obriga você a consumir apenas os produtos vendidos no local. No entanto, vale lembrar que a regra costuma valer para itens similares aos comercializados pelo cinema, como pipoca e bebidas. Alimentos com cheiro forte ou refeições completas podem ter restrições dependendo das normas locais de cada cidade ou estado. Conteúdo informativo. #DireitoDoConsumidor #Cinema #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar se há leis estaduais ou municipais específicas sobre a entrada de alimentos em cinemas na jurisdição de atuação."
+  ],
+  "revisao": [
+    "Corrigido o título da capa para formato de pergunta, evitando afirmar que é proibido, já que a regra geral protege o consumidor contra a proibição abusiva.",
+    "Ajustado o verbo sobre o Procon para evitar afirmações absolutas, substituindo por 'apontam que pode configurar'.",
+    "Removida a sugestão de pedir registro por escrito ao cinema, focando apenas na reclamação direta ao Procon para maior precisão prática.",
+    "Retirado o travessão da legenda conforme a regra 6."
+  ],
+  "provedor": "gemini"
+}
