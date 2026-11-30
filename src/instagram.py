@@ -68,6 +68,16 @@ def publicar_carrossel(urls: list[str], legenda: str) -> dict:
     return {"id": pub["id"], "permalink": info.get("permalink")}
 
 
+def publicar_story(url: str) -> dict:
+    """Publica uma imagem como story. A API não aceita stickers (link, enquete etc.)."""
+    uid = env("IG_USER_ID")
+    c = _req("POST", f"{uid}/media", image_url=url, media_type="STORIES")
+    _esperar_pronto(c["id"])
+    pub = _req("POST", f"{uid}/media_publish", creation_id=c["id"])
+    log(f"Instagram: story publicado ({pub['id']})")
+    return {"id": pub["id"]}
+
+
 def metricas(media_id: str) -> dict:
     """Métricas de um post. Os nomes de métricas da Meta mudam às vezes; erros viram campos vazios."""
     saida = {}
