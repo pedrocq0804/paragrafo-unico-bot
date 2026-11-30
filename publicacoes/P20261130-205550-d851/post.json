@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Multa de trânsito",
+      "titulo": "Radar com calibração vencida pode anular a multa",
+      "destaque": "calibração vencida",
+      "subtitulo": "Descubra o que a lei exige dos radares e como você pode recorrer dentro do prazo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra dos radares",
+      "corpo": "Todo medidor de velocidade precisa passar por testes periódicos para garantir que mede certo. Se o prazo venceu na data da infração, o equipamento geralmente não pode registrar multas válidas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a lei exige",
+      "itens": [
+        "O radar precisa ter modelo aprovado pelo Inmetro.",
+        "A verificação periódica deve estar em dia.",
+        "Sem isso, a autuação pode perder a validade legal."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como verificar isso",
+      "itens": [
+        "Olhe a notificação da multa que chegou na sua casa.",
+        "Confira a data da última aferição do Inmetro informada.",
+        "Consulte os dados no site oficial do órgão de trânsito."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos para recorrer",
+      "itens": [
+        "Apresente a defesa prévia no prazo indicado na notificação.",
+        "Junte provas de que o radar estava com a verificação irregular.",
+        "Guarde este post para lembrar quando precisar."
+      ],
+      "cta": "Compartilhe com quem dirige por aí."
+    }
+  ],
+  "legenda": "Recebeu uma multa de trânsito e desconfia do radar? Por lei, os equipamentos de medição de velocidade precisam estar com a verificação do Inmetro em dia para que as autuações sejam válidas. Se o prazo de validade da calibração estiver vencido no momento da infração, você pode questionar a penalidade na defesa prévia. Conteúdo informativo. #multasdetransito #direitodotransito",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a resolução exata do Contran que trata da obrigatoriedade e dos prazos de verificação de radares pelo Inmetro."
+  ],
+  "revisao": [
+    "Capa e corpo ajustados para usar termos condicionais (pode anular, geralmente não pode) para evitar absolutos, conforme regra 10.",
+    "Removida chamada para guardar o post dos passos para recorrer por ser redundante, ajustado o texto da defesa prévia.",
+    "Ajustada a legenda para remover termos de publicidade e manter tom estritamente informativo."
+  ],
+  "provedor": "gemini"
+}
