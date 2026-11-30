@@ -335,5 +335,26 @@
     "msg_id": 200,
     "publicar_em": "2026-12-04T19:30:00-03:00",
     "aprovado_em": "2026-11-30T20:25:56.739757-03:00"
+  },
+  "P20261130-202632-f2cb": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:26:34.134651-03:00",
+    "lote": "L20261130-202623-8a38",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "5º dia útil e pagamento do salário"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabe como calcular o prazo para receber o seu salário? A lei determina que o pagamento mensal deve acontecer até o quinto dia útil do mês seguinte ao trabalhado. Na contagem, o sábado entra como dia útil se a empresa funcionar normalmente, mas domingos e feriados ficam de fora. Se a empresa atrasar o pagamento, existem medidas legais que podem ser tomadas para garantir os seus direitos.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoTrabalho #Salario #QuintoDiaUtil #Emprego #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261130-202632-f2cb/slide01.png",
+      "publicacoes/P20261130-202632-f2cb/slide02.png",
+      "publicacoes/P20261130-202632-f2cb/slide03.png",
+      "publicacoes/P20261130-202632-f2cb/slide04.png",
+      "publicacoes/P20261130-202632-f2cb/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-202632-f2cb/story.png",
+    "msg_id": 210
   }
 }

@@ -274,5 +274,17 @@
         "noticias": []
       }
     ]
+  },
+  "L20261130-202623-8a38": {
+    "criado_em": "2026-11-30T20:26:23.149841-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "5º dia útil e pagamento do salário",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
   }
 }

@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DIREITO TRABALHISTA",
+      "titulo": "Até quando sua empresa deve pagar o salário",
+      "destaque": "salário",
+      "subtitulo": "Saiba o que diz a lei sobre o quinto dia útil e quando o pagamento pode atrasar."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é o quinto dia útil",
+      "corpo": "A regra geral diz que o pagamento do salário deve ser feito até o quinto dia útil do mês seguinte ao trabalhado. Esse prazo vale para quem recebe mensalmente."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como contar os dias úteis",
+      "corpo": "Para calcular o prazo, você deve contar de segunda a sábado. Os domingos e os feriados nacionais, estaduais ou municipais não entram nessa contagem."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E quando o sábado conta",
+      "corpo": "O sábado entra como dia útil para fins de contagem do prazo salarial se houver expediente normal na empresa ou previsão em acordo coletivo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique se o sábado foi considerado na contagem",
+        "Converse com o RH em caso de atraso",
+        "Busque orientação jurídica especializada se o problema persistir"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Você sabe como calcular o prazo para receber o seu salário? A lei determina que o pagamento mensal deve acontecer até o quinto dia útil do mês seguinte ao trabalhado. Na contagem, o sábado entra como dia útil se a empresa funcionar normalmente, mas domingos e feriados ficam de fora. Se a empresa atrasar o pagamento, existem medidas legais que podem ser tomadas para garantir os seus direitos.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoTrabalho #Salario #QuintoDiaUtil #Emprego #ParagrafoUnico",
+  "fontes": [
+    "CLT, art. 459, parágrafo único"
+  ],
+  "pontos_a_verificar": [
+    "Confirmar o entendimento atual da SDI-1 do TST sobre a inclusão do sábado na contagem do quinto dia útil"
+  ],
+  "revisao": [
+    "Removida menção direta a decisão do TST no slide 3 para evitar citação jurisprudencial genérica sem dados completos do processo.",
+    "Eliminado o travessão no item 3 da conclusão conforme a regra 7.",
+    "Ajustado o texto do slide 3 para esclarecer a condição do expediente ou acordo coletivo, evitando generalizações."
+  ],
+  "provedor": "gemini"
+}
