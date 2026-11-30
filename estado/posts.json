@@ -220,5 +220,27 @@
     "msg_id": 149,
     "publicar_em": "2026-12-02T19:30:00-03:00",
     "aprovado_em": "2026-11-30T20:19:22.298388-03:00"
+  },
+  "P20261130-201944-e225": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:19:46.117511-03:00",
+    "lote": "L20261130-201939-209c",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "falta de luz"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Ficar sem luz é um transtorno e tanto, mas você sabia que existem regras claras para a retomada do serviço e para o ressarcimento de aparelhos danificados? O mais importante é sempre anotar o número do protocolo de atendimento na concessionária. Caso ocorram danos em eletrodomésticos por oscilação na rede, existe prazo específico para registrar o pedido de reparação junto à empresa de energia. Conteúdo informativo. #DireitoDoConsumidor #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261130-201944-e225/slide01.png",
+      "publicacoes/P20261130-201944-e225/slide02.png",
+      "publicacoes/P20261130-201944-e225/slide03.png",
+      "publicacoes/P20261130-201944-e225/slide04.png",
+      "publicacoes/P20261130-201944-e225/slide05.png",
+      "publicacoes/P20261130-201944-e225/slide06.png"
+    ],
+    "story": "publicacoes/P20261130-201944-e225/story.png",
+    "msg_id": 160
   }
 }

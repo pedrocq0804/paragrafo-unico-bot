@@ -1,0 +1,62 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Seu Direito",
+      "titulo": "A luz acabou",
+      "destaque": "acabou",
+      "subtitulo": "Saiba o que fazer e quais são os seus direitos quando falta energia."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "A distribuidora de energia tem o dever de prestar um serviço contínuo e seguro. Quando a luz acaba, a empresa precisa restabelecer o serviço dentro dos prazos definidos pela Aneel, a agência reguladora."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Prazos máximos",
+      "itens": [
+        "Área urbana: o reparo varia conforme o tipo de ocorrência, mas deve respeitar os limites da Aneel.",
+        "Área rural: os prazos para atendimento costumam ser maiores devido à distância.",
+        "Urgências com risco à vida: o atendimento deve ser imediato."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Prejuízos e queimas",
+      "itens": [
+        "Se eletrodomésticos queimarem por pico de energia, você pode pedir indenização.",
+        "O pedido deve ser feito à concessionária em até 90 dias da data do dano.",
+        "A empresa tem prazos próprios para vistoria e resposta."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Guarde o número do protocolo de atendimento fornecido pela empresa.",
+        "Anote o dia e a hora em que a energia acabou e quando voltou.",
+        "Se houver danos materiais, tire fotos e guarde laudos técnicos se possível."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde esta informação",
+      "itens": [],
+      "cta": "Salve e mande para quem precisa saber disso."
+    }
+  ],
+  "legenda": "Ficar sem luz é um transtorno e tanto, mas você sabia que existem regras claras para a retomada do serviço e para o ressarcimento de aparelhos danificados? O mais importante é sempre anotar o número do protocolo de atendimento na concessionária. Caso ocorram danos em eletrodomésticos por oscilação na rede, existe prazo específico para registrar o pedido de reparação junto à empresa de energia. Conteúdo informativo. #DireitoDoConsumidor #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir os prazos exatos de atendimento da Aneel vigentes para a região específica do consumidor",
+    "Verificar o prazo decadencial atual para pedido de ressarcimento por danos em equipamentos conforme as normas da Aneel"
+  ],
+  "revisao": [
+    "Removida a expressão 'geralmente em poucas horas' do slide 3 por ser imprecisa e vaga, substituída por referência genérica aos limites da Aneel.",
+    "Ajustada a legenda para remover termos proibidos de publicidade (frase sobre consulta a advogado) e mantidos no máximo dois emojis."
+  ],
+  "provedor": "gemini"
+}

@@ -226,5 +226,17 @@
         "noticias": []
       }
     ]
+  },
+  "L20261130-201939-209c": {
+    "criado_em": "2026-11-30T20:19:39.949427-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "falta de luz",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
   }
 }
