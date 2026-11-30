@@ -300,6 +300,8 @@ def cmd_metricas() -> None:
 
 def cmd_renovar_token() -> None:
     novo = instagram.renovar_token()
+    if novo is None:
+        return
     if env("GH_PAT") and env("GITHUB_REPOSITORY"):
         subprocess.run(["gh", "secret", "set", "IG_ACCESS_TOKEN", "--body", novo, "--repo", env("GITHUB_REPOSITORY")],
                        check=True, env={**os.environ, "GH_TOKEN": env("GH_PAT")})
