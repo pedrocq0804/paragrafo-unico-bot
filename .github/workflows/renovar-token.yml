@@ -1,0 +1,19 @@
+name: Renovar token do Instagram
+# Dia 1º e 15 de cada mês. O token de longa duração vale cerca de 60 dias.
+on:
+  schedule:
+    - cron: "0 13 1,15 * *"
+  workflow_dispatch:
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      GH_PAT: ${{ secrets.GH_PAT }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/preparar
+      - run: python -m src.main renovar_token

@@ -1,0 +1,31 @@
+name: Ferramentas (testes e configuração)
+on:
+  workflow_dispatch:
+    inputs:
+      comando:
+        description: "O que rodar"
+        type: choice
+        options: [descobrir_chat, teste_ia, exemplo]
+        default: teste_ia
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/preparar
+      - run: python -m src.main ${{ inputs.comando }}
+      - name: Guardar artes de exemplo
+        if: inputs.comando == 'exemplo'
+        uses: actions/upload-artifact@v4
+        with:
+          name: artes-exemplo
+          path: publicacoes/exemplo/*.png

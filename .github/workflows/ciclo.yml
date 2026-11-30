@@ -1,0 +1,49 @@
+name: Ciclo (Telegram e publicação)
+# A cada 10 minutos, das 07h à meia-noite de Brasília (10h às 03h UTC).
+# Observação: o GitHub pode atrasar execuções agendadas em alguns minutos.
+on:
+  schedule:
+    - cron: "*/10 10-23 * * *"
+    - cron: "*/10 0-2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: robo
+  cancel-in-progress: false
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Sao_Paulo
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/preparar
+      - name: Processar Telegram
+        run: python -m src.main ciclo
+      - name: Salvar (antes de publicar)
+        if: always()
+        run: |
+          git config user.name "robo-paragrafo-unico"
+          git config user.email "robo@users.noreply.github.com"
+          for d in estado publicacoes; do [ -d "$d" ] && git add "$d"; done
+          git diff --cached --quiet || git commit -m "robô: atualiza estado [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+      - name: Publicar posts agendados
+        run: python -m src.main publicar
+      - name: Salvar estado no repositório
+        if: always()
+        run: |
+          git config user.name "robo-paragrafo-unico"
+          git config user.email "robo@users.noreply.github.com"
+          for d in estado publicacoes; do [ -d "$d" ] && git add "$d"; done
+          git diff --cached --quiet || git commit -m "robô: atualiza estado [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
