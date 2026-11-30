@@ -222,7 +222,7 @@
     "aprovado_em": "2026-11-30T20:19:22.298388-03:00"
   },
   "P20261130-201944-e225": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-11-30T20:19:46.117511-03:00",
     "lote": "L20261130-201939-209c",
     "indice": 0,
@@ -241,6 +241,8 @@
       "publicacoes/P20261130-201944-e225/slide06.png"
     ],
     "story": "publicacoes/P20261130-201944-e225/story.png",
-    "msg_id": 160
+    "msg_id": 160,
+    "publicar_em": "2026-12-03T11:30:00-03:00",
+    "aprovado_em": "2026-11-30T20:20:12.778972-03:00"
   }
 }
