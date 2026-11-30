@@ -1,0 +1,59 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Fim de ano",
+      "titulo": "Caiu em golpe do Pix? Saiba o que fazer agora",
+      "destaque": "golpe",
+      "subtitulo": "O Mecanismo Especial de Devolução pode ajudar a recuperar o dinheiro."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é o MED?",
+      "corpo": "O Mecanismo Especial de Devolução é uma ferramenta criada pelo Banco Central para tentar reaver valores enviados via Pix em casos de fraude ou golpe. Ele bloqueia a conta de destino para buscar os recursos disponíveis."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Requisitos para pedir",
+      "itens": [
+        "Você deve agir rápido e avisar o seu banco assim que perceber a fraude.",
+        "O prazo limite costuma ser de até 80 dias após a data da transferência, segundo as normas do Banco Central.",
+        "A ferramenta vale para casos reais de golpe, fraude ou falha no sistema, e não para arrependimento em compras."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Passo a passo prático",
+      "itens": [
+        "Entre no aplicativo do seu banco imediatamente e registre a reclamação.",
+        "Informe que foi vítima de golpe e solicite formalmente a abertura do MED.",
+        "Guarde comprovantes, conversas e faça um boletim de ocorrência policial para documentar o caso."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Importante lembrar",
+      "itens": [
+        "O banco tem prazos regulamentares para analisar o pedido de devolução.",
+        "O dinheiro só será devolvido se ainda houver saldo na conta de destino.",
+        "Se o saldo já foi sacado ou transferido, a recuperação do valor não é garantida pelo MED e depende de outras medidas."
+      ],
+      "cta": "Compartilhe este alerta para ajudar outras pessoas."
+    }
+  ],
+  "legenda": "O fim de ano aumenta o volume de compras e infelizmente também os golpes financeiros. Se você caiu em uma fraude via Pix, existe um procedimento oficial chamado Mecanismo Especial de Devolução que serve para tentar bloquear e reaver o valor junto aos bancos. É fundamental agir rápido e registrar tudo. 📱⚖️\n\n#Pix #GolpeDoPix #DireitoDoConsumidor #BancoCentral #SegurancaDigital\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+  "fontes": [
+    "Resolução BCB nº 1 de 12 de agosto de 2020 e normas do Banco Central sobre o MED"
+  ],
+  "pontos_a_verificar": [
+    "Conferir se houve alteração recente nos prazos do MED pelo Banco Central.",
+    "Verificar os canais específicos de atendimento de cada instituição financeira para o registro."
+  ],
+  "revisao": [
+    "Slide 3: Adicionada precisão sobre a norma do Banco Central quanto ao prazo e especificado que o MED não serve para arrependimento de compras, garantindo a regra e exceção.",
+    "Slide 5: Ajustado o texto sobre o prazo de análise do banco e a recuperação em caso de saque para evitar falsas promessas de resultado e garantir leitura isolada correta.",
+    "Legenda: Incluídos dois emojis permitidos e mantido o tom estritamente informativo."
+  ],
+  "provedor": "gemini"
+}

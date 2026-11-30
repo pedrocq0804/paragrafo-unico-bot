@@ -42,5 +42,26 @@
     ],
     "story": "publicacoes/P20261130-154031-4558/story.png",
     "msg_id": 41
+  },
+  "P20261130-194212-3843": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T19:42:30.170104-03:00",
+    "lote": "L20261130-194206-77dc",
+    "indice": 0,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "golpes do Pix no fim de ano e como pedir a devolução pelo MED"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "O fim de ano aumenta o volume de compras e infelizmente também os golpes financeiros. Se você caiu em uma fraude via Pix, existe um procedimento oficial chamado Mecanismo Especial de Devolução que serve para tentar bloquear e reaver o valor junto aos bancos. É fundamental agir rápido e registrar tudo. 📱⚖️\n\n#Pix #GolpeDoPix #DireitoDoConsumidor #BancoCentral #SegurancaDigital\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+    "imagens": [
+      "publicacoes/P20261130-194212-3843/slide01.png",
+      "publicacoes/P20261130-194212-3843/slide02.png",
+      "publicacoes/P20261130-194212-3843/slide03.png",
+      "publicacoes/P20261130-194212-3843/slide04.png",
+      "publicacoes/P20261130-194212-3843/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-194212-3843/story.png",
+    "msg_id": 54
   }
 }
