@@ -79,6 +79,67 @@ def _botoes_post(pid: str):
 
 
 # ---------------------------------------------------------------------
+#  Temas sugeridos por você (/tema) e banco de ideias (/ideia)
+# ---------------------------------------------------------------------
+_PALAVRA_QUADRO = {"prazo": "PRAZO", "polemica": "POLEMICA", "polêmica": "POLEMICA",
+                   "direito": "SEU_DIREITO", "seu direito": "SEU_DIREITO",
+                   "fundamentais": "FUNDAMENTAIS", "fundamental": "FUNDAMENTAIS"}
+
+
+def _separar_quadro(texto: str) -> tuple[str, str]:
+    """Aceita um prefixo opcional, como "prazo: 2ª parcela do 13º". Sem prefixo, vira Seu direito."""
+    if ":" in texto:
+        prefixo, resto = texto.split(":", 1)
+        quadro = _PALAVRA_QUADRO.get(prefixo.strip().lower())
+        if quadro and resto.strip():
+            return quadro, resto.strip()
+    return "SEU_DIREITO", texto.strip()
+
+
+def _pauta_do_autor(texto: str, quadro: str, origem: str) -> dict:
+    return {"quadro": quadro, "titulo": texto,
+            "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, "
+                      "com a base legal e o que a pessoa pode fazer.",
+            "por_que_agora": origem, "noticias": []}
+
+
+def _novo_lote(pautas: list[dict]) -> str:
+    lotes = ler_estado("pautas", {})
+    lote_id = novo_id("L")
+    lotes[lote_id] = {"criado_em": agora().isoformat(), "pautas": pautas}
+    # guarda só os 30 lotes mais recentes
+    salvar_estado("pautas", dict(sorted(lotes.items())[-30:]))
+    return lote_id
+
+
+def _ideias() -> list[dict]:
+    return ler_estado("ideias", [])
+
+
+def _remover_ideia(ideia_id: str) -> None:
+    salvar_estado("ideias", [i for i in _ideias() if i.get("id") != ideia_id])
+
+
+def _listar_ideias() -> str:
+    ideias = _ideias()
+    if not ideias:
+        return "O banco de ideias está vazio. Mande <b>/ideia</b> e o assunto para guardar uma."
+    linhas = ["💡 <b>Banco de ideias</b>", ""]
+    linhas += [f"{n}. [{ROTULO.get(i['quadro'], '')}] {html.escape(i['texto'])}" for n, i in enumerate(ideias, start=1)]
+    linhas += ["", "Use <b>/usar N</b> para escrever agora ou <b>/apagar N</b> para tirar da lista."]
+    return "\n".join(linhas)
+
+
+def _ideia_pelo_numero(texto: str) -> dict | None:
+    partes = texto.split(maxsplit=1)
+    ideias = _ideias()
+    if len(partes) < 2 or not partes[1].strip().isdigit():
+        return None
+    n = int(partes[1])
+    return ideias[n - 1] if 1 <= n <= len(ideias) else None
+
+
+# ---------------------------------------------------------------------
 #  Comandos
 # ---------------------------------------------------------------------
 def cmd_pautas() -> None:
@@ -87,14 +148,17 @@ def cmd_pautas() -> None:
     noticias = radar.coletar()
     pautas = conteudo.escolher_pautas(noticias, eventos)
     radar.marcar_vistas([n["id"] for n in noticias])
+    # Dia de notícia fraca: completa com a ideia mais antiga do banco de reserva
+    ideias = _ideias()
+    if ideias and len(pautas) < config()["rotina"].get("pautas_por_rodada", 3):
+        ideia = ideias[0]
+        pauta = _pauta_do_autor(ideia["texto"], ideia["quadro"], "Ideia do banco de reserva")
+        pauta["ideia_id"] = ideia["id"]
+        pautas.append(pauta)
     if not pautas:
         log("Nenhuma pauta hoje.")
         return
-    lotes = ler_estado("pautas", {})
-    lote_id = novo_id("L")
-    lotes[lote_id] = {"criado_em": agora().isoformat(), "pautas": pautas}
-    # guarda só os 30 lotes mais recentes
-    salvar_estado("pautas", dict(sorted(lotes.items())[-30:]))
+    lote_id = _novo_lote(pautas)
 
     if not telegram.configurado():
         log("Telegram não configurado: gerando a primeira pauta direto (modo teste).")
@@ -103,7 +167,8 @@ def cmd_pautas() -> None:
 
     linhas = [f"📰 <b>Pautas de {agora():%d/%m %H:%M}</b>", ""]
     for i, p in enumerate(pautas, start=1):
-        linhas.append(f"<b>{i}. [{ROTULO.get(p['quadro'], '')}] {html.escape(p.get('titulo', ''))}</b>")
+        marca = " 💡" if p.get("ideia_id") else ""
+        linhas.append(f"<b>{i}. [{ROTULO.get(p['quadro'], '')}] {html.escape(p.get('titulo', ''))}</b>{marca}")
         if p.get("angulo"):
             linhas.append(html.escape(p["angulo"]))
         for n in p.get("noticias", [])[:2]:
@@ -149,6 +214,9 @@ def _tratar_botao(cb: dict) -> None:
     if acao == "p":
         telegram.responder_botao(cb["id"], "Escrevendo…")
         telegram.tirar_botoes(msg_id)
+        pauta = ler_estado("pautas", {}).get(partes[1], {}).get("pautas", [])[int(partes[2])]
+        if pauta.get("ideia_id"):
+            _remover_ideia(pauta["ideia_id"])
         _gerar_post(partes[1], int(partes[2]))
         return
     if acao == "x":
@@ -189,7 +257,50 @@ def _tratar_texto(msg: dict) -> None:
     if texto.startswith("/start") or texto.startswith("/ajuda"):
         telegram.enviar_texto(
             "Olá! Eu sou o robô do <b>Parágrafo Único</b>.\n\n"
-            "/pautas: busco pautas agora\n/fila: mostra o que está agendado\n/ajuda: esta mensagem")
+            "/pautas: busco pautas agora\n"
+            "/tema <i>assunto</i>: escrevo um carrossel sobre o assunto que você mandar\n"
+            "/ideia <i>assunto</i>: guardo o assunto no banco de ideias\n"
+            "/ideias: mostro o banco de ideias\n"
+            "/usar <i>N</i>: escrevo agora a ideia número N\n"
+            "/apagar <i>N</i>: tiro a ideia número N do banco\n"
+            "/fila: mostra o que está agendado\n"
+            "/ajuda: esta mensagem\n\n"
+            "Dica: comece o assunto com <i>prazo:</i>, <i>polêmica:</i> ou <i>fundamentais:</i> para escolher o quadro. "
+            "Sem isso, vai para <i>Seu direito</i>.")
+        return
+    if texto.startswith("/tema"):
+        assunto = texto[len("/tema"):].strip()
+        if not assunto:
+            telegram.enviar_texto("Mande o assunto junto, por exemplo: <b>/tema direito de arrependimento em compras online</b>")
+            return
+        quadro, assunto = _separar_quadro(assunto)
+        _gerar_post(_novo_lote([_pauta_do_autor(assunto, quadro, "Sugestão do autor")]), 0)
+        return
+    if texto.startswith("/ideias"):
+        telegram.enviar_texto(_listar_ideias())
+        return
+    if texto.startswith("/ideia"):
+        assunto = texto[len("/ideia"):].strip()
+        if not assunto:
+            telegram.enviar_texto("Mande o assunto junto, por exemplo: <b>/ideia troca de presente de Natal</b>")
+            return
+        quadro, assunto = _separar_quadro(assunto)
+        ideias = _ideias()
+        ideias.append({"id": novo_id("I"), "texto": assunto, "quadro": quadro, "criado_em": agora().isoformat()})
+        salvar_estado("ideias", ideias)
+        telegram.enviar_texto(f"💡 Guardei no banco ({ROTULO.get(quadro, '')}). Agora são {len(ideias)} ideia(s). "
+                              "Veja com /ideias.")
+        return
+    if texto.startswith("/usar") or texto.startswith("/apagar"):
+        ideia = _ideia_pelo_numero(texto)
+        if not ideia:
+            telegram.enviar_texto("Não achei essa ideia. Veja os números com /ideias.")
+            return
+        _remover_ideia(ideia["id"])
+        if texto.startswith("/apagar"):
+            telegram.enviar_texto(f"🗑 Tirei do banco: {html.escape(ideia['texto'])}")
+            return
+        _gerar_post(_novo_lote([_pauta_do_autor(ideia["texto"], ideia["quadro"], "Ideia do banco de reserva")]), 0)
         return
     if texto.startswith("/pautas"):
         telegram.enviar_texto("🔎 Buscando pautas…")
