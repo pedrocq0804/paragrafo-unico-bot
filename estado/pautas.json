@@ -250,5 +250,17 @@
         "noticias": []
       }
     ]
+  },
+  "L20261130-202203-70b2": {
+    "criado_em": "2026-11-30T20:22:03.070263-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "distanciamento entre imóveis e espaço livre para vistas e janelas",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
   }
 }

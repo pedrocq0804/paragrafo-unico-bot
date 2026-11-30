@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Regras de Construção",
+      "titulo": "Janela para o vizinho: qual a distância permitida",
+      "destaque": "distância permitida",
+      "subtitulo": "Saiba o que a lei diz sobre abrir vãos e construir perto do limite do terreno."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral do Código Civil",
+      "corpo": "A lei proíbe abrir janelas, eirados, terraços ou varandas a menos de um metro e meio do terreno vizinho. Essa regra protege a privacidade de quem mora ao lado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E sobre clarabóias e paredes cegas",
+      "corpo": "A regra da distância mínima vale para vãos que permitam devassar a vida alheia. Aberturas para luz e ventilação, se feitas a mais de dois metros de altura do piso, têm regras diferentes para evitar devassa."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Exceções importantes",
+      "itens": [
+        "Se os prédios forem separados por via pública, a distância de metro e meio não se aplica.",
+        "Se houver servidão de luz já registrada no cartório, o cenário muda conforme o registro.",
+        "Acordos formais registrados entre os donos também podem alterar a situação."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve fazer",
+      "itens": [
+        "Confira as regras da prefeitura local antes de construir.",
+        "Busque um acordo amigável e formal se houver conflito.",
+        "Procure orientação jurídica para analisar o seu caso específico antes de qualquer obra."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Você sabia que a lei define uma distância mínima para abrir janelas viradas para o terreno do vizinho? A regra geral exige um metro e meio para garantir a privacidade, mas existem detalhes sobre altura e regras municipais que mudam essa conta. Conteúdo informativo. 🏛️",
+  "fontes": [
+    "Código Civil, Lei nº 10.406/2002"
+  ],
+  "pontos_a_verificar": [
+    "Conferir se há divergências nos códigos de obras municipais sobre a distância de aberturas.",
+    "Verificar a redação exata dos artigos do Código Civil sobre paredes divisorias e vistas."
+  ],
+  "revisao": [
+    "Slide 2: Ajustado 'metro e meio' para 'um metro e meio' para maior clareza com a regra 1.",
+    "Slide 4: Detalhado que a servidão e o acordo devem ser registrados, garantindo rigor jurídico sem alterar fatos.",
+    "Legenda: Removido um emoji para respeitar o limite máximo de 2 emojis da regra 7."
+  ],
+  "provedor": "gemini"
+}

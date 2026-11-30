@@ -267,5 +267,26 @@
     "msg_id": 170,
     "publicar_em": "2026-12-03T19:30:00-03:00",
     "aprovado_em": "2026-11-30T20:21:28.147326-03:00"
+  },
+  "P20261130-202208-3e0c": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:22:09.523402-03:00",
+    "lote": "L20261130-202203-70b2",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "distanciamento entre imóveis e espaço livre para vistas e janelas"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabia que a lei define uma distância mínima para abrir janelas viradas para o terreno do vizinho? A regra geral exige um metro e meio para garantir a privacidade, mas existem detalhes sobre altura e regras municipais que mudam essa conta. Conteúdo informativo. 🏛️",
+    "imagens": [
+      "publicacoes/P20261130-202208-3e0c/slide01.png",
+      "publicacoes/P20261130-202208-3e0c/slide02.png",
+      "publicacoes/P20261130-202208-3e0c/slide03.png",
+      "publicacoes/P20261130-202208-3e0c/slide04.png",
+      "publicacoes/P20261130-202208-3e0c/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-202208-3e0c/story.png",
+    "msg_id": 180
   }
 }
