@@ -1,0 +1,46 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Pix errado",
+      "titulo": "Recebeu um Pix por engano? Saiba o que fazer",
+      "destaque": "engano",
+      "subtitulo": "Descubra se você é obrigado a devolver o dinheiro e como agir de forma correta."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "A regra geral é clara. O dinheiro que cai na sua conta por engano não pertence a você. Ficar com essa quantia e se recusar a devolver pode configurar crime. A pessoa que fez o Pix por lapso tem o direito de reaver o valor."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que você deve fazer",
+      "itens": [
+        "Entre em contato com o seu banco imediatamente para relatar o erro.",
+        "Autorize a devolução do valor para a conta de origem de forma segura por meio do próprio banco.",
+        "Nunca gaste o dinheiro recebido por engano para evitar problemas legais."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Proteja-se",
+      "itens": [
+        "Guarde todos os comprovantes da transação.",
+        "Comunique o banco formalmente sobre o ocorrido.",
+        "Compartilhe este post com amigos e familiares."
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "Receber um Pix errado pode parecer uma surpresa, mas a lei determina que o dinheiro deve ser devolvido. Ficar com a quantia que não é sua pode trazer sérias complicações legais. A melhor atitude é entrar em contato com o banco para realizar a devolução correta.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Pix #DireitoCivil #DicasJurídicas",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir o enquadramento exato no Código Penal sobre apropriação indébita de valor recebido por erro."
+  ],
+  "revisao": [
+    "Removido o nome específico do crime (apropriação indébita) do slide 2 para evitar citação técnica sem confirmação exata, substituindo por aviso genérico sobre crime.",
+    "Ajustado o item 2 do slide 3 para reforçar que a devolução deve ser feita pelo próprio banco, garantindo segurança."
+  ],
+  "provedor": "gemini"
+}
