@@ -1,4 +1,4 @@
-"""Gera as imagens do carrossel (PNG 1080x1350) a partir do JSON do post."""
+"""Gera as imagens do carrossel (PNG 1080x1350) e do story (PNG 1080x1920) a partir do JSON do post."""
 from __future__ import annotations
 
 import subprocess
@@ -36,6 +36,38 @@ def _nome_marca() -> str:
     return str(escape(nome))
 
 
+def _abrir_navegador(p):
+    try:
+        return p.chromium.launch(executable_path=env("CHROME_PATH"))
+    except Exception:  # noqa: BLE001  navegador ainda não instalado nesta máquina
+        log("Artes: instalando o Chromium (só na primeira vez)…")
+        subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "chromium"], check=True)
+        return p.chromium.launch()
+
+
+def gerar_story(capa: Path, pasta: Path) -> Path:
+    """Story vertical que divulga o post novo, usando a capa do carrossel."""
+    cfg = config()["perfil"]
+    jenv = Environment(loader=FileSystemLoader(RAIZ / "templates"), autoescape=True)
+    html = jenv.get_template("story.html").render(
+        capa=capa.resolve().as_uri(), arroba=cfg["arroba"], nome_marca=_nome_marca(),
+        fonts=(RAIZ / "assets" / "fonts").as_uri(),
+    )
+    html_path = pasta / "_story.html"
+    html_path.write_text(html, encoding="utf-8")
+    destino = pasta / "story.png"
+    with sync_playwright() as p:
+        navegador = _abrir_navegador(p)
+        pagina = navegador.new_page(viewport={"width": 1080, "height": 1920})
+        pagina.goto(html_path.as_uri())
+        pagina.wait_for_function("document.title === 'pronto'", timeout=15000)
+        pagina.screenshot(path=str(destino), clip={"x": 0, "y": 0, "width": 1080, "height": 1920})
+        navegador.close()
+    html_path.unlink()
+    log(f"Artes: story em {destino}")
+    return destino
+
+
 def gerar_imagens(post: dict, pasta: Path) -> list[Path]:
     pasta.mkdir(parents=True, exist_ok=True)
     cfg = config()["perfil"]
@@ -45,12 +77,7 @@ def gerar_imagens(post: dict, pasta: Path) -> list[Path]:
     slides = post["slides"]
     arquivos: list[Path] = []
     with sync_playwright() as p:
-        try:
-            navegador = p.chromium.launch(executable_path=env("CHROME_PATH"))
-        except Exception:  # noqa: BLE001  navegador ainda não instalado nesta máquina
-            log("Artes: instalando o Chromium (só na primeira vez)…")
-            subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "chromium"], check=True)
-            navegador = p.chromium.launch()
+        navegador = _abrir_navegador(p)
         pagina = navegador.new_page(viewport={"width": 1080, "height": 1350})
         for i, s in enumerate(slides, start=1):
             s = dict(s)
