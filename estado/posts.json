@@ -337,7 +337,7 @@
     "aprovado_em": "2026-11-30T20:25:56.739757-03:00"
   },
   "P20261130-202632-f2cb": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-11-30T20:26:34.134651-03:00",
     "lote": "L20261130-202623-8a38",
     "indice": 0,
@@ -356,6 +356,27 @@
     ],
     "story": "publicacoes/P20261130-202632-f2cb/story.png",
     "msg_id": 210,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261130-202913-0cfd": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:29:15.157764-03:00",
+    "lote": "L20261130-202623-8a38",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "5º dia útil e pagamento do salário"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O pagamento até o quinto dia útil gera muitas dúvidas todos os meses. A regra geral é que o salário deve estar disponível até esse prazo, contando os sábados como dias úteis, enquanto domingos e feriados ficam de fora.\n\nConteúdo informativo. ⚖️\n\n#DireitoDoTrabalho #Salario #QuintoDiaUtil #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261130-202913-0cfd/slide01.png",
+      "publicacoes/P20261130-202913-0cfd/slide02.png",
+      "publicacoes/P20261130-202913-0cfd/slide03.png",
+      "publicacoes/P20261130-202913-0cfd/slide04.png",
+      "publicacoes/P20261130-202913-0cfd/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-202913-0cfd/story.png",
+    "msg_id": 220
   }
 }

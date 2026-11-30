@@ -1,0 +1,49 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Salário",
+      "titulo": "Quando cai o seu pagamento?",
+      "destaque": "pagamento",
+      "subtitulo": "Entenda como funciona a regra do quinto dia útil para o seu salário."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Por lei, o salário mensal deve ser pago até o quinto dia útil de cada mês. O dinheiro precisa estar disponível para saque ou movimentação nesse dia."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como contar os dias",
+      "itens": [
+        "O sábado conta como dia útil para essa contagem, mesmo que a empresa não funcione nesse dia.",
+        "Domingos e feriados nacionais, estaduais ou municipais não entram na conta."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E se o pagamento atrasar?",
+      "corpo": "Atrasos frequentes podem gerar direito a indenização por danos morais, dependendo do caso concreto analisado pela Justiça. A empresa também pode sofrer multas trabalhistas."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Confira o calendário do mês antes de reclamar.",
+        "Converse com o RH se houver atraso real.",
+        "Compartilhe para informar mais trabalhadores."
+      ],
+      "cta": "Salve este post para consultar sempre que precisar."
+    }
+  ],
+  "legenda": "O pagamento até o quinto dia útil gera muitas dúvidas todos os meses. A regra geral é que o salário deve estar disponível até esse prazo, contando os sábados como dias úteis, enquanto domingos e feriados ficam de fora.\n\nConteúdo informativo. ⚖️\n\n#DireitoDoTrabalho #Salario #QuintoDiaUtil #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Confirmar se há entendimento recente do TST sobre a inclusão do sábado na contagem do quinto dia útil que altere a regra geral."
+  ],
+  "revisao": [
+    "Adicionado emoji na legenda respeitando o limite máximo de 2."
+  ],
+  "provedor": "gemini"
+}
