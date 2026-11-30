@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "REGIME GERAL",
+      "titulo": "Como funciona a aposentadoria pelo INSS",
+      "destaque": "INSS",
+      "subtitulo": "Entenda as regras básicas e o que você precisa saber para planejar o seu futuro."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é o INSS",
+      "corpo": "O Regime Geral de Previdência Social, gerido pelo INSS, garante renda para trabalhadores da iniciativa privada e outros segurados que cumpram os requisitos da lei."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Requisitos básicos",
+      "itens": [
+        "Idade mínima exigida por lei para homens e mulheres.",
+        "Tempo mínimo de contribuição mensal para a Previdência.",
+        "Cumprimento da carência, que é o número mínimo de pagamentos."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regras de transição",
+      "corpo": "Quem já trabalhava quando a reforma mudou as leis pode ter direito a regras de transição, que combinam idade, tempo de contribuição e pontuação."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Guarde e organize todos os seus comprovantes de trabalho.",
+        "Acesse o aplicativo Meu INSS para consultar o seu extrato.",
+        "Simule o seu tempo de contribuição atualizado."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "Planejar o futuro começa por entender como funcionam as regras da previdência social. O Regime Geral, administrado pelo INSS, exige o cumprimento de requisitos como idade mínima e tempo de contribuição para a concessão dos benefícios. Para quem já estava no mercado antes das mudanças recentes, existem regras de transição que podem ser aplicadas conforme cada histórico profissional. É fundamental manter a documentação e o extrato de contribuições sempre atualizados. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoPrevidenciario #INSS #Aposentadoria #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.",
+    "Conferir as idades mínimas e regras de transição vigentes para homens e mulheres na data da postagem.",
+    "Verificar se há alteração recente na legislação previdenciária aplicável ao Regime Geral."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

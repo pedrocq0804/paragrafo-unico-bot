@@ -403,5 +403,26 @@
     "msg_id": 230,
     "publicar_em": "2026-12-05T19:30:00-03:00",
     "aprovado_em": "2026-11-30T20:30:35.856182-03:00"
+  },
+  "P20261130-203138-5ade": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:31:40.158383-03:00",
+    "lote": "L20261130-203133-7994",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "aposentadoria; regime geral"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Planejar o futuro começa por entender como funcionam as regras da previdência social. O Regime Geral, administrado pelo INSS, exige o cumprimento de requisitos como idade mínima e tempo de contribuição para a concessão dos benefícios. Para quem já estava no mercado antes das mudanças recentes, existem regras de transição que podem ser aplicadas conforme cada histórico profissional. É fundamental manter a documentação e o extrato de contribuições sempre atualizados. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoPrevidenciario #INSS #Aposentadoria #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261130-203138-5ade/slide01.png",
+      "publicacoes/P20261130-203138-5ade/slide02.png",
+      "publicacoes/P20261130-203138-5ade/slide03.png",
+      "publicacoes/P20261130-203138-5ade/slide04.png",
+      "publicacoes/P20261130-203138-5ade/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-203138-5ade/story.png",
+    "msg_id": 240
   }
 }
