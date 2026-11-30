@@ -1,6 +1,6 @@
 {
   "P20261130-095316-9c9a": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-11-30T09:53:33.780637-03:00",
     "lote": "L20261130-095130-7161",
     "indice": 2,
@@ -16,6 +16,7 @@
       "publicacoes/P20261130-095316-9c9a/slide03.png",
       "publicacoes/P20261130-095316-9c9a/slide04.png"
     ],
-    "msg_id": 10
+    "msg_id": 10,
+    "publicar_em": "2026-11-30T11:30:00-03:00"
   }
 }
