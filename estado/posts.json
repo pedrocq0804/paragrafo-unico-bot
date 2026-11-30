@@ -44,7 +44,7 @@
     "msg_id": 41
   },
   "P20261130-194212-3843": {
-    "status": "agendado",
+    "status": "descartado",
     "criado_em": "2026-11-30T19:42:30.170104-03:00",
     "lote": "L20261130-194206-77dc",
     "indice": 0,
@@ -62,8 +62,7 @@
       "publicacoes/P20261130-194212-3843/slide05.png"
     ],
     "story": "publicacoes/P20261130-194212-3843/story.png",
-    "msg_id": 54,
-    "publicar_em": "2026-12-01T11:30:00-03:00"
+    "msg_id": 54
   },
   "P20261130-194434-cb01": {
     "status": "publicado",
@@ -92,7 +91,7 @@
     "story_id": "17994250554116734"
   },
   "P20261130-194631-3d81": {
-    "status": "agendado",
+    "status": "descartado",
     "criado_em": "2026-11-30T19:46:32.345852-03:00",
     "lote": "L20261130-194626-dae3",
     "indice": 0,
@@ -109,7 +108,6 @@
       "publicacoes/P20261130-194631-3d81/slide04.png"
     ],
     "story": "publicacoes/P20261130-194631-3d81/story.png",
-    "msg_id": 77,
-    "publicar_em": "2026-12-01T11:30:00-03:00"
+    "msg_id": 77
   }
 }
