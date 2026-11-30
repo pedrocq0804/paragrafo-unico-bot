@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "BAGAGEM DE MÃO",
+      "titulo": "Sem espaço no avião para sua mala de mão",
+      "destaque": "",
+      "subtitulo": "A companhia aérea pode cobrar para despachar a bagagem"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra da bagagem",
+      "corpo": "A regra geral é que você tem direito a levar uma mala de mão de até dez quilos sem pagar nada, desde que ela respeite as medidas da companhia e caiba no espaço adequado."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "De quem é a culpa?",
+      "itens": [
+        "Se falta espaço por falha de organização da empresa, ela deve resolver.",
+        "O despacho no portão deve ser gratuito quando a falta de vaga for da companhia.",
+        "Você só paga pelo despacho se a sua mala estiver fora do peso ou do tamanho permitidos."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer na hora",
+      "itens": [
+        "Exija que o despacho seja feito sem custo se o problema for falta de espaço no avião.",
+        "Guarde comprovantes e anote o horário caso sua mala seja despachada por falta de espaço.",
+        "Procure os órgãos de defesa do consumidor se houver cobrança indevida no embarque."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Verifique as medidas da mala antes de ir ao aeroporto.",
+        "Conheça seus direitos como passageiro aéreo."
+      ],
+      "cta": "Compartilhe este post com quem viaja muito."
+    }
+  ],
+  "legenda": "Chegou na hora do embarque e avisaram que não há espaço para sua mala de mão no avião? A regra geral é que a bagagem de mão de até 10kg está inclusa na passagem, desde que dentro dos limites. Se a empresa não tem espaço por falha na organização, o despacho para o porão deve ser gratuito. A cobrança só pode existir se a mala estiver fora dos padrões. Conteúdo informativo. #DireitoDoPassageiro #ParágrafoÚnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a Resolução 400 da ANAC sobre a gratuidade do despacho por falta de espaço físico na aeronave."
+  ],
+  "revisao": [
+    "Ajustado o slide 2 para incluir a ressalva sobre as medidas da mala na mesma frase, cumprindo a regra 13.",
+    "Ajustados os slides 3 e 4 para deixar claro que a gratuidade do despacho ocorre especificamente quando a falta de vaga decorre de falha da companhia, evitando generalizações indevidas.",
+    "Removidos travessões e ajustada a legenda para respeitar o limite de hashtags e o tom informativo sem termos técnicos complexos."
+  ],
+  "provedor": "gemini"
+}

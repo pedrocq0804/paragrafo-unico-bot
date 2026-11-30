@@ -426,5 +426,26 @@
     "msg_id": 240,
     "publicar_em": "2026-12-06T11:30:00-03:00",
     "aprovado_em": "2026-11-30T20:32:40.692819-03:00"
+  },
+  "P20261130-203656-4469": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:37:21.772121-03:00",
+    "lote": "L20261130-203651-de62",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "cheguei dentro do avião não havia espaço pra minha mala companhia aérea pode me me cobrar para despachar-la"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Chegou na hora do embarque e avisaram que não há espaço para sua mala de mão no avião? A regra geral é que a bagagem de mão de até 10kg está inclusa na passagem, desde que dentro dos limites. Se a empresa não tem espaço por falha na organização, o despacho para o porão deve ser gratuito. A cobrança só pode existir se a mala estiver fora dos padrões. Conteúdo informativo. #DireitoDoPassageiro #ParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261130-203656-4469/slide01.png",
+      "publicacoes/P20261130-203656-4469/slide02.png",
+      "publicacoes/P20261130-203656-4469/slide03.png",
+      "publicacoes/P20261130-203656-4469/slide04.png",
+      "publicacoes/P20261130-203656-4469/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-203656-4469/story.png",
+    "msg_id": 250
   }
 }
