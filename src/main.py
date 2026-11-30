@@ -17,6 +17,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta
 
 from . import artes, calendario, conteudo, ia, instagram, radar, telegram
@@ -345,12 +346,13 @@ def _tratar_texto(msg: dict) -> None:
     telegram.enviar_texto("Não entendi. Use /ajuda para ver os comandos.")
 
 
-def cmd_ciclo() -> None:
+def cmd_ciclo(espera: int = 0) -> int:
+    """Processa as novidades do Telegram. Devolve quantas foram recebidas."""
     if not telegram.configurado():
         log("Telegram não configurado; nada a processar.")
-        return
+        return 0
     offset = ler_estado("telegram", {}).get("offset", 0)
-    novidades, proximo = telegram.novidades(offset)
+    novidades, proximo = telegram.novidades(offset, espera)
     # salva o offset antes de processar, para não repetir ações se algo falhar no meio
     salvar_estado("telegram", {"offset": proximo})
     for u in novidades:
@@ -362,6 +364,51 @@ def cmd_ciclo() -> None:
         except Exception as e:  # noqa: BLE001
             log(f"Erro processando novidade: {e}")
             telegram.enviar_texto(f"❌ Deu erro: {html.escape(str(e))[:500]}")
+    return len(novidades)
+
+
+def _git(*args: str) -> bool:
+    return subprocess.run(["git", *args], cwd=RAIZ).returncode == 0
+
+
+def _sincronizar_git(salvar: bool = True) -> None:
+    """Dentro do GitHub Actions: grava o estado no repositório e traz o que outras rotinas gravaram."""
+    if not env("GITHUB_ACTIONS"):
+        return
+    if salvar:
+        for pasta in ("estado", "publicacoes"):
+            if (RAIZ / pasta).exists():
+                _git("add", pasta)
+        if not _git("diff", "--cached", "--quiet"):
+            _git("commit", "-q", "-m", "robô: atualiza estado [skip ci]")
+    ramo = env("GITHUB_REF_NAME") or "main"
+    for _ in range(3):
+        if (_git("pull", "-q", "--rebase", "--autostash", "-X", "theirs", "origin", ramo)
+                and (not salvar or _git("push", "-q", "origin", f"HEAD:{ramo}"))):
+            return
+        time.sleep(5)
+    log("Git: não consegui sincronizar o estado nesta volta; tento de novo na próxima.")
+
+
+def cmd_escutar() -> None:
+    """Fica escutando o Telegram por alguns minutos e responde na hora (long polling).
+    A cada volta também publica os posts cujo horário chegou."""
+    minutos = float(env("ESCUTAR_MINUTOS") or 9)
+    fim = time.time() + minutos * 60
+    log(f"Escutando o Telegram por {minutos:g} minutos…")
+    while True:
+        _sincronizar_git(salvar=False)
+        restante = fim - time.time()
+        if restante <= 0:
+            break
+        try:
+            if cmd_ciclo(espera=int(min(25, max(1, restante)))):
+                _sincronizar_git()
+        except Exception as e:  # noqa: BLE001  falha de rede passageira: espera um pouco e segue
+            log(f"Erro ao escutar o Telegram: {e}")
+            time.sleep(10)
+        cmd_publicar()
+        _sincronizar_git()
 
 
 def cmd_publicar() -> None:
