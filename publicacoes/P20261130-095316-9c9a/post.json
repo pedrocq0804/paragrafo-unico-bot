@@ -1,0 +1,46 @@
+{
+  "quadro": "PRAZO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Prazo de hoje",
+      "titulo": "O prazo da primeira parcela do 13º",
+      "destaque": "13º",
+      "subtitulo": "Saiba quem tem direito e o que fazer se o pagamento não cair na conta."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem recebe hoje",
+      "itens": [
+        "Trabalhadores com carteira assinada pela CLT.",
+        "Servidores públicos de órgãos federais, estaduais e municipais.",
+        "Aposentados e pensionistas do INSS costumam seguir outro calendário."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como funciona o cálculo",
+      "corpo": "A primeira parcela corresponde à metade do salário do mês anterior, sem os descontos de imposto e previdência. O valor total com todos os descontos vem na segunda parcela."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Confira seu extrato bancário para verificar o depósito.",
+        "Converse com o RH da empresa caso o valor não apareça.",
+        "Compartilhe este aviso com quem precisa saber."
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "O prazo limite para o pagamento da primeira parcela ou parcela única do décimo terceiro salário termina hoje. A regra vale tanto para quem trabalha com carteira assinada quanto para servidores públicos. Se o valor não for pago no prazo, a empresa pode ser fiscalizada pelo Ministério do Trabalho. Conteúdo informativo. Não substitui consulta a um advogado. ⚖️💼",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
+    "https://www1.folha.uol.com.br/mercado/2026/11/13o-salario-tem-primeira-parcela-paga-nesta-segunda-30-veja-valores-e-quem-recebe.shtml",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro"
+  ],
+  "pontos_a_verificar": [
+    "Confirmar se a data limite geral da primeira parcela do 13º pela legislação trabalhista é sempre 30 de novembro."
+  ],
+  "provedor": "gemini"
+}
