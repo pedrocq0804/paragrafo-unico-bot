@@ -1,0 +1,81 @@
+# =====================================================================
+#  Parágrafo Único — configuração do robô
+#  Tudo o que você pode querer ajustar sem mexer no código está aqui.
+# =====================================================================
+
+perfil:
+  nome: "Parágrafo Único"
+  arroba: "@o.paragrafo.unico"
+  aviso_legal: "Conteúdo informativo. Não substitui consulta a um advogado."
+
+# Fuso de referência para horários e datas
+fuso: "America/Sao_Paulo"
+
+# ---------------------------------------------------------------------
+#  Provedores de IA, em ordem de preferência.
+#  O robô tenta o primeiro que tiver a chave configurada nos Secrets do
+#  GitHub. Se ele falhar (limite estourado, fora do ar), tenta o próximo.
+#  Todos usam o formato "OpenAI-compatível", então trocar de provedor é
+#  só reordenar esta lista. Os nomes de modelo mudam com frequência:
+#  confira o nome atual no painel de cada provedor.
+# ---------------------------------------------------------------------
+ia:
+  temperatura: 0.6
+  provedores:
+    - nome: gemini            # Google AI Studio: tem camada gratuita
+      base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+      modelo: "gemini-flash-latest"
+      chave_env: "GEMINI_API_KEY"
+    - nome: groq              # Groq: tem camada gratuita (modelos abertos)
+      base_url: "https://api.groq.com/openai/v1"
+      modelo: "openai/gpt-oss-120b"
+      chave_env: "GROQ_API_KEY"
+    - nome: grok              # xAI (Grok): pago por uso, às vezes com créditos promocionais
+      base_url: "https://api.x.ai/v1"
+      modelo: "grok-4.3"
+      chave_env: "XAI_API_KEY"
+    - nome: claude            # Anthropic: pago por uso
+      base_url: "https://api.anthropic.com/v1/"
+      modelo: "claude-haiku-5-5"
+      chave_env: "ANTHROPIC_API_KEY"
+
+# ---------------------------------------------------------------------
+#  Radar de notícias (feeds RSS). Pode acrescentar ou tirar à vontade.
+#  Se algum feed parar de funcionar, o robô só ignora e segue.
+# ---------------------------------------------------------------------
+radar:
+  horas_para_tras: 30
+  max_noticias_por_feed: 15
+  feeds:
+    - { nome: "g1",              url: "https://g1.globo.com/rss/g1/" }
+    - { nome: "g1 Economia",     url: "https://g1.globo.com/rss/g1/economia/" }
+    - { nome: "Folha Cotidiano", url: "https://feeds.folha.uol.com.br/cotidiano/rss091.xml" }
+    - { nome: "Folha Mercado",   url: "https://feeds.folha.uol.com.br/mercado/rss091.xml" }
+    - { nome: "Agência Brasil",  url: "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml" }
+    - { nome: "Agência Senado",  url: "https://www12.senado.leg.br/noticias/rss" }
+    - { nome: "Migalhas",        url: "https://www.migalhas.com.br/rss/quentes" }
+    - { nome: "Conjur",          url: "https://www.conjur.com.br/rss.xml" }
+    - { nome: "STF Notícias",    url: "https://noticias.stf.jus.br/feed/" }
+    - { nome: "STJ Notícias",    url: "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/RSS.aspx" }
+
+# ---------------------------------------------------------------------
+#  Rotina do dia (horário de Brasília). Os horários reais de disparo
+#  ficam nos arquivos .github/workflows, que usam UTC (Brasília + 3h).
+# ---------------------------------------------------------------------
+rotina:
+  pautas_por_rodada: 3
+  # Depois que você aprova um post, ele vai ao ar no próximo destes horários:
+  horarios_publicacao: ["11:30", "18:30"]
+  # Se aprovar fora do horário e quiser publicar na hora, use o botão "Publicar agora".
+
+# Quadros fixos do perfil (as etiquetas que aparecem nas artes)
+quadros:
+  PRAZO: "Datas e prazos: 5º dia útil, 13º, Imposto de Renda, férias."
+  POLEMICA: "A notícia que todo mundo comentou, explicada pelo lado jurídico."
+  SEU_DIREITO: "Situações do dia a dia: consumidor, aluguel, trabalho, bancos."
+  FUNDAMENTAIS: "Temas maiores do Brasil e do mundo: personalidade, liberdade, igualdade."
+
+# Feriados usados na contagem de dias úteis (nacionais por padrão).
+# Para incluir feriados estaduais do RJ, troque por: subdivisao: "RJ"
+feriados:
+  subdivisao: null

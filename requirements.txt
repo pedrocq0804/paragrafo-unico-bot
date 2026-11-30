@@ -1,0 +1,6 @@
+requests>=2.31
+PyYAML>=6.0
+feedparser>=6.0
+holidays>=0.50
+Jinja2>=3.1
+playwright>=1.45

@@ -1,0 +1,25 @@
+# Datas fixas que viram pauta automaticamente (formato DD/MM).
+# Os "fatos" são enviados à IA como base segura do post; escreva só o que
+# você tem certeza. Prazos que mudam todo ano (como o do Imposto de Renda)
+# devem ser atualizados aqui quando a Receita divulgar o calendário.
+
+- data: "15/03"
+  tema: "Dia Mundial do Consumidor: direitos básicos que todo mundo deveria conhecer"
+  fatos:
+    - "CDC, art. 6º, lista os direitos básicos do consumidor."
+    - "CDC, art. 49: direito de arrependimento de 7 dias em compras fora do estabelecimento."
+
+- data: "01/05"
+  tema: "Dia do Trabalhador: direitos trabalhistas que mais geram dúvida"
+  fatos:
+    - "CF, art. 7º, lista os direitos dos trabalhadores urbanos e rurais."
+
+- data: "05/10"
+  tema: "Aniversário da Constituição de 1988"
+  fatos:
+    - "A Constituição Federal foi promulgada em 5 de outubro de 1988."
+
+- data: "10/12"
+  tema: "Dia Internacional dos Direitos Humanos"
+  fatos:
+    - "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
