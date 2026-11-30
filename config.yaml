@@ -67,6 +67,8 @@ rotina:
   # Depois que você aprova um post, ele vai ao ar no próximo destes horários:
   horarios_publicacao: ["11:30", "18:30"]
   # Se aprovar fora do horário e quiser publicar na hora, use o botão "Publicar agora".
+  # Logo depois de cada post, publica um story com a capa chamando para o post (true = ligado, false = desligado).
+  story_apos_post: true
 
 # Quadros fixos do perfil (as etiquetas que aparecem nas artes)
 quadros:
