@@ -4,8 +4,8 @@ from __future__ import annotations
 import json
 
 from . import ia
-from .prompts import PAUTEIRO_SISTEMA, REDATOR_SISTEMA
-from .util import config, ler_estado
+from .prompts import PAUTEIRO_SISTEMA, REDATOR_SISTEMA, REVISOR_SISTEMA
+from .util import config, ler_estado, log
 
 QUADROS = {"PRAZO", "POLEMICA", "SEU_DIREITO", "FUNDAMENTAIS"}
 TIPOS = {"capa", "lei", "lista", "texto", "final"}
@@ -75,6 +75,23 @@ def _validar(post: dict) -> dict:
     return post
 
 
+def _revisar(post: dict, entrada: dict) -> dict:
+    """Segunda passada da IA, como revisor jurídico. Se falhar, mantém o texto e avisa nos pontos a verificar."""
+    pedido = {"material": entrada, "carrossel": {k: post.get(k) for k in
+              ("quadro", "slides", "legenda", "fontes", "pontos_a_verificar")}}
+    try:
+        dados, _ = ia.gerar_json(REVISOR_SISTEMA, json.dumps(pedido, ensure_ascii=False), 0.2)
+        revisao = [str(x) for x in (dados.get("revisao") or [])] if isinstance(dados, dict) else []
+        revisado = _validar(dados)
+        revisado["revisao"] = revisao
+        return revisado
+    except Exception as e:  # noqa: BLE001  sem revisão automática, o advogado confere com mais atenção
+        log(f"Revisão jurídica automática falhou: {e}")
+        post.setdefault("pontos_a_verificar", []).insert(0, "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.")
+        post["revisao"] = []
+        return post
+
+
 def escrever_post(pauta: dict, instrucao_extra: str | None = None) -> dict:
     entrada = {
         "pauta": {k: pauta.get(k) for k in ("quadro", "titulo", "angulo", "por_que_agora")},
@@ -85,6 +102,7 @@ def escrever_post(pauta: dict, instrucao_extra: str | None = None) -> dict:
         entrada["ajuste_pedido_pelo_advogado"] = instrucao_extra
     dados, prov = ia.gerar_json(REDATOR_SISTEMA, json.dumps(entrada, ensure_ascii=False), 0.6)
     post = _validar(dados)
+    post = _revisar(post, entrada)
     post["provedor"] = prov
     if not post["fontes"]:
         post["fontes"] = [n["link"] for n in pauta.get("noticias", []) if n.get("link")]
