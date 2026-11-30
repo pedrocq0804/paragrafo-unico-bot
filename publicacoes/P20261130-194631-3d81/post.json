@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DIREITOS",
+      "titulo": "O que é o direito à personalidade?",
+      "destaque": "personalidade",
+      "subtitulo": "Entenda o que a lei protege sobre a sua identidade e a sua vida privada."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que a lei protege",
+      "corpo": "O direito à personalidade é a proteção que a lei dá aos aspectos essenciais de cada ser humano. Isso inclui o seu nome, a sua imagem, a sua honra, a sua privacidade e a sua liberdade de escolha."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Regras gerais no Brasil",
+      "itens": [
+        "O Código Civil brasileiro protege a sua imagem e a sua honra contra ataques.",
+        "Em regra, ninguém pode usar o seu nome ou a sua imagem sem a sua autorização.",
+        "A lei garante que você tome decisões sobre a própria vida, respeitados os limites legais."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer se violarem",
+      "itens": [
+        "Guarde provas da violação que você sofreu.",
+        "Busque orientação jurídica para avaliar medidas legais em caso de violação.",
+        "Procure a delegacia se houver crime ou ameaça."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "O direito à personalidade protege a dignidade de cada pessoa, garantindo o respeito ao nome, à imagem, à honra e à liberdade individual. No Brasil, o Código Civil estabelece regras gerais para essa proteção. Conteúdo informativo. #DireitoCivil #DireitosDaPersonalidade #OParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar se a abordagem genérica sobre direitos da personalidade atende ao tom informativo pretendido pelo autor, já que a pauta mencionava o Afeganistão mas não trazia fatos específicos ou notícias anexadas para análise jurídica concreta."
+  ],
+  "revisao": [
+    "Removido o travessão da regra 6, substituindo por vírgula ou ponto.",
+    "Ajustado o item 2 da lista do slide 3 para incluir a expressão 'Em regra', evitando termos absolutos conforme a regra 10.",
+    "Ajustado o item 3 da lista do slide 3 para incluir 'respeitados os limites legais', evitando generalizações indevidas.",
+    "Corrigido o erro de digitação ('Proure' para 'Procure') no slide 4.",
+    "Removidos termos técnicos da legenda ('intransmissíveis e indisponíveis') para manter a linguagem simples exigida pela regra 1.",
+    "Retirada a chamada para ação para 'consultar um advogado' da legenda, em atenção estrita ao Provimento 205/2021 (regra 4)."
+  ],
+  "provedor": "gemini"
+}
