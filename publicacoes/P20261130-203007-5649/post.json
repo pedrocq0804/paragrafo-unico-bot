@@ -1,0 +1,51 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "Emprestou dinheiro e a pessoa não quer pagar o combinado?",
+      "destaque": "não quer pagar",
+      "subtitulo": "Saiba o que a lei diz e o que você pode fazer para receber."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que vale é o combinado?",
+      "corpo": "A regra geral é que o acordo verbal tem validade na lei, mas provar que o empréstimo existiu fica muito mais difícil sem documentos. Por isso, mensagens de texto, áudios e comprovantes de transferência bancária ajudam muito."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como tentar resolver antes",
+      "itens": [
+        "Converse com a pessoa e tente formalizar um novo acordo por escrito.",
+        "Envie uma mensagem cobrando formalmente e registrando a dívida.",
+        "Evite ameaças ou constrangimentos públicos para não gerar problemas para você."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E se a pessoa não pagar?",
+      "corpo": "Nunca tome medidas por conta própria retendo bens da pessoa ou tirando satisfações à força. Se a via amigável não funcionar, a solução exige buscar a Justiça com as provas que você reuniu."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Guarde todas as conversas, áudios e comprovantes do Pix.",
+        "Organize as datas e os valores que foram emprestados.",
+        "Procure orientação jurídica para analisar o seu caso específico."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Emprestar dinheiro para um amigo ou colega de trabalho é uma situação delicada, especialmente quando a forma de pagamento combinada não é cumprida. A lei protege quem empresta, mas a dificuldade principal costuma ser a falta de provas escritas. Mensagens de aplicativo, extratos de transferência e áudios são fundamentais para demonstrar que o valor foi entregue a título de empréstimo. Se a conversa amigável não funcionar, a solução exige buscar a Justiça por meio de uma ação judicial adequada, dependendo do tipo de documento que você possui. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoCivil #Empréstimo #Dívidas #OParágrafoÚnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir os prazos de prescrição aplicáveis a cobranças de dívidas entre particulares no Código Civil.",
+    "Verificar os requisitos de provas para títulos executivos extrajudiciais versus ação de cobrança comum."
+  ],
+  "revisao": [
+    "Ajustado o texto da legenda para simplificar a referência aos tipos de ação judicial, mantendo total alinhamento com as regras de clareza e precisão para leigos."
+  ],
+  "provedor": "gemini"
+}

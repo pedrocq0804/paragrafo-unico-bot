@@ -380,5 +380,26 @@
     "msg_id": 220,
     "publicar_em": "2026-12-05T11:30:00-03:00",
     "aprovado_em": "2026-11-30T20:29:41.009924-03:00"
+  },
+  "P20261130-203007-5649": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:30:09.379276-03:00",
+    "lote": "L20261130-203003-b62b",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "emprestou o dinheiro pro colega e ele não está querendo pagar da forma como foi combinado o que fazer?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Emprestar dinheiro para um amigo ou colega de trabalho é uma situação delicada, especialmente quando a forma de pagamento combinada não é cumprida. A lei protege quem empresta, mas a dificuldade principal costuma ser a falta de provas escritas. Mensagens de aplicativo, extratos de transferência e áudios são fundamentais para demonstrar que o valor foi entregue a título de empréstimo. Se a conversa amigável não funcionar, a solução exige buscar a Justiça por meio de uma ação judicial adequada, dependendo do tipo de documento que você possui. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoCivil #Empréstimo #Dívidas #OParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261130-203007-5649/slide01.png",
+      "publicacoes/P20261130-203007-5649/slide02.png",
+      "publicacoes/P20261130-203007-5649/slide03.png",
+      "publicacoes/P20261130-203007-5649/slide04.png",
+      "publicacoes/P20261130-203007-5649/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-203007-5649/story.png",
+    "msg_id": 230
   }
 }
