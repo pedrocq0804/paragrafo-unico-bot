@@ -1,0 +1,86 @@
+"""Publicação no Instagram pela API oficial (Instagram API com login do Instagram).
+
+Requisitos: conta Profissional, um app no Meta for Developers com a permissão
+instagram_business_content_publish, e um token de acesso de longa duração.
+As imagens precisam estar em URL pública: usamos o próprio repositório do
+GitHub (por isso ele deve ser público).
+"""
+from __future__ import annotations
+
+import time
+
+import requests
+
+from .util import env, log
+
+VERSAO = "v23.0"
+BASE = f"https://graph.instagram.com/{VERSAO}"
+
+
+def configurado() -> bool:
+    return bool(env("IG_ACCESS_TOKEN") and env("IG_USER_ID"))
+
+
+def _req(metodo: str, caminho: str, **params):
+    params["access_token"] = env("IG_ACCESS_TOKEN")
+    resp = requests.request(metodo, f"{BASE}/{caminho}", params=params, timeout=90)
+    dados = resp.json()
+    if resp.status_code >= 400 or "error" in dados:
+        raise RuntimeError(f"Instagram {caminho}: {dados.get('error', dados)}")
+    return dados
+
+
+def _esperar_pronto(container_id: str, limite_s: int = 120) -> None:
+    inicio = time.time()
+    while time.time() - inicio < limite_s:
+        st = _req("GET", container_id, fields="status_code").get("status_code")
+        if st == "FINISHED":
+            return
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Container {container_id} com status {st}")
+        time.sleep(5)
+    raise RuntimeError(f"Container {container_id} não ficou pronto a tempo")
+
+
+def publicar_carrossel(urls: list[str], legenda: str) -> dict:
+    uid = env("IG_USER_ID")
+    filhos = []
+    for url in urls[:10]:
+        c = _req("POST", f"{uid}/media", image_url=url, is_carousel_item="true")
+        filhos.append(c["id"])
+    for f in filhos:
+        _esperar_pronto(f)
+    carrossel = _req("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda)
+    _esperar_pronto(carrossel["id"])
+    pub = _req("POST", f"{uid}/media_publish", creation_id=carrossel["id"])
+    info = _req("GET", pub["id"], fields="permalink,timestamp")
+    log(f"Instagram: publicado {info.get('permalink')}")
+    return {"id": pub["id"], "permalink": info.get("permalink")}
+
+
+def metricas(media_id: str) -> dict:
+    """Métricas de um post. Os nomes de métricas da Meta mudam às vezes; erros viram campos vazios."""
+    saida = {}
+    for metrica in ("reach", "views", "likes", "comments", "saved", "shares"):
+        try:
+            d = _req("GET", f"{media_id}/insights", metric=metrica)
+            saida[metrica] = d["data"][0]["values"][0]["value"]
+        except Exception:  # noqa: BLE001
+            continue
+    return saida
+
+
+def renovar_token() -> str:
+    resp = requests.get(
+        "https://graph.instagram.com/refresh_access_token",
+        params={"grant_type": "ig_refresh_token", "access_token": env("IG_ACCESS_TOKEN")},
+        timeout=60,
+    )
+    dados = resp.json()
+    if "access_token" not in dados:
+        raise RuntimeError(f"Não consegui renovar o token: {dados}")
+    return dados["access_token"]
+
+
+def quem_sou() -> dict:
+    return _req("GET", "me", fields="user_id,username")

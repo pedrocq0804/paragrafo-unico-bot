@@ -1,0 +1,13 @@
+{
+  "quadro": "PRAZO",
+  "slides": [
+    {"tipo": "capa", "kicker": "30/11", "titulo": "A 1ª parcela do 13º vence hoje.", "destaque": "hoje", "subtitulo": "Quanto você deve receber e o que fazer se a empresa não pagar."},
+    {"tipo": "lei", "citacao": "Entre os meses de fevereiro e novembro de cada ano, o empregador pagará, como adiantamento da gratificação [...], de uma só vez, metade do salário recebido pelo respectivo empregado no mês anterior.", "referencia": "Lei nº 4.749/1965, art. 2º"},
+    {"tipo": "lista", "titulo": "Traduzindo", "itens": ["Você recebe metade do salário do mês anterior.", "Essa parcela vem sem desconto de INSS e IR. Eles ficam para a segunda.", "A 2ª parcela tem prazo até 20 de dezembro."]},
+    {"tipo": "texto", "titulo": "E quem entrou este ano?", "corpo": "Quem começou a trabalhar no meio do ano recebe o 13º proporcional: 1/12 do salário por mês trabalhado, contando como mês inteiro a fração igual ou superior a 15 dias."},
+    {"tipo": "final", "titulo": "Não caiu? Faça isso.", "itens": ["Cobre o RH por escrito, por e-mail, e guarde a resposta.", "Procure o sindicato da sua categoria.", "Faça uma denúncia ao Ministério do Trabalho pelo gov.br."], "cta": "Salve e mande para quem precisa ver isso hoje."}
+  ],
+  "legenda": "Hoje é o último dia para a empresa pagar a 1ª parcela do 13º salário.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#13salario #direitotrabalhista #clt",
+  "fontes": [],
+  "pontos_a_verificar": ["Conferir a transcrição do art. 2º da Lei 4.749/1965."]
+}

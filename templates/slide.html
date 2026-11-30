@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Bricolage;src:url("{{ fonts }}/bricolage-grotesque-latin-800-normal.woff2") format("woff2");font-weight:800}
+@font-face{font-family:Bricolage;src:url("{{ fonts }}/bricolage-grotesque-latin-ext-800-normal.woff2") format("woff2");font-weight:800;unicode-range:U+0100-024F}
+@font-face{font-family:Inter;src:url("{{ fonts }}/inter-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:Inter;src:url("{{ fonts }}/inter-latin-500-normal.woff2") format("woff2");font-weight:500}
+@font-face{font-family:Inter;src:url("{{ fonts }}/inter-latin-600-normal.woff2") format("woff2");font-weight:600}
+@font-face{font-family:Inter;src:url("{{ fonts }}/inter-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:SourceSerif;src:url("{{ fonts }}/source-serif-4-latin-400-italic.woff2") format("woff2");font-style:italic}
+:root{--papel:#F5F1E8;--tinta:#16181D;--marca:#FFD93D;--alerta:#C2410C;--grafite:#5B5F66}
+*{box-sizing:border-box}
+html,body{margin:0}
+p,h1,h2{margin:0}
+.slide{width:1080px;height:1350px;padding:80px;display:flex;flex-direction:column;gap:44px;background:var(--papel);color:var(--tinta);font-family:Inter,sans-serif;overflow:hidden}
+.slide.escuro{background:var(--tinta);color:var(--papel)}
+.topo{display:flex;align-items:center;justify-content:space-between;flex:none}
+.tag{font-weight:600;font-size:23px;letter-spacing:2px;padding:12px 24px;border-radius:999px;text-transform:uppercase}
+.tag.PRAZO{background:var(--alerta);color:#fff}
+.tag.POLEMICA{background:var(--tinta);color:#fff}
+.tag.SEU_DIREITO{background:var(--marca);color:var(--tinta)}
+.tag.FUNDAMENTAIS,.tag.LEI{border:2px solid var(--tinta);padding:10px 22px}
+.escuro .tag.POLEMICA{background:var(--papel);color:var(--tinta)}
+.escuro .tag.FUNDAMENTAIS,.escuro .tag.LEI{border-color:var(--papel)}
+.marca{font-family:Bricolage,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.5px}
+.hl{background:linear-gradient(transparent 56%,var(--marca) 56%);padding:0 .05em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.escuro .hl{background:linear-gradient(transparent 56%,var(--alerta) 56%)}
+.pag{font-size:24px;font-weight:500;color:var(--grafite)}
+.escuro .pag{color:#B8BCC4}
+.area{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.1em;font-size:32px}
+.titulo{font-family:Bricolage,sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.02em}
+.kicker{font-family:Bricolage,sans-serif;font-weight:800;color:var(--alerta);font-size:5.4em;line-height:.9;letter-spacing:-.03em}
+.capa .titulo{font-size:3.1em}
+.sub{font-size:1.12em;line-height:1.38;color:var(--grafite)}
+.h2{font-size:1.8em}
+.itens{display:flex;flex-direction:column;gap:.9em}
+.item{display:flex;gap:.7em;align-items:flex-start;font-size:1.02em;line-height:1.38}
+.num{flex:none;width:1.65em;height:1.65em;border-radius:50%;background:var(--marca);color:var(--tinta);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.82em;margin-top:.1em}
+.escuro .num{background:transparent;color:var(--marca);font-family:Bricolage,sans-serif;font-weight:800;font-size:1.3em;width:1.1em;margin-top:-.08em}
+.corpo{font-size:1.1em;line-height:1.5}
+.cit{background:#fff;border-radius:28px;padding:1.5em;display:flex;flex-direction:column;gap:.8em}
+.cit p.t{font-family:SourceSerif,serif;font-style:italic;font-size:1.22em;line-height:1.42}
+.cit p.r{font-size:.7em;color:var(--grafite);font-weight:500}
+.rodape{flex:none;display:flex;align-items:center;justify-content:space-between;font-size:24px;font-weight:600}
+.rodape .aviso{font-weight:400;font-size:20px;color:#B8BCC4}
+.cta{font-size:1em;font-weight:600;border-top:2px solid #3A3D44;padding-top:1em}
+</style>
+</head>
+<body>
+{% set s = slide %}
+<div class="slide {{ 'escuro' if s.tipo == 'final' else '' }} {{ s.tipo }}">
+  <div class="topo">
+    {% if s.tipo == 'lei' %}<span class="tag LEI">Na lei</span>
+    {% else %}<span class="tag {{ quadro }}">{{ rotulo }}</span>{% endif %}
+    {% if s.tipo == 'capa' %}<span class="marca">{{ nome_marca | safe }}</span>
+    {% else %}<span class="pag">{{ indice }}/{{ total }}</span>{% endif %}
+  </div>
+
+  <div class="area" id="area" data-max="{{ 36 if s.tipo == 'capa' else 44 }}">
+  {% if s.tipo == 'capa' %}
+    {% if s.kicker %}<p class="kicker">{{ s.kicker }}</p>{% endif %}
+    <h1 class="titulo">{{ s.titulo_html | safe }}</h1>
+    {% if s.subtitulo %}<p class="sub">{{ s.subtitulo }}</p>{% endif %}
+  {% elif s.tipo == 'lei' %}
+    <div class="cit"><p class="t">“{{ s.citacao }}”</p><p class="r">{{ s.referencia }}</p></div>
+  {% elif s.tipo == 'lista' %}
+    <h2 class="titulo h2">{{ s.titulo }}</h2>
+    <div class="itens">{% for it in s.itens %}<div class="item"><span class="num">{{ loop.index }}</span><p>{{ it }}</p></div>{% endfor %}</div>
+  {% elif s.tipo == 'texto' %}
+    <h2 class="titulo h2">{{ s.titulo }}</h2>
+    <p class="corpo">{{ s.corpo }}</p>
+  {% elif s.tipo == 'final' %}
+    <h2 class="titulo h2" style="font-size:2.6em">{{ s.titulo_html | safe }}</h2>
+    {% if s.itens %}<div class="itens">{% for it in s.itens %}<div class="item"><span class="num">{{ loop.index }}</span><p>{{ it }}</p></div>{% endfor %}</div>{% endif %}
+    {% if s.cta %}<p class="cta">{{ s.cta }}</p>{% endif %}
+  {% endif %}
+  </div>
+
+  <div class="rodape">
+    {% if s.tipo == 'capa' %}
+      <span>{{ arroba }}</span>
+      <span style="display:flex;align-items:center;gap:12px">Arraste
+        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+    {% elif s.tipo == 'final' %}
+      <span class="marca" style="font-size:28px">{{ nome_marca | safe }}</span>
+      <span class="aviso">{{ aviso }}</span>
+    {% else %}
+      <span class="pag" style="font-weight:600">{{ arroba }}</span><span></span>
+    {% endif %}
+  </div>
+</div>
+<script>
+document.fonts.ready.then(function () {
+  var a = document.getElementById('area'), fs = 32, max = a.dataset.max ? +a.dataset.max : 44;
+  var cabe = function () { return a.scrollHeight <= a.clientHeight + 1; };
+  while (cabe() && fs < max) { fs += 1; a.style.fontSize = fs + 'px'; }
+  while (!cabe() && fs > 18) { fs -= 1; a.style.fontSize = fs + 'px'; }
+  document.title = 'pronto';
+});
+</script>
+</body>
+</html>
