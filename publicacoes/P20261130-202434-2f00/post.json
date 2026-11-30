@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "PLANO DE SAÚDE",
+      "titulo": "Cirurgia negada pelo plano de saúde, o que fazer",
+      "destaque": "negada",
+      "subtitulo": "Entenda os seus direitos e o caminho para buscar a liberação."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra do contrato",
+      "corpo": "O plano de saúde deve cobrir os tratamentos previstos no rol da Agência Nacional de Saúde Suplementar, que é a lista de procedimentos obrigatórios."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quando a negativa pode ser indevida",
+      "itens": [
+        "A lei restringe a recusa em casos de urgência ou emergência comprovadas.",
+        "Para doenças pré-existentes, a recusa depende do cumprimento de prazos previstos em contrato.",
+        "Em regra, o médico que acompanha você é quem define o tratamento adequado."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que você deve fazer",
+      "itens": [
+        "Exija a negativa por escrito com a justificativa médica da operadora.",
+        "Guarde todos os laudos, pedidos e protocolos de atendimento.",
+        "Você pode reclamar na ANS ou procurar orientação jurídica para avaliar uma ação judicial."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde a informação",
+      "itens": [
+        "Anote o número de protocolo de cada ligação.",
+        "Busque sempre a via formal de reclamação.",
+        "Compartilhe para ajudar mais pessoas."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Teve uma cirurgia negada pelo plano de saúde? A regra geral é que os procedimentos listados pela ANS são obrigatórios, mas existem detalhes importantes sobre urgência e o tipo de contrato que podem mudar a situação. Sempre exija a resposta por escrito da operadora para entender o motivo exato da recusa. Conteúdo informativo. Não substitui consulta a um advogado. \n\n#planodesaude #direitodoconsumidor",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir as regras atuais da ANS sobre o rol de procedimentos e prazos de carência para doenças pré-existentes."
+  ],
+  "revisao": [
+    "Slide 2: Substituído travessão por vírgula para cumprir a regra 6.",
+    "Slide 3: Suavizados termos absolutos (proíbe recusa / só justificam) para evitar generalizações indevidas, conforme as regras 9 e 10.",
+    "Legenda: Removido o terceiro emoji para cumprir rigorosamente o limite da regra 7 (máximo de 2)."
+  ],
+  "provedor": "gemini"
+}
