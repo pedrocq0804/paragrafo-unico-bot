@@ -1,6 +1,6 @@
 name: Ciclo (Telegram e publicação)
-# A cada 10 minutos, das 07h à meia-noite de Brasília (10h às 03h UTC).
-# Observação: o GitHub pode atrasar execuções agendadas em alguns minutos.
+# Disparada a cada 10 minutos (pelo cron-job.org e pelo agendamento abaixo). Cada execução fica
+# cerca de 9 minutos escutando o Telegram, então os botões e comandos respondem em segundos.
 on:
   schedule:
     - cron: "*/10 10-23 * * *"
@@ -9,13 +9,16 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: robo
+  group: robo-ciclo
   cancel-in-progress: false
 jobs:
   ciclo:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       TZ: America/Sao_Paulo
+      PYTHONUNBUFFERED: "1"
+      ESCUTAR_MINUTOS: "9"
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
@@ -27,18 +30,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/preparar
-      - name: Processar Telegram
-        run: python -m src.main ciclo
-      - name: Salvar (antes de publicar)
-        if: always()
+      - name: Configurar Git
         run: |
           git config user.name "robo-paragrafo-unico"
           git config user.email "robo@users.noreply.github.com"
-          for d in estado publicacoes; do [ -d "$d" ] && git add "$d"; done
-          git diff --cached --quiet || git commit -m "robô: atualiza estado [skip ci]"
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
-      - name: Publicar posts agendados
-        run: python -m src.main publicar
+      - name: Escutar Telegram e publicar
+        run: python -m src.main escutar
       - name: Salvar estado no repositório
         if: always()
         run: |
