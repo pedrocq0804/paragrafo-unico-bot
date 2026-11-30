@@ -74,9 +74,10 @@ def tirar_botoes(message_id: int) -> None:
         pass
 
 
-def novidades(offset: int) -> tuple[list[dict], int]:
-    """Busca mensagens e cliques novos, só do chat autorizado. Devolve (novidades, próximo offset)."""
-    res = _api("getUpdates", offset=offset, timeout=0, allowed_updates=["message", "callback_query"])
+def novidades(offset: int, espera: int = 0) -> tuple[list[dict], int]:
+    """Busca mensagens e cliques novos, só do chat autorizado. Devolve (novidades, próximo offset).
+    Com espera > 0, fica até esse número de segundos aguardando (long polling): a resposta chega na hora."""
+    res = _api("getUpdates", offset=offset, timeout=espera, allowed_updates=["message", "callback_query"])
     meu_chat = str(env("TELEGRAM_CHAT_ID"))
     filtrados = []
     for u in res:
