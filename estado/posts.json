@@ -151,5 +151,26 @@
     "story": "publicacoes/P20261130-195900-a308/story.png",
     "msg_id": 110,
     "publicar_em": "2026-12-01T19:30:00-03:00"
+  },
+  "P20261130-201633-1b5d": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T20:16:52.389308-03:00",
+    "lote": "L20261130-201628-c1bf",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Mulheres Afegãs"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O direito ao refugio e uma garantia fundamental para proteger vidas humanas em situacao de risco extremo. No Brasil, leis especificas regulam como pessoas perseguidas em seus paises de origem podem buscar abrigo e reconstruir suas vidas com seguranca. Conhecer as regras e os caminhos institucionais ajuda a entender a importancia da protecao internacional. #DireitosHumanos #Refugio\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+    "imagens": [
+      "publicacoes/P20261130-201633-1b5d/slide01.png",
+      "publicacoes/P20261130-201633-1b5d/slide02.png",
+      "publicacoes/P20261130-201633-1b5d/slide03.png",
+      "publicacoes/P20261130-201633-1b5d/slide04.png",
+      "publicacoes/P20261130-201633-1b5d/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-201633-1b5d/story.png",
+    "msg_id": 129
   }
 }

@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DIREITOS",
+      "titulo": "Refugio para mulheres do Afeganistao no Brasil",
+      "destaque": "Afeganistao",
+      "subtitulo": "Entenda como funciona o pedido de protecao internacional e quem tem direito."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei brasileira",
+      "corpo": "A Lei de Migracao e a Lei do Refugio garantem que pessoas perseguidas por opiniao politica, raca, religiao ou pertencimento a grupo social possam pedir asilo e protecao no Brasil."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem pode pedir refugio",
+      "itens": [
+        "Mulheres em risco iminente de violencia ou perda de direitos fundamentais.",
+        "Pessoas que fogem de conflitos armados graves e violacoes de direitos humanos.",
+        "Quem comprova fundado temor de perseguicao no pais de origem."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O processo de pedido",
+      "corpo": "Ao chegar ao Brasil, a pessoa deve formalizar o pedido junto a Policia Federal. O processo e analisado pelo Comite Nacional para os Refugiados, que avalia cada caso individualmente."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Onde buscar ajuda",
+      "itens": [
+        "Procure o Conare ou o Alto Comissariado das Nacoes Unidas para Refugiados.",
+        "Busque defensorias publicas ou organizacoes de apoio a migrantes.",
+        "Organize documentos pessoais e relatos de perseguicao se possivel."
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas sobre os direitos humanos."
+    }
+  ],
+  "legenda": "O direito ao refugio e uma garantia fundamental para proteger vidas humanas em situacao de risco extremo. No Brasil, leis especificas regulam como pessoas perseguidas em seus paises de origem podem buscar abrigo e reconstruir suas vidas com seguranca. Conhecer as regras e os caminhos institucionais ajuda a entender a importancia da protecao internacional. #DireitosHumanos #Refugio\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir os requisitos atualizados do Conare para concessao de refugio a mulheres afegas",
+    "Verificar os canais oficiais atuais de atendimento da Policia Federal para solicitacoes de refugio"
+  ],
+  "revisao": [
+    "Removido travessão da legenda para cumprir a regra 6.",
+    "Eliminada repetição do aviso de conteúdo informativo na legenda para evitar redundâncias."
+  ],
+  "provedor": "gemini"
+}
