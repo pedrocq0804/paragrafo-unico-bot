@@ -14,7 +14,17 @@ import requests
 from .util import env, log
 
 VERSAO = "v23.0"
-BASE = f"https://graph.instagram.com/{VERSAO}"
+
+
+def _token_facebook() -> bool:
+    """Token do login unificado (usuário do sistema, começa com EAA) usa a Graph API do Facebook;
+    token do login do Instagram (começa com IG) usa graph.instagram.com."""
+    return not (env("IG_ACCESS_TOKEN") or "").startswith("IG")
+
+
+def _base() -> str:
+    host = "graph.facebook.com" if _token_facebook() else "graph.instagram.com"
+    return f"https://{host}/{VERSAO}"
 
 
 def configurado() -> bool:
@@ -23,7 +33,7 @@ def configurado() -> bool:
 
 def _req(metodo: str, caminho: str, **params):
     params["access_token"] = env("IG_ACCESS_TOKEN")
-    resp = requests.request(metodo, f"{BASE}/{caminho}", params=params, timeout=90)
+    resp = requests.request(metodo, f"{_base()}/{caminho}", params=params, timeout=90)
     dados = resp.json()
     if resp.status_code >= 400 or "error" in dados:
         raise RuntimeError(f"Instagram {caminho}: {dados.get('error', dados)}")
@@ -70,7 +80,11 @@ def metricas(media_id: str) -> dict:
     return saida
 
 
-def renovar_token() -> str:
+def renovar_token() -> str | None:
+    """Devolve o token renovado, ou None se o token não expira (usuário do sistema)."""
+    if _token_facebook():
+        log("Instagram: token de usuário do sistema não expira; nada a renovar.")
+        return None
     resp = requests.get(
         "https://graph.instagram.com/refresh_access_token",
         params={"grant_type": "ig_refresh_token", "access_token": env("IG_ACCESS_TOKEN")},
@@ -83,4 +97,7 @@ def renovar_token() -> str:
 
 
 def quem_sou() -> dict:
+    if _token_facebook():
+        d = _req("GET", env("IG_USER_ID"), fields="id,username")
+        return {"user_id": d.get("id"), "username": d.get("username")}
     return _req("GET", "me", fields="user_id,username")
