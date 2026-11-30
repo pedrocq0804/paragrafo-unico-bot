@@ -1,0 +1,57 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "Celular roubado com empréstimos?",
+      "destaque": "empréstimos",
+      "subtitulo": "Saiba o que fazer se criminosos contratarem crédito usando seu celular roubado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A responsabilidade do banco",
+      "corpo": "Em regra, os bancos têm o dever de garantir a segurança dos serviços. Se falharam em identificar a fraude, podem ser responsabilizados pelas cobranças indevidas e cancelamento, dependendo de cada caso."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Primeiros passos urgentes",
+      "itens": [
+        "Faça o boletim de ocorrência imediatamente para registrar o crime.",
+        "Comunique o banco pelo SAC para bloquear contas e cartões.",
+        "Anote todos os protocolos de atendimento e números de chamados."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que mais você pode fazer",
+      "itens": [
+        "Solicite o bloqueio do aparelho pelo IMEI nas operadoras.",
+        "Guarde prints, mensagens e comprovantes da invasão.",
+        "Procure órgãos de defesa do consumidor se o banco recusar ajuda."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Proteja seus direitos",
+      "itens": [
+        "Guarde o boletim de ocorrência com cuidado.",
+        "Registre cada protocolo com o banco.",
+        "Busque orientação jurídica se necessário."
+      ],
+      "cta": "Compartilhe este post para ajudar mais pessoas."
+    }
+  ],
+  "legenda": "Teve o celular roubado e criminosos usaram aplicativos de bancos para contratar empréstimos? A primeira atitude é agir rápido para registrar o boletim de ocorrência e avisar a instituição financeira sobre a fraude. Os bancos possuem o dever de segurança nas transações e devem analisar pedidos de cancelamento quando há falha evidente nos sistemas de validação, dependendo de cada situação e das provas. Cada caso exige análise própria dos fatos e das provas disponíveis.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#ParagrafoUnico #DireitoDoConsumidor",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir entendimento atualizado dos tribunais sobre responsabilidade civil objetiva das instituições financeiras em casos de roubo de celular com PIX e empréstimos.",
+    "Verificar prazos locais para contestação administrativa de fraudes bancárias."
+  ],
+  "revisao": [
+    "Slide 2: Adicionado 'dependendo de cada caso' para evitar generalização indevida sobre a responsabilidade do banco, conforme a regra 9.",
+    "Legenda: Adicionado 'dependendo de cada situação e das provas' para cumprir as regras 9 e 11.",
+    "Legenda: Reduzido o número de hashtags para respeitar o limite de no máximo 2 emojis ou elementos equivalentes e manter a sobriedade."
+  ],
+  "provedor": "gemini"
+}
