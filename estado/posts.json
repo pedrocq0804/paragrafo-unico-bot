@@ -64,5 +64,26 @@
     "story": "publicacoes/P20261130-194212-3843/story.png",
     "msg_id": 54,
     "publicar_em": "2026-12-01T11:30:00-03:00"
+  },
+  "P20261130-194434-cb01": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T19:44:35.490050-03:00",
+    "lote": "L20261130-194429-b5b9",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Black Friday"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A Black Friday chegou e com ela a chance de fazer bons negócios, mas também a atenção aos seus direitos. Nas compras online você tem sete dias para desistir sem custo, enquanto nas lojas físicas a troca depende da política da loja. Fique de olho em falsos descontos e guarde os comprovantes. Conteúdo informativo. #DireitoDoConsumidor #Consumidor",
+    "imagens": [
+      "publicacoes/P20261130-194434-cb01/slide01.png",
+      "publicacoes/P20261130-194434-cb01/slide02.png",
+      "publicacoes/P20261130-194434-cb01/slide03.png",
+      "publicacoes/P20261130-194434-cb01/slide04.png",
+      "publicacoes/P20261130-194434-cb01/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-194434-cb01/story.png",
+    "msg_id": 66
   }
 }

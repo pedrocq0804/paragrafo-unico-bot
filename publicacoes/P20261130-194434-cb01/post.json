@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Black Friday",
+      "titulo": "Seus direitos na Black Friday",
+      "destaque": "Black Friday",
+      "subtitulo": "Saiba o que a lei garante nas suas compras de novembro."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Direito de arrependimento",
+      "itens": [
+        "Comprei na internet: posso devolver em até 7 dias da entrega, sem precisar justificar.",
+        "Comprou na loja física: a troca não é obrigatória por lei, dependendo da política da loja."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuidados com os preços",
+      "itens": [
+        "O produto deve mostrar o preço real e o desconto oferecido de forma clara para o consumidor.",
+        "Cuidado com a falsa promoção, aquela em que o preço sobe antes para parecer desconto depois."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Problemas na entrega",
+      "itens": [
+        "O atraso na entrega quebra o combinado e dá direito a cancelar a compra com reembolso total.",
+        "Guarde comprovantes, prints de tela e conversas caso precise reclamar com a empresa depois."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Tente resolver direto com a loja primeiro.",
+        "Se não der certo, registre reclamação no site Consumidor.gov.br."
+      ],
+      "cta": "Compartilhe este post com quem vai comprar na Black Friday."
+    }
+  ],
+  "legenda": "A Black Friday chegou e com ela a chance de fazer bons negócios, mas também a atenção aos seus direitos. Nas compras online você tem sete dias para desistir sem custo, enquanto nas lojas físicas a troca depende da política da loja. Fique de olho em falsos descontos e guarde os comprovantes. Conteúdo informativo. #DireitoDoConsumidor #Consumidor",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Revisar regras gerais do Código de Defesa do Consumidor aplicáveis a compras online e prazos de entrega."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
