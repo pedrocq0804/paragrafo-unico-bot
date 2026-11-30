@@ -44,10 +44,11 @@ def _agendados() -> list[tuple[str, dict]]:
     return sorted(fila, key=lambda x: datetime.fromisoformat(x[1]["publicar_em"]))
 
 
-def _proximo_horario() -> datetime:
+def _proximo_horario(ocupados: set | None = None) -> datetime:
     """Próximo horário de publicação que ainda não tem post agendado (nunca dois no mesmo horário)."""
     agora_ = agora()
-    ocupados = {datetime.fromisoformat(p["publicar_em"]) for _, p in _agendados()}
+    if ocupados is None:
+        ocupados = {datetime.fromisoformat(p["publicar_em"]) for _, p in _agendados()}
     horarios = config()["rotina"]["horarios_publicacao"]
     for dia in range(0, 120):
         base = (agora_ + timedelta(days=dia)).date()
@@ -57,6 +58,32 @@ def _proximo_horario() -> datetime:
             if t > agora_ + timedelta(minutes=5) and t not in ocupados:
                 return t
     return agora_ + timedelta(hours=1)
+
+
+def _resolver_conflitos() -> None:
+    """Rede de segurança: se dois posts caírem no mesmo horário (por qualquer motivo),
+    o aprovado por último vai para o próximo horário livre e você é avisado."""
+    posts = _posts()
+    limite = agora() + timedelta(minutes=5)
+    fila = sorted(((pid, p) for pid, p in posts.items() if p.get("status") == "agendado" and p.get("publicar_em")),
+                  key=lambda x: (datetime.fromisoformat(x[1]["publicar_em"]), x[1].get("aprovado_em") or x[1].get("criado_em") or "", x[0]))
+    ocupados: set = set()
+    avisos = []
+    for pid, p in fila:
+        t = datetime.fromisoformat(p["publicar_em"])
+        if t in ocupados and t > limite:
+            novo = _proximo_horario(ocupados)
+            p["publicar_em"] = novo.isoformat()
+            t = novo
+            avisos.append(f"⏰ <b>{html.escape(p.get('pauta', {}).get('titulo', ''))}</b> estava no mesmo horário de outro post. "
+                          f"Passei para {novo:%d/%m às %H:%M}.")
+        ocupados.add(t)
+    if avisos:
+        _salvar_posts(posts)
+        for a in avisos:
+            log(a)
+            if telegram.configurado():
+                telegram.enviar_texto(a)
 
 
 def _cancelar_agendamento(pid: str, post: dict) -> str:
@@ -262,7 +289,7 @@ def _tratar_botao(cb: dict) -> None:
         return
     if acao == "a":
         quando = _proximo_horario()
-        post.update(status="agendado", publicar_em=quando.isoformat())
+        post.update(status="agendado", publicar_em=quando.isoformat(), aprovado_em=agora().isoformat())
         telegram.responder_botao(cb["id"], "Aprovado!")
         telegram.tirar_botoes(msg_id)
         telegram.enviar_texto(f"✅ Aprovado. Vai ao ar em {quando:%d/%m às %H:%M}.", [[("🗑 Cancelar agendamento", f"c|{pid}")]],
@@ -435,17 +462,32 @@ def _sincronizar_git(salvar: bool = True) -> None:
     log("Git: não consegui sincronizar o estado nesta volta; tento de novo na próxima.")
 
 
+def _versao_codigo() -> str:
+    """Identifica a versão do programa (pasta src, templates e config.yaml) no repositório local."""
+    r = subprocess.run(["git", "rev-parse", "HEAD:src", "HEAD:templates", "HEAD:config.yaml"],
+                       cwd=RAIZ, capture_output=True, text=True)
+    return r.stdout
+
+
 def cmd_escutar() -> None:
     """Fica escutando o Telegram por alguns minutos e responde na hora (long polling).
     A cada volta também publica os posts cujo horário chegou."""
     minutos = float(env("ESCUTAR_MINUTOS") or 9)
     fim = time.time() + minutos * 60
     log(f"Escutando o Telegram por {minutos:g} minutos…")
+    versao = _versao_codigo()
     while True:
         _sincronizar_git(salvar=False)
         restante = fim - time.time()
         if restante <= 0:
             break
+        if _versao_codigo() != versao:
+            # o programa foi atualizado no repositório: reinicia já com o código novo,
+            # para nunca responder com a versão antiga
+            log("Código atualizado no repositório; reiniciando com a versão nova…")
+            os.environ["ESCUTAR_MINUTOS"] = f"{restante / 60:.2f}"
+            os.execv(sys.executable, [sys.executable, "-m", "src.main", "escutar"])
+        _resolver_conflitos()
         try:
             if cmd_ciclo(espera=int(min(25, max(1, restante)))):
                 _sincronizar_git()
