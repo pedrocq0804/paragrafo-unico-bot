@@ -1,0 +1,48 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "O que é o direito à personalidade",
+      "destaque": "personalidade",
+      "subtitulo": "Entenda o que a lei protege sobre a sua imagem, seu nome e sua honra no dia a dia."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que a lei protege",
+      "corpo": "A lei garante que toda pessoa tem direito à proteção da sua dignidade, do seu nome, da sua imagem, da sua voz e da sua privacidade. Isso vale para a vida real e também para a internet."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Exemplos comuns de violação",
+      "itens": [
+        "Usar sua foto ou seu nome sem autorização para fins comerciais ou de divulgação.",
+        "Divulgar conversas privadas, segredos ou dados pessoais sem a sua permissão.",
+        "Fazer falsas acusações públicas que prejudiquem a sua honra ou a sua imagem."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando a lei permite o uso",
+      "corpo": "Em regra, o uso da imagem ou do nome exige autorização. A exceção ocorre quando há interesse público evidente, como em notícias jornalísticas ou investigações, desde que isso não cause dano à honra da pessoa."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Exigir a retirada imediata do conteúdo indevido dos meios de comunicação.",
+        "Guardar provas como prints, links, fotos e testemunhas do que aconteceu.",
+        "Buscar orientação jurídica para avaliar a reparação por danos morais."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "Você sabe o que a lei protege quando falamos de direito à personalidade? Basicamente, é a garantia de que sua imagem, seu nome, sua honra e sua privacidade devem ser respeitados por todos. O uso da sua imagem sem autorização, a exposição de conversas privadas ou a divulgação de ofensas podem gerar o dever de indenizar. Cada situação depende de provas e do contexto, mas a regra geral é que a sua intimidade pertence a você. Conteúdo informativo. #DireitoCivil #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a redação exata dos artigos do Código Civil sobre direitos da personalidade para eventuais ajustes na publicação."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
