@@ -69,6 +69,8 @@ def _resumo_post(post: dict) -> str:
         linhas += [f"• {html.escape(x)}" for x in post["pontos_a_verificar"][:8]]
     if post.get("fontes"):
         linhas += ["", "<b>Fontes:</b>"] + [html.escape(f) for f in post["fontes"][:4]]
+    if config()["rotina"].get("story_apos_post", False):
+        linhas += ["", "📲 A última imagem é o story que sai logo depois do post."]
     linhas += ["", f"<i>Texto gerado por: {post.get('provedor', '?')}</i>"]
     return "\n".join(linhas)
 
@@ -190,6 +192,12 @@ def _gerar_post(lote_id: str, indice: int, instrucao: str | None = None, pid: st
     for antigo in pasta.glob("slide*.png") if pasta.exists() else []:
         antigo.unlink()
     imagens = artes.gerar_imagens(post, pasta)
+    story = None
+    if config()["rotina"].get("story_apos_post", False) and imagens:
+        try:
+            story = artes.gerar_story(imagens[0], pasta)
+        except Exception as e:  # noqa: BLE001  sem story, o post segue normal
+            log(f"Artes: não consegui gerar o story: {e}")
     (pasta / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
     posts = _posts()
     posts[pid] = {
@@ -197,8 +205,10 @@ def _gerar_post(lote_id: str, indice: int, instrucao: str | None = None, pid: st
         "pauta": {k: pauta.get(k) for k in ("quadro", "titulo")}, "quadro": post["quadro"],
         "legenda": post["legenda"], "imagens": [str(i.relative_to(RAIZ)) for i in imagens],
     }
+    if story:
+        posts[pid]["story"] = str(story.relative_to(RAIZ))
     if telegram.configurado():
-        telegram.enviar_album(imagens)
+        telegram.enviar_album(imagens + ([story] if story else []))
         posts[pid]["msg_id"] = telegram.enviar_texto(_resumo_post(post), _botoes_post(pid))
     _salvar_posts(posts)
     return pid
@@ -368,6 +378,16 @@ def cmd_publicar() -> None:
             p.update(status="publicado", ig_id=res["id"], link=res.get("permalink"), publicado_em=agora().isoformat())
             if telegram.configurado():
                 telegram.enviar_texto(f"🚀 Publicado! {res.get('permalink', '')}")
+            if p.get("story") and config()["rotina"].get("story_apos_post", False):
+                try:
+                    st = instagram.publicar_story(_url_publica(RAIZ / p["story"]))
+                    p["story_id"] = st["id"]
+                    if telegram.configurado():
+                        telegram.enviar_texto("📲 Story de divulgação publicado.")
+                except Exception as e:  # noqa: BLE001  o post já está no ar; só avisa
+                    log(f"Falha no story de {pid}: {e}")
+                    if telegram.configurado():
+                        telegram.enviar_texto(f"⚠️ O post foi publicado, mas o story falhou: {html.escape(str(e))[:300]}")
         except Exception as e:  # noqa: BLE001
             p["status"] = "erro_publicacao"
             p["erro"] = str(e)[:500]
