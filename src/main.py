@@ -64,6 +64,9 @@ def _resumo_post(post: dict) -> str:
     linhas = [f"<b>Prévia pronta</b> · {ROTULO.get(post['quadro'], '')}",
               f"<b>{html.escape(capa.get('titulo', ''))}</b>", "",
               "<b>Legenda:</b>", html.escape(post.get("legenda", ""))[:1800]]
+    if post.get("revisao"):
+        linhas += ["", "🔎 <b>Revisão jurídica automática corrigiu:</b>"]
+        linhas += [f"• {html.escape(x)}" for x in post["revisao"][:6]]
     if post.get("pontos_a_verificar"):
         linhas += ["", "⚠️ <b>Confira antes de aprovar:</b>"]
         linhas += [f"• {html.escape(x)}" for x in post["pontos_a_verificar"][:8]]
