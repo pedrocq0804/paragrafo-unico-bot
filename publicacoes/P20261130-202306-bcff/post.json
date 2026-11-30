@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Regras",
+      "titulo": "Janela para o vizinho: qual a distância?",
+      "destaque": "qual a distância?",
+      "subtitulo": "Saiba o que a lei exige para abrir aberturas e preservar a privacidade."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Em prédios urbanos, a lei proíbe abrir janelas, terraços ou varandas em direção ao terreno vizinho, a menos que haja um espaço mínimo de um metro e meio entre o seu imóvel e a linha divisória, valendo para a visão direta."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Visão de lado",
+      "corpo": "Para a visão oblíqua, ou seja, quando você olha de lado para o terreno vizinho a partir do seu imóvel, a distância mínima exigida por lei para abrir janelas ou varandas é de setenta e cinco centímetros."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Exceções importantes",
+      "itens": [
+        "Aberturas para luz e ventilação, desde que feitas a mais de dois metros de altura do piso e com tamanho máximo de um metro por um metro.",
+        "Paredes cegas ou muros que não permitem devassar a propriedade alheia."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer?",
+      "itens": [
+        "Confira as regras do plano diretor do seu município.",
+        "Consulte um profissional antes de iniciar obras.",
+        "Busque um acordo amigável se houver conflito."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "Abrir uma janela sem respeitar a distância do terreno vizinho pode gerar dor de cabeça e obrigação de reforma. A regra geral determina um metro e meio para visão direta e setenta e cinco centímetros para visão oblíqua. Mas atenção, pois as leis municipais e o código de obras da sua cidade também trazem exigências próprias que devem ser seguidas. Conteúdo informativo. #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a redação exata do artigo 1.301 e seguintes do Código Civil sobre distâncias para janelas, eirados, terraços e varandas.",
+    "Lembrar o leitor de verificar sempre a legislação municipal e o código de obras local."
+  ],
+  "revisao": [
+    "Encurtado o título da capa conforme pedido no ajuste para evitar que fique cortado.",
+    "Ajustado o texto do slide 3 para manter a clareza sobre visão oblíqua sem perder o rigor.",
+    "Detalhada a exceção do slide 4 sobre aberturas de luz e ventilação para garantir precisão técnica (altura e dimensões máximas permitidas por lei)."
+  ],
+  "provedor": "gemini"
+}
