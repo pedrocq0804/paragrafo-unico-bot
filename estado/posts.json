@@ -590,5 +590,26 @@
     ],
     "story": "publicacoes/P20261201-071527-f6d1/story.png",
     "msg_id": 312
+  },
+  "P20261201-123825-c8bc": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T12:43:38.591224-03:00",
+    "lote": "L20261201-123819-590e",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "importação de vinil e discos de música taxação"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Comprar discos de vinil de fora do país exige atenção aos custos extras. Além do preço do LP e do frete, o Fisco pode cobrar impostos federais e estaduais sobre a operação, dependendo das regras vigentes. Conteúdo informativo. #Vinil #Importação #ParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261201-123825-c8bc/slide01.png",
+      "publicacoes/P20261201-123825-c8bc/slide02.png",
+      "publicacoes/P20261201-123825-c8bc/slide03.png",
+      "publicacoes/P20261201-123825-c8bc/slide04.png",
+      "publicacoes/P20261201-123825-c8bc/slide05.png"
+    ],
+    "story": "publicacoes/P20261201-123825-c8bc/story.png",
+    "msg_id": 324
   }
 }

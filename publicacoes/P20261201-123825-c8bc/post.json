@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Regras de importação",
+      "titulo": "Discos de vinil comprados no exterior têm imposto",
+      "destaque": "imposto",
+      "subtitulo": "Entenda as regras gerais para trazer seus LPs de fora do país."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral de importação",
+      "corpo": "Toda compra internacional de bens feita por pessoa física pode estar sujeita ao Imposto de Importação e ao ICMS estadual. A base de cálculo costuma envolver o preço do produto somado ao frete e ao seguro."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona na prática",
+      "itens": [
+        "Compras até 50 dólares em sites participantes do programa oficial podem ter regras específicas de tributação federal.",
+        "Acima desse limite, a alíquota federal incidente sobre o valor total pode chegar a 60 por cento.",
+        "O ICMS é cobrado por cada Estado e incide sobre a operação conforme a legislação local."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Isenções e exceções",
+      "itens": [
+        "Envios de pessoa física para pessoa física até determinados limites de valor podem ter isenção, desde que sem caráter comercial.",
+        "Discos raros ou de coleção seguem a mesma regra de tributação baseada no valor aduaneiro."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer antes de comprar",
+      "itens": [
+        "Some o valor do disco, frete e seguro antes de fechar o pedido.",
+        "Verifique se o site participa do programa oficial de remessas.",
+        "Considere as taxas finais para evitar surpresas na alfândega."
+      ],
+      "cta": "Salve este post para consultar antes da sua próxima compra internacional."
+    }
+  ],
+  "legenda": "Comprar discos de vinil de fora do país exige atenção aos custos extras. Além do preço do LP e do frete, o Fisco pode cobrar impostos federais e estaduais sobre a operação, dependendo das regras vigentes. Conteúdo informativo. #Vinil #Importação #ParágrafoÚnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir as alíquotas exatas e regras vigentes do Imposto de Importação e do ICMS para remessas internacionais.",
+    "Verificar eventuais alterações recentes nos limites e programas de conformidade para compras online."
+  ],
+  "revisao": [
+    "Suavizado o tom absolutista do texto original usando termos como 'pode estar sujeita' e 'costuma envolver', atendendo à regra 10.",
+    "Ajustadas as alíquotas fixas para menções mais genéricas e condicionais, já que há pontos a verificar sobre os valores exatos e vigência atual (regras 2 e 10).",
+    "Garantido que cada slide seja verdadeiro de forma isolada, sem criar falsas certezas sobre valores que mudam conforme a legislação tributária."
+  ],
+  "provedor": "gemini"
+}

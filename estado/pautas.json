@@ -500,5 +500,17 @@
         "provedor": "gemini"
       }
     ]
+  },
+  "L20261201-123819-590e": {
+    "criado_em": "2026-12-01T12:38:19.185980-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "importação de vinil e discos de música taxação",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
   }
 }
