@@ -1,0 +1,48 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Direitos Autorais",
+      "titulo": "O que a inteligência artificial desenha tem dono?",
+      "destaque": "dono",
+      "subtitulo": "Entenda os limites legais entre a criação humana e o uso de máquinas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral da lei",
+      "corpo": "Segundo a Lei de Direitos Autorais, a proteção existe apenas para criações de pessoas humanas. Máquinas e softwares não possuem autoria própria."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como a lei separa os casos",
+      "itens": [
+        "Quem apenas digita comandos e escolhe um resultado pronto da inteligência artificial não costuma ter direitos autorais exclusivos sobre a imagem.",
+        "Quem usa ferramentas de IA como apoio e mistura desenhos próprios, edições e criações originais pode proteger o resultado final como autor."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Cuidado com o plágio",
+      "corpo": "Usar ferramentas automatizadas não elimina o risco de violar direitos de terceiros. Se a máquina se basear em obras protegidas, o criador humano responde pelo uso."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer na dúvida",
+      "itens": [
+        "Guarde os rascunhos e etapas da sua criação.",
+        "Verifique os termos de uso da ferramenta."
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "Quem é o dono de uma imagem ou texto gerado por inteligência artificial? A lei brasileira protege apenas criações de pessoas humanas. Se você usa a máquina como um pincel digital e aplica seu próprio talento e modificações, o resultado pode ter proteção. Mas se você apenas digita um comando simples e aceita o que vem pronto, a situação muda de figura. Cada caso exige análise das etapas de criação. Conteúdo informativo. #DireitosAutorais #DireitoDigital",
+  "fontes": [
+    "https://conjur.com.br/2026-nov-30/quem-assina-o-que-a-maquina-desenhou-autoria-humana-e-os-limites-da-protecao-de-obras-feitas-com-ia/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir se há novas regulamentações específicas sobre inteligência artificial e direitos autorais promulgadas pelo Congresso Nacional ou diretrizes do INPI."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
