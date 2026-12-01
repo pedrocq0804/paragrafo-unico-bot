@@ -517,5 +517,26 @@
     "msg_id": 281,
     "publicar_em": "2026-12-08T11:30:00-03:00",
     "aprovado_em": "2026-11-30T20:57:08.005203-03:00"
+  },
+  "P20261130-210058-f818": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-11-30T21:00:59.856637-03:00",
+    "lote": "L20261130-210053-44cd",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "comprei um presente de Natal pela internet que prometia chegar antes do Natal a entrega atrasou e somente vai chegar após a comemoração o que fazer?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O presente de Natal que você comprou pela internet atrasou e só vai chegar depois das festas? Isso frustra qualquer um, mas a lei protege o consumidor em compras online. A regra geral é que, se o prazo garantido no momento da compra não for cumprido, você tem direito de escolher entre receber o produto imediatamente, aceitar outro equivalente ou cancelar a compra com reembolso total do valor pago, incluindo o frete. Lembre-se de documentar todas as conversas e prazos com a loja. Conteúdo informativo. #DireitoDoConsumidor #ComprasOnline",
+    "imagens": [
+      "publicacoes/P20261130-210058-f818/slide01.png",
+      "publicacoes/P20261130-210058-f818/slide02.png",
+      "publicacoes/P20261130-210058-f818/slide03.png",
+      "publicacoes/P20261130-210058-f818/slide04.png",
+      "publicacoes/P20261130-210058-f818/slide05.png"
+    ],
+    "story": "publicacoes/P20261130-210058-f818/story.png",
+    "msg_id": 291
   }
 }

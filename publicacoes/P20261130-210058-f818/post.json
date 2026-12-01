@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "COMPRAS DE NATAL",
+      "titulo": "Presente de Natal atrasou? Saiba o que você pode fazer",
+      "destaque": "atrasou",
+      "subtitulo": "Entenda quais são os seus direitos quando a entrega falha nas festas"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "Quando você compra pela internet e o produto não chega no prazo combinado, a empresa descumpre a oferta. Pelo Código de Defesa do Consumidor, o atraso na entrega gera o direito de exigir uma solução."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Suas três opções",
+      "itens": [
+        "1. Exigir o cumprimento forçado da entrega imediata, se ainda for útil.",
+        "2. Aceitar outro produto equivalente, se a loja tiver disponível.",
+        "3. Cancelar a compra com reembolso total, incluindo o frete pago."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E o dano moral?",
+      "corpo": "Um atraso comum de entrega costuma ser considerado um aborrecimento normal pela jurisprudência. O dano moral só existe em casos extremos, como a perda de um medicamento urgente ou um prejuízo grave comprovado."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Guarde prints da oferta e da data prevista de entrega.",
+        "Fale com o atendimento da loja e guarde o protocolo.",
+        "Se não resolver, registre reclamação no portal consumidor.gov.br."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso!"
+    }
+  ],
+  "legenda": "O presente de Natal que você comprou pela internet atrasou e só vai chegar depois das festas? Isso frustra qualquer um, mas a lei protege o consumidor em compras online. A regra geral é que, se o prazo garantido no momento da compra não for cumprido, você tem direito de escolher entre receber o produto imediatamente, aceitar outro equivalente ou cancelar a compra com reembolso total do valor pago, incluindo o frete. Lembre-se de documentar todas as conversas e prazos com a loja. Conteúdo informativo. #DireitoDoConsumidor #ComprasOnline",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Confirmar que a interpretação do Código de Defesa do Consumidor sobre descumprimento de oferta se aplica integralmente ao caso de prazos de entrega natalinos."
+  ],
+  "revisao": [
+    "Ajustado o slide 4 para mencionar que o entendimento sobre dano moral por atraso comum decorre da jurisprudência, evitando afirmar como regra absoluta sem ressalvas, e ajustada a legenda para remover termos proibidos pelo provimento da OAB."
+  ],
+  "provedor": "gemini"
+}
