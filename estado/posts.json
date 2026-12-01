@@ -592,7 +592,7 @@
     "msg_id": 312
   },
   "P20261201-123825-c8bc": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-01T12:43:38.591224-03:00",
     "lote": "L20261201-123819-590e",
     "indice": 0,
@@ -611,6 +611,28 @@
     ],
     "story": "publicacoes/P20261201-123825-c8bc/story.png",
     "msg_id": 324,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261201-124703-fd66": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T12:48:24.968227-03:00",
+    "lote": "L20261201-123819-590e",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "importação de vinil e discos de música taxação"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Comprar discos de vinil importados exige atenção às regras de tributação no Brasil. O valor final pode incluir o imposto federal de importação e o ICMS estadual, dependendo de como a compra foi feita.\n\n#vinil #importação\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+    "imagens": [
+      "publicacoes/P20261201-124703-fd66/slide01.png",
+      "publicacoes/P20261201-124703-fd66/slide02.png",
+      "publicacoes/P20261201-124703-fd66/slide03.png",
+      "publicacoes/P20261201-124703-fd66/slide04.png",
+      "publicacoes/P20261201-124703-fd66/slide05.png",
+      "publicacoes/P20261201-124703-fd66/slide06.png"
+    ],
+    "story": "publicacoes/P20261201-124703-fd66/story.png",
+    "msg_id": 335
   }
 }

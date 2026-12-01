@@ -1,0 +1,61 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DÚVIDA COMUM",
+      "titulo": "Taxação de vinil importado",
+      "destaque": "",
+      "subtitulo": "Entenda as regras para trazer seus LPs de fora do país sem surpresas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Quando você compra um disco de vinil no exterior ou em sites internacionais, a importação passa pelas normas alfandegárias brasileiras. A regra geral é a incidência de impostos federais e estaduais sobre o valor do produto somado ao frete."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quais são os impostos?",
+      "itens": [
+        "Imposto de Importação: alíquota federal cobrada sobre a compra e o frete.",
+        "ICMS: imposto estadual cobrado sobre a circulação de mercadorias.",
+        "Remessa Conforme: programa federal que altera a forma de cobrança em sites cadastrados."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Compras em sites",
+      "corpo": "Se a loja virtual participa do programa federal de conformidade, os tributos podem ser calculados e cobrados no momento do pagamento do pedido. Isso agiliza a liberação na alfândega e evita taxas surpresa na entrega."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique se o site calcula os impostos antes de fechar o pedido.",
+        "Guarde todos os comprovantes de pagamento da compra e do frete.",
+        "Acompanhe o rastreio da encomenda pelos Correios ou transportadora."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Confira sempre as regras vigentes no site da Receita Federal.",
+        "Compartilhe este post com quem ama colecionar vinil."
+      ],
+      "cta": "Salve para consultar depois."
+    }
+  ],
+  "legenda": "Comprar discos de vinil importados exige atenção às regras de tributação no Brasil. O valor final pode incluir o imposto federal de importação e o ICMS estadual, dependendo de como a compra foi feita.\n\n#vinil #importação\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir as alíquotas vigentes do Imposto de Importação e do ICMS para remessas internacionais e compras físicas no exterior.",
+    "Verificar se houve alteração recente nas regras do programa Remessa Conforme para produtos culturais como discos de vinil."
+  ],
+  "revisao": [
+    "Encurtado o título da capa conforme pedido do advogado para evitar corte na imagem.",
+    "Ajustado o texto sobre o Remessa Conforme para usar 'podem ser calculados' para evitar absolutismos, já que as regras dependem da modalidade de compra e valor.",
+    "Reduzida a legenda para cumprir o limite de no máximo 2 emojis (removidos os excessos) e mantido o tom estritamente informativo."
+  ],
+  "provedor": "gemini"
+}
