@@ -512,5 +512,70 @@
         "noticias": []
       }
     ]
+  },
+  "L20261201-143057-eafd": {
+    "criado_em": "2026-12-01T14:30:57.464159-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Débito automático de empréstimo",
+        "angulo": "Explicar que o banco não pode manter descontos automáticos ou usar o cheque especial para pagar dívidas se o cliente cancelar expressamente a autorização.",
+        "por_que_agora": "Decisão recente destacou que o correntista pode revogar o aval para cobranças automáticas a qualquer momento.",
+        "noticia_ids": [
+          "33d94b45718c2ca3"
+        ],
+        "noticias": [
+          {
+            "id": "33d94b45718c2ca3",
+            "fonte": "Conjur",
+            "titulo": "Banco não pode manter débito automático de crédito rural sem aval do cliente",
+            "resumo": "A revogação expressa de autorização do correntista para o débito automático de dívidas bancárias impede a continuidade dos descontos. A partir do pedido do cliente, a instituição financeira não pode mais debitar parcelas de crédito rural nem usar limites de cheque especial para a amortização forçada do saldo. Com base neste entendimento, o juiz Danilo […] O post Banco não pode manter débito automá",
+            "link": "https://conjur.com.br/2026-dez-01/banco-nao-pode-debitar-credito-rural-em-conta-se-cliente-revoga-autorizacao/",
+            "data": "2026-12-01T15:44:22+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Usucapião entre pais e filhos",
+        "angulo": "Esclarecer se é possível usar a usucapião para transferir imóvel entre familiares no planejamento sucessório, afastando mitos comuns.",
+        "por_que_agora": "Debate jurídico recente discutiu os limites desse instituto em reuniões de planejamento patrimonial.",
+        "noticia_ids": [
+          "9791900e808e3c4f"
+        ],
+        "noticias": [
+          {
+            "id": "9791900e808e3c4f",
+            "fonte": "Conjur",
+            "titulo": "O STJ e a usucapião entre pais e filhos no planejamento sucessório",
+            "resumo": "Em reuniões de planejamento patrimonial, uma ideia surge com frequência. O filho mora há 20 anos no apartamento dos pais. Não seria mais simples reconhecer a usucapião do que fazer uma doação, recolher o ITCMD e depois lidar com a colação no inventário? A usucapião é modo originário de aquisição e não envolve transmissão da […] O post O STJ e a usucapião entre pais e filhos no planejamento sucessó",
+            "link": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
+            "data": "2026-12-01T16:22:20+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Barulho e isolamento acústico",
+        "angulo": "Mostrar que colocar isolamento acústico depois não elimina o dever de indenizar vizinhos por perturbação do sossego anterior.",
+        "por_que_agora": "Tribunal de Justiça manteve condenação de templo religioso por barulho excessivo mesmo após adequações.",
+        "noticia_ids": [
+          "b36b8216c895fc8c"
+        ],
+        "noticias": [
+          {
+            "id": "b36b8216c895fc8c",
+            "fonte": "Conjur",
+            "titulo": "Isolamento acústico posterior não barra indenização por perturbação do sossego",
+            "resumo": "A 27ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo condenou um templo de umbanda a pagar o total de R$ 10 mil a três moradores vizinhos por danos morais decorrentes da perturbação do sossego. Por unanimidade, o colegiado manteve a sentença proferida pelo Foro Regional VI – Penha de França, da Comarca […] O post Isolamento acústico posterior não barra indenização por perturbação do",
+            "link": "https://conjur.com.br/2026-dez-01/posterior-adequacao-acustica-nao-afasta-indenizacao-por-perturbacao-do-sossego/",
+            "data": "2026-12-01T13:15:53+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
   }
 }
