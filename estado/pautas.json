@@ -435,5 +435,70 @@
         "provedor": "gemini"
       }
     ]
+  },
+  "L20261201-063043-ee9e": {
+    "criado_em": "2026-12-01T06:30:43.809694-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Ir à delegacia e acabar preso por pensão",
+        "angulo": "Explicar como funciona o mandado de prisão por dívida de pensão alimentícia e se a polícia pode prender alguém que vai apenas registrar ocorrência.",
+        "por_que_agora": "Homem dado como desaparecido foi à delegacia registrar perda de documentos e acabou preso por pensão atrasada no Piauí.",
+        "noticia_ids": [
+          "8a2193314f83d18e"
+        ],
+        "noticias": [
+          {
+            "id": "8a2193314f83d18e",
+            "fonte": "g1",
+            "titulo": "Homem dado como desaparecido vai à delegacia e acaba preso por dívida de pensão alimentícia no PI",
+            "resumo": "Viatura da Polícia Civil do Piauí PC-PI Um homem que havia sido dado como desaparecido pela família foi à delegacia de Baixa Grande do Ribeiro, no Sul do Piauí, para registrar a perda de documentos pessoais e acabou preso por dívida de pensão alimentícia. Ele foi localizado nesta segunda-feira (30), após policiais identificarem um mandado de prisão em aberto durante consulta aos sistemas. Segundo ",
+            "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/01/homem-desaparecido-preso.ghtml",
+            "data": "2026-12-01T09:26:54+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Remédio preventivo contra HIV fora do SUS",
+        "angulo": "Explicar o papel da Conitec na recomendação de incorporar ou não novos tratamentos e medicamentos pelo Sistema Único de Saúde.",
+        "por_que_agora": "A Conitec recomendou que o medicamento injetável Cabotegravir, que previne o HIV, não seja incorporado ao SUS.",
+        "noticia_ids": [
+          "0e80e779688fd3dd"
+        ],
+        "noticias": [
+          {
+            "id": "0e80e779688fd3dd",
+            "fonte": "g1",
+            "titulo": "Cabotegravir: Conitec recomenda que medicamento injetável que previne o HIV não seja incorporado ao SUS",
+            "resumo": "Cabotegravir é um medicamento injetável para prevenção do HIV. Divulgação A Comissão Nacional de Incorporação de Tecnologias no Sistema Único de Saúde (Conitec) recomendou que o cabotegravir, medicamento injetável usado na prevenção do HIV, não seja incorporado ao SUS. A recomendação foi aprovada por dez votos a três durante uma reunião extraordinária do Comitê de Medicamentos da comissão, realiza",
+            "link": "https://g1.globo.com/saude/noticia/2026/12/01/cabotegravir-conitec-medicamento-injetavel.ghtml",
+            "data": "2026-12-01T09:20:17+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Mercados preditivos e a regulação no Brasil",
+        "angulo": "Esclarecer o que são os mercados preditivos e o papel da CVM na regulamentação de novos investimentos para pequenos investidores.",
+        "por_que_agora": "O presidente da CVM informou que a autarquia quer regulamentar os mercados preditivos até o final de 2026.",
+        "noticia_ids": [
+          "3651f9115341ea3d"
+        ],
+        "noticias": [
+          {
+            "id": "3651f9115341ea3d",
+            "fonte": "Folha Mercado",
+            "titulo": "CVM quer abrir mercado preditivo a pequeno investidor ainda em 2026",
+            "resumo": "O presidente da CVM (Comissão de Valores Mobiliários), Otto Lobo , disse nesta segunda-feira (30) que a autarquia quer regulamentar até o fim do ano os chamados mercados preditivos, popularizados nos Estados Unidos por plataformas como Kalshi e Polymarket. Leia mais (11/30/2026 - 18h05)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/cvm-quer-abrir-mercado-preditivo-a-pequeno-investidor-ainda-em-2026.shtml",
+            "data": "2026-11-30T21:05:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
   }
 }
