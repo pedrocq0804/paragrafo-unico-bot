@@ -565,5 +565,26 @@
     "msg_id": 303,
     "publicar_em": "2026-12-09T11:30:00-03:00",
     "aprovado_em": "2026-12-01T07:15:13.711148-03:00"
+  },
+  "P20261201-071527-f6d1": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T07:15:28.624508-03:00",
+    "lote": "L20261201-063043-ee9e",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Remédio preventivo contra HIV fora do SUS"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A recomendação da Conitec sobre o Cabotegravir gerou debate sobre a prevenção ao HIV no Brasil. Mas você sabe como o SUS decide quais remédios entram na rede pública? A Comissão Nacional de Incorporação de Tecnologias analisa critérios técnicos e financeiros antes de dar um parecer ao Ministério da Saúde. Conteúdo informativo. 🌿 #SUS #SaudePublica",
+    "imagens": [
+      "publicacoes/P20261201-071527-f6d1/slide01.png",
+      "publicacoes/P20261201-071527-f6d1/slide02.png",
+      "publicacoes/P20261201-071527-f6d1/slide03.png",
+      "publicacoes/P20261201-071527-f6d1/slide04.png",
+      "publicacoes/P20261201-071527-f6d1/slide05.png"
+    ],
+    "story": "publicacoes/P20261201-071527-f6d1/story.png",
+    "msg_id": 312
   }
 }

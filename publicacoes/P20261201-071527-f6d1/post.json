@@ -1,0 +1,53 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Conitec e o SUS",
+      "titulo": "Remédio preventivo contra HIV fora do SUS",
+      "destaque": "fora do SUS",
+      "subtitulo": "Entenda como funciona a decisão sobre novos tratamentos na saúde pública."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que aconteceu",
+      "corpo": "A Conitec recomendou que o medicamento injetável Cabotegravir, usado para prevenir o HIV, não seja incorporado ao SUS. A decisão ocorreu em reunião com dez votos a três."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O papel da Conitec",
+      "corpo": "A Comissão Nacional de Incorporação de Tecnologias no SUS avalia remédios, produtos e procedimentos. Ela analisa eficácia, segurança, custo e impacto no orçamento público."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona",
+      "itens": [
+        "A comissão emite uma recomendação inicial.",
+        "Há consulta pública para ouvir a sociedade.",
+        "O Ministério da Saúde dá a palavra final."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Para lembrar",
+      "itens": [
+        "Recomendações técnicas passam por fases.",
+        "O processo envolve análise de custos e eficácia.",
+        "A decisão final cabe ao Ministério da Saúde."
+      ],
+      "cta": "Compartilhe para informar mais pessoas sobre como o SUS funciona."
+    }
+  ],
+  "legenda": "A recomendação da Conitec sobre o Cabotegravir gerou debate sobre a prevenção ao HIV no Brasil. Mas você sabe como o SUS decide quais remédios entram na rede pública? A Comissão Nacional de Incorporação de Tecnologias analisa critérios técnicos e financeiros antes de dar um parecer ao Ministério da Saúde. Conteúdo informativo. 🌿 #SUS #SaudePublica",
+  "fontes": [
+    "https://g1.globo.com/saude/noticia/2026/12/01/cabotegravir-conitec-medicamento-injetavel.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o fluxo exato de incorporação de medicamentos pela Lei nº 12.401/2011 e prazos legais da Conitec."
+  ],
+  "revisao": [
+    "Removido o termo 'chamar para contratar ou para casos' e a menção a 'consulta a um advogado' da legenda para cumprir rigorosamente o Provimento 205/2021 do CFOAB quanto à publicidade estritamente informativa e educativa.",
+    "Ajustado o número de emojis na legenda para o limite máximo de 2."
+  ],
+  "provedor": "gemini"
+}
