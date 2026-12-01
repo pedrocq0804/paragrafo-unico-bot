@@ -614,7 +614,7 @@
     "aguardando_instrucao": false
   },
   "P20261201-124703-fd66": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-01T12:48:24.968227-03:00",
     "lote": "L20261201-123819-590e",
     "indice": 0,
@@ -633,6 +633,7 @@
       "publicacoes/P20261201-124703-fd66/slide06.png"
     ],
     "story": "publicacoes/P20261201-124703-fd66/story.png",
-    "msg_id": 335
+    "msg_id": 335,
+    "publicar_em": "2026-12-01T12:48:47.407578-03:00"
   }
 }
