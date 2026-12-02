@@ -848,7 +848,7 @@
     "aguardando_instrucao": false
   },
   "P20261202-103647-8221": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-02T10:36:49.849580-03:00",
     "lote": "L20261202-103543-ff1e",
     "indice": 0,
@@ -866,6 +866,8 @@
       "publicacoes/P20261202-103647-8221/slide05.png"
     ],
     "story": "publicacoes/P20261202-103647-8221/story.png",
-    "msg_id": 451
+    "msg_id": 451,
+    "publicar_em": "2026-12-10T11:30:00-03:00",
+    "aprovado_em": "2026-12-02T10:37:22.720180-03:00"
   }
 }
