@@ -825,5 +825,25 @@
     "link": "https://www.instagram.com/p/DgclUL1lFlp/",
     "publicado_em": "2026-12-02T09:44:19.121861-03:00",
     "story_id": "18078993185781448"
+  },
+  "P20261202-103548-e5d6": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T10:36:10.518768-03:00",
+    "lote": "L20261202-103543-ff1e",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "PL 1614/2026: mais direitos para os estagiários"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Projeto de Lei 1614/2026 traz novas discussões sobre os direitos dos estagiários no Brasil. Vale lembrar que o texto ainda é uma proposta e precisa ser aprovado para virar lei, mantendo por enquanto as regras atuais. Conteúdo informativo. #DireitosDosEstagiários #Estágio",
+    "imagens": [
+      "publicacoes/P20261202-103548-e5d6/slide01.png",
+      "publicacoes/P20261202-103548-e5d6/slide02.png",
+      "publicacoes/P20261202-103548-e5d6/slide03.png",
+      "publicacoes/P20261202-103548-e5d6/slide04.png"
+    ],
+    "story": "publicacoes/P20261202-103548-e5d6/story.png",
+    "msg_id": 441
   }
 }

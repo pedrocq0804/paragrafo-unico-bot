@@ -1,0 +1,42 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Projeto de Lei",
+      "titulo": "Novas regras para o estágio",
+      "destaque": "estágio",
+      "subtitulo": "Entenda o que propõe o Projeto de Lei 1614/2026 para os estudantes."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda?",
+      "corpo": "Propostas legislativas buscam alterar direitos de quem estagia no Brasil. É importante lembrar que projetos de lei ainda precisam passar por votações e aprovação antes de virarem lei."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Pontos em discussão",
+      "itens": [
+        "A proposta discute ampliação de direitos trabalhistas e previdenciários.",
+        "Prazos e limites de jornada também estão no centro do debate.",
+        "O texto atual ainda é uma proposta em andamento no Congresso."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Acompanhe a tramitação oficial do projeto no Congresso.",
+        "Consulte sempre as regras vigentes da atual Lei do Estágio."
+      ],
+      "cta": "Salve este post para acompanhar as novidades e compartilhe com quem estagia."
+    }
+  ],
+  "legenda": "O Projeto de Lei 1614/2026 traz novas discussões sobre os direitos dos estagiários no Brasil. Vale lembrar que o texto ainda é uma proposta e precisa ser aprovado para virar lei, mantendo por enquanto as regras atuais. Conteúdo informativo. #DireitosDosEstagiários #Estágio",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar o teor exato e a tramitação atual do PL 1614/2026, pois trata-se de projeto de lei futuro ou hipotético fornecido sem dados concretos de notícias."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

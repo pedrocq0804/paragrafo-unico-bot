@@ -1,61 +1,4 @@
 {
-  "L20261130-140443-748e": {
-    "criado_em": "2026-11-30T14:04:43.733886-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da 1ª parcela do 13º salário",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "Lei 4.749/1965, art. 2º: a 1ª parcela (adiantamento) é paga entre fevereiro e novembro, de uma só vez, e corresponde à metade do salário do mês anterior.",
-          "A 1ª parcela não tem desconto de INSS nem de IR; os descontos ficam para a 2ª.",
-          "Neste ano, o prazo é 30/11/2026 (segunda-feira)."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Aumento do salário aumenta a pensão automaticamente?",
-        "angulo": "Explicar que o aumento na remuneração de quem paga pensão não gera reajuste automático na mesma proporção se isso ultrapassar a real necessidade de quem recebe, equilibrando a binômio necessidade e possibilidade.",
-        "por_que_agora": "Decisão recente do STJ definiu que o aumento de salário do pai não impõe alta proporcional da pensão alimentícia.",
-        "noticia_ids": [
-          "4ebc766262ab4c4f"
-        ],
-        "noticias": [
-          {
-            "id": "4ebc766262ab4c4f",
-            "fonte": "Conjur",
-            "titulo": "Aumento de salário do pai não impõe alta proporcional da pensão alimentícia",
-            "resumo": "O aumento de remuneração do pai que paga pensão alimentícia com base em percentual de seus rendimentos líquidos não implica, necessariamente, a elevação da prestação na mesma proporção. A obrigação deve ser regida, entre outros critérios, pela necessidade do alimentando e pela proporcionalidade; se a manutenção da alíquota anterior fizer o valor da pensão ultrapassar […] O post Aumento de salário ",
-            "link": "https://conjur.com.br/2026-nov-30/aumento-de-salario-do-pai-nao-impoe-alta-proporcional-da-pensao-alimenticia/",
-            "data": "2026-11-30T14:42:27+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Imóvel hipotecado para empresa pode ser penhorado?",
-        "angulo": "Esclarecer que a proteção do bem de família impede a penhora de imóvel residencial, exigindo que o credor prove que a dívida da empresa beneficiou a família para que o bem possa ser executado.",
-        "por_que_agora": "Entendimento recente reforçado pelo Judiciário sobre a necessidade de prova de benefício familiar em penhoras de imóveis hipotecados.",
-        "noticia_ids": [
-          "8ab14a1f958323df"
-        ],
-        "noticias": [
-          {
-            "id": "8ab14a1f958323df",
-            "fonte": "Conjur",
-            "titulo": "Penhora de imóvel residencial hipotecado exige prova de benefício familiar",
-            "resumo": "A proteção legal do bem de família impede a penhora de imóvel residencial. Quando esse imóvel é hipotecado para garantir dívida de uma empresa, é necessário que o credor comprove que o débito tenha beneficiado a família para que a penhora seja executada. Caso contrário, o imóvel é impenhorável. Com esse entendimento, a 8ª Câmara […] O post Penhora de imóvel residencial hipotecado exige prova de be",
-            "link": "https://conjur.com.br/2026-nov-30/tj-sc-exige-prova-de-beneficio-familiar-para-permitir-penhora-de-imovel-hipotecado/",
-            "data": "2026-11-30T13:17:17+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261130-194206-77dc": {
     "criado_em": "2026-11-30T19:42:06.851250-03:00",
     "pautas": [
@@ -713,6 +656,18 @@
       {
         "quadro": "SEU_DIREITO",
         "titulo": "Gol perde recurso, e STJ reconhece que milhas são transferíveis a herdeiros",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
+  },
+  "L20261202-103543-ff1e": {
+    "criado_em": "2026-12-02T10:35:43.708678-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "PL 1614/2026: mais direitos para os estagiários",
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []
