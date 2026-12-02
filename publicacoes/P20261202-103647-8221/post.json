@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "PL 1714/2026",
+      "titulo": "Novos direitos para os estagiários no Brasil",
+      "destaque": "estagiários",
+      "subtitulo": "Entenda o projeto de lei que propõe mudanças nas regras do estágio."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é um projeto de lei?",
+      "corpo": "Um projeto de lei é uma proposta escrita apresentada por parlamentares para criar ou mudar leis. No caso do projeto 1714/2026, a ideia é alterar as normas atuais de estágio."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que diz a lei atual?",
+      "itens": [
+        "O estágio é regido pela Lei do Estágio, a Lei número 11.788 de 2008.",
+        "Ela define regras sobre carga horária, bolsa-auxílio e seguro de acidentes.",
+        "O estágio não cria vínculo empregatício com a empresa."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que muda com a proposta?",
+      "itens": [
+        "O projeto em tramitação busca ampliar direitos e proteções para quem estagia.",
+        "Como a proposta ainda está em discussão no Congresso, o texto pode mudar.",
+        "A nova regra só passa a valer se for aprovada e virar lei federal."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Acompanhe a tramitação de projetos de interesse público nos canais oficiais.",
+        "Conheça sempre seus direitos atuais garantidos pela Lei do Estágio.",
+        "Compartilhe este post para informar mais estudantes."
+      ],
+      "cta": "Compartilhe com quem estagia."
+    }
+  ],
+  "legenda": "Você sabe como funcionam as regras de estágio no Brasil? O Projeto de Lei 1714/2026 traz discussões importantes sobre a ampliação de direitos para os estudantes que estagiam. Como a proposta ainda está em tramitação no Congresso Nacional, as regras atuais da Lei do Estágio continuam valendo integralmente enquanto o texto não for aprovado e publicado. Conteúdo informativo. #estagio #estudante",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir o teor exato e o andamento atual do Projeto de Lei 1714/2026 no site da Câmara dos Deputados antes da publicação."
+  ],
+  "revisao": [
+    "Corrigido o número do projeto de lei de 1614/2026 para 1714/2026, conforme ajuste solicitado pelo autor.",
+    "Ajustada a legenda para remover termos proibidos pelo Provimento 205/2021 (aviso de consulta a advogado) e limitar o uso de hashtags."
+  ],
+  "provedor": "gemini"
+}

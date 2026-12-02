@@ -827,7 +827,7 @@
     "story_id": "18078993185781448"
   },
   "P20261202-103548-e5d6": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-02T10:36:10.518768-03:00",
     "lote": "L20261202-103543-ff1e",
     "indice": 0,
@@ -845,6 +845,27 @@
     ],
     "story": "publicacoes/P20261202-103548-e5d6/story.png",
     "msg_id": 441,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261202-103647-8221": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T10:36:49.849580-03:00",
+    "lote": "L20261202-103543-ff1e",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "PL 1614/2026: mais direitos para os estagiários"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabe como funcionam as regras de estágio no Brasil? O Projeto de Lei 1714/2026 traz discussões importantes sobre a ampliação de direitos para os estudantes que estagiam. Como a proposta ainda está em tramitação no Congresso Nacional, as regras atuais da Lei do Estágio continuam valendo integralmente enquanto o texto não for aprovado e publicado. Conteúdo informativo. #estagio #estudante",
+    "imagens": [
+      "publicacoes/P20261202-103647-8221/slide01.png",
+      "publicacoes/P20261202-103647-8221/slide02.png",
+      "publicacoes/P20261202-103647-8221/slide03.png",
+      "publicacoes/P20261202-103647-8221/slide04.png",
+      "publicacoes/P20261202-103647-8221/slide05.png"
+    ],
+    "story": "publicacoes/P20261202-103647-8221/story.png",
+    "msg_id": 451
   }
 }
