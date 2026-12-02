@@ -915,5 +915,25 @@
     "msg_id": 478,
     "publicar_em": "2026-12-11T11:30:00-03:00",
     "aprovado_em": "2026-12-02T11:20:33.046770-03:00"
+  },
+  "P20261202-112148-66b6": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T11:22:42.376745-03:00",
+    "lote": "L20261202-112044-8113",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Reforma Tributária: o que muda para as pessoas físicas?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A Reforma Tributária traz mudanças importantes na forma como os impostos funcionam no país, mas a transição acontece aos poucos. É fundamental acompanhar os prazos e as novas regras oficiais sem pânico. Conteúdo informativo. Não substitui consulta a um advogado. #ReformaTributaria #DireitoTributario",
+    "imagens": [
+      "publicacoes/P20261202-112148-66b6/slide01.png",
+      "publicacoes/P20261202-112148-66b6/slide02.png",
+      "publicacoes/P20261202-112148-66b6/slide03.png",
+      "publicacoes/P20261202-112148-66b6/slide04.png"
+    ],
+    "story": "publicacoes/P20261202-112148-66b6/story.png",
+    "msg_id": 487
   }
 }

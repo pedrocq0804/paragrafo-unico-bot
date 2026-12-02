@@ -1,0 +1,44 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Reforma Tributária",
+      "titulo": "O que muda para você",
+      "destaque": "você",
+      "subtitulo": "Entenda as regras gerais e o que a nova lei traz para o seu dia a dia."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O foco principal",
+      "corpo": "A Reforma Tributária mexe principalmente com a forma como os impostos sobre consumo são cobrados no Brasil. A ideia central é simplificar os tributos, unificando taxas para reduzir a burocracia na hora de comprar produtos e serviços."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Regras e cuidados",
+      "itens": [
+        "As mudanças acontecem de forma gradual ao longo dos próximos anos.",
+        "Preços de produtos específicos podem variar conforme a regulamentação.",
+        "Nenhuma obrigação atual pode ser descumprida antes da transição total."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Como se preparar",
+      "itens": [
+        "Acompanhe as novidades oficiais sobre a transição dos impostos.",
+        "Guarde comprovantes e notas fiscais de suas compras e serviços."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "A Reforma Tributária traz mudanças importantes na forma como os impostos funcionam no país, mas a transição acontece aos poucos. É fundamental acompanhar os prazos e as novas regras oficiais sem pânico. Conteúdo informativo. Não substitui consulta a um advogado. #ReformaTributaria #DireitoTributario",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.",
+    "Conferir a promulgação e as leis complementares específicas da Reforma Tributária que tratam do consumo e das pessoas físicas.",
+    "Garantir que nenhum número de artigo de lei emenda constitucional seja citado sem conferência prévia da redação final."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

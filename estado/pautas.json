@@ -1,16 +1,4 @@
 {
-  "L20261130-195717-6cd3": {
-    "criado_em": "2026-11-30T19:57:17.678348-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Black Friday",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-195855-ea05": {
     "criado_em": "2026-11-30T19:58:55.465227-03:00",
     "pautas": [
@@ -777,6 +765,18 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261202-112044-8113": {
+    "criado_em": "2026-12-02T11:20:44.175042-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Reforma Tributária: o que muda para as pessoas físicas?",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
       }
     ]
   }
