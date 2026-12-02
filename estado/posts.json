@@ -941,5 +941,26 @@
     "msg_id": 487,
     "publicar_em": "2026-12-11T19:30:00-03:00",
     "aprovado_em": "2026-12-02T11:23:08.972513-03:00"
+  },
+  "P20261202-144157-f989": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T14:42:19.556657-03:00",
+    "lote": "L20261202-143043-0aff",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Uso de inteligência artificial e prisão preventiva"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A discussão sobre o uso de inteligência artificial em decisões judiciais envolve limites importantes, especialmente quando falamos de liberdade. A lei estabelece critérios para avaliar a periculosidade, enquanto as diretrizes buscam garantir que a tecnologia seja apenas um apoio e nunca substitua a análise humana. Conteúdo informativo. ⚖️🤖 #DireitoPenal #PrisãoPreventiva",
+    "imagens": [
+      "publicacoes/P20261202-144157-f989/slide01.png",
+      "publicacoes/P20261202-144157-f989/slide02.png",
+      "publicacoes/P20261202-144157-f989/slide03.png",
+      "publicacoes/P20261202-144157-f989/slide04.png",
+      "publicacoes/P20261202-144157-f989/slide05.png"
+    ],
+    "story": "publicacoes/P20261202-144157-f989/story.png",
+    "msg_id": 505
   }
 }

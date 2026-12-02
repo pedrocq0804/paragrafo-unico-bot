@@ -1,0 +1,53 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Prisão Preventiva",
+      "titulo": "Inteligência artificial na prisão preventiva",
+      "destaque": "preventiva",
+      "subtitulo": "Saiba até onde a tecnologia pode ser usada para avaliar riscos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "A lei define critérios objetivos para avaliar a periculosidade em casos de prisão preventiva, como a forma de agir, a participação em organização criminosa e a apreensão de armas ou drogas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Critérios legais",
+      "itens": [
+        "Modus operandi da conduta",
+        "Participação em organização criminosa",
+        "Natureza e quantidade de drogas ou armas"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite da tecnologia",
+      "corpo": "Ferramentas tecnológicas auxiliam na organização de dados, mas a decisão sobre a liberdade ou a prisão é sempre exclusiva do juiz, garantindo a análise humana."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Acompanhe as diretrizes do CNJ",
+        "Entenda os limites legais da prova",
+        "Compartilhe este post com amigos"
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "A discussão sobre o uso de inteligência artificial em decisões judiciais envolve limites importantes, especialmente quando falamos de liberdade. A lei estabelece critérios para avaliar a periculosidade, enquanto as diretrizes buscam garantir que a tecnologia seja apenas um apoio e nunca substitua a análise humana. Conteúdo informativo. ⚖️🤖 #DireitoPenal #PrisãoPreventiva",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-02/prisao-preventiva-ate-onde-o-cnj-permite-usar-inteligencia-artificial/"
+  ],
+  "pontos_a_verificar": [
+    "Verificar o teor exato da Lei 15.272/2025 e o artigo 312, parágrafo 3º do Código de Processo Penal mencionado no texto, pois a legislação citada pode ser futura ou específica.",
+    "Conferir se há resolução vigente do CNJ que restringe o uso de inteligência artificial em prisões preventivas no momento da publicação."
+  ],
+  "revisao": [
+    "Removida menção direta e específica ao artigo 312, §3º e à Lei 15.272/2025 do corpo dos slides, pois a matéria traz dados de lei com data futura de 2025/2026 e isso foi enviado para pontos_a_verificar (Regra 2 e Regra 8)."
+  ],
+  "provedor": "gemini"
+}
