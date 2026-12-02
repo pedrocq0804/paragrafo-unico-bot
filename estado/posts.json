@@ -799,5 +799,26 @@
     "msg_id": 420,
     "publicar_em": "2026-12-09T19:30:00-03:00",
     "aprovado_em": "2026-12-02T07:06:25.112840-03:00"
+  },
+  "P20261202-094301-4e89": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T09:43:21.540207-03:00",
+    "lote": "L20261202-094256-7858",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Gol perde recurso, e STJ reconhece que milhas são transferíveis a herdeiros"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabia que as milhas acumuladas em programas de fidelidade podem ser transferidas para os herdeiros após o falecimento do titular, dependendo do caso? O Superior Tribunal de Justiça reconheceu que esses pontos podem fazer parte do patrimônio deixado e integrar a herança. Cada companhia aérea possui procedimentos internos próprios para efetivar essa transferência, sendo necessário apresentar a documentação que comprova a qualidade de herdeiro, como o inventário ou a certidão de inventariante. Conteúdo informativo e educativo. ✈️ #milhas #heranca",
+    "imagens": [
+      "publicacoes/P20261202-094301-4e89/slide01.png",
+      "publicacoes/P20261202-094301-4e89/slide02.png",
+      "publicacoes/P20261202-094301-4e89/slide03.png",
+      "publicacoes/P20261202-094301-4e89/slide04.png",
+      "publicacoes/P20261202-094301-4e89/slide05.png"
+    ],
+    "story": "publicacoes/P20261202-094301-4e89/story.png",
+    "msg_id": 430
   }
 }

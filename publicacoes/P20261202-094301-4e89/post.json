@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Segundo o STJ",
+      "titulo": "Milhas acumuladas podem ser herdadas?",
+      "destaque": "herdadas",
+      "subtitulo": "Entenda a decisão recente sobre o repasse de pontos para a família."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra",
+      "corpo": "Os pontos acumulados em programas de milhagem podem entrar no patrimônio da pessoa que faleceu. Com isso, esses benefícios podem passar a integrar a herança e podem ser solicitados pelos herdeiros, conforme o caso."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona na prática",
+      "itens": [
+        "As milhas não somem de forma automática com o falecimento do titular.",
+        "Os herdeiros precisam comprovar o direito por meio de inventário ou alvará judicial.",
+        "Cada companhia aérea tem regras próprias para o pedido de transferência."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Reúna os documentos que provam o saldo de milhas.",
+        "Verifique as normas do programa de fidelidade específico.",
+        "Busque orientação jurídica para formalizar o pedido da forma correta."
+      ],
+      "cta": "Compartilhe para informar mais pessoas."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde esta informação",
+      "itens": [],
+      "cta": "Salve e mande para quem precisa saber disso."
+    }
+  ],
+  "legenda": "Você sabia que as milhas acumuladas em programas de fidelidade podem ser transferidas para os herdeiros após o falecimento do titular, dependendo do caso? O Superior Tribunal de Justiça reconheceu que esses pontos podem fazer parte do patrimônio deixado e integrar a herança. Cada companhia aérea possui procedimentos internos próprios para efetivar essa transferência, sendo necessário apresentar a documentação que comprova a qualidade de herdeiro, como o inventário ou a certidão de inventariante. Conteúdo informativo e educativo. ✈️ #milhas #heranca",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar o número exato do processo e a turma do STJ que julgou o recurso da Gol para citar com precisão, caso o autor deseje incluir dados do acórdão.",
+    "Conferir se o regulamento do programa de fidelidade específico possui alguma restrição quanto ao prazo para solicitação após o óbito."
+  ],
+  "revisao": [
+    "Removido travessão da legenda conforme regra 6.",
+    "Suavizado o termo 'entram' para 'podem entrar' e 'somem' para 'somem de forma automática' para evitar generalizações indevidas e absolutos (regras 9 e 10).",
+    "Ajustado o kicker da capa para 'Segundo o STJ' para evitar citar decisão sem o acórdão completo no material (regra 8).",
+    "Garantido que os slides fazem sentido sozinhos com ressalvas de contexto (regra 13)."
+  ],
+  "provedor": "gemini"
+}

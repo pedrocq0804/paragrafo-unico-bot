@@ -1,79 +1,4 @@
 {
-  "L20261130-095130-7161": {
-    "criado_em": "2026-11-30T09:51:30.364327-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da 1ª parcela do 13º salário",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "Lei 4.749/1965, art. 2º: a 1ª parcela (adiantamento) é paga entre fevereiro e novembro, de uma só vez, e corresponde à metade do salário do mês anterior.",
-          "A 1ª parcela não tem desconto de INSS nem de IR; os descontos ficam para a 2ª.",
-          "Neste ano, o prazo é 30/11/2026 (segunda-feira)."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Plataforma de contratos responde por fraude",
-        "angulo": "Explicar que empresas de intermediação de aluguel ou compra e venda de imóveis têm o dever de barrar golpes e respondem solidariamente pelos danos causados se permitirem contratos falsos em nome de terceiros.",
-        "por_que_agora": "Decisão recente do ConJur definiu a responsabilidade civil das plataformas digitais nesses casos de fraude.",
-        "noticia_ids": [
-          "8f62f5277b37962d"
-        ],
-        "noticias": [
-          {
-            "id": "8f62f5277b37962d",
-            "fonte": "Conjur",
-            "titulo": "Plataforma responde por contrato fraudulento em nome de terceiro",
-            "resumo": "Uma plataforma que se propõe a intermediar celebração de contratos de compra e venda ou de aluguel de imóvel deve, também, desenvolver mecanismos para impedir contratos fraudulentos feitos em nome de terceiros. Caso contrário, a empresa responde solidariamente pelos danos morais enfrentados pela vítima, mesmo que esta já tenha fornecido alguns dados ao fraudador anteriormente. […] O post Plataform",
-            "link": "https://conjur.com.br/2026-nov-30/plataforma-responde-solidariamente-por-contrato-fraudulento-em-nome-de-terceiro/",
-            "data": "2026-11-30T11:16:52+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Primeira parcela do 13º salário",
-        "angulo": "Lembrar o trabalhador formal e o servidor público sobre o prazo limite legal para o pagamento da primeira parcela ou parcela única do décimo terceiro salário.",
-        "por_que_agora": "O prazo final para o repasse pelas empresas encerra nesta segunda-feira.",
-        "noticia_ids": [
-          "66325de21f3bd49b",
-          "ba64c625a8b88171",
-          "6609f8a81488a26b"
-        ],
-        "noticias": [
-          {
-            "id": "66325de21f3bd49b",
-            "fonte": "g1 Economia",
-            "titulo": "13º salário: prazo para receber 1ª parcela ou parcela única termina nesta segunda-feira",
-            "resumo": "13º salário Marcello Casal Jr./Agência Brasil O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30). Conhecido como um “salário extra”, o benefício é garantido por lei e, normalmente, é pago em duas parcelas, com datas definidas. 📱Baixe o app do g1 para ver notícias em tempo real e de graça A legislação brasileira determina que a primeira ",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
-            "data": "2026-11-30T03:00:01+00:00"
-          },
-          {
-            "id": "ba64c625a8b88171",
-            "fonte": "Folha Mercado",
-            "titulo": "13º salário tem primeira parcela paga nesta segunda (30); veja valores e quem recebe",
-            "resumo": "Trabalhadores contratados pela CLT (Consolidação das Leis do Trabalho) e servidores públicos recebem nesta segunda-feira (30) a primeira parcela do 13º salário . A gratificação natalina é um direito assegurado pela Constituição Federal e regulamentado pela lei n.º 4.090, de 1962. Leia mais (11/30/2026 - 07h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/13o-salario-tem-primeira-parcela-paga-nesta-segunda-30-veja-valores-e-quem-recebe.shtml",
-            "data": "2026-11-30T10:00:00+00:00"
-          },
-          {
-            "id": "6609f8a81488a26b",
-            "fonte": "Agência Brasil",
-            "titulo": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
-            "resumo": "Empresas e órgãos públicos têm até esta segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. Segundo o Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), o salário extra injetará R$ ",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
-            "data": "2026-11-30T10:47:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261130-140443-748e": {
     "criado_em": "2026-11-30T14:04:43.733886-03:00",
     "pautas": [
@@ -779,6 +704,18 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261202-094256-7858": {
+    "criado_em": "2026-12-02T09:42:56.219525-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Gol perde recurso, e STJ reconhece que milhas são transferíveis a herdeiros",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
       }
     ]
   }
