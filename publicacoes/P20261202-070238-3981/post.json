@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "16/12",
+      "titulo": "Fim da escala 6x1 e as novas regras",
+      "destaque": "6x1",
+      "subtitulo": "Entenda o que muda nos contratos de trabalho com a nova exigência."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O fim da escala 6x1",
+      "corpo": "A partir de 16 de dezembro, setores como o supermercadista se preparam para cumprir as novas regras da jornada de trabalho previstas na legislação."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Negociação com sindicatos",
+      "corpo": "Empresas de vários setores discutem novas escalas nas mesas de negociação com os sindicatos para definir o formato da jornada dos trabalhadores."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Contratação por hora",
+      "corpo": "Empresas do setor de comércio buscam autorização para adotar novas formas de contratação, como o pagamento por hora trabalhada."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Acompanhe as negociações do seu sindicato",
+        "Verifique mudanças na sua jornada",
+        "Compartilhe esta informação útil"
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas."
+    }
+  ],
+  "legenda": "A discussão sobre o fim da escala 6x1 e as novas regras de jornada de trabalho movimenta empresas e sindicatos. Com a aproximação de dezembro, setores como o de supermercados buscam se adaptar, enquanto debatem novas formas de contratação e escalas. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #Escala6x1",
+  "fontes": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/supermercados-preparam-fim-da-6x1-mas-querem-autorizacao-para-contratar-por-hora.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/gigantes-do-agro-mantem-silencio-sobre-fim-da-6x1-e-empresas-de-alimentos-negociam.shtml"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da Emenda Constitucional citada na notícia para garantir a precisão da citação legal.",
+    "Verificar se a contratação por hora possui previsão legal na CLT atual ou se depende de alteração legislativa."
+  ],
+  "revisao": [
+    "Removida a citação direta à Emenda Constitucional 141 do texto dos slides, pois a notícia cita esse número mas a existência e o teor exatos dependem de verificação (regra 2 e 8)."
+  ],
+  "provedor": "gemini"
+}

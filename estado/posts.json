@@ -776,5 +776,26 @@
     "msg_id": 404,
     "publicar_em": "2026-12-01T21:52:55.444022-03:00",
     "erro": "Instagram 17841457367676130/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AVBmkb256FdTW8N82x12CRh'}"
+  },
+  "P20261202-070238-3981": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T07:02:57.169951-03:00",
+    "lote": "L20261202-041157-9b13",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Fim da escala 6x1 e novas regras"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A discussão sobre o fim da escala 6x1 e as novas regras de jornada de trabalho movimenta empresas e sindicatos. Com a aproximação de dezembro, setores como o de supermercados buscam se adaptar, enquanto debatem novas formas de contratação e escalas. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #Escala6x1",
+    "imagens": [
+      "publicacoes/P20261202-070238-3981/slide01.png",
+      "publicacoes/P20261202-070238-3981/slide02.png",
+      "publicacoes/P20261202-070238-3981/slide03.png",
+      "publicacoes/P20261202-070238-3981/slide04.png",
+      "publicacoes/P20261202-070238-3981/slide05.png"
+    ],
+    "story": "publicacoes/P20261202-070238-3981/story.png",
+    "msg_id": 420
   }
 }
