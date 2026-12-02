@@ -1,0 +1,55 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Planejamento",
+      "titulo": "Usucapião entre pais e filhos",
+      "destaque": "pais e filhos",
+      "subtitulo": "Descubra o que a Justiça diz sobre usar essa forma de posse para transferir imóveis na família."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é usucapião",
+      "corpo": "A usucapião é um modo de adquirir a propriedade por morar e cuidar do imóvel por vários anos, como se fosse dono, sem oposição de ninguém."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "A ideia comum",
+      "itens": [
+        "Filho mora há anos no imóvel dos pais.",
+        "Muitos pensam em usar a usucapião para evitar inventário e custos de doação.",
+        "A ideia é tentar pular impostos e burocracias da transmissão."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O problema jurídico",
+      "corpo": "Segundo a Justiça, a permissão ou a tolerância dos pais para o filho morar no imóvel não gera direito à usucapião, pois falta a intenção real de dono."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Cuidados essenciais",
+      "itens": [
+        "Avalie a real situação da posse do imóvel com cautela.",
+        "Entenda que relações de família exigem provas rigorosas de independência.",
+        "Busque orientação profissional adequada para analisar cada caso."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Muita gente se pergunta se é possível usar a usucapião entre pais e filhos para facilitar a transferência de imóveis e evitar gastos com inventário ou doação. A usucapião é um meio de adquirir a propriedade pelo tempo de posse, mas relações familiares exigem provas rigorosas de que a moradia não é apenas um favor ou uma permissão dos pais. Conteúdo informativo. Não substitui consulta a um advogado. 🏡 #DireitoImobiliario #PlanejamentoSucessorio",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/"
+  ],
+  "pontos_a_verificar": [
+    "Verificar o teor exato da decisão do STJ mencionada no artigo da Conjur para citar o número do processo e relator, caso desejado.",
+    "Conferir se há entendimento pacificado sobre a interrupção da prescrição aquisitiva entre ascendentes e descendentes."
+  ],
+  "revisao": [
+    "Substituida citação genérica à jurisprudência no slide 4 por 'Segundo a Justiça', conforme regra 8, para evitar afirmar uma regra absoluta sem os dados completos do processo.",
+    "Ajustado o subtítulo da capa para refletir melhor o ângulo polêmico e informativo da pauta.",
+    "Garantido que todos os slides cumprem as regras de não uso de travessão, emojis nos slides e linguagem simples."
+  ],
+  "provedor": "gemini"
+}

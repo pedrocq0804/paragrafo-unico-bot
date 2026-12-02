@@ -686,7 +686,7 @@
     "aguardando_instrucao": false
   },
   "P20261201-210721-4fe3": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-01T21:07:22.703738-03:00",
     "lote": "L20261201-143057-eafd",
     "indice": 1,
@@ -706,6 +706,27 @@
     ],
     "story": "publicacoes/P20261201-210721-4fe3/story.png",
     "msg_id": 369,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261201-210751-6160": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T21:07:52.683057-03:00",
+    "lote": "L20261201-143057-eafd",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Usucapião entre pais e filhos"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Muita gente se pergunta se é possível usar a usucapião entre pais e filhos para facilitar a transferência de imóveis e evitar gastos com inventário ou doação. A usucapião é um meio de adquirir a propriedade pelo tempo de posse, mas relações familiares exigem provas rigorosas de que a moradia não é apenas um favor ou uma permissão dos pais. Conteúdo informativo. Não substitui consulta a um advogado. 🏡 #DireitoImobiliario #PlanejamentoSucessorio",
+    "imagens": [
+      "publicacoes/P20261201-210751-6160/slide01.png",
+      "publicacoes/P20261201-210751-6160/slide02.png",
+      "publicacoes/P20261201-210751-6160/slide03.png",
+      "publicacoes/P20261201-210751-6160/slide04.png",
+      "publicacoes/P20261201-210751-6160/slide05.png"
+    ],
+    "story": "publicacoes/P20261201-210751-6160/story.png",
+    "msg_id": 379
   }
 }
