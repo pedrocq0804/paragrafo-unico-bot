@@ -705,6 +705,7 @@
       "publicacoes/P20261201-210721-4fe3/slide06.png"
     ],
     "story": "publicacoes/P20261201-210721-4fe3/story.png",
-    "msg_id": 369
+    "msg_id": 369,
+    "aguardando_instrucao": true
   }
 }
