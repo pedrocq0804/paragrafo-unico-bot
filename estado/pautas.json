@@ -728,5 +728,58 @@
         "provedor": "gemini"
       }
     ]
+  },
+  "L20261202-063059-b210": {
+    "criado_em": "2026-12-02T06:30:59.024171-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo para justificar ausência no primeiro turno",
+        "angulo": "Explicar qual é o prazo limite, quem precisa fazer e o que acontece se perder a data.",
+        "por_que_agora": "O prazo para justificar a ausência no primeiro turno nas cidades com segundo turno termina nesta quinta-feira (3).",
+        "noticia_ids": [
+          "f5301d9cf104bdf9"
+        ],
+        "noticias": [
+          {
+            "id": "f5301d9cf104bdf9",
+            "fonte": "g1",
+            "titulo": "Mais de 70% dos eleitores de Juiz de Fora ainda não justificaram ausência no primeiro turno",
+            "resumo": "Eleitor segurando título de eleitor. Divulgação TRE-BA. Mais de 54 mil eleitores de Juiz de Fora que não votaram no primeiro turno ainda não justificaram a ausência nas urnas. O número corresponde a 74,5% dos eleitores que precisam regularizar a situação eleitoral, o equivalente a 54.284 pessoas. O prazo para justificar termina nesta quinta-feira (3). Entre as maiores cidades da Zona da Mata e do ",
+            "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/02/mais-de-70percent-dos-eleitores-de-juiz-de-fora-ainda-nao-justificaram-ausencia-no-primeiro-turno.ghtml",
+            "data": "2026-12-02T09:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Aviso de pedreiros contra furtos em obras",
+        "angulo": "Discutir os limites da autotutela e o que diz a lei brasileira sobre reações informais ou ameaças contra crimes.",
+        "por_que_agora": "Pedreiros colocaram uma placa inusitada com ameaça física em uma obra em Minas Gerais após uma série de furtos.",
+        "noticia_ids": [
+          "ddef67b55b721d69"
+        ],
+        "noticias": [
+          {
+            "id": "ddef67b55b721d69",
+            "fonte": "g1",
+            "titulo": "Pedreiros colocam placa em obra após série de furtos em MG: 'Cuidado ladrão'",
+            "resumo": "Recado foi colocado em frente uma obra em Frutal, no Triângulo Mineiro Reprodução/Samir Aolan Uma sequência de furtos em uma obra levou pedreiros a colocarem um aviso inusitado para tentar afastar criminosos no Jardim das Laranjeiras, em Frutal, no Triângulo Mineiro: \"Cuidado, ladrão. Você pode ficar sem a mão\". A proprietária da obra, Naiara Clemente, contou que os trabalhadores terceirizados ins",
+            "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/02/pedreiros-colocam-placa-em-obra-apos-serie-de-furtos-em-mg-cuidado-ladrao.ghtml",
+            "data": "2026-12-02T09:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
+      }
+    ]
   }
 }
