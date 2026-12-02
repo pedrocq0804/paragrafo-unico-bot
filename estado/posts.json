@@ -894,7 +894,7 @@
     "aprovado_em": "2026-12-02T10:38:15.569067-03:00"
   },
   "P20261202-111927-c052": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-02T11:20:00.901631-03:00",
     "lote": "L20261202-111326-888e",
     "indice": 2,
@@ -912,6 +912,8 @@
       "publicacoes/P20261202-111927-c052/slide05.png"
     ],
     "story": "publicacoes/P20261202-111927-c052/story.png",
-    "msg_id": 478
+    "msg_id": 478,
+    "publicar_em": "2026-12-11T11:30:00-03:00",
+    "aprovado_em": "2026-12-02T11:20:33.046770-03:00"
   }
 }
