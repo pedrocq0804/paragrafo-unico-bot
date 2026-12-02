@@ -642,7 +642,7 @@
     "story_id": "17988534320895753"
   },
   "P20261201-193740-0207": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-01T19:38:09.670743-03:00",
     "lote": "L20261201-143057-eafd",
     "indice": 1,
@@ -661,6 +661,27 @@
     ],
     "story": "publicacoes/P20261201-193740-0207/story.png",
     "msg_id": 348,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261201-210609-d72a": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T21:06:25.183740-03:00",
+    "lote": "L20261201-143057-eafd",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Usucapião entre pais e filhos"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A ideia de usar a usucapião entre pais e filhos para facilitar o planejamento sucessório costuma gerar dúvidas. Afinal, a posse prolongada de um imóvel da família pode virar propriedade automaticamente? Na prática, os tribunais analisam se a moradia decorre de uma verdadeira posse com ânimo de dono ou apenas de uma permissão dos pais, o que muda totalmente o resultado. Conteúdo informativo. Não substitui consulta a um advogado. \n\n#DireitoCivil #PlanejamentoSucessório",
+    "imagens": [
+      "publicacoes/P20261201-210609-d72a/slide01.png",
+      "publicacoes/P20261201-210609-d72a/slide02.png",
+      "publicacoes/P20261201-210609-d72a/slide03.png",
+      "publicacoes/P20261201-210609-d72a/slide04.png",
+      "publicacoes/P20261201-210609-d72a/slide05.png"
+    ],
+    "story": "publicacoes/P20261201-210609-d72a/story.png",
+    "msg_id": 358
   }
 }

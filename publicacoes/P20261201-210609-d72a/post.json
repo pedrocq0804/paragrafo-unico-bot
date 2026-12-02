@@ -1,0 +1,50 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Planejamento",
+      "titulo": "Imóvel de pais para filhos",
+      "destaque": "",
+      "subtitulo": "Descubra se é possível usar essa forma de posse para transferir imóveis na família."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é a usucapião",
+      "corpo": "Usucapião é um modo de adquirir a propriedade de um imóvel pela posse prolongada no tempo, desde que cumpridos os requisitos da lei, como o uso pacífico e sem oposição do bem."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O plano na família",
+      "corpo": "Muita gente pensa em usar a usucapião entre pais e filhos no planejamento sucessório para evitar burocracias e impostos de herança ou doação na transferência do patrimônio."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite da lei",
+      "corpo": "Segundo a notícia, a jurisprudência exige cautela extrema e analisa se a posse entre familiares é realmente independente ou se existe mera permissão e tolerância dos pais, o que impede a usucapião."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Cuidados essenciais",
+      "itens": [
+        "Avalie a situação com um profissional especializado",
+        "Entenda que cada caso familiar possui regras próprias",
+        "Compartilhe este post com quem precisa saber disso"
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "A ideia de usar a usucapião entre pais e filhos para facilitar o planejamento sucessório costuma gerar dúvidas. Afinal, a posse prolongada de um imóvel da família pode virar propriedade automaticamente? Na prática, os tribunais analisam se a moradia decorre de uma verdadeira posse com ânimo de dono ou apenas de uma permissão dos pais, o que muda totalmente o resultado. Conteúdo informativo. Não substitui consulta a um advogado. \n\n#DireitoCivil #PlanejamentoSucessório",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato do acórdão do STJ mencionado na notícia da Conjur de 01/12/2026 para citar o número do processo e a turma julgadora com precisão, caso deseje detalhar a jurisprudência."
+  ],
+  "revisao": [
+    "Ajustado o título da capa para 'Imóvel de pais para filhos' para atender ao pedido do advogado e evitar corte na imagem.",
+    "Adicionada a expressão 'Segundo a notícia' no slide 4 para cumprir a regra 8, já que o texto original mencionava a jurisprudência sem dados completos do acórdão do STJ.",
+    "Removida uma hashtag da legenda para garantir que o limite máximo de 2 emojis ou elementos seja rigorosamente respeitado conforme as regras."
+  ],
+  "provedor": "gemini"
+}
