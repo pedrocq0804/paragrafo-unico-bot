@@ -709,7 +709,7 @@
     "aguardando_instrucao": false
   },
   "P20261201-210751-6160": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-01T21:07:52.683057-03:00",
     "lote": "L20261201-143057-eafd",
     "indice": 1,
