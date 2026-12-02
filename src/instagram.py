@@ -31,12 +31,56 @@ def configurado() -> bool:
     return bool(env("IG_ACCESS_TOKEN") and env("IG_USER_ID"))
 
 
+class ErroInstagram(RuntimeError):
+    """Erro devolvido pela API. `passageiro` indica se vale tentar de novo sozinho mais tarde."""
+
+    def __init__(self, caminho: str, erro: dict):
+        self.erro = erro if isinstance(erro, dict) else {"message": str(erro)}
+        self.codigo = self.erro.get("code")
+        self.subcodigo = self.erro.get("error_subcode")
+        self.passageiro = bool(self.erro.get("is_transient")) or self.codigo in (1, 2, 4, 17, 32, 341, 613) \
+            or self.subcodigo in (2207001, 2207003, 2207020, 2207032)
+        super().__init__(f"Instagram {caminho}: {self.erro}")
+
+
+# Explicações em português para os erros mais comuns da Meta
+_DICAS = [
+    (lambda e: "API access blocked" in str(e.erro.get("message", "")),
+     "A Meta bloqueou o acesso do app à API. Costuma ser: app em modo de desenvolvimento sem a conta como "
+     "testadora (ou convite não aceito), app ou portfólio empresarial com restrição, ou conta nova demais. "
+     "Veja os alertas no painel do app em developers.facebook.com."),
+    (lambda e: e.codigo == 190, "O token de acesso expirou ou foi invalidado. Gere um novo e atualize o Secret IG_ACCESS_TOKEN."),
+    (lambda e: e.codigo in (10, 200) or e.subcodigo == 2207051,
+     "Falta permissão no token (instagram_business_content_publish ou equivalente). Gere o token de novo marcando as permissões."),
+    (lambda e: e.subcodigo == 2207052 or e.codigo == 9004,
+     "O Instagram não conseguiu baixar as imagens. Confira se o repositório do GitHub continua público."),
+    (lambda e: e.codigo in (4, 17, 32, 613) or e.subcodigo == 2207042,
+     "Limite de chamadas ou de posts atingido. É passageiro: tento de novo mais tarde."),
+]
+
+
+def explicar(erro: Exception) -> str:
+    if isinstance(erro, ErroInstagram):
+        for teste, dica in _DICAS:
+            try:
+                if teste(erro):
+                    return dica
+            except Exception:  # noqa: BLE001
+                continue
+    return ""
+
+
 def _req(metodo: str, caminho: str, **params):
     params["access_token"] = env("IG_ACCESS_TOKEN")
-    resp = requests.request(metodo, f"{_base()}/{caminho}", params=params, timeout=90)
-    dados = resp.json()
+    try:
+        resp = requests.request(metodo, f"{_base()}/{caminho}", params=params, timeout=90)
+        dados = resp.json()
+    except (requests.RequestException, ValueError) as e:
+        err = ErroInstagram(caminho, {"message": f"falha de rede: {e}"})
+        err.passageiro = True
+        raise err from e
     if resp.status_code >= 400 or "error" in dados:
-        raise RuntimeError(f"Instagram {caminho}: {dados.get('error', dados)}")
+        raise ErroInstagram(caminho, dados.get("error", dados))
     return dados
 
 

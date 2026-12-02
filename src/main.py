@@ -307,6 +307,22 @@ def _tratar_botao(cb: dict) -> None:
         telegram.responder_botao(cb["id"], "Agendamento cancelado.")
         telegram.tirar_botoes(msg_id)
         telegram.enviar_texto(_cancelar_agendamento(pid, post), responder_a=msg_id)
+    elif acao in ("t", "g"):
+        if post.get("status") not in ("erro_publicacao", "pronto_para_postar_manual", "agendado"):
+            telegram.responder_botao(cb["id"], "Este post não está mais na fila de publicação.")
+            telegram.tirar_botoes(msg_id)
+            return
+        telegram.responder_botao(cb["id"], "Ok!")
+        telegram.tirar_botoes(msg_id)
+        telegram.enviar_texto(_retomar(pid, post, agora_mesmo=(acao == "t")),
+                              [[("🗑 Cancelar agendamento", f"c|{pid}")]], responder_a=msg_id)
+    elif acao == "m":
+        post["status"] = "pronto_para_postar_manual"
+        post.pop("publicar_em", None)
+        telegram.responder_botao(cb["id"], "Combinado.")
+        telegram.tirar_botoes(msg_id)
+        telegram.enviar_texto("📌 Ok, este fica para você postar à mão. As imagens e a legenda estão na prévia acima.",
+                              responder_a=msg_id)
     elif acao == "r":
         post["aguardando_instrucao"] = True
         telegram.responder_botao(cb["id"])
@@ -332,6 +348,8 @@ def _tratar_texto(msg: dict) -> None:
             "/apagar <i>N</i>: tiro a ideia número N do banco\n"
             "/fila: mostra o que está agendado\n"
             "/cancelar <i>N</i>: cancela o agendamento número N da /fila\n"
+            "/tentar <i>N</i>: tenta publicar de novo, agora, o post N que deu erro\n"
+            "/reagendar <i>N</i>: manda o post N que deu erro para o próximo horário livre\n"
             "/ajuda: esta mensagem\n\n"
             "Dica: comece o assunto com <i>prazo:</i>, <i>polêmica:</i> ou <i>fundamentais:</i> para escolher o quadro. "
             "Sem isso, vai para <i>Seu direito</i>.")
@@ -377,7 +395,8 @@ def _tratar_texto(msg: dict) -> None:
     if texto.startswith("/fila"):
         agendados = _agendados()
         pendentes = [p for p in _posts().values() if p.get("status") == "aguardando_aprovacao"]
-        if not agendados and not pendentes:
+        erros = _com_erro()
+        if not agendados and not pendentes and not erros:
             telegram.enviar_texto("Fila vazia.")
             return
         linhas = []
@@ -386,9 +405,30 @@ def _tratar_texto(msg: dict) -> None:
             linhas += [f"{n}. {datetime.fromisoformat(p['publicar_em']):%d/%m às %H:%M}: "
                        f"{html.escape(p['pauta'].get('titulo', ''))}" for n, (_, p) in enumerate(agendados, start=1)]
             linhas += ["", "Para cancelar um, mande <b>/cancelar N</b> (o número da lista)."]
+        if erros:
+            linhas += ["", "❌ <b>Não publicados (deu erro)</b>"]
+            linhas += [f"{n}. {html.escape(p['pauta'].get('titulo', ''))}" for n, (_, p) in enumerate(erros, start=1)]
+            linhas += ["", "Mande <b>/tentar N</b> para tentar agora ou <b>/reagendar N</b> para o próximo horário livre."]
         if pendentes:
             linhas += ["", f"⏳ Aguardando sua aprovação: {len(pendentes)}"]
         telegram.enviar_texto("\n".join(linhas).strip())
+        return
+    if texto.startswith("/tentar") or texto.startswith("/reagendar"):
+        partes = texto.split(maxsplit=1)
+        erros = _com_erro()
+        if not erros:
+            telegram.enviar_texto("Não há posts com erro de publicação. 🙂")
+            return
+        if len(partes) < 2 and len(erros) == 1:
+            partes = [partes[0], "1"]
+        if len(partes) < 2 or not partes[1].strip().isdigit() or not 1 <= int(partes[1]) <= len(erros):
+            telegram.enviar_texto("Não achei esse post. Veja os números na /fila.")
+            return
+        pid, _ = erros[int(partes[1]) - 1]
+        posts = _posts()
+        msg = _retomar(pid, posts[pid], agora_mesmo=texto.startswith("/tentar"))
+        _salvar_posts(posts)
+        telegram.enviar_texto(msg, [[("🗑 Cancelar agendamento", f"c|{pid}")]])
         return
     if texto.startswith("/cancelar"):
         partes = texto.split(maxsplit=1)
@@ -526,12 +566,53 @@ def cmd_publicar() -> None:
                     if telegram.configurado():
                         telegram.enviar_texto(f"⚠️ O post foi publicado, mas o story falhou: {html.escape(str(e))[:300]}")
         except Exception as e:  # noqa: BLE001
-            p["status"] = "erro_publicacao"
-            p["erro"] = str(e)[:500]
-            log(f"Falha ao publicar {pid}: {e}")
-            if telegram.configurado():
-                telegram.enviar_texto(f"❌ Não consegui publicar: {html.escape(str(e))[:400]}")
+            _registrar_falha(pid, p, e)
     _salvar_posts(posts)
+
+
+MAX_TENTATIVAS_AUTOMATICAS = 3
+
+
+def _botoes_falha(pid: str):
+    return [[("🔁 Tentar de novo agora", f"t|{pid}")],
+            [("⏰ Reagendar p/ próximo horário", f"g|{pid}")],
+            [("📌 Vou postar à mão", f"m|{pid}"), ("🗑 Descartar", f"d|{pid}")]]
+
+
+def _registrar_falha(pid: str, p: dict, e: Exception) -> None:
+    """Erro passageiro: tenta de novo sozinho (até 3 vezes, com intervalo). Erro de configuração:
+    marca o post como erro e manda no Telegram os botões para tentar de novo ou reagendar."""
+    log(f"Falha ao publicar {pid}: {e}")
+    p["erro"] = str(e)[:500]
+    p["tentativas"] = p.get("tentativas", 0) + 1
+    titulo = html.escape(p.get("pauta", {}).get("titulo", ""))
+    if getattr(e, "passageiro", False) and p["tentativas"] < MAX_TENTATIVAS_AUTOMATICAS:
+        p["publicar_em"] = (agora() + timedelta(minutes=10 * p["tentativas"])).isoformat()
+        log(f"Erro passageiro; nova tentativa automática às {datetime.fromisoformat(p['publicar_em']):%H:%M}.")
+        return
+    p["status"] = "erro_publicacao"
+    if telegram.configurado():
+        dica = instagram.explicar(e)
+        texto = (f"❌ Não consegui publicar <b>{titulo}</b>.\n\n"
+                 + (f"💡 {html.escape(dica)}\n\n" if dica else "")
+                 + f"<i>Detalhe técnico: {html.escape(str(e))[:350]}</i>\n\n"
+                 "Depois de corrigir, use um dos botões. O post fica guardado, não precisa gerar de novo.")
+        telegram.enviar_texto(texto, _botoes_falha(pid), responder_a=p.get("msg_id"))
+
+
+def _com_erro() -> list[tuple[str, dict]]:
+    fila = [(pid, p) for pid, p in _posts().items() if p.get("status") == "erro_publicacao"]
+    return sorted(fila, key=lambda x: x[1].get("publicar_em") or x[1].get("criado_em", ""))
+
+
+def _retomar(pid: str, post: dict, agora_mesmo: bool) -> str:
+    quando = agora() if agora_mesmo else _proximo_horario()
+    post.update(status="agendado", publicar_em=quando.isoformat(), tentativas=0)
+    post.pop("erro", None)
+    titulo = html.escape(post.get("pauta", {}).get("titulo", ""))
+    if agora_mesmo:
+        return f"🔁 Tentando publicar de novo: <b>{titulo}</b>. Em alguns minutos te aviso."
+    return f"⏰ Reagendado: <b>{titulo}</b> vai ao ar em {quando:%d/%m às %H:%M}."
 
 
 def cmd_metricas() -> None:
