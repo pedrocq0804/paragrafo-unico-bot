@@ -1,16 +1,4 @@
 {
-  "L20261130-194429-b5b9": {
-    "criado_em": "2026-11-30T19:44:29.903469-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Black Friday",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-194626-dae3": {
     "criado_em": "2026-11-30T19:46:26.164383-03:00",
     "pautas": [
@@ -671,6 +659,71 @@
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []
+      }
+    ]
+  },
+  "L20261202-103845-97a6": {
+    "criado_em": "2026-12-02T10:38:45.932037-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "O que acontece quando o neto quer herdar no lugar do pai desaparecido?",
+        "angulo": "Explicar as regras do direito das sucessões sobre a impossibilidade de o neto assumir a herança diretamente pelo desaparecimento do pai, detalhando os requisitos da ausência declarada em juízo.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça de Santa Catarina manteve a partilha sem a participação direta do neto.",
+        "noticia_ids": [
+          "d79fcb8268563164"
+        ],
+        "noticias": [
+          {
+            "id": "d79fcb8268563164",
+            "fonte": "Conjur",
+            "titulo": "Filho não pode assumir herança no lugar de pai desaparecido",
+            "resumo": "A 9ª Câmara Civil do Tribunal de Justiça de Santa Catarina manteve a sentença que homologou a partilha dos bens de um homem morto em 2018, apesar da contestação apresentada por um dos netos do inventariado. De acordo com a decisão, o descendente de um herdeiro desaparecido não pode assumir diretamente a posição sucessória do […] O post Filho não pode assumir herança no lugar de pai desaparecido ap",
+            "link": "https://conjur.com.br/2026-dez-02/descendente-de-herdeiro-nao-pode-assumir-sucessao-sem-declaracao-judicial/",
+            "data": "2026-12-02T10:31:12+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Proibição de ultraprocessados em escolas: o projeto já está valendo?",
+        "angulo": "Esclarecer que a aprovação pela Comissão de Assuntos Sociais do Senado é um passo importante, mas a proposta ainda precisa passar por outras etapas antes de virar lei.",
+        "por_que_agora": "A Comissão de Assuntos Sociais do Senado aprovou nesta semana o projeto que proíbe a venda desses alimentos em cantinas escolares.",
+        "noticia_ids": [
+          "98795da11d21e7d3"
+        ],
+        "noticias": [
+          {
+            "id": "98795da11d21e7d3",
+            "fonte": "g1",
+            "titulo": "Comissão do Senado aprova projeto que proíbe venda de ultraprocessados em escolas",
+            "resumo": "A Comissão de Assuntos Sociais (CAS) do Senado aprovou nesta quarta-feira (2) um projeto de lei (PL) que proíbe a venda de alimentos ultraprocessados, como refrigerantes, salgadinhos e biscoitos recheados, nas cantinas de escolas públicas e privadas de todo o país. 🔎O projeto ainda não é lei. A proposta foi aprovada em caráter terminativo, o que significa que poderá seguir diretamente para a Câmar",
+            "link": "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml",
+            "data": "2026-12-02T13:35:43+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Trabalhar após registrar o fim do expediente: o que diz a lei?",
+        "angulo": "Explicar que o empregador não pode exigir serviços após a batida do ponto e que o tempo à disposição deve ser integralmente pago como hora extra.",
+        "por_que_agora": "O Tribunal Superior do Trabalho manteve condenação recente de banco por exigir trabalho após o registro do fim do expediente.",
+        "noticia_ids": [
+          "07409e51f87fa060"
+        ],
+        "noticias": [
+          {
+            "id": "07409e51f87fa060",
+            "fonte": "g1 Economia",
+            "titulo": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto",
+            "resumo": "Ilustração de logo do Bradesco. Reuters O Tribunal Superior do Trabalho (TST) manteve a condenação do Bradesco por exigir que funcionários de uma agência no Rio de Janeiro continuassem trabalhando mesmo após registrar o fim do expediente. A prática fazia com que parte das horas extras não fosse registrada e nem paga. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 A decisão foi tomada pela 2",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
+            "data": "2026-12-02T12:02:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
