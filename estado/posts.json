@@ -869,5 +869,26 @@
     "msg_id": 451,
     "publicar_em": "2026-12-10T11:30:00-03:00",
     "aprovado_em": "2026-12-02T10:37:22.720180-03:00"
+  },
+  "P20261202-103747-8cce": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T10:37:49.213551-03:00",
+    "lote": "L20261202-103743-1cc6",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Compliance & uso de IA nas empresas"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O uso de inteligência artificial pelas empresas traz responsabilidades jurídicas. É preciso alinhar a inovação ao respeito às leis, especialmente à proteção de dados. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #Compliance #ProtecaoDeDados #Empresas",
+    "imagens": [
+      "publicacoes/P20261202-103747-8cce/slide01.png",
+      "publicacoes/P20261202-103747-8cce/slide02.png",
+      "publicacoes/P20261202-103747-8cce/slide03.png",
+      "publicacoes/P20261202-103747-8cce/slide04.png",
+      "publicacoes/P20261202-103747-8cce/slide05.png"
+    ],
+    "story": "publicacoes/P20261202-103747-8cce/story.png",
+    "msg_id": 461
   }
 }

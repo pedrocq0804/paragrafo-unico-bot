@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DIREITO",
+      "titulo": "Inteligência Artificial na sua empresa",
+      "destaque": "Inteligência Artificial",
+      "subtitulo": "Saiba o que a lei exige ao usar essa tecnologia no trabalho"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é Compliance?",
+      "corpo": "Compliance significa agir em conformidade com as leis. Quando uma empresa usa inteligência artificial, ela precisa seguir regras vigentes para proteger dados e evitar problemas na Justiça."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuidados essenciais",
+      "itens": [
+        "Proteger dados pessoais conforme a Lei Geral de Proteção de Dados",
+        "Garantir que o uso da tecnologia respeite os direitos fundamentais",
+        "Manter supervisão humana em decisões importantes que afetam pessoas"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer na prática",
+      "itens": [
+        "Criar regras internas claras sobre o uso de ferramentas de IA",
+        "Orientar a equipe para usar a tecnologia com segurança",
+        "Revisar contratos e processos para verificar o uso de dados"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber disso."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde esta informação",
+      "itens": [],
+      "cta": "Salve e mande para quem precisa saber disso."
+    }
+  ],
+  "legenda": "O uso de inteligência artificial pelas empresas traz responsabilidades jurídicas. É preciso alinhar a inovação ao respeito às leis, especialmente à proteção de dados. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #Compliance #ProtecaoDeDados #Empresas",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir o estágio atual dos projetos de lei sobre regulação de inteligência artificial no Congresso Nacional"
+  ],
+  "revisao": [
+    "Substituído 'regras rígidas' por 'regras vigentes' no slide 2 para evitar termos absolutos e vagos.",
+    "Ajustado o slide 3 para evitar afirmações absolutas sobre discriminação e substituído por 'respeite os direitos fundamentais'.",
+    "Ajustado o item de supervisão humana no slide 3 para manter cautela e precisão.",
+    "Modificado 'treinar a equipe' para 'orientar a equipe' e ajustado o texto do slide 4 para maior precisão jurídica.",
+    "Removidos travessões e garantido que nenhum slide use emojis."
+  ],
+  "provedor": "gemini"
+}
