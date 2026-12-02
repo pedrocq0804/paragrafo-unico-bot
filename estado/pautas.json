@@ -1,16 +1,4 @@
 {
-  "L20261130-194626-dae3": {
-    "criado_em": "2026-11-30T19:46:26.164383-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Direito à Personalidade e Opressão Feminina no Afeganistão",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-195717-6cd3": {
     "criado_em": "2026-11-30T19:57:17.678348-03:00",
     "pautas": [
@@ -721,6 +709,71 @@
             "resumo": "Ilustração de logo do Bradesco. Reuters O Tribunal Superior do Trabalho (TST) manteve a condenação do Bradesco por exigir que funcionários de uma agência no Rio de Janeiro continuassem trabalhando mesmo após registrar o fim do expediente. A prática fazia com que parte das horas extras não fosse registrada e nem paga. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 A decisão foi tomada pela 2",
             "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
             "data": "2026-12-02T12:02:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261202-111326-888e": {
+    "criado_em": "2026-12-02T11:13:26.105340-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Cota de gênero e autodeclaração nas eleições",
+        "angulo": "Explicar que a simples autodeclaração no registro de candidatura não basta para afastar fraude à cota de gênero se a vivência social e a campanha ocorrerem no gênero masculino, segundo decisão do TSE.",
+        "por_que_agora": "O Tribunal Superior Eleitoral firmou esse entendimento recente sobre as regras das cotas femininas nas eleições.",
+        "noticia_ids": [
+          "78ecf3721b406734"
+        ],
+        "noticias": [
+          {
+            "id": "78ecf3721b406734",
+            "fonte": "Conjur",
+            "titulo": "Autodeclaração do candidato não afasta fraude à cota de gênero, decide TSE",
+            "resumo": "Configura fraude à cota de gênero a candidatura formalmente registrada como feminina cuja apresentação pública, vivência social e campanha eleitoral da pessoa se dão no gênero masculino, frustrando a finalidade da ação afirmativa. Com esse entendimento, o Tribunal Superior Eleitoral negou provimento ao recurso contra a cassação da chapa do Solidariedade nas eleições municipais de […] O post Autode",
+            "link": "https://conjur.com.br/2026-dez-02/autodeclaracao-do-candidato-nao-afasta-fraude-a-cota-de-genero-decide-tse/",
+            "data": "2026-12-02T13:40:17+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Proibição de ultraprocessados nas escolas",
+        "angulo": "Explicar o projeto aprovado no Senado que proíbe a venda de alimentos ultraprocessados em cantinas de escolas públicas e privadas, detalhando o impacto para o consumidor e para os estabelecimentos.",
+        "por_que_agora": "A Comissão de Assuntos Sociais aprovou o avanço dessa regra nesta quarta-feira.",
+        "noticia_ids": [
+          "345b99c16e5bb9d6"
+        ],
+        "noticias": [
+          {
+            "id": "345b99c16e5bb9d6",
+            "fonte": "Agência Senado",
+            "titulo": "Proibição de ultraprocessados nas cantinas escolares é aprovada na CAS",
+            "resumo": "A Comissão de Assuntos Sociais (CAS) aprovou em primeiro turno nesta quarta-feira (2) projeto que proíbe a venda e a distribuição de ultraprocessados nas escolas públicas e privadas de educação básica (ensinos infantil, fundamental e médio). O PL 4.501/2020 estabelece regras nacionais para a oferta de alimentos nas escolas. Elas valerão para cantinas, refeitórios, restaurantes e lanchonetes dentro",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+            "data": "2026-12-02T14:03:52+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Nova profissão regulamentada: operador de telemarketing",
+        "angulo": "Apresentar as regras aprovadas na Comissão de Assuntos Sociais para a regulamentação da profissão de teleatendimento, incluindo piso salarial, jornada de 30 horas e adicional de penosidade.",
+        "por_que_agora": "O projeto que regulamenta a atividade foi aprovado e agora segue para votação no Plenário.",
+        "noticia_ids": [
+          "2c2f38bc70b178f0"
+        ],
+        "noticias": [
+          {
+            "id": "2c2f38bc70b178f0",
+            "fonte": "Agência Senado",
+            "titulo": "Regulamentação da profissão de operador de telemarketing vai a Plenário",
+            "resumo": "A Comissão de Assuntos Sociais (CAS) aprovou nesta quarta-feira (2) projeto que regulamenta a profissão de operador de telemarketing e teleatendimento. A proposta estabelece piso salarial nacional de R$ 2.083,91, jornada de 30 horas semanais e adicional de penosidade de 30%, além de regras de proteção à saúde física e mental dos trabalhadores. O texto segue para o Plenário. O PLS 447/2016, apresen",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/regulamentacao-da-profissao-de-operador-de-telemarketing-vai-a-plenario",
+            "data": "2026-12-02T14:00:32+00:00"
           }
         ],
         "provedor": "gemini"
