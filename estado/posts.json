@@ -752,7 +752,7 @@
     "aprovado_em": "2026-12-01T21:10:32.215037-03:00"
   },
   "P20261201-215229-7afe": {
-    "status": "agendado",
+    "status": "erro_publicacao",
     "criado_em": "2026-12-01T21:52:49.248229-03:00",
     "lote": "L20261201-215202-be4f",
     "indice": 0,
@@ -770,6 +770,7 @@
     ],
     "story": "publicacoes/P20261201-215229-7afe/story.png",
     "msg_id": 404,
-    "publicar_em": "2026-12-01T21:52:55.444022-03:00"
+    "publicar_em": "2026-12-01T21:52:55.444022-03:00",
+    "erro": "Instagram 17841457367676130/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AVBmkb256FdTW8N82x12CRh'}"
   }
 }
