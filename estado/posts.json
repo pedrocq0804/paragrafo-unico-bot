@@ -871,7 +871,7 @@
     "aprovado_em": "2026-12-02T10:37:22.720180-03:00"
   },
   "P20261202-103747-8cce": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-02T10:37:49.213551-03:00",
     "lote": "L20261202-103743-1cc6",
     "indice": 0,
@@ -889,6 +889,8 @@
       "publicacoes/P20261202-103747-8cce/slide05.png"
     ],
     "story": "publicacoes/P20261202-103747-8cce/story.png",
-    "msg_id": 461
+    "msg_id": 461,
+    "publicar_em": "2026-12-10T19:30:00-03:00",
+    "aprovado_em": "2026-12-02T10:38:15.569067-03:00"
   }
 }
