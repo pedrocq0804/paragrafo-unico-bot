@@ -1,16 +1,4 @@
 {
-  "L20261130-201628-c1bf": {
-    "criado_em": "2026-11-30T20:16:29.003307-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Mulheres Afegãs",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-201757-3cd3": {
     "criado_em": "2026-11-30T20:17:58.000963-03:00",
     "pautas": [
@@ -770,6 +758,18 @@
   },
   "L20261202-112314-7df9": {
     "criado_em": "2026-12-02T11:23:14.085885-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Reforma Tributária: o que muda para as pessoas jurídicas?",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
+  },
+  "L20261202-112558-fd1e": {
+    "criado_em": "2026-12-02T11:25:58.042715-03:00",
     "pautas": [
       {
         "quadro": "SEU_DIREITO",
