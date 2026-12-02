@@ -654,5 +654,79 @@
         "noticias": []
       }
     ]
+  },
+  "L20261202-041157-9b13": {
+    "criado_em": "2026-12-02T04:11:57.428542-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim da escala 6x1 e novas regras",
+        "angulo": "Explica como ficam os contratos de trabalho com a chegada do fim da escala 6x1 e as discussões sobre novas formas de contratação, como por hora.",
+        "por_que_agora": "A proximidade da implementação das novas regras de jornada de trabalho em dezembro.",
+        "noticia_ids": [
+          "d0926e8b9ee55350",
+          "ee532f33e1018f75"
+        ],
+        "noticias": [
+          {
+            "id": "d0926e8b9ee55350",
+            "fonte": "Folha Mercado",
+            "titulo": "Supermercados preparam fim da 6x1, mas querem autorização para contratar por hora",
+            "resumo": "Os supermercados de São Paulo se preparam para cumprir o fim da escala 6x1 em 16 de dezembro, conforme prevê a emenda constitucional 141 . Porém, nem todas as redes definiram as novas escalas de trabalho. Leia mais (12/02/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/supermercados-preparam-fim-da-6x1-mas-querem-autorizacao-para-contratar-por-hora.shtml",
+            "data": "2026-12-02T07:00:00+00:00"
+          },
+          {
+            "id": "ee532f33e1018f75",
+            "fonte": "Folha Mercado",
+            "titulo": "Gigantes do agro mantêm silêncio sobre fim da 6x1, e empresas de alimentos negociam",
+            "resumo": "A menos de 15 dias para o fim da escala 6x1, grandes empresas do agronegócio ainda não comunicaram aos funcionários como será a adaptação à nova regra, segundo funcionário ouvido pela reportagem. Empresas de alimentos, por outro lado, já começaram a desenhar as novas escalas, mas não revelaram ainda os novos modelos e não apresentaram, nas mesas de negociação, propostas aos sindicatos. Leia mais (",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/gigantes-do-agro-mantem-silencio-sobre-fim-da-6x1-e-empresas-de-alimentos-negociam.shtml",
+            "data": "2026-12-02T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Dados sigilosos vazados de tribunais",
+        "angulo": "Aborda a responsabilidade e os impactos jurídicos quando ocorrem incidentes de segurança em sistemas de tribunais que armazenam processos sigilosos de família.",
+        "por_que_agora": "O recente relatório sobre o ataque hacker a tribunal de justiça expondo processos sensíveis.",
+        "noticia_ids": [
+          "7d097492414d5673"
+        ],
+        "noticias": [
+          {
+            "id": "7d097492414d5673",
+            "fonte": "g1",
+            "titulo": "Processos sigilosos podem estar entre arquivos capturados em ataque hacker ao TJMG, aponta relatório",
+            "resumo": "Relatório aponta leilão de dados após ação hacker no TJMG Processos sigilosos das Varas de Família e da Infância e laudos psicológicos podem estar entre os arquivos capturados por um grupo hacker após o incidente de segurança que atingiu o Tribunal de Justiça de Minas Gerais (TJMG) em novembro. É o que aponta um relatório público elaborado por uma empresa de cibersegurança. Segundo o levantamento,",
+            "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/processos-sigilosos-podem-estar-entre-arquivos-capturados-em-ataque-hacker-ao-tjmg-aponta-relatorio.ghtml",
+            "data": "2026-12-02T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Direitos e planejamento em testamentos",
+        "angulo": "Esclarece as regras da lei brasileira sobre a divisão de herança, a parte disponível do patrimônio e a destinação de bens para caridade ou herdeiros.",
+        "por_que_agora": "A repercussão internacional do testamento do megainvestidor Warren Buffett.",
+        "noticia_ids": [
+          "2406d4d9c3a3539c"
+        ],
+        "noticias": [
+          {
+            "id": "2406d4d9c3a3539c",
+            "fonte": "g1 Economia",
+            "titulo": "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividirão quantia bilionária",
+            "resumo": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos O testamento do bilionário Warren Buffett, que morreu na terça-feira (1º) aos 96 anos, determina que cerca de 99,5% de seu patrimônio restante seja destinado a instituições filantrópicas. Buffett era o 7º homem mais rico do mundo e tinha cerca de US$ 157,5 bilhões (aproximadamente R$ 880 bilhões), segundo a Forbes. 📱Favorite o g1 no Go",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml",
+            "data": "2026-12-02T03:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
   }
 }
