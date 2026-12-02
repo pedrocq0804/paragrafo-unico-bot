@@ -844,6 +844,7 @@
       "publicacoes/P20261202-103548-e5d6/slide04.png"
     ],
     "story": "publicacoes/P20261202-103548-e5d6/story.png",
-    "msg_id": 441
+    "msg_id": 441,
+    "aguardando_instrucao": true
   }
 }
