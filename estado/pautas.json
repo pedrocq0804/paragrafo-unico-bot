@@ -577,5 +577,70 @@
         "provedor": "gemini"
       }
     ]
+  },
+  "L20261201-210845-9611": {
+    "criado_em": "2026-12-01T21:08:45.090810-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Candidato eliminado por teste físico não previsto em lei",
+        "angulo": "Explicar que regras de edital de concurso público não podem criar exigências que a lei não previu, garantindo o direito do candidato de voltar ao processo seletivo.",
+        "por_que_agora": "Decisão recente da Justiça manteve a anulação de eliminação indevida em concurso público.",
+        "noticia_ids": [
+          "ff94ad4233a47d20"
+        ],
+        "noticias": [
+          {
+            "id": "ff94ad4233a47d20",
+            "fonte": "Conjur",
+            "titulo": "Candidato não pode ser eliminado de concurso por teste físico não previsto em lei",
+            "resumo": "Qualquer exigência de edital de concurso público que não esteja prevista em lei é nula. A 2ª Turma Recursal de Fazenda Pública do Tribunal de Justiça de São Paulo aplicou esse entendimento para negar provimento ao recurso inominado da Prefeitura de São Vicente (SP) e manter a sentença que a condenou a reintegrar ao certame […] O post Candidato não pode ser eliminado de concurso por teste físico nã",
+            "link": "https://conjur.com.br/2026-dez-01/candidato-nao-pode-ser-eliminado-de-concurso-por-teste-fisico-nao-previsto-em-lei/",
+            "data": "2026-12-01T22:58:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Empresa pode ter capital de giro protegido contra bloqueio judicial?",
+        "angulo": "Abordar a discussão no Superior Tribunal de Justiça sobre a possibilidade de proteger um valor em dinheiro nas contas da empresa para garantir o funcionamento do negócio.",
+        "por_que_agora": "O Superior Tribunal de Justiça vai definir se empresas terão recursos financeiros protegidos contra penhoras judiciais.",
+        "noticia_ids": [
+          "861b8dda1eac5f19"
+        ],
+        "noticias": [
+          {
+            "id": "861b8dda1eac5f19",
+            "fonte": "Conjur",
+            "titulo": "STJ pode mudar regras de bloqueio bancário e proteger capital de giro de empresas endividadas",
+            "resumo": "O Superior Tribunal de Justiça vai decidir se empresas poderão ter até R$ 64.840 em recursos financeiros protegidos contra penhoras judiciais. A discussão, divulgada nesta segunda-feira (30/11) pelo tribunal, poderá estabelecer um novo entendimento sobre a proteção do capital de giro de pessoas jurídicas, com impactos diretos sobre empresas endividadas, instituições financeiras e a recuperação […]",
+            "link": "https://conjur.com.br/2026-dez-01/stj-pode-mudar-regras-de-bloqueio-bancario-e-proteger-capital-de-giro-de-empresas-endividadas/",
+            "data": "2026-12-01T20:33:22+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Bar condenado por poluição sonora precisa de prova individual?",
+        "angulo": "Esclarecer que, para responsabilizar um estabelecimento por barulho excessivo, é necessário comprovar de forma concreta a participação dele no problema.",
+        "por_que_agora": "Tribunal manteve absolvição de estabelecimento por falta de prova individual de poluição sonora.",
+        "noticia_ids": [
+          "b6add1a022617e1c"
+        ],
+        "noticias": [
+          {
+            "id": "b6add1a022617e1c",
+            "fonte": "Conjur",
+            "titulo": "Sem prova de contribuição individual, bar não responde por poluição sonora",
+            "resumo": "A 4ª Câmara Criminal do Tribunal de Justiça de Santa Catarina manteve a absolvição de um tradicional bar de Florianópolis acusado de cometer um crime ambiental por poluição sonora. Segundo o colegiado, embora as provas demonstrem a existência de ruído excessivo na região e incômodo reiterado aos moradores, não foi possível comprovar, com segurança, qual […] O post Sem prova de contribuição individ",
+            "link": "https://conjur.com.br/2026-dez-01/ruido-excessivo-em-regiao-de-bares-nao-prova-culpa-de-estabelecimento-especifico/",
+            "data": "2026-12-01T19:51:10+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
   }
 }
