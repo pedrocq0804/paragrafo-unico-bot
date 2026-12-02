@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Concurso público",
+      "titulo": "Teste físico sem lei não pode eliminar candidato",
+      "destaque": "Teste físico",
+      "subtitulo": "Saiba o que a Justiça decide quando o edital cria exigências que a lei não previu."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra",
+      "corpo": "A regra geral é que o edital do concurso público organiza as etapas do processo seletivo, mas ele não pode inventar novas regras ou cobranças que a lei que criou o cargo não autorizou."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite do edital",
+      "corpo": "Se a lei que criou o cargo público exige apenas prova escrita, o edital não pode exigir teste físico por conta própria. A exigência de testes precisa estar na lei que criou a carreira."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisão da Justiça",
+      "corpo": "Em um caso julgado pela 2ª Turma Recursal de Fazenda Pública do Tribunal de Justiça de São Paulo, a Justiça manteve sentença para reintegrar candidato eliminado em teste físico que não estava previsto na lei do cargo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique a lei que criou o cargo público",
+        "Busque orientação jurídica especializada se for eliminado",
+        "Compartilhe esta informação útil"
+      ],
+      "cta": "Compartilhe este post para ajudar mais concurseiros."
+    }
+  ],
+  "legenda": "Um edital de concurso público não pode cobrar o que a lei não exige. Em decisão recente da 2ª Turma Recursal de Fazenda Pública do Tribunal de Justiça de São Paulo, a Justiça garantiu a reintegração de candidato eliminado em teste físico que não estava previsto na lei de criação do cargo. O edital serve para organizar o concurso, mas deve respeitar sempre os limites da lei.\n\nConteúdo informativo. Não substitui consulta a um advogado. ⚖️📚\n\n#concursopublico #direitoadministrativo #concurseiro #paragrafounico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-01/candidato-nao-pode-ser-eliminado-de-concurso-por-teste-fisico-nao-previsto-in-lei/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o número exato do processo julgado pela 2ª Turma Recursal de Fazenda Pública do TJSP mencionado na notícia original.",
+    "Confirmar se há repercussão geral ou entendimento pacificado no STF sobre a exigência de teste físico em edital sem previsão em lei."
+  ],
+  "revisao": [
+    "Slide 4 ajustado para evitar tom de regra geral, especificando que a decisão ocorreu em um caso julgado pelo tribunal citado, conforme regra 9.",
+    "Legenda ajustada para incluir a identificação completa do órgão julgador presente no material, conforme regra 8."
+  ],
+  "provedor": "gemini"
+}

@@ -728,5 +728,26 @@
     ],
     "story": "publicacoes/P20261201-210751-6160/story.png",
     "msg_id": 379
+  },
+  "P20261201-210904-748c": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T21:09:05.551743-03:00",
+    "lote": "L20261201-210845-9611",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Candidato eliminado por teste físico não previsto em lei"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Um edital de concurso público não pode cobrar o que a lei não exige. Em decisão recente da 2ª Turma Recursal de Fazenda Pública do Tribunal de Justiça de São Paulo, a Justiça garantiu a reintegração de candidato eliminado em teste físico que não estava previsto na lei de criação do cargo. O edital serve para organizar o concurso, mas deve respeitar sempre os limites da lei.\n\nConteúdo informativo. Não substitui consulta a um advogado. ⚖️📚\n\n#concursopublico #direitoadministrativo #concurseiro #paragrafounico",
+    "imagens": [
+      "publicacoes/P20261201-210904-748c/slide01.png",
+      "publicacoes/P20261201-210904-748c/slide02.png",
+      "publicacoes/P20261201-210904-748c/slide03.png",
+      "publicacoes/P20261201-210904-748c/slide04.png",
+      "publicacoes/P20261201-210904-748c/slide05.png"
+    ],
+    "story": "publicacoes/P20261201-210904-748c/story.png",
+    "msg_id": 392
   }
 }
