@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Projeto no Senado",
+      "titulo": "Regra nova para operador de telemarketing",
+      "destaque": "telemarketing",
+      "subtitulo": "Entenda o que muda com o projeto que regulamenta a profissão e vai para o Plenário."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda na rotina",
+      "corpo": "O projeto aprovado na Comissão de Assuntos Sociais define direitos específicos para quem trabalha com teleatendimento, como piso salarial nacional de dois mil e oitenta e três reais e noventa e um centavos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Novas regras de trabalho",
+      "itens": [
+        "Jornada de trabalho limitada a trinta horas semanais para a categoria",
+        "Adicional de penosidade de trinta por cento sobre o salário",
+        "Novas normas para proteger a saúde física e mental do trabalhador"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Ainda não virou lei",
+      "corpo": "Esta é uma proposta aprovada na comissão e que ainda precisa passar pela votação no Plenário do Senado antes de seguir para as próximas etapas do processo legislativo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Acompanhe a tramitação do projeto no Congresso Nacional",
+        "Verifique as regras atuais da sua categoria profissional"
+      ],
+      "cta": "Compartilhe este post para informar quem trabalha na área."
+    }
+  ],
+  "legenda": "O Senado avançou na discussão sobre a regulamentação da profissão de operador de telemarketing e teleatendimento. O projeto aprovado traz propostas como piso salarial, jornada reduzida e adicional de penosidade, mas ainda precisa passar pelo Plenário para virar lei.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Telemarketing #DireitosTrabalhistas",
+  "fontes": [
+    "https://www12.senado.leg.br/noticias/materias/2026/12/02/regulamentacao-da-proficao-de-operador-de-telemarketing-vai-a-plenario"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o número exato do projeto e a data da votação na comissão antes da publicação.",
+    "Lembrar que o texto ainda é um projeto e não produz efeitos práticos imediatos nas empresas."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

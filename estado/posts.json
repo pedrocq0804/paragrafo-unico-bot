@@ -892,5 +892,26 @@
     "msg_id": 461,
     "publicar_em": "2026-12-10T19:30:00-03:00",
     "aprovado_em": "2026-12-02T10:38:15.569067-03:00"
+  },
+  "P20261202-111927-c052": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-02T11:20:00.901631-03:00",
+    "lote": "L20261202-111326-888e",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Nova profissão regulamentada: operador de telemarketing"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Senado avançou na discussão sobre a regulamentação da profissão de operador de telemarketing e teleatendimento. O projeto aprovado traz propostas como piso salarial, jornada reduzida e adicional de penosidade, mas ainda precisa passar pelo Plenário para virar lei.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Telemarketing #DireitosTrabalhistas",
+    "imagens": [
+      "publicacoes/P20261202-111927-c052/slide01.png",
+      "publicacoes/P20261202-111927-c052/slide02.png",
+      "publicacoes/P20261202-111927-c052/slide03.png",
+      "publicacoes/P20261202-111927-c052/slide04.png",
+      "publicacoes/P20261202-111927-c052/slide05.png"
+    ],
+    "story": "publicacoes/P20261202-111927-c052/story.png",
+    "msg_id": 478
   }
 }
