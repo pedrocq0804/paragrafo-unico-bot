@@ -664,7 +664,7 @@
     "aguardando_instrucao": false
   },
   "P20261201-210609-d72a": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-01T21:06:25.183740-03:00",
     "lote": "L20261201-143057-eafd",
     "indice": 1,
@@ -683,6 +683,28 @@
     ],
     "story": "publicacoes/P20261201-210609-d72a/story.png",
     "msg_id": 358,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261201-210721-4fe3": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T21:07:22.703738-03:00",
+    "lote": "L20261201-143057-eafd",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Usucapião entre pais e filhos"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Muita gente acredita que usar a usucapião entre familiares é um caminho simples no planejamento patrimonial. Acontece que a relação de parentesco e a permissão para morar mudam totalmente a análise jurídica da posse. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoCivil #PlanejamentoPatrimonial",
+    "imagens": [
+      "publicacoes/P20261201-210721-4fe3/slide01.png",
+      "publicacoes/P20261201-210721-4fe3/slide02.png",
+      "publicacoes/P20261201-210721-4fe3/slide03.png",
+      "publicacoes/P20261201-210721-4fe3/slide04.png",
+      "publicacoes/P20261201-210721-4fe3/slide05.png",
+      "publicacoes/P20261201-210721-4fe3/slide06.png"
+    ],
+    "story": "publicacoes/P20261201-210721-4fe3/story.png",
+    "msg_id": 369
   }
 }

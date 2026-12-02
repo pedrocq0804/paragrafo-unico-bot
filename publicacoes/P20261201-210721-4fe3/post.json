@@ -1,0 +1,57 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "PLANEJAMENTO",
+      "titulo": "Usucapião em família",
+      "destaque": "em família",
+      "subtitulo": "Descubra o que a Justiça diz sobre esse atalho nos bens da família."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A ideia comum",
+      "corpo": "Muita gente pensa em usar a usucapião para transferir um imóvel dos pais para um filho que já mora no local há muitos anos, tentando evitar impostos e burocracia do inventário."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "A usucapião exige posse mansa, pacífica e sem oposição por um longo tempo, como se dono fosse. Mas, quando envolve pais e filhos, a relação de parentesco muda a forma como a Justiça analisa essa posse."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O papel do afeto",
+      "corpo": "Geralmente, quando um filho mora em imóvel dos pais por permissão ou tolerância da família, isso não gera usucapião. A tolerância afasta a intenção de ser dono, que é um requisito essencial da lei."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuidados importantes",
+      "itens": [
+        "Cada caso depende de provas detalhadas sobre a rotina.",
+        "O uso de atalhos sem base legal pode gerar grandes riscos.",
+        "Mudanças na posse precisam de clareza e formalização."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Analise os documentos com cautela.",
+        "Procure orientação jurídica segura."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Muita gente acredita que usar a usucapião entre familiares é um caminho simples no planejamento patrimonial. Acontece que a relação de parentesco e a permissão para morar mudam totalmente a análise jurídica da posse. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoCivil #PlanejamentoPatrimonial",
+  "fontes": [
+    "https://conjur.com.br/2026-dec-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da decisão ou artigo do STJ mencionado no material original sobre usucapião entre pais e filhos.",
+    "Verificar se há entendimento pacificado ou se a jurisprudência avalia cada caso pelas provas de tolerância."
+  ],
+  "revisao": [
+    "Diminuído o título da capa de 'Usucapião entre pais e filhos' para 'Usucapião em família' para atender ao ajuste pedido pelo advogado e evitar corte na imagem."
+  ],
+  "provedor": "gemini"
+}
