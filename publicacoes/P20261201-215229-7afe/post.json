@@ -1,0 +1,41 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Concurso público",
+      "titulo": "Teste físico sem lei não vale",
+      "destaque": "sem lei",
+      "subtitulo": "Descubra o que a exigência legal exige para cobrar essa etapa no seu concurso."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Para exigir teste de aptidão física em um concurso público, o edital não basta por si só. A regra geral é que a exigência precisa estar prevista em uma lei criada pelo Poder Legislativo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O motivo da exigência",
+      "corpo": "A lei precisa autorizar o teste físico porque ele restringe o acesso a um cargo público. Além disso, a cobrança deve guardar relação direta com as atribuições que você vai exercer no trabalho."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Confira se a lei do cargo exige o teste físico.",
+        "Procure orientação jurídica para analisar o caso.",
+        "Respeite os prazos para questionar o edital."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem estuda."
+    }
+  ],
+  "legenda": "Foi eliminado em um teste físico em concurso público e desconfia da cobrança? A regra é clara: a exigência precisa estar na lei que criou o cargo, e não apenas no edital. O edital apenas detalha as regras, mas quem autoriza a prova é a lei. Se a cobrança não estiver prevista em lei, a eliminação pode ser questionada juridicamente. Conteúdo informativo. #concursopublico #paragrafounico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a jurisprudência dominante sobre a exigência de TAF em lei em sentido formal (Súmula Vinculante 44 do STF)."
+  ],
+  "revisao": [
+    "Ajustado o subtítulo da capa para evitar repetição da palavra exigir."
+  ],
+  "provedor": "gemini"
+}

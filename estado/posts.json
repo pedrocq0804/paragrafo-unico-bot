@@ -750,5 +750,25 @@
     "story": "publicacoes/P20261201-210904-748c/story.png",
     "msg_id": 392,
     "aprovado_em": "2026-12-01T21:10:32.215037-03:00"
+  },
+  "P20261201-215229-7afe": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-01T21:52:49.248229-03:00",
+    "lote": "L20261201-215202-be4f",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Candidato eliminado por teste físico não previsto em lei…"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Foi eliminado em um teste físico em concurso público e desconfia da cobrança? A regra é clara: a exigência precisa estar na lei que criou o cargo, e não apenas no edital. O edital apenas detalha as regras, mas quem autoriza a prova é a lei. Se a cobrança não estiver prevista em lei, a eliminação pode ser questionada juridicamente. Conteúdo informativo. #concursopublico #paragrafounico",
+    "imagens": [
+      "publicacoes/P20261201-215229-7afe/slide01.png",
+      "publicacoes/P20261201-215229-7afe/slide02.png",
+      "publicacoes/P20261201-215229-7afe/slide03.png",
+      "publicacoes/P20261201-215229-7afe/slide04.png"
+    ],
+    "story": "publicacoes/P20261201-215229-7afe/story.png",
+    "msg_id": 404
   }
 }
