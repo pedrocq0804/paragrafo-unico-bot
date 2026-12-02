@@ -1,16 +1,4 @@
 {
-  "L20261130-201757-3cd3": {
-    "criado_em": "2026-11-30T20:17:58.000963-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "comida de fora no cinema",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-201901-4477": {
     "criado_em": "2026-11-30T20:19:01.546231-03:00",
     "pautas": [
@@ -777,6 +765,71 @@
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []
+      }
+    ]
+  },
+  "L20261202-143043-0aff": {
+    "criado_em": "2026-12-02T14:30:43.022479-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Acessibilidade em sites e apps",
+        "angulo": "Explicar a aprovação do projeto que amplia as exigências de acessibilidade para sites e aplicativos no Brasil, mostrando quais recursos as plataformas devem oferecer.",
+        "por_que_agora": "Aprovação do PL 981/2022 pela Comissão de Ciência e Tecnologia do Senado.",
+        "noticia_ids": [
+          "9e8eeb7f5e91ea17"
+        ],
+        "noticias": [
+          {
+            "id": "9e8eeb7f5e91ea17",
+            "fonte": "Agência Senado",
+            "titulo": "Avança projeto que amplia acessibilidade em sites e aplicativos",
+            "resumo": "Sites e aplicativos de internet mantidos por empresas com sede ou representação comercial no Brasil e por órgãos públicos deverão oferecer recursos de acessibilidade para pessoas com deficiência. A exigência está prevista no PL 981/2022, aprovado nesta quarta-feira (2) em decisão terminativa pela Comissão de Ciência e Tecnologia (CCT). A proposta altera a Lei Brasileira de Inclusão (Lei 13.146, de",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/avanca-projeto-que-amplia-acessibilidade-em-sites-e-aplicativos",
+            "data": "2026-12-02T15:22:58+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Consulta a antecedentes de parceiros",
+        "angulo": "Esclarecer o funcionamento da nova lei do Amazonas que permite a consulta de antecedentes policiais de parceiros e como isso impacta a segurança e a privacidade.",
+        "por_que_agora": "Sanção e publicação da nova lei no Diário Oficial do Amazonas.",
+        "noticia_ids": [
+          "7b19529d853d9d20"
+        ],
+        "noticias": [
+          {
+            "id": "7b19529d853d9d20",
+            "fonte": "g1",
+            "titulo": "Mulheres poderão consultar antecedentes policiais de parceiros no Amazonas, prevê nova lei",
+            "resumo": "Vítima de violência contra a mulher Reprodução/EPTV Mulheres que mantêm ou pretendem manter um relacionamento afetivo poderão solicitar informações sobre antecedentes policiais de parceiros no Amazonas. A medida foi sancionada pelo governador Roberto Cidade e publicada no Diário Oficial do Estado. A lei entrou em vigor na segunda-feira (30) e tem como objetivo prevenir casos de violência doméstica",
+            "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/02/mulheres-poderao-consultar-antecedentes-policiais-de-parceiros-no-amazonas-preve-nova-lei.ghtml",
+            "data": "2026-12-02T17:24:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Uso de inteligência artificial e prisão preventiva",
+        "angulo": "Discutir os limites legais e as diretrizes do Conselho Nacional de Justiça no uso de ferramentas de inteligência artificial para avaliar periculosidade em prisões preventivas.",
+        "por_que_agora": "Debate jurídico gerado após alterações recentes na legislação e discussões no âmbito do STJ e tribunais.",
+        "noticia_ids": [
+          "22340566e64c3ba5"
+        ],
+        "noticias": [
+          {
+            "id": "22340566e64c3ba5",
+            "fonte": "Conjur",
+            "titulo": "Prisão preventiva: até onde o CNJ permite usar inteligência artificial?",
+            "resumo": "A Lei 15.272/2025 deu ao Código de Processo Penal uma lista de critérios para aferir a periculosidade do agente na prisão preventiva. O artigo 312, § 3º, manda considerar o modus operandi, a participação em organização criminosa, a natureza, a quantidade e a variedade de drogas, armas ou munições apreendidas e o fundado receio de […] O post Prisão preventiva: até onde o CNJ permite usar inteligênc",
+            "link": "https://conjur.com.br/2026-dez-02/prisao-preventiva-ate-onde-o-cnj-permite-usar-inteligencia-artificial/",
+            "data": "2026-12-02T16:23:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
