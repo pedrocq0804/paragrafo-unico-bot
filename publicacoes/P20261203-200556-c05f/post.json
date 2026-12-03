@@ -1,0 +1,70 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Condomínio",
+      "titulo": "Quem paga a manutenção da área comum?",
+      "destaque": "área comum",
+      "subtitulo": "Entenda as regras de divisão de custos entre os moradores."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Regra geral",
+      "itens": [
+        "Todas as despesas ordinárias do prédio são divididas entre os donos.",
+        "A proporção usada é a fração ideal de cada imóvel na matrícula.",
+        "Mesmo quem não usa certos espaços deve pagar a taxa, pois a conservação beneficia a todos."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que diz a lei",
+      "itens": [
+        "O Código Civil determina que cada condômino deve pagar os gastos na proporção de sua parte.",
+        "A cobrança serve para conservar e manter o prédio funcionando bem.",
+        "A convenção do condomínio pode trazer regras específicas sobre a cobrança, desde que não violem a lei."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Áreas exclusivas",
+      "itens": [
+        "Gastos de manutenção de áreas de uso privativo ficam com o dono da unidade.",
+        "Mesmo que fiquem na parte externa, o uso exclusivo muda a regra de quem paga.",
+        "Exemplos comuns incluem quintais privativos e vagas determinadas de uso exclusivo."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Obras e reformas",
+      "itens": [
+        "Benfeitorias úteis ou necessárias exigem aprovação em assembleia conforme a lei.",
+        "Inovações que trazem apenas lazer exigem quóruns específicos de aprovação.",
+        "Ninguém pode alterar a fachada ou áreas externas por conta própria sem aval."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Consulte sempre a convenção do seu condomínio para entender as regras locais.",
+        "Participe das assembleias para votar em melhorias e acompanhar os gastos.",
+        "Leve dúvidas sobre cobranças indevidas à administração de forma amigável."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem mora em condomínio."
+    }
+  ],
+  "legenda": "Morar em condomínio exige entender como funcionam as regras de convivência e a divisão das contas. De forma geral, os custos de manutenção das áreas comuns são divididos entre todos os moradores, conforme o tamanho de cada imóvel registrado em cartório. Mesmo quem não usa a academia ou o salão de festas participa dos gastos de conservação da estrutura do prédio. Por outro lado, despesas de áreas de uso exclusivo costumam ser de responsabilidade de quem tem o direito de uso daquele espaço. Vale lembrar que regras específicas da convenção do condomínio e deliberações de assembleia também importam muito na hora de definir como cada fatia do orçamento é aplicada. Conteúdo informativo. #direitoimobiliario #condominio",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir se a convenção do condomínio em questão possui regras específicas que alterem a divisão padrão por fração ideal.",
+    "Verificar se há decisões recentes do tribunal local sobre despesas específicas de áreas comuns em condomínios de lotes."
+  ],
+  "revisao": [
+    "Adicionado detalhe no slide 2 para esclarecer que o pagamento ocorre porque a conservação beneficia a estrutura geral.",
+    "Ajustado o slide 3 para mencionar que a convenção não pode violar a lei, garantindo precisão jurídica.",
+    "Removida chamada de contratação ou termo proibido na legenda, mantendo o tom estritamente informativo."
+  ],
+  "provedor": "gemini"
+}

@@ -1115,7 +1115,7 @@
     "aguardando_instrucao": false
   },
   "P20261203-200507-3b75": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-03T20:05:08.740688-03:00",
     "lote": "L20261203-200124-bc31",
     "indice": 0,
@@ -1135,6 +1135,28 @@
     ],
     "story": "publicacoes/P20261203-200507-3b75/story.png",
     "msg_id": 587,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261203-200556-c05f": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T20:05:58.307035-03:00",
+    "lote": "L20261203-200124-bc31",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "convívio em condomínio custos de manutenção das áreas comuns"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Morar em condomínio exige entender como funcionam as regras de convivência e a divisão das contas. De forma geral, os custos de manutenção das áreas comuns são divididos entre todos os moradores, conforme o tamanho de cada imóvel registrado em cartório. Mesmo quem não usa a academia ou o salão de festas participa dos gastos de conservação da estrutura do prédio. Por outro lado, despesas de áreas de uso exclusivo costumam ser de responsabilidade de quem tem o direito de uso daquele espaço. Vale lembrar que regras específicas da convenção do condomínio e deliberações de assembleia também importam muito na hora de definir como cada fatia do orçamento é aplicada. Conteúdo informativo. #direitoimobiliario #condominio",
+    "imagens": [
+      "publicacoes/P20261203-200556-c05f/slide01.png",
+      "publicacoes/P20261203-200556-c05f/slide02.png",
+      "publicacoes/P20261203-200556-c05f/slide03.png",
+      "publicacoes/P20261203-200556-c05f/slide04.png",
+      "publicacoes/P20261203-200556-c05f/slide05.png",
+      "publicacoes/P20261203-200556-c05f/slide06.png"
+    ],
+    "story": "publicacoes/P20261203-200556-c05f/story.png",
+    "msg_id": 598
   }
 }
