@@ -1,16 +1,4 @@
 {
-  "L20261130-201901-4477": {
-    "criado_em": "2026-11-30T20:19:01.546231-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Inventário",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-201939-209c": {
     "criado_em": "2026-11-30T20:19:39.949427-03:00",
     "pautas": [
@@ -827,6 +815,80 @@
             "resumo": "A Lei 15.272/2025 deu ao Código de Processo Penal uma lista de critérios para aferir a periculosidade do agente na prisão preventiva. O artigo 312, § 3º, manda considerar o modus operandi, a participação em organização criminosa, a natureza, a quantidade e a variedade de drogas, armas ou munições apreendidas e o fundado receio de […] O post Prisão preventiva: até onde o CNJ permite usar inteligênc",
             "link": "https://conjur.com.br/2026-dez-02/prisao-preventiva-ate-onde-o-cnj-permite-usar-inteligencia-artificial/",
             "data": "2026-12-02T16:23:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261203-063046-b407": {
+    "criado_em": "2026-12-03T06:30:46.997004-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Plano de saúde empresarial com só a família",
+        "angulo": "Explicar que planos de saúde empresariais formados apenas por familiares podem ter reajustes abusivos limitados pela Justiça, aplicando as regras de proteção ao consumidor dos planos individuais.",
+        "por_que_agora": "Decisão recente da Justiça abordou a revisão de reajustes e a devolução de valores nesses contratos.",
+        "noticia_ids": [
+          "06753161532a3e84"
+        ],
+        "noticias": [
+          {
+            "id": "06753161532a3e84",
+            "fonte": "Conjur",
+            "titulo": "Plano de saúde empresarial só com familiares? Justiça abre caminho para revisão de reajustes e devolução de valores",
+            "resumo": "Imagine uma família que mantém seu plano de saúde há anos, paga as mensalidades regularmente e, a cada aniversário do contrato, precisa reorganizar o orçamento para suportar novos aumentos. Embora o plano esteja registrado no CNPJ de uma empresa, os únicos beneficiários são pais, filhos ou outros integrantes do mesmo núcleo familiar. Essa situação, bastante […] O post Plano de saúde empresarial só",
+            "link": "https://conjur.com.br/2026-dez-02/plano-de-saude-empresarial-so-com-familiares-justica-abre-caminho-para-revisao-de-reajustes-e-devolucao-de-valores/",
+            "data": "2026-12-02T21:21:59+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Dispensa de alvará para negócios de baixo risco",
+        "angulo": "Esclarecer que a lei dispensa alvarás e licenças prévias para atividades econômicas consideradas de baixo risco, facilitando a abertura de pequenos negócios.",
+        "por_que_agora": "O STF validou recentemente os dispositivos da Lei da Liberdade Econômica sobre esse tema.",
+        "noticia_ids": [
+          "4581169e09eca438"
+        ],
+        "noticias": [
+          {
+            "id": "4581169e09eca438",
+            "fonte": "Conjur",
+            "titulo": "STF valida dispensa de alvará ambiental para atividade econômica de baixo risco",
+            "resumo": "São constitucionais os dispositivos da Lei da Liberdade Econômica (Lei 13.874/2019) que dispensam alvarás e autorizações prévias para atividades de baixo risco e permitem a aprovação tácita de pedidos administrativos quando o poder público não se manifesta no prazo legal. Isso porque, na avaliação da maioria dos ministros do Supremo Tribunal Federal, a norma representa […] O post STF valida dispen",
+            "link": "https://conjur.com.br/2026-dez-02/stf-valida-dispensa-de-alvara-ambiental-para-atividade-economica-de-baixo-risco/",
+            "data": "2026-12-02T23:45:54+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Justificar ausência nas eleições",
+        "angulo": "Lembrar o prazo final para o eleitor que não votou no primeiro turno justificar sua ausência à Justiça Eleitoral e evitar pendências no CPF.",
+        "por_que_agora": "O prazo para a regularização termina nesta quinta-feira.",
+        "noticia_ids": [
+          "41f7e76877be505e",
+          "802d01af1ac14a5f"
+        ],
+        "noticias": [
+          {
+            "id": "41f7e76877be505e",
+            "fonte": "g1",
+            "titulo": "Mais de 2 milhões eleitores da Bahia não votaram no primeiro turno das eleições; prazo para justificar termina hoje",
+            "resumo": "Os eleitores que não votaram no primeiro turno das eleições deste ano têm até esta quinta-feira (3) para justificar a ausência. Na Bahia, a abstenção foi de 19,98%, ou seja, pouco mais de 2,2 milhões de pessoas aptas para votar não compareceram ao local de votação.",
+            "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/03/justificativa-ausencia-eleicoes-bahia.ghtml",
+            "data": "2026-12-03T09:27:59+00:00"
+          },
+          {
+            "id": "802d01af1ac14a5f",
+            "fonte": "g1",
+            "titulo": "Prazo para justificar ausência no 1º turno das eleições de 2026 termina nesta quinta-feira (3)",
+            "resumo": "Prazo para justificar ausência no 1º das Eleições 2026 termina dia 3 de dezembro Bruna Bonfim/g1 Eleitores que não votaram no 1º turno das Eleições 2026, realizado em 4 de outubro, têm até esta quinta-feira (3) para justificar a ausência à Justiça Eleitoral. O procedimento pode ser feito pela internet ou presencialmente em um cartório eleitoral. 📱 Clique aqui para seguir o canal do g1 TO no WhatsA",
+            "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/03/prazo-para-justificar-ausencia-no-1o-turno-das-eleicoes-de-2026-termina-nesta-quinta-feira-3.ghtml",
+            "data": "2026-12-03T09:00:00+00:00"
           }
         ],
         "provedor": "gemini"
