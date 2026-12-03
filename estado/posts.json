@@ -1111,6 +1111,7 @@
       "publicacoes/P20261203-200255-9e71/slide05.png"
     ],
     "story": "publicacoes/P20261203-200255-9e71/story.png",
-    "msg_id": 576
+    "msg_id": 576,
+    "aguardando_instrucao": true
   }
 }
