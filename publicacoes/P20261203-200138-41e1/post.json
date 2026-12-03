@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Regras do condomínio",
+      "titulo": "Quem paga a manutenção das áreas comuns?",
+      "destaque": "áreas comuns",
+      "subtitulo": "Entenda de quem é a obrigação pelos custos de lazer e estrutura do prédio."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Todos os donos de imóveis no condomínio devem pagar pelas despesas de conservação e limpeza das áreas comuns, como portaria, corredores e calçada. Isso vale mesmo para quem não usa esses espaços."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Obras e melhorias",
+      "itens": [
+        "Manutenção simples e limpeza entram na taxa ordinária paga por todos os donos.",
+        "Obras úteis ou de lazer dependem de aprovação em assembleia de moradores.",
+        "Inovações que trazem luxo exigem votação específica com regras da lei."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Inquilino x Proprietário",
+      "itens": [
+        "Inquilino paga as despesas ordinárias do dia a dia do condomínio.",
+        "Proprietário paga as despesas extraordinárias, como reformas estruturais.",
+        "A divisão exata está na lei do inquilinato para cada situação."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Consulte a convenção do seu condomínio para ver as regras locais.",
+        "Participe das assembleias para votar em gastos e melhorias.",
+        "Em caso de dúvida sobre cobranças, busque a administração."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com um vizinho."
+    }
+  ],
+  "legenda": "Você sabe quem deve pagar pelas reformas e pela manutenção das áreas comuns do seu prédio? A regra básica é que todos os proprietários participam das despesas de conservação, mas existem divisões importantes entre o que é gasto rotineiro e o que é obra estrutural, além das regras específicas para quem mora de aluguel. Vale a pena conferir a convenção do seu condomínio para entender os detalhes do seu edifício. Conteúdo informativo. \n\n#condominio #moradia #paragrafoúnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a exatidão das regras da Lei do Inquilinato sobre despesas ordinárias e extraordinárias.",
+    "Verificar as exigências de quórum do Código Civil para obras em áreas comuns."
+  ],
+  "revisao": [
+    "Ajustado o item 1 do slide 3 para esclarecer que a taxa ordinária é paga pelos donos (ou inquilinos, conforme o caso), garantindo clareza isolada (regra 13).",
+    "Removida menção genérica a 'serviços' na legenda e ajustadas as hashtags para cumprir as regras do Provimento 205/2021."
+  ],
+  "provedor": "gemini"
+}

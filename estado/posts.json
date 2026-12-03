@@ -1069,5 +1069,26 @@
     "link": "https://www.instagram.com/p/DggQcXnjrjy/",
     "publicado_em": "2026-12-03T19:58:51.030026-03:00",
     "story_id": "17898137724434539"
+  },
+  "P20261203-200138-41e1": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T20:01:58.712582-03:00",
+    "lote": "L20261203-200124-bc31",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "convívio em condomínio custos de manutenção das áreas comuns"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabe quem deve pagar pelas reformas e pela manutenção das áreas comuns do seu prédio? A regra básica é que todos os proprietários participam das despesas de conservação, mas existem divisões importantes entre o que é gasto rotineiro e o que é obra estrutural, além das regras específicas para quem mora de aluguel. Vale a pena conferir a convenção do seu condomínio para entender os detalhes do seu edifício. Conteúdo informativo. \n\n#condominio #moradia #paragrafoúnico",
+    "imagens": [
+      "publicacoes/P20261203-200138-41e1/slide01.png",
+      "publicacoes/P20261203-200138-41e1/slide02.png",
+      "publicacoes/P20261203-200138-41e1/slide03.png",
+      "publicacoes/P20261203-200138-41e1/slide04.png",
+      "publicacoes/P20261203-200138-41e1/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-200138-41e1/story.png",
+    "msg_id": 566
   }
 }

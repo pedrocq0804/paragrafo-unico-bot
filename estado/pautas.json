@@ -1,16 +1,4 @@
 {
-  "L20261130-202623-8a38": {
-    "criado_em": "2026-11-30T20:26:23.149841-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "5º dia útil e pagamento do salário",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-203003-b62b": {
     "criado_em": "2026-11-30T20:30:03.267531-03:00",
     "pautas": [
@@ -1048,6 +1036,18 @@
       {
         "quadro": "SEU_DIREITO",
         "titulo": "Redes sociais e responsabilidade por vídeos falsos feitos com inteligência artificial",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
+  },
+  "L20261203-200124-bc31": {
+    "criado_em": "2026-12-03T20:01:24.973509-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "convívio em condomínio custos de manutenção das áreas comuns",
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []
