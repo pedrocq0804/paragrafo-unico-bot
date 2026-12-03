@@ -978,7 +978,7 @@
     "aprovado_em": "2026-12-02T18:50:08.617407-03:00"
   },
   "P20261203-194239-fbe0": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-03T19:47:45.955691-03:00",
     "lote": "L20261203-153300-5c33",
     "indice": 1,
@@ -997,6 +997,27 @@
     ],
     "story": "publicacoes/P20261203-194239-fbe0/story.png",
     "msg_id": 524,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261203-195031-51fa": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T19:51:13.872204-03:00",
+    "lote": "L20261203-153300-5c33",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "União Europeia e a responsabilidade das redes sociais por golpes"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A União Europeia acusou recentemente a Meta de expor usuários a anúncios fraudulentos no Facebook e no Instagram, reacendendo o debate sobre a segurança nas redes sociais.\n\nNo Brasil, a regra sobre a responsabilidade das plataformas varia conforme o tipo de conteúdo. Enquanto publicações comuns exigem notificação prévia para gerar responsabilização, os anúncios pagos possuem regras mais rígidas, onde a falha na fiscalização pode gerar o dever de indenizar.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDigital #GolpesVirtuais",
+    "imagens": [
+      "publicacoes/P20261203-195031-51fa/slide01.png",
+      "publicacoes/P20261203-195031-51fa/slide02.png",
+      "publicacoes/P20261203-195031-51fa/slide03.png",
+      "publicacoes/P20261203-195031-51fa/slide04.png",
+      "publicacoes/P20261203-195031-51fa/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-195031-51fa/story.png",
+    "msg_id": 534
   }
 }

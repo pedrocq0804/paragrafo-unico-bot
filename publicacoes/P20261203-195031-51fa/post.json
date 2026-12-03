@@ -1,0 +1,50 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "União Europeia",
+      "titulo": "Redes sociais respondem por golpes em anúncios",
+      "destaque": "golpes",
+      "subtitulo": "Entenda como funciona a responsabilidade das plataformas por fraudes digitais."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra geral",
+      "corpo": "Em publicações comuns feitas por usuários, a plataforma costuma exigir a notificação de irregularidade antes de responder por danos, ressalvadas as exceções da lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A mudança no STF",
+      "corpo": "O Supremo Tribunal Federal entende que a plataforma pode responder após uma simples notificação extrajudicial do usuário. A ordem judicial ficou reservada para exceções, como crimes contra a honra."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Anúncios pagos e impulsionados",
+      "corpo": "Nos casos de anúncios e conteúdos pagos, a responsabilidade da plataforma é presumida. Ou seja, a empresa responde pelo prejuízo mesmo sem receber notificação prévia."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer se cair em golpe",
+      "itens": [
+        "Salve provas, prints e links do anúncio falso",
+        "Registre um boletim de ocorrência policial",
+        "Avise o seu banco imediatamente se houver PIX"
+      ],
+      "cta": "Compartilhe este post para alertar mais pessoas."
+    }
+  ],
+  "legenda": "A União Europeia acusou recentemente a Meta de expor usuários a anúncios fraudulentos no Facebook e no Instagram, reacendendo o debate sobre a segurança nas redes sociais.\n\nNo Brasil, a regra sobre a responsabilidade das plataformas varia conforme o tipo de conteúdo. Enquanto publicações comuns exigem notificação prévia para gerar responsabilização, os anúncios pagos possuem regras mais rígidas, onde a falha na fiscalização pode gerar o dever de indenizar.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDigital #GolpesVirtuais",
+  "fontes": [
+    "https://www1.folha.uol.com.br/tec/2026/12/ue-diz-que-meta-expos-usuarios-a-milhoes-de-anuncios-de-golpes-e-pode-ser-multada.shtml"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o número e a tese exata do precedente do STF sobre responsabilidade por notificação simples e anúncios pagos a partir de 2025."
+  ],
+  "revisao": [
+    "Ajustado o slide 2 para evitar contradição com o slide 3, especificando que a exigência de notificação vale para publicações comuns, conforme determinado pelo pedido do advogado.",
+    "Limitado o número de emojis na legenda a no máximo dois para cumprir a regra 7.",
+    "Removidos travessões caso houvesse algum no texto gerado, garantindo conformidade com a regra 6."
+  ],
+  "provedor": "gemini"
+}
