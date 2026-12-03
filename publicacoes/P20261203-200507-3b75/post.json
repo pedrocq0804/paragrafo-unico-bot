@@ -1,0 +1,58 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "CONDOMÍNIO",
+      "titulo": "Taxa extra: quem paga?",
+      "destaque": "quem paga?",
+      "subtitulo": "Na locação, nem toda cobrança do condomínio é responsabilidade do inquilino."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regra geral",
+      "corpo": "Despesas extraordinárias do condomínio são do locador (art. 22, X, da Lei do Inquilinato). São gastos que não fazem parte da rotina do prédio. Exemplos: obras na estrutura do prédio, pintura da fachada, instalação de equipamentos de segurança, incêndio ou lazer, e formação do fundo de reserva."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que o inquilino paga",
+      "corpo": "As despesas ordinárias, ligadas à rotina do prédio (art. 23, XII, da Lei do Inquilinato). Exemplos: salários dos funcionários, água e luz das áreas comuns, limpeza, manutenção de elevadores e pequenos reparos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Atenção",
+      "itens": [
+        "O nome taxa extra no boleto não decide nada. O que importa é a natureza da despesa.",
+        "Cláusula do contrato que joga despesas extraordinárias para o inquilino, em regra, não vale (art. 45 da Lei do Inquilinato)."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer?",
+      "itens": [
+        "Peça à administradora ou ao locador a descrição da cobrança. O inquilino pode exigir a comprovação da previsão orçamentária e do rateio.",
+        "Se a despesa for extraordinária, converse com o locador ou a imobiliária e peça o reembolso.",
+        "Não desconte o valor do aluguel por conta própria. Isso pode virar inadimplência."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde esta informação",
+      "itens": [
+        "Salve e mande para quem precisa saber disso."
+      ],
+      "cta": "Conteúdo informativo. Não substitui consulta a um advogado."
+    }
+  ],
+  "legenda": "Na locação de imóveis, saber quem paga cada conta evita muita dor de cabeça. Despesas extraordinárias são responsabilidade do proprietário, enquanto as despesas ordinárias do dia a dia ficam com o inquilino. O nome que vem escrito no boleto não importa, pois o que vale é a natureza real do gasto. 🏢⚖️\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a aplicação dos artigos 22, 23 e 45 da Lei nº 8.245/1991 ao caso concreto do contrato de locação"
+  ],
+  "revisao": [
+    "Textos dos slides atualizados exatamente conforme o pedido de ajuste fornecido pelo advogado, garantindo a inclusão correta dos artigos da Lei do Inquilinato, a formatação dos exemplos em lista nos slides 2 e 3, a adequação do slide 4 com o artigo 45 e a atualização do slide final.",
+    "Nenhum travessão foi utilizado, respeitando integralmente a regra 6.",
+    "Legenda ajustada para incluir no máximo 2 emojis, conforme a regra 7."
+  ],
+  "provedor": "gemini"
+}

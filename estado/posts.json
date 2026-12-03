@@ -1093,7 +1093,7 @@
     "aguardando_instrucao": false
   },
   "P20261203-200255-9e71": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-03T20:02:56.526160-03:00",
     "lote": "L20261203-200124-bc31",
     "indice": 0,
@@ -1112,6 +1112,28 @@
     ],
     "story": "publicacoes/P20261203-200255-9e71/story.png",
     "msg_id": 576,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261203-200507-3b75": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T20:05:08.740688-03:00",
+    "lote": "L20261203-200124-bc31",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "convívio em condomínio custos de manutenção das áreas comuns"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Na locação de imóveis, saber quem paga cada conta evita muita dor de cabeça. Despesas extraordinárias são responsabilidade do proprietário, enquanto as despesas ordinárias do dia a dia ficam com o inquilino. O nome que vem escrito no boleto não importa, pois o que vale é a natureza real do gasto. 🏢⚖️\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+    "imagens": [
+      "publicacoes/P20261203-200507-3b75/slide01.png",
+      "publicacoes/P20261203-200507-3b75/slide02.png",
+      "publicacoes/P20261203-200507-3b75/slide03.png",
+      "publicacoes/P20261203-200507-3b75/slide04.png",
+      "publicacoes/P20261203-200507-3b75/slide05.png",
+      "publicacoes/P20261203-200507-3b75/slide06.png"
+    ],
+    "story": "publicacoes/P20261203-200507-3b75/story.png",
+    "msg_id": 587
   }
 }
