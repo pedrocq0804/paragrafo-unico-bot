@@ -1,0 +1,57 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "REGRAS",
+      "titulo": "Custos em condomínio e áreas comuns",
+      "destaque": "condomínio",
+      "subtitulo": "Quem deve pagar pelas manutenções e melhorias no seu prédio"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra da divisão",
+      "corpo": "A regra geral é que todas as despesas do prédio são divididas entre os moradores, de acordo com o tamanho do apartamento, conhecido como fração ideal, a menos que a convenção do condomínio diga algo diferente."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Despesas ordinárias",
+      "itens": [
+        "Contas de água, luz e gás das áreas comuns",
+        "Salários e encargos dos funcionários do prédio",
+        "Manutenção rotineira de elevadores e portões",
+        "Limpeza e conservação de jardins e corredores"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem paga o quê",
+      "itens": [
+        "Despesas ordinárias do dia a dia são de responsabilidade de quem mora, incluindo os inquilinos",
+        "Obras estruturais e melhorias no prédio são pagas pelos proprietários",
+        "Fundo de reserva costuma ser encargo do dono, salvo acordo específico"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Consulte a convenção do seu prédio para ver regras específicas",
+        "Participe das assembleias para votar em gastos e melhorias",
+        "Em caso de cobrança indevida, converse com a administração"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem mora em apartamento."
+    }
+  ],
+  "legenda": "Morar em apartamento traz muitas dúvidas sobre quais contas devem ser pagas por quem mora ou por quem é dono do imóvel. A regra geral é que as despesas do dia a dia ficam com os moradores, enquanto reformas estruturais e melhorias são responsabilidade dos proprietários. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoImobiliario #Condominio",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a convenção específica do condomínio para regras de rateio e fundo de reserva."
+  ],
+  "revisao": [
+    "Ajustado o acento e a grafia da palavra CONDOMÍNIO na capa para garantir a correção ortográfica solicitada.",
+    "Removido um emoji excedente na legenda para respeitar estritamente o limite de no máximo 2 emojis.",
+    "Garantido que todos os slides mantêm a autonomia e clareza para leituras isoladas."
+  ],
+  "provedor": "gemini"
+}

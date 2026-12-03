@@ -1138,7 +1138,7 @@
     "aguardando_instrucao": false
   },
   "P20261203-200556-c05f": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-03T20:05:58.307035-03:00",
     "lote": "L20261203-200124-bc31",
     "indice": 0,
@@ -1158,6 +1158,27 @@
     ],
     "story": "publicacoes/P20261203-200556-c05f/story.png",
     "msg_id": 598,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261203-200812-91cf": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T20:08:14.312965-03:00",
+    "lote": "L20261203-200124-bc31",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "convívio em condomínio custos de manutenção das áreas comuns"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Morar em apartamento traz muitas dúvidas sobre quais contas devem ser pagas por quem mora ou por quem é dono do imóvel. A regra geral é que as despesas do dia a dia ficam com os moradores, enquanto reformas estruturais e melhorias são responsabilidade dos proprietários. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoImobiliario #Condominio",
+    "imagens": [
+      "publicacoes/P20261203-200812-91cf/slide01.png",
+      "publicacoes/P20261203-200812-91cf/slide02.png",
+      "publicacoes/P20261203-200812-91cf/slide03.png",
+      "publicacoes/P20261203-200812-91cf/slide04.png",
+      "publicacoes/P20261203-200812-91cf/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-200812-91cf/story.png",
+    "msg_id": 608
   }
 }
