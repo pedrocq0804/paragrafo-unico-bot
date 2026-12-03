@@ -1161,7 +1161,7 @@
     "aguardando_instrucao": false
   },
   "P20261203-200812-91cf": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-03T20:08:14.312965-03:00",
     "lote": "L20261203-200124-bc31",
     "indice": 0,
@@ -1179,6 +1179,8 @@
       "publicacoes/P20261203-200812-91cf/slide05.png"
     ],
     "story": "publicacoes/P20261203-200812-91cf/story.png",
-    "msg_id": 608
+    "msg_id": 608,
+    "publicar_em": "2026-12-13T11:30:00-03:00",
+    "aprovado_em": "2026-12-03T20:08:25.260337-03:00"
   }
 }
