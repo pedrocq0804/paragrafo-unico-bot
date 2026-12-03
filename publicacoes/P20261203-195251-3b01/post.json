@@ -1,0 +1,59 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "INTELIGÊNCIA ARTIFICIAL",
+      "titulo": "Vídeos falsos na internet geram indenização?",
+      "destaque": "indenização",
+      "subtitulo": "Entenda o que diz a lei sobre a criação e a divulgação de conteúdos falsos usando sua imagem.",
+      "cor_fundo": "padrao"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "A Constituição garante que a sua imagem e a sua honra são invioláveis. Quem usa a imagem de outra pessoa sem autorização para fins comerciais ou para causar danos pode ser processado e condenado a pagar uma indenização.",
+      "cor_fundo": "padrao"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem pode ser responsabilizado",
+      "itens": [
+        "Quem criou o vídeo falso usando inteligência artificial.",
+        "Quem espalhou o conteúdo sabendo que era falso.",
+        "A plataforma digital, conforme a regra aplicável a cada caso e após descumprimento de ordem judicial de remoção."
+      ],
+      "cor_fundo": "padrao"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer se acontecer com você",
+      "itens": [
+        "Salve provas com prints, links e o arquivo do vídeo.",
+        "Registre um boletim de ocorrência para documentar o caso.",
+        "Notifique a rede social para que o conteúdo seja removido."
+      ],
+      "cor_fundo": "padrao"
+    },
+    {
+      "tipo": "final",
+      "titulo": "Proteja seus direitos",
+      "itens": [
+        "Guarde todas as provas possíveis.",
+        "Busque orientação jurídica especializada."
+      ],
+      "cta": "Compartilhe este post para alertar mais pessoas.",
+      "cor_fundo": "padrao"
+    }
+  ],
+  "legenda": "Você já viu algum vídeo na internet que parecia real, mas era totalmente falso feito por inteligência artificial? Usar a imagem de alguém sem permissão para criar conteúdos falsos é uma violação dos direitos da personalidade, protegidos pelo Código Civil e pela Constituição. Se isso acontecer, a vítima pode buscar reparação na Justiça contra quem fabricou ou divulgou a mentira. Conteúdo informativo. ⚖️ #DireitoDigital #InteligenciaArtificial",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a jurisprudência mais recente dos tribunais superiores sobre a responsabilidade civil das redes sociais em casos de conteúdos gerados por inteligência artificial."
+  ],
+  "revisao": [
+    "Slide 3: Ajustado o item sobre a plataforma digital para evitar generalizações, esclarecendo que a responsabilidade depende de ordem judicial conforme o marco legal aplicável.",
+    "Legenda: Removido um emoji excedente para respeitar o limite máximo de 2 emojis na legenda."
+  ],
+  "provedor": "gemini"
+}

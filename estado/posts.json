@@ -1021,5 +1021,26 @@
     "msg_id": 534,
     "publicar_em": "2026-12-12T19:30:00-03:00",
     "aprovado_em": "2026-12-03T19:51:47.319629-03:00"
+  },
+  "P20261203-195251-3b01": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T19:52:53.413851-03:00",
+    "lote": "L20261203-195238-3496",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Redes sociais e responsabilidade por vídeos falsos feitos com inteligência artificial"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você já viu algum vídeo na internet que parecia real, mas era totalmente falso feito por inteligência artificial? Usar a imagem de alguém sem permissão para criar conteúdos falsos é uma violação dos direitos da personalidade, protegidos pelo Código Civil e pela Constituição. Se isso acontecer, a vítima pode buscar reparação na Justiça contra quem fabricou ou divulgou a mentira. Conteúdo informativo. ⚖️ #DireitoDigital #InteligenciaArtificial",
+    "imagens": [
+      "publicacoes/P20261203-195251-3b01/slide01.png",
+      "publicacoes/P20261203-195251-3b01/slide02.png",
+      "publicacoes/P20261203-195251-3b01/slide03.png",
+      "publicacoes/P20261203-195251-3b01/slide04.png",
+      "publicacoes/P20261203-195251-3b01/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-195251-3b01/story.png",
+    "msg_id": 544
   }
 }
