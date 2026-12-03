@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "Vídeos falsos e inteligência artificial dão indenização?",
+      "destaque": "inteligência",
+      "subtitulo": "Entenda como a lei protege sua imagem e quem pode ser responsabilizado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "A Constituição (art. 5º, V e X) e o Código Civil (art. 20) protegem sua imagem e sua honra. Quem usa a imagem de outra pessoa sem autorização, seja para fins comerciais, seja de forma que ofenda sua honra ou reputação, pode ser condenado a indenizar, e no uso comercial nem é preciso provar o prejuízo (Súmula 403 do STJ)."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem pode pagar?",
+      "itens": [
+        "Quem criou o vídeo falso usando tecnologia.",
+        "Quem compartilhou o conteúdo e contribuiu para o dano.",
+        "A plataforma, se não remover o conteúdo depois de ser notificada pela vítima; nos casos de ofensa à honra, depois de ordem judicial; e em anúncios e conteúdos impulsionados, mesmo sem notificação."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O papel da rede social",
+      "itens": [
+        "Deve remover se for notificada pela vítima.",
+        "Em ofensas à honra, após ordem judicial.",
+        "Em anúncios pagos, mesmo sem notificação prévia."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Salve provas: links, o arquivo do vídeo e, se possível, uma ata notarial.",
+        "Se houver crime, registre um boletim de ocorrência.",
+        "Notifique formalmente a rede social, indicando os links exatos, e peça a remoção."
+      ],
+      "cta": "Compartilhe este post para alertar mais pessoas sobre este problema."
+    }
+  ],
+  "legenda": "Vídeos falsos criados por inteligência artificial podem gerar grandes problemas e direito a indenização na Justiça. A lei protege sua imagem e sua honra contra usos não autorizados. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #InteligenciaArtificial #OParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da decisão do STF de 2025 sobre o artigo 19 do Marco Civil da Internet mencionada no ajuste."
+  ],
+  "revisao": [
+    "Slide 2 atualizado com a base legal exata e a Súmula 403 do STJ, conforme solicitado nos ajustes.",
+    "Slide 3 atualizado com a nova responsabilidade das plataformas conforme a decisão recente do STF mencionada no material.",
+    "Slide 4 atualizado com os passos corretos de salvamento de provas e notificação, conforme solicitado nos ajustes."
+  ],
+  "provedor": "gemini"
+}

@@ -1023,7 +1023,7 @@
     "aprovado_em": "2026-12-03T19:51:47.319629-03:00"
   },
   "P20261203-195251-3b01": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-03T19:52:53.413851-03:00",
     "lote": "L20261203-195238-3496",
     "indice": 0,
@@ -1042,6 +1042,27 @@
     ],
     "story": "publicacoes/P20261203-195251-3b01/story.png",
     "msg_id": 544,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261203-195739-75a4": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T19:57:40.831761-03:00",
+    "lote": "L20261203-195238-3496",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Redes sociais e responsabilidade por vídeos falsos feitos com inteligência artificial"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Vídeos falsos criados por inteligência artificial podem gerar grandes problemas e direito a indenização na Justiça. A lei protege sua imagem e sua honra contra usos não autorizados. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #InteligenciaArtificial #OParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261203-195739-75a4/slide01.png",
+      "publicacoes/P20261203-195739-75a4/slide02.png",
+      "publicacoes/P20261203-195739-75a4/slide03.png",
+      "publicacoes/P20261203-195739-75a4/slide04.png",
+      "publicacoes/P20261203-195739-75a4/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-195739-75a4/story.png",
+    "msg_id": 554
   }
 }
