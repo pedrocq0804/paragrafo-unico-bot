@@ -1,16 +1,4 @@
 {
-  "L20261130-202103-5e17": {
-    "criado_em": "2026-11-30T20:21:03.964105-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "convívio em condomínio custos de manutenção das áreas comuns",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-202203-70b2": {
     "criado_em": "2026-11-30T20:22:03.070263-03:00",
     "pautas": [
@@ -942,6 +930,71 @@
             "resumo": "*Reportagem publicada no Anuário da Justiça do Trabalho 2026, lançado na última semana. A edição está à venda na Livraria ConJur (clique aqui). Depois de seguidos adiamentos, uma nova redação da NR-1 obriga o empregador a considerar os Fatores de Riscos Psicossociais Relacionados ao Trabalho (FRPRT) na hora de produzir seu gerenciamento de riscos ocupacionais. Agora, […] O post NR-1 cria novo ambi",
             "link": "https://conjur.com.br/2026-dez-03/nr-1-cria-novo-ambiente-de-trabalho-e-um-imbroglio-no-stf/",
             "data": "2026-12-03T11:30:38+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261203-143055-3bdb": {
+    "criado_em": "2026-12-03T14:30:55.137629-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Não avisar sobre o direito a advogado anula o interrogatório?",
+        "angulo": "Explicar que a falta de aviso prévio sobre o direito de ser assistido por um advogado na delegacia invalida o depoimento prestado, conforme entendimento recente no STF.",
+        "por_que_agora": "Decisão do STF reforçou que a prerrogativa deve ser comunicada antes do início das perguntas, e não no final.",
+        "noticia_ids": [
+          "26f8a64a92c7e785"
+        ],
+        "noticias": [
+          {
+            "id": "26f8a64a92c7e785",
+            "fonte": "Conjur",
+            "titulo": "Não informar direito a advogado anula interrogatório policial",
+            "resumo": "A informação de direito a advogado constitui garantia fundamental da fase investigatória, ao lado do direito de permanecer em silêncio e do direito à assistência da família. Se a autoridade avisa o investigado sobre essa prerrogativa apenas ao final do interrogatório, o ato se torna nulo. O ministro Gilmar Mendes, do Supremo Tribunal Federal, usou […] O post Não informar direito a advogado anula i",
+            "link": "https://conjur.com.br/2026-dez-03/nao-informar-direito-a-advogado-anula-interrogatorio-policial/",
+            "data": "2026-12-03T14:51:59+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Redes sociais e responsabilidade por vídeos falsos feitos com inteligência artificial",
+        "angulo": "Esclarecer quando plataformas de internet podem ser responsabilizadas civilmente por manter no ar conteúdos fraudulentos, como vídeos de falsos profissionais criados por IA, após receberem notificação.",
+        "por_que_agora": "Decisão recente da Justiça condenou o Google por não remover vídeos de falsos médicos criados por inteligência artificial após aviso extrajudicial.",
+        "noticia_ids": [
+          "7c6e6b3d902e3309"
+        ],
+        "noticias": [
+          {
+            "id": "7c6e6b3d902e3309",
+            "fonte": "Conjur",
+            "titulo": "Google é condenado por não remover vídeos de falsos médicos criados por IA",
+            "resumo": "A manutenção de conteúdos com falsos médicos criados por inteligência artificial após notificação extrajudicial atrai a responsabilidade solidária do provedor de internet. Por essa razão, a omissão culposa diante de fraudes sanitárias direcionadas a idosos enseja dano moral coletivo. Com base neste entendimento, a juíza Andrea de Abreu, da 10ª Vara Cível do Foro Central […] O post Google é condena",
+            "link": "https://conjur.com.br/2026-dez-03/google-e-condenado-por-nao-remover-videos-de-falsos-medicos-criados-por-ia/",
+            "data": "2026-12-03T13:42:59+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Redução da escala de trabalho e contratação de trabalhadores fora de cadastro em portos",
+        "angulo": "Explicar as novas regras que permitem a contratação excepcional de trabalhadores não cadastrados nos órgãos gestores para ajudar portos a se adaptarem às novas jornadas de trabalho.",
+        "por_que_agora": "O STF liberou recentemente essa modalidade de contratação para que os terminais portuários consigam se adaptar às mudanças nas escalas de trabalho.",
+        "noticia_ids": [
+          "abfe08e0917e6d75"
+        ],
+        "noticias": [
+          {
+            "id": "abfe08e0917e6d75",
+            "fonte": "Folha Mercado",
+            "titulo": "STF libera contratação fora de cadastro para portos se adaptarem a fim da 6x1",
+            "resumo": "O STF (Supremo Tribunal Federal) autorizou terminais portuários privados e, em caráter excepcional, operadores de portos públicos a contratar trabalhadores que não estejam registrados nos Ogmos (órgãos gestores de mão de obra do setor). Leia mais (12/03/2026 - 12h05)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-libera-contratacao-fora-de-cadastro-para-portos-se-adaptarem-a-fim-da-6x1.shtml",
+            "data": "2026-12-03T15:05:00+00:00"
           }
         ],
         "provedor": "gemini"
