@@ -976,5 +976,26 @@
     "msg_id": 505,
     "publicar_em": "2026-12-12T11:30:00-03:00",
     "aprovado_em": "2026-12-02T18:50:08.617407-03:00"
+  },
+  "P20261203-194239-fbe0": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T19:47:45.955691-03:00",
+    "lote": "L20261203-153300-5c33",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "União Europeia e a responsabilidade das redes sociais por golpes"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A União Europeia apontou falhas da Meta na proteção de usuários contra anúncios falsos. O debate sobre quem deve pagar a conta pelos golpes na internet cresce no mundo todo. No Brasil, a discussão sobre a responsabilidade das plataformas envolve regras específicas conforme o tipo de conteúdo. Conteúdo informativo. \n\n#DireitoDigital #SegurançaDigital",
+    "imagens": [
+      "publicacoes/P20261203-194239-fbe0/slide01.png",
+      "publicacoes/P20261203-194239-fbe0/slide02.png",
+      "publicacoes/P20261203-194239-fbe0/slide03.png",
+      "publicacoes/P20261203-194239-fbe0/slide04.png",
+      "publicacoes/P20261203-194239-fbe0/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-194239-fbe0/story.png",
+    "msg_id": 524
   }
 }

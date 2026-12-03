@@ -1,0 +1,51 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "União Europeia",
+      "titulo": "Redes sociais respondem por golpes em anúncios?",
+      "destaque": "golpes",
+      "subtitulo": "A cobrança sobre plataformas por fraudes digitais ganha força no exterior."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que está em jogo",
+      "corpo": "A União Europeia acusou a Meta de falhar na proteção contra anúncios falsos no Facebook e no Instagram. A empresa pode receber multas pesadas por permitir a circulação de fraudes."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como funciona no Brasil",
+      "corpo": "No Brasil, a regra geral do Marco Civil da Internet diz que as plataformas só respondem por conteúdos publicados por terceiros se descumprirem ordem judicial específica para retirá-los."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Exceções importantes",
+      "corpo": "Dependendo do caso e da interpretação dos tribunais, em situações de anúncios patrocinados pagos onde a plataforma lucra diretamente com a exibição, a cobrança por falha na segurança pode seguir regras de consumo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Desconfie de ofertas boas demais",
+        "Denuncie anúncios suspeitos",
+        "Salve este post para consultar depois"
+      ],
+      "cta": "Compartilhe para alertar mais pessoas sobre segurança digital."
+    }
+  ],
+  "legenda": "A União Europeia apontou falhas da Meta na proteção de usuários contra anúncios falsos. O debate sobre quem deve pagar a conta pelos golpes na internet cresce no mundo todo. No Brasil, a discussão sobre a responsabilidade das plataformas envolve regras específicas conforme o tipo de conteúdo. Conteúdo informativo. \n\n#DireitoDigital #SegurançaDigital",
+  "fontes": [
+    "https://www1.folha.uol.com.br/tec/2026/12/ue-diz-que-meta-expos-usuarios-a-milhoes-de-anuncios-de-golpes-e-pode-ser-multada.shtml"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o entendimento atual do STJ sobre a responsabilidade civil de plataformas digitais especificamente em relação a anúncios patrocinados fraudulentos.",
+    "Verificar se há novas leis ou projetos aprovados no Brasil sobre a responsabilidade de redes sociais por golpes em anúncios."
+  ],
+  "revisao": [
+    "Slide 3: Adicionada a palavra específica para rigor técnico sobre a ordem judicial conforme o Marco Civil da Internet.",
+    "Slide 4: Removido o tom absoluto sobre a jurisprudência, substituindo por 'Dependendo do caso e da interpretação dos tribunais' para evitar generalização indevida (regra 9).",
+    "Legenda: Reduzido o número de hashtags e emojis para atender rigorosamente à regra de no máximo 2 emojis."
+  ],
+  "provedor": "gemini"
+}
