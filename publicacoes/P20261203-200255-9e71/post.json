@@ -1,0 +1,49 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "CONDOMINIO",
+      "titulo": "Taxa extra: quem paga?",
+      "destaque": "quem paga?",
+      "subtitulo": "Entenda quem deve arcar com os custos de manutenção das áreas comuns.",
+      "cor_fundo": "amarelo"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regra geral",
+      "corpo": "Por lei, o proprietário do imóvel é quem deve pagar pelas despesas extraordinárias do condomínio, como reformas grandes ou melhorias na estrutura."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A exceção do inquilino",
+      "corpo": "O inquilino só paga taxas extras se a despesa for de custo ordinário do dia a dia ou se houver autorização expressa em lei ou acordo."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que fazer?",
+      "itens": [
+        "Verifique a natureza da despesa no boleto ou com a administração.",
+        "Converse com o locador ou a imobiliária para esclarecer a cobrança."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com seus vizinhos."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde esta informação",
+      "itens": [],
+      "cta": "Salve e mande para quem precisa saber disso."
+    }
+  ],
+  "legenda": "Morar em condomínio traz dúvidas sobre quem deve pagar por obras e reformas nas áreas comuns. Em regra, o dono do imóvel paga pelas despesas extraordinárias, enquanto o inquilino paga as despesas ordinárias do dia a dia. Tudo depende do tipo de gasto e do contrato de locação. Conteúdo informativo. #Condominio #DireitoImobiliario",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir a redação exata do artigo 22 e 23 da Lei do Inquilinato (Lei 8.245/91) sobre despesas ordinárias e extraordinárias."
+  ],
+  "revisao": [
+    "Ajustado o título da capa para garantir que nenhuma palavra fique cortada, atendendo ao pedido do advogado.",
+    "Removidos termos técnicos complexos como benfeitoria útil, necessária ou voluptuária do slide de lista, substituindo por linguagem mais acessível para leigos.",
+    "Ajustado o texto do slide da exceção para evitar generalizações e deixar claro que o inquilino só paga mediante previsão legal ou acordo."
+  ],
+  "provedor": "gemini"
+}

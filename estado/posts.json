@@ -1071,7 +1071,7 @@
     "story_id": "17898137724434539"
   },
   "P20261203-200138-41e1": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-03T20:01:58.712582-03:00",
     "lote": "L20261203-200124-bc31",
     "indice": 0,
@@ -1090,6 +1090,27 @@
     ],
     "story": "publicacoes/P20261203-200138-41e1/story.png",
     "msg_id": 566,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261203-200255-9e71": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-03T20:02:56.526160-03:00",
+    "lote": "L20261203-200124-bc31",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "convívio em condomínio custos de manutenção das áreas comuns"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Morar em condomínio traz dúvidas sobre quem deve pagar por obras e reformas nas áreas comuns. Em regra, o dono do imóvel paga pelas despesas extraordinárias, enquanto o inquilino paga as despesas ordinárias do dia a dia. Tudo depende do tipo de gasto e do contrato de locação. Conteúdo informativo. #Condominio #DireitoImobiliario",
+    "imagens": [
+      "publicacoes/P20261203-200255-9e71/slide01.png",
+      "publicacoes/P20261203-200255-9e71/slide02.png",
+      "publicacoes/P20261203-200255-9e71/slide03.png",
+      "publicacoes/P20261203-200255-9e71/slide04.png",
+      "publicacoes/P20261203-200255-9e71/slide05.png"
+    ],
+    "story": "publicacoes/P20261203-200255-9e71/story.png",
+    "msg_id": 576
   }
 }
