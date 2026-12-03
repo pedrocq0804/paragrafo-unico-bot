@@ -1,16 +1,4 @@
 {
-  "L20261130-201939-209c": {
-    "criado_em": "2026-11-30T20:19:39.949427-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "falta de luz",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-202103-5e17": {
     "criado_em": "2026-11-30T20:21:03.964105-03:00",
     "pautas": [
@@ -889,6 +877,71 @@
             "resumo": "Prazo para justificar ausência no 1º das Eleições 2026 termina dia 3 de dezembro Bruna Bonfim/g1 Eleitores que não votaram no 1º turno das Eleições 2026, realizado em 4 de outubro, têm até esta quinta-feira (3) para justificar a ausência à Justiça Eleitoral. O procedimento pode ser feito pela internet ou presencialmente em um cartório eleitoral. 📱 Clique aqui para seguir o canal do g1 TO no WhatsA",
             "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/03/prazo-para-justificar-ausencia-no-1o-turno-das-eleicoes-de-2026-termina-nesta-quinta-feira-3.ghtml",
             "data": "2026-12-03T09:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261203-085812-52bf": {
+    "criado_em": "2026-12-03T08:58:12.601257-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Acessar e-mail sem ordem judicial",
+        "angulo": "Explicar que a polícia e as autoridades não podem acessar e-mails e endereços de IP sem autorização prévia da Justiça, sob risco de anular as provas e a denúncia.",
+        "por_que_agora": "Decisão recente da Justiça Federal em São Paulo que rejeitou denúncia obtida com acesso irregular a e-mail.",
+        "noticia_ids": [
+          "1ec5a79431d3ad90"
+        ],
+        "noticias": [
+          {
+            "id": "1ec5a79431d3ad90",
+            "fonte": "Conjur",
+            "titulo": "Acessar e-mail sem autorização judicial impede recebimento da denúncia",
+            "resumo": "Embora a polícia tenha autoridade para requisitar diretamente certas informações de usuários na internet, a discricionariedade não alcança dados como endereço eletrônico e IP. A obtenção dessas informações exige autorização judicial prévia. Com esse entendimento, a juíza Lisa Taublembatt, da 6ª Vara Federal de Santos (SP), rejeitou uma denúncia contra um homem acusado de simular […] O post Acessar",
+            "link": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/",
+            "data": "2026-12-03T10:31:07+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Novas regras do Estatuto do Aprendiz",
+        "angulo": "Esclarecer quem pode ser contratado como aprendiz, a faixa etária abrangida e as regras sobre a cota nas empresas.",
+        "por_que_agora": "Aprovação do projeto que institui o Estatuto do Aprendiz pelo Senado Federal.",
+        "noticia_ids": [
+          "1cded8cf5b9a1daf"
+        ],
+        "noticias": [
+          {
+            "id": "1cded8cf5b9a1daf",
+            "fonte": "Agência Senado",
+            "titulo": "Áudio: Senado aprova, com alterações, o Estatuto do Aprendiz",
+            "resumo": "O Senado aprovou com alterações na quarta-feira (2) projeto que institui o Estatuto do Aprendiz, ao unificar as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O PL 6.461/2019 exclui da base de cálculo da cota de aprendizes numa empresa, por exemplo, as funções incompatíveis com o trabalho",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-com-alteracoes-o-estatuto-do-aprendiz",
+            "data": "2026-12-03T11:34:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Riscos psicossociais e a nova NR-1",
+        "angulo": "Mostrar que a nova norma trabalhista obriga as empresas a gerenciarem riscos relacionados à saúde mental e ao estresse dos funcionários no ambiente de trabalho.",
+        "por_que_agora": "Debates e imbróglio jurídico em torno da nova redação da NR-1 e seu impacto nos locais de trabalho.",
+        "noticia_ids": [
+          "3deb233826b4c03b"
+        ],
+        "noticias": [
+          {
+            "id": "3deb233826b4c03b",
+            "fonte": "Conjur",
+            "titulo": "NR-1 cria novo ambiente de trabalho — e um imbróglio no STF",
+            "resumo": "*Reportagem publicada no Anuário da Justiça do Trabalho 2026, lançado na última semana. A edição está à venda na Livraria ConJur (clique aqui). Depois de seguidos adiamentos, uma nova redação da NR-1 obriga o empregador a considerar os Fatores de Riscos Psicossociais Relacionados ao Trabalho (FRPRT) na hora de produzir seu gerenciamento de riscos ocupacionais. Agora, […] O post NR-1 cria novo ambi",
+            "link": "https://conjur.com.br/2026-dez-03/nr-1-cria-novo-ambiente-de-trabalho-e-um-imbroglio-no-stf/",
+            "data": "2026-12-03T11:30:38+00:00"
           }
         ],
         "provedor": "gemini"
