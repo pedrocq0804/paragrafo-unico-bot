@@ -1,0 +1,58 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DESINFORMAÇÃO",
+      "titulo": "O caso dos nomes das mulheres no Afeganistão",
+      "destaque": "Afeganistão",
+      "subtitulo": "Entenda o que é fato e o que foi distorcido na história contada pelas redes sociais."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que a investigação revelou",
+      "corpo": "Uma apuração do Zan Times com o The Guardian mostrou que o Talibã mandou substituir os nomes de mulheres por Bibi em documentos só na província de Balkh. A expressão animais veio de um relato específico e não de uma ordem oficial."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O exagero nas redes sociais",
+      "corpo": "A história sofreu distorções ao se espalhar. Colunistas apontam que esse tipo de exagero alimenta preconceitos contra muçulmanos em geral, enquanto a opressão real e grave do regime já existe e dispensa boatos."
+    },
+    {
+      "tipo": "lei",
+      "citacao": "Toda pessoa tem direito ao nome, nele compreendidos o prenome e o sobrenome.",
+      "referencia": "Código Civil, art. 16"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O direito internacional",
+      "itens": [
+        "O direito ao nome é um direito básico da personalidade.",
+        "A medida do Talibã viola tratados como a CEDAW, ratificada pelo Afeganistão.",
+        "A opressão real é grave e não precisa de exageros para ser denunciada."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Para refletir",
+      "itens": [
+        "Cheque sempre a veracidade de boatos antes de repassar.",
+        "Evite culpar religiões inteiras por atos de governos."
+      ],
+      "cta": "Compartilhe para levar informação precisa e evitar boatos."
+    }
+  ],
+  "legenda": "A investigação publicada em novembro de 2026 pelo Zan Times e The Guardian revelou que a ordem do Talibã para substituir nomes de mulheres por Bibi em documentos oficiais ocorreu apenas na província de Balkh. O uso de termos depreciativos veio de relatos isolados, e não de uma regra nacional. Distorcer fatos gera preconceito contra muçulmanos, embora a opressão do regime seja real e inegável. O direito ao nome é protegido internacionalmente e também pelo artigo 16 do Código Civil brasileiro. Conteúdo informativo. 🏛️",
+  "fontes": [
+    "Zan Times",
+    "The Guardian",
+    "El País",
+    "Intercept Brasil"
+  ],
+  "pontos_a_verificar": [
+    "Conferir a data exata da publicação da matéria do Zan Times com o The Guardian.",
+    "Verificar os artigos do Código Civil brasileiro citados (arts. 16 a 19)."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

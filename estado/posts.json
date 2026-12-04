@@ -1255,7 +1255,7 @@
     "aprovado_em": "2026-12-04T07:22:56.925119-03:00"
   },
   "P20261204-072341-26a0": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-04T07:24:01.788163-03:00",
     "lote": "L20261204-072336-cce0",
     "indice": 0,
@@ -1274,6 +1274,28 @@
     ],
     "story": "publicacoes/P20261204-072341-26a0/story.png",
     "msg_id": 650,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261204-072600-e44a": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:26:02.721287-03:00",
+    "lote": "L20261204-072336-cce0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "o caso dos nomes das mulheres afegãs e a desinformação que veio depois"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A investigação publicada em novembro de 2026 pelo Zan Times e The Guardian revelou que a ordem do Talibã para substituir nomes de mulheres por Bibi em documentos oficiais ocorreu apenas na província de Balkh. O uso de termos depreciativos veio de relatos isolados, e não de uma regra nacional. Distorcer fatos gera preconceito contra muçulmanos, embora a opressão do regime seja real e inegável. O direito ao nome é protegido internacionalmente e também pelo artigo 16 do Código Civil brasileiro. Conteúdo informativo. 🏛️",
+    "imagens": [
+      "publicacoes/P20261204-072600-e44a/slide01.png",
+      "publicacoes/P20261204-072600-e44a/slide02.png",
+      "publicacoes/P20261204-072600-e44a/slide03.png",
+      "publicacoes/P20261204-072600-e44a/slide04.png",
+      "publicacoes/P20261204-072600-e44a/slide05.png",
+      "publicacoes/P20261204-072600-e44a/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-072600-e44a/story.png",
+    "msg_id": 661
   }
 }
