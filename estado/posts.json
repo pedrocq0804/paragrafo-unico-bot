@@ -1300,7 +1300,7 @@
     "aguardando_instrucao": false
   },
   "P20261204-072802-0dc9": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-04T07:28:04.339065-03:00",
     "lote": "L20261204-072336-cce0",
     "indice": 0,
@@ -1320,6 +1320,28 @@
     ],
     "story": "publicacoes/P20261204-072802-0dc9/story.png",
     "msg_id": 672,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261204-073212-60ab": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:32:29.736180-03:00",
+    "lote": "L20261204-072336-cce0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "o caso dos nomes das mulheres afegãs e a desinformação que veio depois"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Uma investigação jornalística revelou uma ordem preocupante em uma província do Afeganistão, mas o caso gerou boatos exagerados nas redes sociais. É fundamental separar o fato real da desinformação para entender a gravidade da situação sem espalhar dados falsos. Conteúdo informativo. #DireitosHumanos #ChecagemDeFatos",
+    "imagens": [
+      "publicacoes/P20261204-073212-60ab/slide01.png",
+      "publicacoes/P20261204-073212-60ab/slide02.png",
+      "publicacoes/P20261204-073212-60ab/slide03.png",
+      "publicacoes/P20261204-073212-60ab/slide04.png",
+      "publicacoes/P20261204-073212-60ab/slide05.png",
+      "publicacoes/P20261204-073212-60ab/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-073212-60ab/story.png",
+    "msg_id": 683
   }
 }
