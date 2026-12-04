@@ -1,16 +1,4 @@
 {
-  "L20261130-203133-7994": {
-    "criado_em": "2026-11-30T20:31:33.915878-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "aposentadoria; regime geral",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-203651-de62": {
     "criado_em": "2026-11-30T20:36:51.008656-03:00",
     "pautas": [
@@ -1104,6 +1092,18 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261204-070040-dbe9": {
+    "criado_em": "2026-12-04T07:00:40.359333-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Paranapuã VS Prefeitura do Rio: transporte público em foque",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
       }
     ]
   }

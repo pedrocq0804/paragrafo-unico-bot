@@ -1182,5 +1182,26 @@
     "msg_id": 608,
     "publicar_em": "2026-12-13T11:30:00-03:00",
     "aprovado_em": "2026-12-03T20:08:25.260337-03:00"
+  },
+  "P20261204-070047-59e0": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:01:12.499686-03:00",
+    "lote": "L20261204-070040-dbe9",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Paranapuã VS Prefeitura do Rio: transporte público em foque"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O transporte público precisa funcionar com pontualidade e segurança para todos os passageiros. Quando o serviço falha de forma grave, a empresa responsável pode ter que responder pelos prejuízos causados aos usuários. É fundamental guardar provas como bilhetes, fotos e registros de horários caso precise reclamar. Conteúdo informativo. Não substitui consulta a um advogado. #TransportePublico #DireitosDoConsumidor",
+    "imagens": [
+      "publicacoes/P20261204-070047-59e0/slide01.png",
+      "publicacoes/P20261204-070047-59e0/slide02.png",
+      "publicacoes/P20261204-070047-59e0/slide03.png",
+      "publicacoes/P20261204-070047-59e0/slide04.png",
+      "publicacoes/P20261204-070047-59e0/slide05.png"
+    ],
+    "story": "publicacoes/P20261204-070047-59e0/story.png",
+    "msg_id": 619
   }
 }

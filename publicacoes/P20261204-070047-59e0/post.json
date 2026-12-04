@@ -1,0 +1,54 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TRANSPORTE PÚBLICO",
+      "titulo": "O que fazer se o ônibus atrasar ou falhar?",
+      "destaque": "atrasar",
+      "subtitulo": "Conheça os seus direitos quando o serviço de transporte público falha."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Um serviço essencial",
+      "corpo": "O transporte público é um serviço essencial. Isso significa que ele deve ser prestado com qualidade, segurança e regularidade para todos os passageiros."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Seus principais direitos",
+      "itens": [
+        "Direito a transporte regular e pontual conforme o horário previsto.",
+        "Direito a reembolso ou remarcação em caso de cancelamento da viagem.",
+        "Direito à reparação por danos materiais ou morais causados por falhas graves."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A responsabilidade",
+      "corpo": "As empresas que operam o transporte respondem pelos danos causados aos passageiros. Para buscar indenização na justiça, é preciso comprovar a falha grave no serviço e o prejuízo sofrido."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Guarde bilhetes, passagens e comprovantes do atraso.",
+        "Anote o número do ônibus, linha, data e horário exato.",
+        "Registre reclamação nos canais da empresa e do órgão gestor."
+      ],
+      "cta": "Salve este post para não esquecer os seus direitos e compartilhe com quem usa transporte público."
+    }
+  ],
+  "legenda": "O transporte público precisa funcionar com pontualidade e segurança para todos os passageiros. Quando o serviço falha de forma grave, a empresa responsável pode ter que responder pelos prejuízos causados aos usuários. É fundamental guardar provas como bilhetes, fotos e registros de horários caso precise reclamar. Conteúdo informativo. Não substitui consulta a um advogado. #TransportePublico #DireitosDoConsumidor",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar se há alguma lei municipal específica do Rio de Janeiro sobre pontualidade de ônibus que mereça citação.",
+    "Conferir prazos específicos para reclamação junto à Secretaria Municipal de Transportes do Rio de Janeiro."
+  ],
+  "revisao": [
+    "Removido o termo 'continuidade' do slide 2 para evitar generalizações absolutas sobre interrupções legítimas de serviço.",
+    "Adicionada a palavra 'graves' nos slides 3 e 4 para evitar sugerir que qualquer atraso mínimo gera direito a indenização automática.",
+    "Ajustado o texto do slide 4 para remover termos técnicos desnecessários e manter a precisão sobre a necessidade de comprovar o prejuízo.",
+    "Removido travessão da legenda conforme a regra 6 e ajustada a lista de hashtags para remover o nome do perfil."
+  ],
+  "provedor": "gemini"
+}
