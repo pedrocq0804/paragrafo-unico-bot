@@ -1206,7 +1206,7 @@
     "aguardando_instrucao": false
   },
   "P20261204-070505-f523": {
-    "status": "agendado",
+    "status": "publicado",
     "criado_em": "2026-12-04T07:05:07.508014-03:00",
     "lote": "L20261204-070040-dbe9",
     "indice": 0,
@@ -1226,6 +1226,10 @@
     ],
     "story": "publicacoes/P20261204-070505-f523/story.png",
     "msg_id": 630,
-    "publicar_em": "2026-12-04T07:05:26.443026-03:00"
+    "publicar_em": "2026-12-04T07:05:26.443026-03:00",
+    "ig_id": "18351103876177116",
+    "link": "https://www.instagram.com/p/DghczpkjLht/",
+    "publicado_em": "2026-12-04T07:06:08.193547-03:00",
+    "story_id": "18029289572933452"
   }
 }
