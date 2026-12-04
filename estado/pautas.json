@@ -1,16 +1,4 @@
 {
-  "L20261130-205545-f8aa": {
-    "criado_em": "2026-11-30T20:55:45.400199-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "levei uma multa de velocidade mas no radar estava com a calibração vencida o que fazer?",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-210053-44cd": {
     "criado_em": "2026-11-30T21:00:53.475841-03:00",
     "pautas": [
@@ -1163,6 +1151,71 @@
             "resumo": "O MTE ( Ministério do Trabalho e Emprego) publicou nova portaria sobre o fim da escala 6x1 , com regulamentações para 12 categorias com jornadas especiais de trabalho. A partir de 16 de dezembro, a carga horária no país deve cair de 44 horas para 42 horas, com dois descansos remunerados por semana, sem redução de salário. Leia mais (12/04/2026 - 13h52)",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml",
             "data": "2026-12-04T16:52:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261204-151730-0a18": {
+    "criado_em": "2026-12-04T15:17:30.646468-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Barulho de aerogeradores gera indenização",
+        "angulo": "Explicar que moradores vizinhos a parques eólicos têm direito a reparação por danos morais se o nível de ruído ultrapassar os limites legais permitidos para a região.",
+        "por_que_agora": "Empresa eólica foi condenada a indenizar morador no RN devido ao barulho excessivo de aerogeradores.",
+        "noticia_ids": [
+          "e9151740bf481dc7"
+        ],
+        "noticias": [
+          {
+            "id": "e9151740bf481dc7",
+            "fonte": "g1",
+            "titulo": "Empresa eólica é condenada a indenizar morador por barulho de aerogeradores no RN",
+            "resumo": "Perícia detectou barulho acima do limite estadual noturno shutterStock (foto ilustrativa) Uma empresa do setor de energia eólica foi condenada a pagar R$ 20 mil de indenização por danos morais a um morador da zona rural de Lagoa Nova, na região Seridó potiguar, devido ao barulho provocado por aerogeradores instalados nas proximidades da residência. A decisão, divulgada pelo Tribunal de Justiça do ",
+            "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/04/empresa-eolica-e-condenada-a-indenizar-morador-por-barulho-de-aerogeradores-no-rn.ghtml",
+            "data": "2026-12-04T17:45:11+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Anulação de absolvição no Tribunal do Júri",
+        "angulo": "Esclarecer que a anulação de uma decisão do júri não significa condenação automática, mas sim que um novo julgamento deverá ser realizado.",
+        "por_que_agora": "A Justiça de São Paulo anulou a absolvição de ex-policial acusado de matar o lutador Leandro Lo.",
+        "noticia_ids": [
+          "b824f6d70bdb13a7"
+        ],
+        "noticias": [
+          {
+            "id": "b824f6d70bdb13a7",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Justiça anula absolvição de PM acusado de matar lutador Leandro Lo",
+            "resumo": "A Justiça anulou, nesta quinta-feira (3), a decisão que havia absolvido o ex-policial militar Henrique Otávio Oliveira Velozo , acusado de matar o lutador Leandro Lo em 2022. A decisão da 8ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo acolheu os argumentos do Ministério Público estadual e decidiu que a sentença do tribunal do júri não terá mais efeito. Cabe recurso. Leia mais (1",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-anula-absolvicao-de-pm-acusado-de-matar-lutador-leandro-lo.shtml",
+            "data": "2026-12-03T19:36:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Refúgio e direitos de imigrantes no aeroporto",
+        "angulo": "Detalhar o alcance de pedidos de habeas corpus coletivo para garantir o direito básico de imigrantes solicitarem refúgio ao chegar ao país.",
+        "por_que_agora": "A 2ª Turma do Superior Tribunal de Justiça vai julgar habeas corpus coletivo sobre restrições a pedidos de refúgio em aeroporto.",
+        "noticia_ids": [
+          "a1d26e48992f2825"
+        ],
+        "noticias": [
+          {
+            "id": "a1d26e48992f2825",
+            "fonte": "Conjur",
+            "titulo": "STJ julga Habeas Corpus coletivo contra restrição a pedidos de refúgio de imigrantes",
+            "resumo": "A 2ª Turma do Superior Tribunal de Justiça vai julgar um pedido de Habeas Corpus coletivo que busca assegurar a imigrantes em situação irregular a possibilidade de solicitar refúgio e asilo político ao governo brasileiro ao desembarcar no Aeroporto Internacional de Guarulhos. O pedido foi feito pela Defensoria Pública da União e rejeitado pelo Tribunal […] O post STJ julga Habeas Corpus coletivo c",
+            "link": "https://conjur.com.br/2026-dez-04/stj-avalia-hc-coletivo-para-garantir-a-imigrantes-pedido-de-refugio/",
+            "data": "2026-12-04T17:13:14+00:00"
           }
         ],
         "provedor": "gemini"
