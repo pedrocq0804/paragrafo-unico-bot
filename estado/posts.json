@@ -1231,5 +1231,25 @@
     "link": "https://www.instagram.com/p/DghczpkjLht/",
     "publicado_em": "2026-12-04T07:06:08.193547-03:00",
     "story_id": "18029289572933452"
+  },
+  "P20261204-070635-dff5": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:06:37.019835-03:00",
+    "lote": "L20261204-063047-561a",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Empresa responde por injúria racial de funcionário?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A demissão por justa causa de um funcionário que comete injúria racial não elimina, por si só, o dever da empresa de pagar indenização por danos morais à vítima em casos analisados pela Justiça do Trabalho. Segundo notícia sobre decisão da 3ª Turma do Tribunal Superior do Trabalho, o empregador pode responder pelos atos de seus empregados no ambiente de trabalho e deve garantir um espaço seguro. Conteúdo informativo. 2",
+    "imagens": [
+      "publicacoes/P20261204-070635-dff5/slide01.png",
+      "publicacoes/P20261204-070635-dff5/slide02.png",
+      "publicacoes/P20261204-070635-dff5/slide03.png",
+      "publicacoes/P20261204-070635-dff5/slide04.png"
+    ],
+    "story": "publicacoes/P20261204-070635-dff5/story.png",
+    "msg_id": 640
   }
 }

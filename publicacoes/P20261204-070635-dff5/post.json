@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TST",
+      "titulo": "Empresa responde por injúria racial de funcionário?",
+      "destaque": "injúria racial",
+      "subtitulo": "Demitir o agressor por justa causa resolve tudo para a empresa?"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisão do TST",
+      "corpo": "Segundo notícia recente sobre decisão da 3ª Turma do Tribunal Superior do Trabalho, a empresa tem o dever de pagar indenização por danos morais à vítima, mesmo após demitir o agressor por justa causa."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Por que a empresa pode pagar?",
+      "itens": [
+        "Em regra, o empregador responde civilmente pelos atos dos seus funcionários praticados no exercício do trabalho.",
+        "A demissão por justa causa pune o agressor dentro da empresa, mas não substitui a reparação financeira pelo dano moral sofrido pela vítima.",
+        "A empresa tem o dever legal de garantir um ambiente de trabalho seguro e livre de preconceitos."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Registre o ocorrido com testemunhas, mensagens ou gravações.",
+        "Comunique formalmente a empresa para que ela tome providências imediatas.",
+        "Busque orientação jurídica especializada para avaliar o caso concreto se houver omissão."
+      ],
+      "cta": "Salve este post e compartilhe para informar mais pessoas sobre seus direitos."
+    }
+  ],
+  "legenda": "A demissão por justa causa de um funcionário que comete injúria racial não elimina, por si só, o dever da empresa de pagar indenização por danos morais à vítima em casos analisados pela Justiça do Trabalho. Segundo notícia sobre decisão da 3ª Turma do Tribunal Superior do Trabalho, o empregador pode responder pelos atos de seus empregados no ambiente de trabalho e deve garantir um espaço seguro. Conteúdo informativo. 2",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-03/empresa-responde-por-injuria-racial-praticada-por-empregado/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o número exato do processo julgado pela 3ª Turma do TST citado na notícia do Conjur.",
+    "Verificar se a decisão da 3ª Turma estabelece tese vinculante ou se restringe ao caso concreto analisado."
+  ],
+  "revisao": [
+    "Slide 1: Ajustado o título da capa para refletir com exatidão a pauta e evitar generalizações sobre o local do ato.",
+    "Slide 2: Substituída a menção direta ao Conjur no corpo do texto para manter o padrão informativo da marca, mantendo a referência à 3ª Turma do TST.",
+    "Slide 3: Adicionada a expressão 'em regra' no primeiro item para cumprir a regra de evitar absolutos (Regra 10).",
+    "Slide 4: Ajustado o último item para indicar a avaliação do caso concreto, respeitando as regras de orientação profissional (Regra 4).",
+    "Legenda: Ajustada para incluir a expressão 'por si só' e 'em casos analisados pela Justiça do Trabalho', evitando transformar uma decisão específica em regra geral absoluta (Regras 8, 9 e 10)."
+  ],
+  "provedor": "gemini"
+}
