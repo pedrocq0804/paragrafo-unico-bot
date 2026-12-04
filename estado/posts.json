@@ -1319,6 +1319,7 @@
       "publicacoes/P20261204-072802-0dc9/slide06.png"
     ],
     "story": "publicacoes/P20261204-072802-0dc9/story.png",
-    "msg_id": 672
+    "msg_id": 672,
+    "aguardando_instrucao": true
   }
 }
