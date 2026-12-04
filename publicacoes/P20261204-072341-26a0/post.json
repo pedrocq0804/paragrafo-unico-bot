@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "REGISTRO CIVIL",
+      "titulo": "O que a lei diz sobre a mudança de nome",
+      "destaque": "nome",
+      "subtitulo": "Entenda as regras atuais para alteração no Brasil"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regra geral do nome",
+      "corpo": "No Brasil, a regra geral é a estabilidade do nome. Isso significa que, após o registro civil, a alteração não pode ser feita de qualquer maneira ou por simples vontade, pois a lei busca dar segurança aos registros públicos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quando a lei permite mudar",
+      "itens": [
+        "Erros óbvios de digitação no registro",
+        "Proteção contra constrangimentos graves",
+        "Inclusão ou exclusão de sobrenome após casamento, divórcio ou acordo entre familiares, conforme a lei"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Mudança sem ir ao juiz",
+      "itens": [
+        "Maiores de idade podem alterar o primeiro nome direto no cartório, desde que não prejudique os sobrenomes de família",
+        "Essa alteração extrajudicial é definitiva e só pode ser feita uma vez na vida diretamente no cartório"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique se o seu caso se encaixa nas hipóteses permitidas pela lei",
+        "Procure o cartório de Registro Civil para orientações sobre os documentos necessários",
+        "Compartilhe esta informação para ajudar outras pessoas"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber."
+    }
+  ],
+  "legenda": "Você sabe quando a lei permite mudar de nome no Brasil? A regra geral é que o nome é definitivo para garantir a segurança dos registros, mas existem exceções importantes previstas na legislação. Maiores de idade podem alterar o primeiro nome diretamente em cartório, sem precisar de processo judicial, desde que a mudança não afete os sobrenomes da família e seja feita apenas uma vez. Conteúdo informativo. #DireitoCivil #RegistroCivil",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir as regras atualizadas da Lei de Registros Públicos sobre alteração de prenome e sobrenome em cartório após as modificações recentes da legislação."
+  ],
+  "revisao": [
+    "Ajustado o kicker da capa para refletir melhor o tema do registro civil, mantendo o tom sóbrio e informativo.",
+    "Complementada a explicação da estabilidade do nome no slide 2 para citar a segurança dos registros públicos.",
+    "Ajustado o item de sobrenome no slide 3 para mencionar a conformidade com a lei.",
+    "Revisados os textos dos slides para garantir clareza e adequação às regras do perfil, mantendo a precisão e a simplicidade."
+  ],
+  "provedor": "gemini"
+}
