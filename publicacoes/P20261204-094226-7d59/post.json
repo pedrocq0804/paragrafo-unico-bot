@@ -1,0 +1,77 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Reforma da Previdência",
+      "titulo": "Vai ficar mais difícil se aposentar em 2027?",
+      "destaque": "2027?",
+      "subtitulo": "As regras de transição do INSS mudam no dia 1º de janeiro. Veja o que fica mais rígido e o que continua igual."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda e o que não muda",
+      "corpo": "A Reforma da Previdência entrou em vigor em 13 de novembro de 2019. Quem já contribuía antes pode usar regras de transição. Algumas ficam mais rígidas em 1º de janeiro de 2027, mas outras continuam exatamente iguais."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "1. Regra dos pontos",
+      "itens": [
+        "A soma de idade e tempo de contribuição sobe em 2027.",
+        "Mulheres: 94 pontos e 30 anos de contribuição.",
+        "Homens: 104 pontos e 35 anos de contribuição."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "2. Idade mínima progressiva",
+      "itens": [
+        "Exige 30 anos (mulher) e 35 anos (homem) de contribuição.",
+        "Mulheres em 2027: 60 anos de idade.",
+        "Homens em 2027: 65 anos de idade, atingindo o limite."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que NÃO muda em 2027",
+      "itens": [
+        "Pedágio de 50%: exige mais tempo de contribuição.",
+        "Pedágio de 100%: exige idade mínima de 57 anos para mulheres e 60 para homens.",
+        "Transição por idade: 62 anos para mulheres e 65 para homens."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem entrou após a reforma",
+      "itens": [
+        "Para quem começou a contribuir depois de 13 de novembro de 2019, vale a regra permanente.",
+        "Mulheres: 62 anos de idade e 15 anos de contribuição.",
+        "Homens: 65 anos de idade e 20 anos de contribuição."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Direito adquirido até 2026",
+      "corpo": "Quem completar todos os requisitos de alguma regra até 31 de dezembro de 2026 pode pedir o benefício mais tarde, utilizando as regras vigentes em 2026. O direito já é seu e não se perde com a virada do ano."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como fica o valor",
+      "itens": [
+        "A média considera todos os salários desde julho de 1994.",
+        "Nas regras gerais, o valor é de 60% da média mais 2% por ano acima do tempo mínimo.",
+        "O pedágio de 100% paga 100% da média."
+      ]
+    }
+  ],
+  "legenda": "O ano de 2027 traz novas exigências para quem busca se aposentar pelas regras de transição da Reforma da Previdência. Enquanto a regra dos pontos e a idade mínima progressiva ficam mais rígidas a partir de 1º de janeiro, outras modalidades continuam iguais.\n\nConteúdo informativo. ⚖️",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir artigos 15, 16, 17, 18, 19, 20 e 26 da Emenda Constitucional nº 103/2019"
+  ],
+  "revisao": [
+    "Substituida a sigla EC 103/2019 por texto fluido e acessível, mantendo a precisão temporal sem uso de travessão.",
+    "Ajustado o texto do slide 5 para explicitar os limites de idade do pedágio de 100% e evitar leitura incompleta."
+  ],
+  "provedor": "gemini"
+}
