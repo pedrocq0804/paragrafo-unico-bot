@@ -1277,7 +1277,7 @@
     "aguardando_instrucao": false
   },
   "P20261204-072600-e44a": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-04T07:26:02.721287-03:00",
     "lote": "L20261204-072336-cce0",
     "indice": 0,
@@ -1297,6 +1297,28 @@
     ],
     "story": "publicacoes/P20261204-072600-e44a/story.png",
     "msg_id": 661,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261204-072802-0dc9": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:28:04.339065-03:00",
+    "lote": "L20261204-072336-cce0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "o caso dos nomes das mulheres afegãs e a desinformação que veio depois"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A internet tem muita informação, mas nem tudo o que circula nas redes sociais é verdade. No caso recente envolvendo mulheres afegãs, boatos distorceram fatos reais sobre documentos oficiais. É fundamental checar as fontes antes de repassar qualquer notícia, porque a gravidade de uma situação real dispensa exageros.\n\nFontes usadas: Zan Times/The Guardian, El País e Intercept Brasil.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#ChecagemDeFatos #DireitosHumanos",
+    "imagens": [
+      "publicacoes/P20261204-072802-0dc9/slide01.png",
+      "publicacoes/P20261204-072802-0dc9/slide02.png",
+      "publicacoes/P20261204-072802-0dc9/slide03.png",
+      "publicacoes/P20261204-072802-0dc9/slide04.png",
+      "publicacoes/P20261204-072802-0dc9/slide05.png",
+      "publicacoes/P20261204-072802-0dc9/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-072802-0dc9/story.png",
+    "msg_id": 672
   }
 }

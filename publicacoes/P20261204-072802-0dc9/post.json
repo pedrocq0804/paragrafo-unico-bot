@@ -1,0 +1,60 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "CHECAGEM",
+      "titulo": "O caso dos nomes das mulheres afegãs e a checagem",
+      "destaque": "",
+      "subtitulo": "Entenda o que aconteceu de verdade na notícia e o que é desinformação."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A origem da notícia",
+      "corpo": "Em 12 de novembro de 2026, uma investigação mostrou que a proibição afeta prontuários, receitas e documentos oficiais. Os termos 'vaca' e 'cabra' vieram do relato da ativista Lalah Osmany ao El País, e não de uma ordem oficial."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O termo Bibi",
+      "corpo": "A palavra 'Bibi', que significa senhora ou avó, foi associada erroneamente a uma proibição geral de nomes de mulheres. A confusão gerou boatos em redes sociais sobre documentos e registros públicos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O papel da análise",
+      "corpo": "A psicóloga e escritora Rima Awada Zahra, em coluna no Intercept Brasil, destacou que a opressão real é grave e não precisa de exageros para ser denúncia verdadeira."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O direito internacional",
+      "itens": [
+        "Art. 16, 1, g da CEDAW, ratificada pelo Afeganistão em 2003.",
+        "Art. 24, 2 do Pacto Internacional sobre Direitos Civis e Políticos.",
+        "A norma garante à criança o registro logo após o nascimento e um nome."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Como se proteger",
+      "itens": [
+        "Verifique a fonte original antes de compartilhar boatos.",
+        "Busque reportagens de veículos de imprensa confiáveis.",
+        "Lembre que a opressão real não precisa de exageros."
+      ],
+      "cta": "Compartilhe este post para ajudar mais pessoas a entenderem a checagem."
+    }
+  ],
+  "legenda": "A internet tem muita informação, mas nem tudo o que circula nas redes sociais é verdade. No caso recente envolvendo mulheres afegãs, boatos distorceram fatos reais sobre documentos oficiais. É fundamental checar as fontes antes de repassar qualquer notícia, porque a gravidade de uma situação real dispensa exageros.\n\nFontes usadas: Zan Times/The Guardian, El País e Intercept Brasil.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#ChecagemDeFatos #DireitosHumanos",
+  "fontes": [
+    "Zan Times/The Guardian",
+    "El País",
+    "Intercept Brasil"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o texto exato dos artigos da CEDAW e do Pacto Internacional sobre Direitos Civis e Políticos citados no ajuste.",
+    "Verificar a data exata da publicação da investigação em 12 de novembro de 2026."
+  ],
+  "revisao": [
+    "Revisão jurídica concluída: o conteúdo está em conformidade com as diretrizes do perfil, sem jargões, mantendo o tom informativo e respeitando as restrições de publicidade da OAB e de formatação (sem travessões e sem excesso de emojis na legenda)."
+  ],
+  "provedor": "gemini"
+}
