@@ -1346,7 +1346,7 @@
     "aguardando_instrucao": false
   },
   "P20261204-073751-8632": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-04T07:37:53.289192-03:00",
     "lote": "L20261204-072336-cce0",
     "indice": 0,
@@ -1365,6 +1365,8 @@
       "publicacoes/P20261204-073751-8632/slide06.png"
     ],
     "story": "publicacoes/P20261204-073751-8632/story.png",
-    "msg_id": 694
+    "msg_id": 694,
+    "publicar_em": "2026-12-14T11:30:00-03:00",
+    "aprovado_em": "2026-12-04T07:38:09.997343-03:00"
   }
 }
