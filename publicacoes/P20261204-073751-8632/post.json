@@ -1,0 +1,53 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "POLÊMICA DA SEMANA",
+      "titulo": "O caso dos nomes das mulheres afegãs e o boato",
+      "destaque": "boato",
+      "subtitulo": "Entenda o que aconteceu e como a desinformação se espalha."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A origem da história",
+      "corpo": "Notícias recentes trouxeram relatos sobre a suposta proibição de divulgar nomes de mulheres afegãs em locais públicos. O caso gerou grande repercussão internacional e forte comoção nas redes sociais."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Onde está o boato",
+      "corpo": "Especialistas em checagem de fatos apontaram que partes importantes da história foram distorcidas ao serem traduzidas e compartilhadas, criando uma narrativa imprecisa sobre a situação real."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O perigo da desinformação",
+      "corpo": "Informações falsas desviam a atenção da gravidade do problema real que as mulheres enfrentam no Afeganistão, dificultando o apoio internacional correto."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como se proteger",
+      "itens": [
+        "Verifique a notícia em portais confiáveis antes de compartilhar.",
+        "Desconfie de textos dramáticos sem fontes oficiais citadas."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Cheque sempre a fonte da informação",
+        "Evite repassar conteúdos duvidosos"
+      ],
+      "cta": "Compartilhe este post para conscientizar mais pessoas."
+    }
+  ],
+  "legenda": "Histórias falsas nas redes sociais podem atrapalhar causas reais e gerar confusão. Antes de repassar qualquer notícia alarmante, vale a pena conferir se os fatos foram confirmados por veículos de imprensa confiáveis.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#ParagrafoUnico #ChecagemDeFatos #InformacaoVeridica",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar o contexto exato das restrições recentes a mulheres no Afeganistão relatadas por agências internacionais de notícias."
+  ],
+  "revisao": [
+    "Aplicados todos os ajustes solicitados pelo advogado: troca da etiqueta 'SEU DIREITO' por 'POLÊMICA DA SEMANA' em todos os slides, alteração do texto do slide 4, verificação da ausência de numeração interna no slide 5 e manutenção do padrão sem travessões ou termos técnicos."
+  ],
+  "provedor": "gemini"
+}

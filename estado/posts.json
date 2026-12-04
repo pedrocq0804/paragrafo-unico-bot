@@ -1323,7 +1323,7 @@
     "aguardando_instrucao": false
   },
   "P20261204-073212-60ab": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-04T07:32:29.736180-03:00",
     "lote": "L20261204-072336-cce0",
     "indice": 0,
@@ -1343,6 +1343,28 @@
     ],
     "story": "publicacoes/P20261204-073212-60ab/story.png",
     "msg_id": 683,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261204-073751-8632": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:37:53.289192-03:00",
+    "lote": "L20261204-072336-cce0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "o caso dos nomes das mulheres afegãs e a desinformação que veio depois"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Histórias falsas nas redes sociais podem atrapalhar causas reais e gerar confusão. Antes de repassar qualquer notícia alarmante, vale a pena conferir se os fatos foram confirmados por veículos de imprensa confiáveis.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#ParagrafoUnico #ChecagemDeFatos #InformacaoVeridica",
+    "imagens": [
+      "publicacoes/P20261204-073751-8632/slide01.png",
+      "publicacoes/P20261204-073751-8632/slide02.png",
+      "publicacoes/P20261204-073751-8632/slide03.png",
+      "publicacoes/P20261204-073751-8632/slide04.png",
+      "publicacoes/P20261204-073751-8632/slide05.png",
+      "publicacoes/P20261204-073751-8632/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-073751-8632/story.png",
+    "msg_id": 694
   }
 }
