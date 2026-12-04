@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "ENTENDA O CASO",
+      "titulo": "O que aconteceu com a linha 634 da Paranapuan",
+      "destaque": "linha 634",
+      "subtitulo": "Entenda as mudanças no transporte público e os seus direitos como passageiro."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A novela da linha 634",
+      "corpo": "Em maio, a prefeitura tirou a linha da Paranapuan por falta de segurança. Em agosto, a justiça negou a volta da empresa. Em novembro, a Mobi-Rio saiu e o Consórcio Internorte assumiu com outras viações."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A lei do serviço público",
+      "corpo": "O transporte precisa ser adequado, regular e contínuo, conforme a Lei de Concessões. Como é um serviço essencial, a Constituição garante o atendimento eficiente à população."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A responsabilidade é objetiva",
+      "corpo": "A empresa responde pelos danos causados aos passageiros independentemente de culpa. Basta provar o problema ocorrido e o prejuízo sofrido, sem precisar comprovar culpa da viação."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como registrar o problema",
+      "itens": [
+        "Guarde o extrato do Jaé ou RioCard com horário e linha",
+        "Anote o número de ordem na lateral do ônibus",
+        "Registre reclamação na Central 1746 da prefeitura"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Quem opera hoje?",
+      "itens": [
+        "O Consórcio Internorte assumiu a linha",
+        "Empresas como Ideal e Pavunense ajudam no trajeto",
+        "Salve e compartilhe para informar outros passageiros"
+      ],
+      "cta": "Compartilhe este post com quem pega ônibus no Rio."
+    }
+  ],
+  "legenda": "A linha 634 passou por várias mudanças recentes no Rio de Janeiro, desde intervenções da prefeitura até decisões judiciais que trocaram a empresa operadora. Quem depende do transporte público tem direito a um serviço contínuo e seguro, com regras claras de responsabilidade das viações em caso de falhas. Conteúdo informativo. Não substitui consulta a um advogado. #TransportePublico #RioDeJaneiro #DireitoDoConsumidor",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.",
+    "Confirmar a cronologia exata das decisões judiciais sobre a linha 634 da Paranapuan nos meses de maio, agosto e novembro.",
+    "Verificar os números exatos dos artigos citados aplicados ao caso concreto do transporte municipal do Rio."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

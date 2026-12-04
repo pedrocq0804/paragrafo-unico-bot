@@ -1184,7 +1184,7 @@
     "aprovado_em": "2026-12-03T20:08:25.260337-03:00"
   },
   "P20261204-070047-59e0": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-04T07:01:12.499686-03:00",
     "lote": "L20261204-070040-dbe9",
     "indice": 0,
@@ -1203,6 +1203,28 @@
     ],
     "story": "publicacoes/P20261204-070047-59e0/story.png",
     "msg_id": 619,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261204-070505-f523": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T07:05:07.508014-03:00",
+    "lote": "L20261204-070040-dbe9",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Paranapuã VS Prefeitura do Rio: transporte público em foque"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A linha 634 passou por várias mudanças recentes no Rio de Janeiro, desde intervenções da prefeitura até decisões judiciais que trocaram a empresa operadora. Quem depende do transporte público tem direito a um serviço contínuo e seguro, com regras claras de responsabilidade das viações em caso de falhas. Conteúdo informativo. Não substitui consulta a um advogado. #TransportePublico #RioDeJaneiro #DireitoDoConsumidor",
+    "imagens": [
+      "publicacoes/P20261204-070505-f523/slide01.png",
+      "publicacoes/P20261204-070505-f523/slide02.png",
+      "publicacoes/P20261204-070505-f523/slide03.png",
+      "publicacoes/P20261204-070505-f523/slide04.png",
+      "publicacoes/P20261204-070505-f523/slide05.png",
+      "publicacoes/P20261204-070505-f523/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-070505-f523/story.png",
+    "msg_id": 630
   }
 }
