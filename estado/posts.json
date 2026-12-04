@@ -1233,7 +1233,7 @@
     "story_id": "18029289572933452"
   },
   "P20261204-070635-dff5": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-04T07:06:37.019835-03:00",
     "lote": "L20261204-063047-561a",
     "indice": 0,
@@ -1250,6 +1250,8 @@
       "publicacoes/P20261204-070635-dff5/slide04.png"
     ],
     "story": "publicacoes/P20261204-070635-dff5/story.png",
-    "msg_id": 640
+    "msg_id": 640,
+    "publicar_em": "2026-12-13T19:30:00-03:00",
+    "aprovado_em": "2026-12-04T07:22:56.925119-03:00"
   }
 }
