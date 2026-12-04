@@ -1,16 +1,4 @@
 {
-  "L20261130-204653-e6b7": {
-    "criado_em": "2026-11-30T20:46:53.586568-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "fui roubado e usaram o meu celular pra contratar empréstimos não autorizados o que fazer",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-204930-3d70": {
     "criado_em": "2026-11-30T20:49:30.140155-03:00",
     "pautas": [
@@ -1101,6 +1089,18 @@
       {
         "quadro": "SEU_DIREITO",
         "titulo": "o caso dos nomes das mulheres afegãs e a desinformação que veio depois",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
+      }
+    ]
+  },
+  "L20261204-094131-4bb3": {
+    "criado_em": "2026-12-04T09:41:31.467422-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Aposentadoria em 2027: o que muda nas regras do INSS a partir de 1º de janeiro, quem é afetado pelas regras de transição da Reforma da Previdência e como garantir o direito adquirido ainda em 2026.",
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []

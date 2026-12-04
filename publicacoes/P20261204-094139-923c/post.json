@@ -1,0 +1,59 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "INSS 2027",
+      "titulo": "Aposentadoria vai mudar em 1º de janeiro de 2027",
+      "destaque": "2027",
+      "subtitulo": "Entenda as novas idades e pontos exigidos pelas regras de transição da Previdência."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda em 2027?",
+      "corpo": "A Reforma da Previdência de 2019 criou regras de transição que sobem um pouco a cada ano. Em 1º de janeiro de 2027, a idade mínima e a pontuação exigidas para algumas modalidades vão ficar mais exigentes para quem ainda não atingiu os requisitos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Regra dos pontos",
+      "itens": [
+        "Soma da sua idade com o seu tempo de contribuição.",
+        "A cada ano, a exigência sobe 1 ponto.",
+        "Em 2027, o total necessário para mulheres e homens será maior que em 2026."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Idade mínima na transição",
+      "itens": [
+        "Algumas regras exigem idade progressiva.",
+        "Isso significa que o limite de idade sobe 6 meses a cada ano.",
+        "Em 2027, será preciso ter mais meses de idade do que era exigido em 2026."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é direito adquirido?",
+      "corpo": "Se você já cumpriu todos os requisitos para se aposentar pelas regras de 2026 ou anteriores, esse direito é seu. Mesmo que mude o ano, você pode pedir o benefício depois, pois as regras antigas continuam valendo para quem já completou o direito antes da mudança."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora?",
+      "itens": [
+        "Confira seu CNIS, o extrato de contribuições do INSS.",
+        "Simule seu tempo no aplicativo Meu INSS.",
+        "Organize documentos que faltem no seu histórico."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "As regras de transição da aposentadoria mudam todos os anos, e em 1º de janeiro de 2027 novos requisitos entram em vigor para quem busca o benefício pelo INSS. Vale a pena conferir o extrato de contribuições e verificar se você já preencheu os requisitos antes da virada do ano para garantir seu direito adquirido. Conteúdo informativo. Não substitui consulta a um advogado. #INSS #Aposentadoria #DireitoPrevidenciario #PrevidenciaSocial",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.",
+    "Confirmar a pontuação exata exigida para a regra de transição de pontos no ano de 2027 para homens e mulheres.",
+    "Confirmar a idade mínima exata exigida para a regra da idade progressiva em 2027."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}

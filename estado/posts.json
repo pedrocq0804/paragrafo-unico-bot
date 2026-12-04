@@ -1368,5 +1368,27 @@
     "msg_id": 694,
     "publicar_em": "2026-12-14T11:30:00-03:00",
     "aprovado_em": "2026-12-04T07:38:09.997343-03:00"
+  },
+  "P20261204-094139-923c": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T09:41:54.962871-03:00",
+    "lote": "L20261204-094131-4bb3",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Aposentadoria em 2027: o que muda nas regras do INSS a partir de 1º de janeiro, quem é afetado pelas regras de transição da Reforma da Previdência e como garantir o direito adquirido ainda em 2026."
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "As regras de transição da aposentadoria mudam todos os anos, e em 1º de janeiro de 2027 novos requisitos entram em vigor para quem busca o benefício pelo INSS. Vale a pena conferir o extrato de contribuições e verificar se você já preencheu os requisitos antes da virada do ano para garantir seu direito adquirido. Conteúdo informativo. Não substitui consulta a um advogado. #INSS #Aposentadoria #DireitoPrevidenciario #PrevidenciaSocial",
+    "imagens": [
+      "publicacoes/P20261204-094139-923c/slide01.png",
+      "publicacoes/P20261204-094139-923c/slide02.png",
+      "publicacoes/P20261204-094139-923c/slide03.png",
+      "publicacoes/P20261204-094139-923c/slide04.png",
+      "publicacoes/P20261204-094139-923c/slide05.png",
+      "publicacoes/P20261204-094139-923c/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-094139-923c/story.png",
+    "msg_id": 705
   }
 }
