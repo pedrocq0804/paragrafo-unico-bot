@@ -1,16 +1,4 @@
 {
-  "L20261130-204930-3d70": {
-    "criado_em": "2026-11-30T20:49:30.140155-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "recebi um Pix por engano tenho que devolver?",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261130-205545-f8aa": {
     "criado_em": "2026-11-30T20:55:45.400199-03:00",
     "pautas": [
@@ -1104,6 +1092,80 @@
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []
+      }
+    ]
+  },
+  "L20261204-143046-1bbc": {
+    "criado_em": "2026-12-04T14:30:46.365602-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Parentesco e guarda das cinzas",
+        "angulo": "Explicar que parentesco por si só não garante o direito de ficar com as cinzas de um familiar falecido, pois a vontade expressa em vida pelo falecido deve prevalecer.",
+        "por_que_agora": "Decisão recente da Justiça destacou que restos mortais não são patrimônio econômico e exigem respeito à vontade de quem partiu.",
+        "noticia_ids": [
+          "e21721932e98b159"
+        ],
+        "noticias": [
+          {
+            "id": "e21721932e98b159",
+            "fonte": "Conjur",
+            "titulo": "Parentesco não garante, por si só, guarda das cinzas de falecido",
+            "resumo": "O parentesco com um falecido não permite automaticamente ter a guarda das cinzas da pessoa morta. A urna e os restos mortais não são patrimônio econômico, e seu destino deve respeitar a eventual manifestação de vontade do falecido. Com esse entendimento, o juiz Fernando Seara Hickel, da Vara de Sucessões e Registros Públicos da Comarca […] O post Parentesco não garante, por si só, guarda das cinza",
+            "link": "https://conjur.com.br/2026-dez-04/parentesco-nao-garante-por-si-so-guarda-das-cinzas-de-falecido/",
+            "data": "2026-12-04T14:45:26+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Exigência de Imposto de Renda para saque de cripto",
+        "angulo": "Esclarecer se plataformas ou órgãos podem condicionar a liberação de saques em dinheiro à apresentação de declarações fiscais recentes.",
+        "por_que_agora": "A Justiça afastou recentemente a exigência de declaração de IR como condição para liberar saques de valores mantidos em criptoativos.",
+        "noticia_ids": [
+          "4ae5c546bcc1bf05"
+        ],
+        "noticias": [
+          {
+            "id": "4ae5c546bcc1bf05",
+            "fonte": "Conjur",
+            "titulo": "Juiz afasta exigência de declaração de IR para saques por criptoativos",
+            "resumo": "A 22ª Vara Cível de Brasília declarou abusiva a exigência da Declaração de Imposto de Renda Pessoa Física (DIRPF) de 2026 como condição para a liberação de saque em reais de valores mantidos por uma advogada em uma plataforma de criptoativos. O juiz confirmou a tutela de urgência concedida anteriormente e determinou que a restrição […] O post Juiz afasta exigência de declaração de IR para saques p",
+            "link": "https://conjur.com.br/2026-dez-04/justica-considera-abusiva-exigencia-de-ir-para-saque-criptoativos/",
+            "data": "2026-12-04T16:02:17+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Fim da escala 6x1 e novas jornadas",
+        "angulo": "Orientar sobre a transição para a nova jornada semanal e as regras específicas para categorias com regimes especiais publicadas pelo governo.",
+        "por_que_agora": "O Ministério do Trabalho publicou novas portarias detalhando regras para jornadas especiais de trabalho com o avanço do fim da escala 6x1.",
+        "noticia_ids": [
+          "37965c26fd44f1b1",
+          "2af1cc13690be275"
+        ],
+        "noticias": [
+          {
+            "id": "37965c26fd44f1b1",
+            "fonte": "g1 Economia",
+            "titulo": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
+            "resumo": "O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialistas, operadores de telemarketing e trabalhadores da mineração. A medida faz parte da regulamentação do fim da escala 6x1, que prevê a redução gradual da jornada de trabalho de 44 p",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml",
+            "data": "2026-12-04T11:38:13+00:00"
+          },
+          {
+            "id": "2af1cc13690be275",
+            "fonte": "Folha Mercado",
+            "titulo": "Veja o que muda para telemarketing, petroleiro, caminhoneiro e mais 9 profissões com o fim da escala 6x1",
+            "resumo": "O MTE ( Ministério do Trabalho e Emprego) publicou nova portaria sobre o fim da escala 6x1 , com regulamentações para 12 categorias com jornadas especiais de trabalho. A partir de 16 de dezembro, a carga horária no país deve cair de 44 horas para 42 horas, com dois descansos remunerados por semana, sem redução de salário. Leia mais (12/04/2026 - 13h52)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml",
+            "data": "2026-12-04T16:52:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
