@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DNA",
+      "titulo": "Recusa de DNA gera presunção de paternidade",
+      "destaque": "presunção de paternidade",
+      "subtitulo": "Saiba o que acontece quando o suposto pai se nega a fazer o exame na Justiça."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Ninguém é obrigado a doar",
+      "corpo": "O juiz determina a realização do exame, mas ninguém pode ser obrigado a fornecer material genético à força. Como a coleta exige a colaboração da pessoa, a lei criou uma consequência para a recusa."
+    },
+    {
+      "tipo": "lei",
+      "citacao": "Na ação de investigação de paternidade, a recusa do réu a submeter-se ao exame de DNA gerará a presunção de paternidade.",
+      "referencia": "Lei nº 8.560/92, art. 2º-A e Súmula 301 do STJ"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona na prática",
+      "itens": [
+        "A recusa injustificada faz presumir que a paternidade é verdadeira.",
+        "Essa presunção é relativa e admite prova em contrário no processo.",
+        "Desde 2021, a recusa de parentes consanguíneos do suposto pai falecido também gera presunção."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "As provas do processo",
+      "corpo": "A presunção gerada pela recusa não funciona sozinha. O juiz avalia essa atitude em conjunto com as outras provas reunidas no processo para tomar a decisão final."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Procure um advogado ou a Defensoria Pública para orientações.",
+        "Reúna provas que demonstrem o relacionamento entre as partes."
+      ],
+      "cta": "Compartilhe este conteúdo para informar mais pessoas sobre este direito."
+    }
+  ],
+  "legenda": "A recusa em fazer o exame de DNA na Justiça gera consequências importantes para o processo de investigação de paternidade. A lei estabelece que a negativa injustificada faz presumir a paternidade, mas essa é uma presunção que pode ser contestada com outras provas. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDeFamilia #DNA",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-04/recusa-a-submeter-se-a-exame-de-dna-justifica-paternidade-presumida/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da Súmula 301 do STJ e do art. 2º-A da Lei 8.560/92 alterado pela Lei 14.138/2021.",
+    "Verificar se a decisão da 1ª Vara Cível de Porto União está integralmente alinhada com a jurisprudência atual do STJ sobre a relatividade da presunção."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
