@@ -1,0 +1,51 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Justiça",
+      "titulo": "Recusa de DNA gera paternidade presumida",
+      "destaque": "paternidade presumida",
+      "subtitulo": "Entenda o que acontece quando alguém se nega a fazer o teste."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra do teste",
+      "corpo": "O exame de DNA é a forma mais segura de confirmar um vínculo familiar. Na Justiça, o juiz pode ordenar que a coleta seja feita para esclarecer a verdade dos fatos em um processo."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "E se houver recusa?",
+      "itens": [
+        "Faltar sem justificativa à coleta de DNA não resolve o problema.",
+        "A recusa faz a Justiça presumir que o pedido é verdadeiro.",
+        "A decisão usa essa ausência junto com as provas do processo."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Não é automático",
+      "corpo": "A presunção não significa que basta recusar para o caso acabar. O juiz avalia as outras provas apresentadas pela mãe ou pelo filho para confirmar a decisão com segurança."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Salve este post para consultar depois.",
+        "Compartilhe com quem precisa saber disso."
+      ],
+      "cta": "Compartilhe informação jurídica de qualidade."
+    }
+  ],
+  "legenda": "Recusar o teste de DNA na Justiça tem consequências sérias. Quando o suposto pai falta sem justificativa à coleta de material genético, a lei permite que a paternidade seja presumida verdadeira, desde que haja outras provas no processo.\n\nConteúdo informativo. Não substitui consulta a um advogado. \n\n#DireitoDeFamilia #ParagrafoUnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-04/recusa-a-submeter-se-a-exame-de-dna-justifica-presumida/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da Súmula 301 do STJ sobre a recusa ao exame de DNA e a presunção de paternidade."
+  ],
+  "revisao": [
+    "Nenhuma alteração foi necessária, pois o texto original já estava preciso, sem menção indevida a decisões isoladas e respeitando todas as regras de linguagem simples e vedações da OAB."
+  ],
+  "provedor": "gemini"
+}

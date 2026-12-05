@@ -1496,5 +1496,26 @@
     "link": "https://www.instagram.com/p/DgjH57CDaE-/",
     "publicado_em": "2026-12-04T22:41:56.909710-03:00",
     "story_id": "18365209996221662"
+  },
+  "P20261204-224223-62ee": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T22:42:25.225517-03:00",
+    "lote": "L20261204-203543-3381",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Recusa de DNA gera presunção de paternidade"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Recusar o teste de DNA na Justiça tem consequências sérias. Quando o suposto pai falta sem justificativa à coleta de material genético, a lei permite que a paternidade seja presumida verdadeira, desde que haja outras provas no processo.\n\nConteúdo informativo. Não substitui consulta a um advogado. \n\n#DireitoDeFamilia #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261204-224223-62ee/slide01.png",
+      "publicacoes/P20261204-224223-62ee/slide02.png",
+      "publicacoes/P20261204-224223-62ee/slide03.png",
+      "publicacoes/P20261204-224223-62ee/slide04.png",
+      "publicacoes/P20261204-224223-62ee/slide05.png"
+    ],
+    "story": "publicacoes/P20261204-224223-62ee/story.png",
+    "msg_id": 766
   }
 }
