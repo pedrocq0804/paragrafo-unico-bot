@@ -1546,5 +1546,27 @@
     "msg_id": 777,
     "publicar_em": "2026-12-15T19:30:00-03:00",
     "aprovado_em": "2026-12-04T22:44:33.404339-03:00"
+  },
+  "P20261205-152202-c10a": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-05T15:22:25.074502-03:00",
+    "lote": "L20261205-152129-86c0",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "O que acontece com bens apreendidos em operações policiais?"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Você sabe o que acontece com carros, celulares e outros objetos apreendidos em operações policiais? A regra geral é que esses itens servem como prova e ficam guardados durante as investigações. Em alguns casos, a polícia pode pedir autorização judicial para usar esses bens de forma provisória, evitando que eles estraguem parados nos depósitos. No entanto, o uso antecipado não significa que o dono perdeu o item. Se a pessoa for absolvida ao final do processo, o bem deve ser devolvido. A perda definitiva só ocorre se houver condenação com trânsito em julgado e se a Justiça determinar o confisco. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoPenal #ParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261205-152202-c10a/slide01.png",
+      "publicacoes/P20261205-152202-c10a/slide02.png",
+      "publicacoes/P20261205-152202-c10a/slide03.png",
+      "publicacoes/P20261205-152202-c10a/slide04.png",
+      "publicacoes/P20261205-152202-c10a/slide05.png",
+      "publicacoes/P20261205-152202-c10a/slide06.png"
+    ],
+    "story": "publicacoes/P20261205-152202-c10a/story.png",
+    "msg_id": 792
   }
 }

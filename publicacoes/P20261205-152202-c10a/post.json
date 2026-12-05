@@ -1,0 +1,69 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Bens apreendidos",
+      "titulo": "O que acontece com os bens apreendidos na polícia?",
+      "destaque": "bens apreendidos",
+      "subtitulo": "Entenda a diferença entre guardar provisoriamente e perder em definitivo após a Justiça julgar o caso."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O papel da apreensão",
+      "corpo": "Quando a polícia faz uma operação, celulares, carros e outros objetos são recolhidos para servir de prova no processo ou para garantir que haja recursos para eventuais reparações no futuro."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Uso provisório",
+      "itens": [
+        "A polícia pode usar alguns bens apreendidos antes do fim do processo?",
+        "Sim, desde que haja autorização expressa da Justiça para uso em serviço público.",
+        "Isso evita que o objeto estrague parado no depósito."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "E se a pessoa for absolvida?",
+      "itens": [
+        "Se o dono for absolvido ao final do processo, o que acontece?",
+        "O bem deve ser devolvido ao dono no estado em que se encontra.",
+        "Se houve autorização judicial de uso e o bem sofreu desgaste além do normal, a discussão sobre eventuais reparos depende de cada caso."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O confisco definitivo",
+      "itens": [
+        "Quando a pessoa é condenada com trânsito em julgado, ou seja, sem possibilidade de novos recursos, o bem é perdido.",
+        "Ele passa a pertencer definitivamente ao Estado.",
+        "O dinheiro arrecadado costuma ser destinado a fundos de combate ao crime."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Resumo prático",
+      "itens": [
+        "Bens apreendidos servem como prova na investigação.",
+        "O uso pela polícia antes da condenação é provisório e exige autorização judicial.",
+        "A perda definitiva só ocorre após a condenação definitiva na Justiça."
+      ],
+      "cta": "Salve este post para entender como funciona a lei."
+    }
+  ],
+  "legenda": "Você sabe o que acontece com carros, celulares e outros objetos apreendidos em operações policiais? A regra geral é que esses itens servem como prova e ficam guardados durante as investigações. Em alguns casos, a polícia pode pedir autorização judicial para usar esses bens de forma provisória, evitando que eles estraguem parados nos depósitos. No entanto, o uso antecipado não significa que o dono perdeu o item. Se a pessoa for absolvida ao final do processo, o bem deve ser devolvido. A perda definitiva só ocorre se houver condenação com trânsito em julgado e se a Justiça determinar o confisco. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoPenal #ParágrafoÚnico",
+  "fontes": [
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/05/aparelhos-de-academia-operacao.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "Confirmar os requisitos legais exatos para uso antecipado de bens apreendidos conforme o Código de Processo Penal e leis de drogas ou lavagem de dinheiro aplicáveis ao caso concreto."
+  ],
+  "revisao": [
+    "Substituído 'pagar eventuais dívidas e multas' por 'eventuais reparações' no slide 2 para maior precisão jurídica.",
+    "Adicionado 'expressa' e 'em serviço público' no slide 3 para detalhar o uso provisório autorizado.",
+    "Adicionada condição sobre desgaste e especificou-se que a discussão depende de cada caso no slide 4.",
+    "Substituído 'de forma definitiva' por 'com trânsito em julgado, ou seja, sem possibilidade de novos recursos' no slide 5 para explicar corretamente o termo jurídico de forma simples.",
+    "Removido um emoji excedente na legenda para respeitar o limite máximo de 2 emojis."
+  ],
+  "provedor": "gemini"
+}
