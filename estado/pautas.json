@@ -1,69 +1,4 @@
 {
-  "L20261201-143057-eafd": {
-    "criado_em": "2026-12-01T14:30:57.464159-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Débito automático de empréstimo",
-        "angulo": "Explicar que o banco não pode manter descontos automáticos ou usar o cheque especial para pagar dívidas se o cliente cancelar expressamente a autorização.",
-        "por_que_agora": "Decisão recente destacou que o correntista pode revogar o aval para cobranças automáticas a qualquer momento.",
-        "noticia_ids": [
-          "33d94b45718c2ca3"
-        ],
-        "noticias": [
-          {
-            "id": "33d94b45718c2ca3",
-            "fonte": "Conjur",
-            "titulo": "Banco não pode manter débito automático de crédito rural sem aval do cliente",
-            "resumo": "A revogação expressa de autorização do correntista para o débito automático de dívidas bancárias impede a continuidade dos descontos. A partir do pedido do cliente, a instituição financeira não pode mais debitar parcelas de crédito rural nem usar limites de cheque especial para a amortização forçada do saldo. Com base neste entendimento, o juiz Danilo […] O post Banco não pode manter débito automá",
-            "link": "https://conjur.com.br/2026-dez-01/banco-nao-pode-debitar-credito-rural-em-conta-se-cliente-revoga-autorizacao/",
-            "data": "2026-12-01T15:44:22+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Usucapião entre pais e filhos",
-        "angulo": "Esclarecer se é possível usar a usucapião para transferir imóvel entre familiares no planejamento sucessório, afastando mitos comuns.",
-        "por_que_agora": "Debate jurídico recente discutiu os limites desse instituto em reuniões de planejamento patrimonial.",
-        "noticia_ids": [
-          "9791900e808e3c4f"
-        ],
-        "noticias": [
-          {
-            "id": "9791900e808e3c4f",
-            "fonte": "Conjur",
-            "titulo": "O STJ e a usucapião entre pais e filhos no planejamento sucessório",
-            "resumo": "Em reuniões de planejamento patrimonial, uma ideia surge com frequência. O filho mora há 20 anos no apartamento dos pais. Não seria mais simples reconhecer a usucapião do que fazer uma doação, recolher o ITCMD e depois lidar com a colação no inventário? A usucapião é modo originário de aquisição e não envolve transmissão da […] O post O STJ e a usucapião entre pais e filhos no planejamento sucessó",
-            "link": "https://conjur.com.br/2026-dez-01/o-stj-e-a-usucapiao-entre-pais-e-filhos-no-planejamento-sucessorio/",
-            "data": "2026-12-01T16:22:20+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Barulho e isolamento acústico",
-        "angulo": "Mostrar que colocar isolamento acústico depois não elimina o dever de indenizar vizinhos por perturbação do sossego anterior.",
-        "por_que_agora": "Tribunal de Justiça manteve condenação de templo religioso por barulho excessivo mesmo após adequações.",
-        "noticia_ids": [
-          "b36b8216c895fc8c"
-        ],
-        "noticias": [
-          {
-            "id": "b36b8216c895fc8c",
-            "fonte": "Conjur",
-            "titulo": "Isolamento acústico posterior não barra indenização por perturbação do sossego",
-            "resumo": "A 27ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo condenou um templo de umbanda a pagar o total de R$ 10 mil a três moradores vizinhos por danos morais decorrentes da perturbação do sossego. Por unanimidade, o colegiado manteve a sentença proferida pelo Foro Regional VI – Penha de França, da Comarca […] O post Isolamento acústico posterior não barra indenização por perturbação do",
-            "link": "https://conjur.com.br/2026-dez-01/posterior-adequacao-acustica-nao-afasta-indenizacao-por-perturbacao-do-sossego/",
-            "data": "2026-12-01T13:15:53+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261201-210845-9611": {
     "criado_em": "2026-12-01T21:08:45.090810-03:00",
     "pautas": [
@@ -1262,6 +1197,63 @@
             "resumo": "Uma decisão do tribunal do Júri contrária ao conjunto probatório pode ser anulada para a realização de um novo julgamento, nos termos do artigo 593, parágrafo 3º do Código de Processo Penal. Com esse entendimento, a 8ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo anulou a absolvição do policial Henrique Velozo, […] O post Decisão do júri pode ser anulada se veredito contrariar co",
             "link": "https://conjur.com.br/2026-dez-05/decisao-do-juri-pode-ser-anulada-se-veredito-contrariar-provas/",
             "data": "2026-12-05T16:13:50+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261205-152129-86c0": {
+    "criado_em": "2026-12-05T15:21:29.780523-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Hoje é o 5º dia útil: prazo para a empresa pagar o salário do mês anterior",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "O 5º dia útil de 12/2026 é 05/12/2026.",
+          "CLT, art. 459, § 1º: o salário mensal deve ser pago até o 5º dia útil do mês seguinte.",
+          "Na contagem para pagamento de salário, o sábado conta como dia útil; domingos e feriados, não (entendimento do Ministério do Trabalho)."
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "OAB no STF contra o sigilo de 100 anos",
+        "angulo": "Explicar o que diz a Lei de Acesso à Informação sobre documentos públicos, quais são as regras para restringir dados pessoais e quando o sigilo pode ser aplicado.",
+        "por_que_agora": "O Conselho Federal da OAB protocolou uma ação no Supremo Tribunal Federal para questionar o uso indiscriminado do sigilo de 100 anos.",
+        "noticia_ids": [
+          "d0e0d050d6903326"
+        ],
+        "noticias": [
+          {
+            "id": "d0e0d050d6903326",
+            "fonte": "Conjur",
+            "titulo": "OAB vai ao STF contra ‘uso indiscriminado’ do sigilo de 100 anos",
+            "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil (CFOAB) propôs, na última sexta-feira (4/12), uma ação no Supremo Tribunal Federal para impedir a aplicação automática do artigo 31, parágrafo 1º, inciso I, da Lei de Acesso à Informação (LAI), que permite restringir o acesso a documentos públicos por até 100 anos com base na […] O post OAB vai ao STF contra ‘uso indiscriminado’ do sigilo de 100 ",
+            "link": "https://conjur.com.br/2026-dez-05/oab-vai-ao-stf-contra-uso-indiscriminado-do-sigilo-de-100-anos/",
+            "data": "2026-12-05T17:28:47+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "O que acontece com bens apreendidos em operações policiais?",
+        "angulo": "Esclarecer qual é o destino jurídico de bens e equipamentos apreendidos em operações contra o crime, explicando a diferença entre a guarda provisória e o confisco definitivo após a condenação.",
+        "por_que_agora": "A repercussão da transferência de equipamentos de musculação apreendidos para uso de uma academia de polícia.",
+        "noticia_ids": [
+          "780dbd18033620c3"
+        ],
+        "noticias": [
+          {
+            "id": "780dbd18033620c3",
+            "fonte": "g1",
+            "titulo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI",
+            "resumo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI Divulgação/SSP-PI Equipamentos de musculação apreendidos durante a operação contra um grupo criminoso que movimentou cerca de R$ 300 milhões, passaram a integrar a Academia de Polícia Civil do Piauí. O material foi transferido para a corporação na noite de sexta-feira (4), após decisão ",
+            "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/aparelhos-de-academia-operacao.ghtml",
+            "data": "2026-12-05T18:07:12+00:00"
           }
         ],
         "provedor": "gemini"
