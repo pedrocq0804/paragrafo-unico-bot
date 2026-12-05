@@ -1470,5 +1470,26 @@
     "msg_id": 745,
     "publicar_em": "2026-12-15T11:30:00-03:00",
     "aprovado_em": "2026-12-04T22:39:20.524880-03:00"
+  },
+  "P20261204-224044-986a": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T22:41:02.591271-03:00",
+    "lote": "L20261204-224031-fef3",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Terminou namoro? Saiba como recuperar bens na posse do(a) ex"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Terminou o namoro e alguns pertences ficaram na casa do outro? A regra básica é que presentes definitivos continuam com quem recebeu, mas itens emprestados devem ser devolvidos. O caminho ideal é conversar e tentar resolver de forma amigável. Nunca tente recuperar os objetos invadindo a casa ou usando a força, pois isso pode gerar grandes problemas legais. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDeFamília #ParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261204-224044-986a/slide01.png",
+      "publicacoes/P20261204-224044-986a/slide02.png",
+      "publicacoes/P20261204-224044-986a/slide03.png",
+      "publicacoes/P20261204-224044-986a/slide04.png",
+      "publicacoes/P20261204-224044-986a/slide05.png"
+    ],
+    "story": "publicacoes/P20261204-224044-986a/story.png",
+    "msg_id": 755
   }
 }

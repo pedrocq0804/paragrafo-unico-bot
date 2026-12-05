@@ -1,69 +1,4 @@
 {
-  "L20261201-042307-f9b2": {
-    "criado_em": "2026-12-01T04:23:07.306515-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Notebook leiloado sem limpeza",
-        "angulo": "Explicar os direitos de proteção de dados e privacidade quando equipamentos com informações pessoais são repassados a terceiros, segundo a LGPD.",
-        "por_que_agora": "A divulgação de que notebooks de uma empresa foram leiloados sem a devida limpeza de dados de clientes e funcionários.",
-        "noticia_ids": [
-          "47fb248e96708428"
-        ],
-        "noticias": [
-          {
-            "id": "47fb248e96708428",
-            "fonte": "Folha Mercado",
-            "titulo": "Notebooks do Will Bank vão a leilão do Master sem limpeza de dados",
-            "resumo": "Ao menos quatro notebooks dos escritórios do Will Bank foram leiloados sem passar por limpeza de dados e, portanto, com risco de exposição de informações de clientes, segundo especialistas. Um influenciador que disse ter comprado um lote dos equipamentos em leilão do Banco Master mostrou, em vídeo, a tela de bloqueio das máquinas ainda com papel de parede e nomes de ex-funcionários do Will Bank. L",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/notebooks-do-will-bank-vao-a-leilao-do-master-sem-limpeza-de-dados.shtml",
-            "data": "2026-12-01T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Quinto dia útil de dezembro",
-        "angulo": "Lembrar o prazo limite da CLT para o pagamento do salário de novembro, detalhando como funciona a contagem quando o dia cai no sábado.",
-        "por_que_agora": "O quinto dia útil do mês de dezembro de 2026 cai no sábado, dia 5.",
-        "noticia_ids": [
-          "29b2b11d3d8bf190"
-        ],
-        "noticias": [
-          {
-            "id": "29b2b11d3d8bf190",
-            "fonte": "g1 Economia",
-            "titulo": "Quinto dia útil de dezembro de 2026: veja a data do pagamento",
-            "resumo": "Carteira de trabalho Geraldo Bubniak/AEN Para quem trabalha com carteira assinada, o quinto dia útil de dezembro de 2026 cai no sábado, dia 5. A data é o prazo máximo para o pagamento do salário referente ao mês anterior, novembro, conforme as regras da Consolidação das Leis do Trabalho (CLT). 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Na contagem do prazo para o pagamento ",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/quinto-dia-util-de-dezembro-de-2026.ghtml",
-            "data": "2026-12-01T03:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Direitos autorais e inteligência artificial",
-        "angulo": "Esclarecer os limites legais entre a criação humana e o uso de ferramentas de IA para definir a titularidade dos direitos autorais de uma obra.",
-        "por_que_agora": "O debate jurídico atual sobre quem detém os direitos autorais de conteúdos gerados ou desenhados por máquinas.",
-        "noticia_ids": [
-          "9b9a05a141b1be20"
-        ],
-        "noticias": [
-          {
-            "id": "9b9a05a141b1be20",
-            "fonte": "Conjur",
-            "titulo": "Quem assina o que a máquina desenhou? Limites da proteção de direitos autorais de obras feitas com IA",
-            "resumo": "Imagine uma editora que precisa da imagem de abertura de um livro e a encomenda a duas pessoas. A primeira escreve algumas palavras num gerador de imagens, examina o que volta, escolhe o resultado de que mais gosta e o envia. A segunda parte de desenhos próprios, testa materiais gerados, troca as figuras de lugar […] O post Quem assina o que a máquina desenhou? Limites da proteção de direitos auto",
-            "link": "https://conjur.com.br/2026-nov-30/quem-assina-o-que-a-maquina-desenhou-autoria-humana-e-os-limites-da-protecao-de-obras-feitas-com-ia/",
-            "data": "2026-12-01T00:21:20+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261201-063043-ee9e": {
     "criado_em": "2026-12-01T06:30:43.809694-03:00",
     "pautas": [
@@ -1272,6 +1207,18 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261204-224031-fef3": {
+    "criado_em": "2026-12-04T22:40:31.234237-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Terminou namoro? Saiba como recuperar bens na posse do(a) ex",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
       }
     ]
   }

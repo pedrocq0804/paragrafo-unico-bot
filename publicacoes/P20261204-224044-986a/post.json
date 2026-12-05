@@ -1,0 +1,49 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "Bens no ex: como recuperar o que é seu após o fim",
+      "destaque": "recuperar",
+      "subtitulo": "Entenda o que a lei diz sobre os pertences que ficaram com a outra pessoa."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral para presentes",
+      "corpo": "O que você ganha de presente de forma definitiva, como roupas e livros, passa a ser seu de verdade. Quem terminou a relação não pode exigir a devolução desses itens comuns."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Situações que mudam tudo",
+      "itens": [
+        "Empréstimo de bens: o que foi emprestado deve ser devolvido.",
+        "Bens comuns: compras feitas a dois exigem acerto de contas.",
+        "Joias de família: itens de herança costumam ter regras próprias."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que nunca se deve fazer",
+      "corpo": "Nunca invada a casa do ex ou pegue os bens à força. A lei protege a posse atual e atitudes precipitadas podem gerar problemas na polícia por invasão ou furto."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Faça uma lista detalhada dos seus bens.",
+        "Tente um acordo amigável por mensagem.",
+        "Salve este post para não esquecer as dicas."
+      ],
+      "cta": "Compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Terminou o namoro e alguns pertences ficaram na casa do outro? A regra básica é que presentes definitivos continuam com quem recebeu, mas itens emprestados devem ser devolvidos. O caminho ideal é conversar e tentar resolver de forma amigável. Nunca tente recuperar os objetos invadindo a casa ou usando a força, pois isso pode gerar grandes problemas legais. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDeFamília #ParágrafoÚnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Conferir distinção entre união estável e namoro para partilha de bens mais complexos",
+    "Verificar entendimento local sobre ação de reintegração de posse para bens móveis"
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
