@@ -1,16 +1,4 @@
 {
-  "L20261201-123819-590e": {
-    "criado_em": "2026-12-01T12:38:19.185980-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "importação de vinil e discos de música taxação",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261201-143057-eafd": {
     "criado_em": "2026-12-01T14:30:57.464159-03:00",
     "pautas": [
@@ -1217,6 +1205,63 @@
             "resumo": "Entidades sindicais e representantes patronais avaliaram como um avanço a portaria do Ministério do Trabalho e Emprego que regulamentou jornadas especiais no âmbito do fim da escala 6x1 . Apesar da recepção positiva, representantes de setores como telemarketing, aviação e mineração apontam ressalvas sobre prazos, manutenção de benefícios e limites de exposição a riscos. Leia mais (12/05/2026 - 04h",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml",
             "data": "2026-12-05T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261205-143049-728c": {
+    "criado_em": "2026-12-05T14:30:49.486995-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Hoje é o 5º dia útil: prazo para a empresa pagar o salário do mês anterior",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "O 5º dia útil de 12/2026 é 05/12/2026.",
+          "CLT, art. 459, § 1º: o salário mensal deve ser pago até o 5º dia útil do mês seguinte.",
+          "Na contagem para pagamento de salário, o sábado conta como dia útil; domingos e feriados, não (entendimento do Ministério do Trabalho)."
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim das escusas absolutórias no Código Penal",
+        "angulo": "O STF declarou inconstitucionais os artigos 181 e 182 do Código Penal, que livravam parentes de punição em crimes patrimoniais, como furtos entre familiares.",
+        "por_que_agora": "O Supremo concluiu recentemente o julgamento das ADPFs 1.185 e 1.241, mudando o cenário de crimes cometidos entre parentes.",
+        "noticia_ids": [
+          "8dcc6a5895589dd5"
+        ],
+        "noticias": [
+          {
+            "id": "8dcc6a5895589dd5",
+            "fonte": "Conjur",
+            "titulo": "O fim das escusas absolutórias e os fatos anteriores ao julgamento",
+            "resumo": "No último dia 18 de novembro, o Supremo Tribunal Federal concluiu o julgamento das ADPFs 1.185 e 1.241, propostas pela Associação Nacional dos Membros do Ministério Público (Conamp) e pelo Partido Verde, sob relatoria do ministro Dias Toffoli, e declarou não recepcionados pela Constituição de 1988 os artigo 181 e 182 do Código Penal. Desde […] O post O fim das escusas absolutórias e os fatos anter",
+            "link": "https://conjur.com.br/2026-dez-05/o-fim-das-escusas-absolutorias-e-os-fatos-anteriores-ao-julgamento/",
+            "data": "2026-12-05T16:53:11+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Anulação de decisão do Tribunal do Júri",
+        "angulo": "A Justiça pode anular uma absolvição do Tribunal do Júri e mandar o réu a novo julgamento se a decisão dos jurados for contrária às provas do processo.",
+        "por_que_agora": "O Tribunal de Justiça de São Paulo aplicou essa regra recentemente com base no Código de Processo Penal.",
+        "noticia_ids": [
+          "f6314ff7c9ba17d4"
+        ],
+        "noticias": [
+          {
+            "id": "f6314ff7c9ba17d4",
+            "fonte": "Conjur",
+            "titulo": "Decisão do júri pode ser anulada se veredito contrariar conjunto probatório",
+            "resumo": "Uma decisão do tribunal do Júri contrária ao conjunto probatório pode ser anulada para a realização de um novo julgamento, nos termos do artigo 593, parágrafo 3º do Código de Processo Penal. Com esse entendimento, a 8ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo anulou a absolvição do policial Henrique Velozo, […] O post Decisão do júri pode ser anulada se veredito contrariar co",
+            "link": "https://conjur.com.br/2026-dez-05/decisao-do-juri-pode-ser-anulada-se-veredito-contrariar-provas/",
+            "data": "2026-12-05T16:13:50+00:00"
           }
         ],
         "provedor": "gemini"
