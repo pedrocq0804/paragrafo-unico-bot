@@ -1427,7 +1427,7 @@
     "aprovado_em": "2026-12-04T09:43:14.314349-03:00"
   },
   "P20261204-223607-b36e": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-04T22:36:25.828078-03:00",
     "lote": "L20261204-143046-1bbc",
     "indice": 1,
@@ -1445,6 +1445,28 @@
     ],
     "story": "publicacoes/P20261204-223607-b36e/story.png",
     "msg_id": 734,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261204-223855-c06a": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T22:38:57.223883-03:00",
+    "lote": "L20261204-143046-1bbc",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Exigência de Imposto de Renda para saque de cripto"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A exigência de documentos fiscais por plataformas de criptoativos gerou discussão na Justiça. A 22ª Vara Cível de Brasília considerou abusivo o bloqueio de saque em reais baseado na cobrança de Imposto de Renda antes do prazo legal e sem justificativa diante de outras provas já apresentadas. Vale lembrar que a empresa pode adotar medidas de segurança, mas sem criar exigências desproporcionais. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #Criptomoedas #ImpostoDeRenda #Justiça",
+    "imagens": [
+      "publicacoes/P20261204-223855-c06a/slide01.png",
+      "publicacoes/P20261204-223855-c06a/slide02.png",
+      "publicacoes/P20261204-223855-c06a/slide03.png",
+      "publicacoes/P20261204-223855-c06a/slide04.png",
+      "publicacoes/P20261204-223855-c06a/slide05.png",
+      "publicacoes/P20261204-223855-c06a/slide06.png"
+    ],
+    "story": "publicacoes/P20261204-223855-c06a/story.png",
+    "msg_id": 745
   }
 }

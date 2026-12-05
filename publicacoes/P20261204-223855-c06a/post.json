@@ -1,0 +1,59 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Justiça e Cripto",
+      "titulo": "Plataforma pode exigir Imposto de Renda para saque?",
+      "destaque": "Imposto de Renda",
+      "subtitulo": "Entenda quando a cobrança desse documento pela empresa é considerada abusiva."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que a Justiça decidiu",
+      "corpo": "Segundo notícia da Conjur, a 22ª Vara Cível de Brasília considerou abusiva a exigência da declaração de Imposto de Renda de 2026 como condição para liberar saque em reais de uma cliente, pois a regra não vale para todos os casos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Por que foi abusivo",
+      "itens": [
+        "A plataforma exigiu a declaração de 2026 antes do fim do prazo legal de entrega pela Receita Federal.",
+        "A cliente já havia comprovado a origem dos valores com alvará, ata de audiência, nota fiscal e decisão judicial.",
+        "A empresa não justificou por que esses outros documentos válidos apresentados seriam insuficientes."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A empresa pode pedir documentos?",
+      "corpo": "Sim, empresas podem exigir documentos para cumprir regras de prevenção à lavagem de dinheiro. No entanto, exigências desproporcionais são proibidas quando a origem dos recursos já foi devidamente comprovada."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Indenização e cautela",
+      "itens": [
+        "Nesse caso específico, os pedidos de indenização por danos materiais e morais foram negados pela Justiça.",
+        "Nem toda decisão judicial impede novos recursos, pois a sentença citada ainda pode ser contestada."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Guarde todos os comprovantes e documentos da origem dos seus recursos financeiros.",
+        "Busque orientação jurídica especializada se houver retenção indevida dos seus valores."
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas sobre seus direitos."
+    }
+  ],
+  "legenda": "A exigência de documentos fiscais por plataformas de criptoativos gerou discussão na Justiça. A 22ª Vara Cível de Brasília considerou abusivo o bloqueio de saque em reais baseado na cobrança de Imposto de Renda antes do prazo legal e sem justificativa diante de outras provas já apresentadas. Vale lembrar que a empresa pode adotar medidas de segurança, mas sem criar exigências desproporcionais. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #Criptomoedas #ImpostoDeRenda #Justiça",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-04/justica-considera-abusiva-exigencia-de-ir-para-saque-criptoativos/"
+  ],
+  "pontos_a_verificar": [
+    "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.",
+    "Conferir o número exato do processo na 22ª Vara Cível de Brasília antes de qualquer menção detalhada.",
+    "Verificar se houve interposição de recurso pela plataforma de criptoativos após a decisão de primeira instância."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
