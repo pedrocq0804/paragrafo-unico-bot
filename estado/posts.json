@@ -1472,7 +1472,7 @@
     "aprovado_em": "2026-12-04T22:39:20.524880-03:00"
   },
   "P20261204-224044-986a": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-04T22:41:02.591271-03:00",
     "lote": "L20261204-224031-fef3",
     "indice": 0,
@@ -1490,6 +1490,7 @@
       "publicacoes/P20261204-224044-986a/slide05.png"
     ],
     "story": "publicacoes/P20261204-224044-986a/story.png",
-    "msg_id": 755
+    "msg_id": 755,
+    "publicar_em": "2026-12-04T22:41:25.206800-03:00"
   }
 }
