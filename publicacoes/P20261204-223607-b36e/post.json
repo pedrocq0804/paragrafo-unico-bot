@@ -1,0 +1,50 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Justiça",
+      "titulo": "Imposto de Renda para saque de cripto",
+      "destaque": "cripto",
+      "subtitulo": "Plataforma pode exigir declaração para liberar seu dinheiro?"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O caso recente",
+      "corpo": "A Justiça considerou abusiva a exigência de Imposto de Renda como condição para liberar saques em dinheiro de valores mantidos em criptoativos, segundo decisão recente da 22ª Vara Cível de Brasília em um caso específico."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona",
+      "itens": [
+        "Plataformas podem pedir documentos para evitar fraudes e cumprir regras",
+        "Nesse caso específico, a exigência do Imposto de Renda para o saque foi vista como excessiva",
+        "Cada situação depende das regras da plataforma e da análise da Justiça"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Guarde todos os comprovantes das suas operações",
+        "Tente resolver diretamente com o suporte da plataforma",
+        "Procure orientação jurídica se o saque for retido indevidamente"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem investe em cripto."
+    }
+  ],
+  "legenda": "A exigência de declaração de Imposto de Renda como condição para liberar saques de valores mantidos em plataformas de criptoativos foi considerada abusiva pela Justiça em um caso recente julgado na 22ª Vara Cível de Brasília. Embora empresas possam adotar medidas de segurança e pedir documentos, reter o dinheiro do cliente por falta de um documento específico pode ser considerado ilegal dependendo do caso. Conteúdo informativo. Não substitui consulta a um advogado. #Criptomoedas #ImpostoDeRenda",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-04/justica-considera-abusiva-exigencia-de-ir-para-saque-criptoativos/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da decisão da 22ª Vara Cível de Brasília quanto ao fundamento legal específico utilizado pelo juiz.",
+    "Verificar se há outras decisões semelhantes em tribunais de apelação sobre o mesmo tema."
+  ],
+  "revisao": [
+    "Ajustado o slide 2 para esclarecer que a decisão da 22ª Vara Cível de Brasília ocorreu em um caso específico, evitando generalização indevida (Regra 9).",
+    "Ajustado o slide 3 para indicar que a abusividade foi verificada 'nesse caso específico' e que a análise depende da Justiça, respeitando as regras de rigor jurídico e evitando absolutos.",
+    "Ajustada a legenda para identificar corretamente que a decisão partiu da 22ª Vara Cível de Brasília, conforme o material fornecido (Regra 8)."
+  ],
+  "provedor": "gemini"
+}

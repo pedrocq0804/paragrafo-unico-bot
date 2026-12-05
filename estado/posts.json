@@ -1425,5 +1425,25 @@
     "msg_id": 719,
     "publicar_em": "2026-12-14T19:30:00-03:00",
     "aprovado_em": "2026-12-04T09:43:14.314349-03:00"
+  },
+  "P20261204-223607-b36e": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-04T22:36:25.828078-03:00",
+    "lote": "L20261204-143046-1bbc",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Exigência de Imposto de Renda para saque de cripto"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A exigência de declaração de Imposto de Renda como condição para liberar saques de valores mantidos em plataformas de criptoativos foi considerada abusiva pela Justiça em um caso recente julgado na 22ª Vara Cível de Brasília. Embora empresas possam adotar medidas de segurança e pedir documentos, reter o dinheiro do cliente por falta de um documento específico pode ser considerado ilegal dependendo do caso. Conteúdo informativo. Não substitui consulta a um advogado. #Criptomoedas #ImpostoDeRenda",
+    "imagens": [
+      "publicacoes/P20261204-223607-b36e/slide01.png",
+      "publicacoes/P20261204-223607-b36e/slide02.png",
+      "publicacoes/P20261204-223607-b36e/slide03.png",
+      "publicacoes/P20261204-223607-b36e/slide04.png"
+    ],
+    "story": "publicacoes/P20261204-223607-b36e/story.png",
+    "msg_id": 734
   }
 }
