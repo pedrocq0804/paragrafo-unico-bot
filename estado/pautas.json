@@ -1,16 +1,4 @@
 {
-  "L20261202-103543-ff1e": {
-    "criado_em": "2026-12-02T10:35:43.708678-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "PL 1614/2026: mais direitos para os estagiários",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261202-103743-1cc6": {
     "criado_em": "2026-12-02T10:37:43.132718-03:00",
     "pautas": [
@@ -1305,6 +1293,71 @@
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": []
+      }
+    ]
+  },
+  "L20261206-195941-1374": {
+    "criado_em": "2026-12-06T19:59:42.004041-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Financiamento e seguro: quando existe venda casada?",
+        "angulo": "Explicar que contratar seguro junto com um financiamento não é proibido por si só, mas o consumidor precisa ter liberdade de escolha para não configurar venda casada.",
+        "por_que_agora": "Decisão recente abordou a necessidade de o consumidor demonstrar a ausência de liberdade de escolha para comprovar a ilegalidade.",
+        "noticia_ids": [
+          "6758a9cb211ced45"
+        ],
+        "noticias": [
+          {
+            "id": "6758a9cb211ced45",
+            "fonte": "Conjur",
+            "titulo": "Consumidor deve demonstrar ausência de liberdade de escolha para comprovar venda casada",
+            "resumo": "A contratação de seguros em operações de financiamento não é, por si só, considerada ilegal. Para determinar se houve venda casada em um financiamento, a análise depende das condições oferecidas ao consumidor e da existência da liberdade de escolha. Com esse entendimento, a juíza Karen Francis Schubert, do 1º Juizado Especial Cível da Comarca de […] O post Consumidor deve demonstrar ausência de li",
+            "link": "https://conjur.com.br/2026-dez-06/consumidor-deve-demonstrar-ausencia-de-liberdade-de-escolha-para-comprovar-venda-casada/",
+            "data": "2026-12-06T20:58:09+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prisão preventiva em outro caso impede progressão de regime?",
+        "angulo": "Esclarecer que a existência de uma ordem de prisão preventiva em outro processo não barra o direito à progressão de regime no processo em que a pessoa já foi condenada.",
+        "por_que_agora": "Decisão recente reforçou que a presunção de inocência impede que uma prisão cautelar atrapalhe o cumprimento da pena em outra ação.",
+        "noticia_ids": [
+          "ab0a7e9744d8e3d2"
+        ],
+        "noticias": [
+          {
+            "id": "ab0a7e9744d8e3d2",
+            "fonte": "Conjur",
+            "titulo": "Prisão preventiva em outro processo não impede progressão de regime",
+            "resumo": "A existência de uma prisão preventiva não obsta a progressão de regime do apenado em um processo alheio àquele, isto porque, constitucionalmente, a presunção de inocência atua a favor do réu. Além disso, a cautelar tem finalidade própria e não se confunde com falta disciplinar. Esta tese constou na decisão do desembargador Rubens Hideo Arai, […] O post Prisão preventiva em outro processo não imped",
+            "link": "https://conjur.com.br/2026-dez-06/prisao-preventiva-em-outro-processo-nao-impede-progressao-de-regime/",
+            "data": "2026-12-06T19:58:30+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Empregado CLT punido pela empresa: qual Justiça decide?",
+        "angulo": "Explicar que a Justiça comum é a competente para julgar processos administrativos disciplinares que questionam punições a empregados públicos contratados pelo regime da CLT.",
+        "por_que_agora": "Discussão sobre competência da Justiça comum em matéria administrativa de servidores celetistas ganhou destaque em análise jurídica recente.",
+        "noticia_ids": [
+          "9ee3e4d834996904"
+        ],
+        "noticias": [
+          {
+            "id": "9ee3e4d834996904",
+            "fonte": "Conjur",
+            "titulo": "Justiça comum deve julgar ato disciplinar de servidor celetista em matéria administrativa",
+            "resumo": "Cabe à Justiça comum julgar ações que questionam a legalidade de processos administrativos disciplinares, mesmo quando os empregados públicos são contratados pelo regime da Consolidação das Leis do Trabalho (CLT), segundo a jurisprudência consolidada na Ação Direta de Inconstitucionalidade 3.395 e no Tema 1.143 de Repercussão Geral, do Supremo Tribunal Federal. Com esse entendimento, o […] O post ",
+            "link": "https://conjur.com.br/2026-dez-06/justica-comum-deve-julgar-ato-disciplinar-de-servidor-celetista-em-materia-administrativa/",
+            "data": "2026-12-06T18:49:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
