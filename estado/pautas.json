@@ -1,57 +1,4 @@
 {
-  "L20261202-063059-b210": {
-    "criado_em": "2026-12-02T06:30:59.024171-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo para justificar ausência no primeiro turno",
-        "angulo": "Explicar qual é o prazo limite, quem precisa fazer e o que acontece se perder a data.",
-        "por_que_agora": "O prazo para justificar a ausência no primeiro turno nas cidades com segundo turno termina nesta quinta-feira (3).",
-        "noticia_ids": [
-          "f5301d9cf104bdf9"
-        ],
-        "noticias": [
-          {
-            "id": "f5301d9cf104bdf9",
-            "fonte": "g1",
-            "titulo": "Mais de 70% dos eleitores de Juiz de Fora ainda não justificaram ausência no primeiro turno",
-            "resumo": "Eleitor segurando título de eleitor. Divulgação TRE-BA. Mais de 54 mil eleitores de Juiz de Fora que não votaram no primeiro turno ainda não justificaram a ausência nas urnas. O número corresponde a 74,5% dos eleitores que precisam regularizar a situação eleitoral, o equivalente a 54.284 pessoas. O prazo para justificar termina nesta quinta-feira (3). Entre as maiores cidades da Zona da Mata e do ",
-            "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/02/mais-de-70percent-dos-eleitores-de-juiz-de-fora-ainda-nao-justificaram-ausencia-no-primeiro-turno.ghtml",
-            "data": "2026-12-02T09:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Aviso de pedreiros contra furtos em obras",
-        "angulo": "Discutir os limites da autotutela e o que diz a lei brasileira sobre reações informais ou ameaças contra crimes.",
-        "por_que_agora": "Pedreiros colocaram uma placa inusitada com ameaça física em uma obra em Minas Gerais após uma série de furtos.",
-        "noticia_ids": [
-          "ddef67b55b721d69"
-        ],
-        "noticias": [
-          {
-            "id": "ddef67b55b721d69",
-            "fonte": "g1",
-            "titulo": "Pedreiros colocam placa em obra após série de furtos em MG: 'Cuidado ladrão'",
-            "resumo": "Recado foi colocado em frente uma obra em Frutal, no Triângulo Mineiro Reprodução/Samir Aolan Uma sequência de furtos em uma obra levou pedreiros a colocarem um aviso inusitado para tentar afastar criminosos no Jardim das Laranjeiras, em Frutal, no Triângulo Mineiro: \"Cuidado, ladrão. Você pode ficar sem a mão\". A proprietária da obra, Naiara Clemente, contou que os trabalhadores terceirizados ins",
-            "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/02/pedreiros-colocam-placa-em-obra-apos-serie-de-furtos-em-mg-cuidado-ladrao.ghtml",
-            "data": "2026-12-02T09:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261202-094256-7858": {
     "criado_em": "2026-12-02T09:42:56.219525-03:00",
     "pautas": [
@@ -1290,6 +1237,71 @@
             "resumo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso no MA Um candidato de 25 anos foi preso em flagrante pela Polícia Civil do Maranhão (PC-MA), suspeito de usar um celular e uma ferramenta de inteligência artificial para responder às questões da prova do concurso público para o cargo de oficial investigador de polícia. 📲 Clique aqui e se inscreva no canal do g1 Maranhã",
             "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/06/candidato-e-preso-suspeito-de-usar-inteligencia-artificial-em-prova-de-concurso-da-policia-civil-do-ma.ghtml",
             "data": "2026-12-06T17:21:48+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261206-150816-4bc4": {
+    "criado_em": "2026-12-06T15:08:16.415053-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Mala extraviada que depois é devolvida gera indenização?",
+        "angulo": "Explicar que a devolução posterior da bagagem pela companhia aérea não elimina a falha no serviço e o direito de pedir indenização por danos morais e materiais.",
+        "por_que_agora": "Decisão recente do Judiciário reforçou que achar a mala depois não apaga o transtorno do passageiro.",
+        "noticia_ids": [
+          "13b0443c1ff14f40"
+        ],
+        "noticias": [
+          {
+            "id": "13b0443c1ff14f40",
+            "fonte": "Conjur",
+            "titulo": "Devolução de mala extraviada não afasta indenização por falha do serviço",
+            "resumo": "No caso do extravio de bagagem em viagens aéreas, mesmo que a companhia responsável localize e retorne o item posteriormente, esse fato não afasta sua responsabilidade objetiva pela falha na prestação do serviço. Com esse entendimento, a juíza Shauhanna Oliveira de Sousa Costa, da 2ª Vara Cível, Criminal, de Família, das Fazendas Públicas, de Registros […] O post Devolução de mala extraviada não a",
+            "link": "https://conjur.com.br/2026-dez-06/devolucao-de-mala-extraviada-nao-afasta-indenizacao-por-falha-do-servico/",
+            "data": "2026-12-06T17:29:15+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Deixar crianças sozinhas no carro: o que diz a lei?",
+        "angulo": "Abordar as consequências jurídicas e criminais para os responsáveis que deixam crianças trancadas e sozinhas em veículos.",
+        "por_que_agora": "Caso recente de resgate de crianças desacordadas de dentro de um carro trancado no Distrito Federal.",
+        "noticia_ids": [
+          "a9b36d38172a83f6"
+        ],
+        "noticias": [
+          {
+            "id": "a9b36d38172a83f6",
+            "fonte": "g1",
+            "titulo": "VÍDEO: duas crianças são resgatadas de carro trancado no DF; uma estava desacordada",
+            "resumo": "VÍDEO: duas crianças são resgatadas de carro trancado no DF; uma estava desacordada Duas crianças, uma de 7 meses e outra de dois anos, foram resgatadas de um carro trancado na madrugada deste domingo (6), em Samambaia, no Distrito Federal. Uma delas estava desacordada (veja vídeo acima). Segundo a Polícia Militar (PMDF), os pais compareceram ao local minutos depois e relataram que haviam deixado ",
+            "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/video-duas-criancas-sao-resgatadas-de-carro-trancado-no-df-uma-estava-desacordada.ghtml",
+            "data": "2026-12-06T17:44:45+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Multa ambiental por desmatamento: o que acontece com o dono da terra?",
+        "angulo": "Esclarecer a responsabilidade do proprietário rural por danos ambientais na sua terra e como funciona a fiscalização e a punição.",
+        "por_que_agora": "Notícia sobre dono de propriedade no Paraná multado em valor elevado por desmatamento de vegetação nativa.",
+        "noticia_ids": [
+          "328d7b3f1f6fa778"
+        ],
+        "noticias": [
+          {
+            "id": "328d7b3f1f6fa778",
+            "fonte": "g1",
+            "titulo": "Dono de propriedade rural do Paraná é multado em R$ 62 mil por desmatar florestas dentro e fora de área de preservação",
+            "resumo": "Dono de propriedade rural do Paraná é multado em R$ 62 mil por desmatar florestas O dono de uma propriedade da área rural de Palmital, cidade da região central do Paraná, foi multado em R$ 62 mil por desmatar 6,89 hectares de vegetação nativa do Bioma Mata Atlântica. A área corresponde a 68,9 mil m², o equivalente ao tamanho de mais de nove campos de futebol. De acordo com a Polícia Militar Ambien",
+            "link": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/06/dono-de-propriedade-rural-do-parana-e-multado-em-r-62-mil-por-desmatar-florestas-dentro-e-fora-de-area-de-preservacao.ghtml",
+            "data": "2026-12-06T17:45:52+00:00"
           }
         ],
         "provedor": "gemini"
