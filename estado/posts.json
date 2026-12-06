@@ -1576,5 +1576,26 @@
     ],
     "story": "publicacoes/P20261205-152202-c10a/story.png",
     "msg_id": 792
+  },
+  "P20261206-143939-00d2": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T14:39:59.933400-03:00",
+    "lote": "L20261205-195314-e932",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Locação por temporada em condomínio residencial"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "O debate sobre aluguéis por temporada em condomínios residenciais ganhou um novo capítulo na Justiça do Rio de Janeiro. Segundo a notícia, a 6ª Câmara de Direito Privado do TJ-RJ permitiu que uma proprietária continuasse alugando parte de seu apartamento por curtas temporadas, enquanto o Superior Tribunal de Justiça não firma um entendimento definitivo para todo o país. A discussão envolve o equilíbrio entre o direito de uso da propriedade privada e a segurança e o sossego dos demais moradores, variando conforme o caso e as regras de cada condomínio.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoImobiliario #Condominio",
+    "imagens": [
+      "publicacoes/P20261206-143939-00d2/slide01.png",
+      "publicacoes/P20261206-143939-00d2/slide02.png",
+      "publicacoes/P20261206-143939-00d2/slide03.png",
+      "publicacoes/P20261206-143939-00d2/slide04.png",
+      "publicacoes/P20261206-143939-00d2/slide05.png"
+    ],
+    "story": "publicacoes/P20261206-143939-00d2/story.png",
+    "msg_id": 807
   }
 }

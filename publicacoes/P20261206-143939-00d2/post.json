@@ -1,0 +1,49 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TJ-RJ",
+      "titulo": "Aluguel por temporada em condomínio residencial",
+      "destaque": "temporada",
+      "subtitulo": "Entenda a discussão jurídica sobre plataformas de curtíssima duração."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O conflito de interesses",
+      "corpo": "De um lado, o dono do imóvel quer usar sua propriedade para gerar renda. Do outro, os vizinhos apontam preocupações com a segurança, o barulho e a circulação constante de pessoas estranhas no prédio residencial."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a Justiça do Rio",
+      "corpo": "Segundo a notícia, a 6ª Câmara de Direito Privado do Tribunal de Justiça do Rio de Janeiro permitiu, em um caso específico, que uma proprietária continuasse alugando parte de seu apartamento por curtas temporadas, enquanto o Superior Tribunal de Justiça não define a regra geral para o país."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Por que a decisão não é definitiva",
+      "corpo": "Como o Superior Tribunal de Justiça ainda vai julgar o tema de forma definitiva para todo o Brasil, cada caso depende das regras da convenção do condomínio e da decisão do juiz responsável, pois não há uma regra única válida para todos os prédios."
+    },
+    {
+      "tipo": "final",
+      "itens": [
+        "Verifique a convenção e o regimento do seu condomínio",
+        "Acompanhe o julgamento final do tema nos tribunais superiores"
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem gosta do assunto."
+    }
+  ],
+  "legenda": "O debate sobre aluguéis por temporada em condomínios residenciais ganhou um novo capítulo na Justiça do Rio de Janeiro. Segundo a notícia, a 6ª Câmara de Direito Privado do TJ-RJ permitiu que uma proprietária continuasse alugando parte de seu apartamento por curtas temporadas, enquanto o Superior Tribunal de Justiça não firma um entendimento definitivo para todo o país. A discussão envolve o equilíbrio entre o direito de uso da propriedade privada e a segurança e o sossego dos demais moradores, variando conforme o caso e as regras de cada condomínio.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoImobiliario #Condominio",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir os detalhes exatos da decisão da 6ª Câmara de Direito Privado do TJ-RJ no agravo de instrumento citado.",
+    "Verificar o número do processo em tramitação no STJ sobre a matéria para garantir precisão futura."
+  ],
+  "revisao": [
+    "Slide 3: Ajustado para especificar que a decisão foi da 6ª Câmara de Direito Privado do TJ-RJ e aplicada a um caso específico, evitando generalização indevida.",
+    "Slide 4: Removido o tom absoluto sobre a autonomia de cada condomínio e esclarecido que a solução depende do caso concreto e da convenção, conforme a regra 9 e 11.",
+    "Legenda: Adequada para refletir fielmente a notícia e respeitar os limites de emojis e regras de menção a decisões (regra 8)."
+  ],
+  "provedor": "gemini"
+}
