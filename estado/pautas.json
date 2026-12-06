@@ -1,78 +1,4 @@
 {
-  "L20261202-041157-9b13": {
-    "criado_em": "2026-12-02T04:11:57.428542-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Fim da escala 6x1 e novas regras",
-        "angulo": "Explica como ficam os contratos de trabalho com a chegada do fim da escala 6x1 e as discussões sobre novas formas de contratação, como por hora.",
-        "por_que_agora": "A proximidade da implementação das novas regras de jornada de trabalho em dezembro.",
-        "noticia_ids": [
-          "d0926e8b9ee55350",
-          "ee532f33e1018f75"
-        ],
-        "noticias": [
-          {
-            "id": "d0926e8b9ee55350",
-            "fonte": "Folha Mercado",
-            "titulo": "Supermercados preparam fim da 6x1, mas querem autorização para contratar por hora",
-            "resumo": "Os supermercados de São Paulo se preparam para cumprir o fim da escala 6x1 em 16 de dezembro, conforme prevê a emenda constitucional 141 . Porém, nem todas as redes definiram as novas escalas de trabalho. Leia mais (12/02/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/supermercados-preparam-fim-da-6x1-mas-querem-autorizacao-para-contratar-por-hora.shtml",
-            "data": "2026-12-02T07:00:00+00:00"
-          },
-          {
-            "id": "ee532f33e1018f75",
-            "fonte": "Folha Mercado",
-            "titulo": "Gigantes do agro mantêm silêncio sobre fim da 6x1, e empresas de alimentos negociam",
-            "resumo": "A menos de 15 dias para o fim da escala 6x1, grandes empresas do agronegócio ainda não comunicaram aos funcionários como será a adaptação à nova regra, segundo funcionário ouvido pela reportagem. Empresas de alimentos, por outro lado, já começaram a desenhar as novas escalas, mas não revelaram ainda os novos modelos e não apresentaram, nas mesas de negociação, propostas aos sindicatos. Leia mais (",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/gigantes-do-agro-mantem-silencio-sobre-fim-da-6x1-e-empresas-de-alimentos-negociam.shtml",
-            "data": "2026-12-02T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Dados sigilosos vazados de tribunais",
-        "angulo": "Aborda a responsabilidade e os impactos jurídicos quando ocorrem incidentes de segurança em sistemas de tribunais que armazenam processos sigilosos de família.",
-        "por_que_agora": "O recente relatório sobre o ataque hacker a tribunal de justiça expondo processos sensíveis.",
-        "noticia_ids": [
-          "7d097492414d5673"
-        ],
-        "noticias": [
-          {
-            "id": "7d097492414d5673",
-            "fonte": "g1",
-            "titulo": "Processos sigilosos podem estar entre arquivos capturados em ataque hacker ao TJMG, aponta relatório",
-            "resumo": "Relatório aponta leilão de dados após ação hacker no TJMG Processos sigilosos das Varas de Família e da Infância e laudos psicológicos podem estar entre os arquivos capturados por um grupo hacker após o incidente de segurança que atingiu o Tribunal de Justiça de Minas Gerais (TJMG) em novembro. É o que aponta um relatório público elaborado por uma empresa de cibersegurança. Segundo o levantamento,",
-            "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/processos-sigilosos-podem-estar-entre-arquivos-capturados-em-ataque-hacker-ao-tjmg-aponta-relatorio.ghtml",
-            "data": "2026-12-02T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Direitos e planejamento em testamentos",
-        "angulo": "Esclarece as regras da lei brasileira sobre a divisão de herança, a parte disponível do patrimônio e a destinação de bens para caridade ou herdeiros.",
-        "por_que_agora": "A repercussão internacional do testamento do megainvestidor Warren Buffett.",
-        "noticia_ids": [
-          "2406d4d9c3a3539c"
-        ],
-        "noticias": [
-          {
-            "id": "2406d4d9c3a3539c",
-            "fonte": "g1 Economia",
-            "titulo": "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividirão quantia bilionária",
-            "resumo": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos O testamento do bilionário Warren Buffett, que morreu na terça-feira (1º) aos 96 anos, determina que cerca de 99,5% de seu patrimônio restante seja destinado a instituições filantrópicas. Buffett era o 7º homem mais rico do mundo e tinha cerca de US$ 157,5 bilhões (aproximadamente R$ 880 bilhões), segundo a Forbes. 📱Favorite o g1 no Go",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml",
-            "data": "2026-12-02T03:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261202-063059-b210": {
     "criado_em": "2026-12-02T06:30:59.024171-03:00",
     "pautas": [
@@ -1299,6 +1225,71 @@
             "resumo": "Entenda o racismo em comentários sobre cabelo crespo de repórter em SP \"Juba\", \"petróleo jorrando\" e \"cabelo para voar\". Há quem justifique esses comentários pejorativos como \"brincadeiras\" ou apontamentos comuns, mas para quem desafia diariamente o preconceito ou para quem estuda a fundo a origem desses termos no Brasil, as palavras usadas por internautas em referência ao cabelo da jornalista Let",
             "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/entenda-por-que-comentarios-cabelo-crespo-reporter-interior-sp-sao-racistas.ghtml",
             "data": "2026-12-06T09:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261206-143043-3d1c": {
+    "criado_em": "2026-12-06T14:30:43.739437-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Reconhecimento fotográfico errado anula condenação?",
+        "angulo": "Explicar a obrigatoriedade das regras do artigo 226 do Código de Processo Penal para o reconhecimento de suspeitos na delegacia e o impacto de falhas nessa prova, conforme entendimento recente do STJ.",
+        "por_que_agora": "O STJ reforçou recentemente a nulidade de condenações baseadas em erros no reconhecimento fotográfico, tornando o tema urgente para a garantia de direitos.",
+        "noticia_ids": [
+          "974b1fb5120aee1f"
+        ],
+        "noticias": [
+          {
+            "id": "974b1fb5120aee1f",
+            "fonte": "Conjur",
+            "titulo": "Erro em regras de reconhecimento fotográfico invalida condenação",
+            "resumo": "As regras do artigo 226 do Código de Processo Penal (CPP) são de observância obrigatória, sob pena de invalidade da prova, segundo o Tema 1.258 do Superior Tribunal de Justiça. O dispositivo reforça que o reconhecimento de pessoas é prova irrepetível, na medida em que um reconhecimento inicialmente falho ou viciado tem o potencial de […] O post Erro em regras de reconhecimento fotográfico invalida",
+            "link": "https://conjur.com.br/2026-dez-06/falha-em-regras-de-reconhecimento-fotografico-invalida-condenacao/",
+            "data": "2026-12-06T16:48:47+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Criança deve morar com o pai se há suspeita de abandono da mãe?",
+        "angulo": "Esclarecer como a Justiça de Família decide a guarda provisória de filhos menores diante de investigações ou denúncias de abandono, priorizando sempre a segurança e o bem-estar da criança.",
+        "por_que_agora": "Decisão recente de vara de família analisou o tema em meio a inquérito policial, gerando dúvidas sobre a guarda provisória.",
+        "noticia_ids": [
+          "be558762fb68e9d5"
+        ],
+        "noticias": [
+          {
+            "id": "be558762fb68e9d5",
+            "fonte": "Conjur",
+            "titulo": "Criança deve continuar morando com o pai se há suspeita de abandono da mãe",
+            "resumo": "A existência de um inquérito para apurar se uma criança foi deixada sozinha à noite na casa da mãe, ainda sem conclusão sobre a ocorrência de crime, não impede que o juízo mantenha, provisoriamente, a residência da criança na casa do pai. Com esse entendimento, o juiz Marcos Santos Maciel, da 1ª Vara de Família […] O post Criança deve continuar morando com o pai se há suspeita de abandono da mãe a",
+            "link": "https://conjur.com.br/2026-dez-06/crianca-deve-continuar-morando-com-o-pai-se-ha-suspeita-de-abandono-da-mae/",
+            "data": "2026-12-06T15:48:53+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Uso de inteligência artificial em concursos públicos é crime?",
+        "angulo": "Detalhar as consequências jurídicas e penais para candidatos que utilizam dispositivos eletrônicos e ferramentas de inteligência artificial para fraudar provas e concursos públicos.",
+        "por_que_agora": "A prisão em flagrante de um candidato usando IA em concurso público evidencia o avanço dessa fraude e a resposta rigorosa da polícia.",
+        "noticia_ids": [
+          "2a73be6cecec1a3e"
+        ],
+        "noticias": [
+          {
+            "id": "2a73be6cecec1a3e",
+            "fonte": "g1",
+            "titulo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso da Polícia Civil do MA",
+            "resumo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso no MA Um candidato de 25 anos foi preso em flagrante pela Polícia Civil do Maranhão (PC-MA), suspeito de usar um celular e uma ferramenta de inteligência artificial para responder às questões da prova do concurso público para o cargo de oficial investigador de polícia. 📲 Clique aqui e se inscreva no canal do g1 Maranhã",
+            "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/06/candidato-e-preso-suspeito-de-usar-inteligencia-artificial-em-prova-de-concurso-da-policia-civil-do-ma.ghtml",
+            "data": "2026-12-06T17:21:48+00:00"
           }
         ],
         "provedor": "gemini"
