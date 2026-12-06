@@ -1646,7 +1646,7 @@
     "aguardando_instrucao": false
   },
   "P20261206-144800-f4bc": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-06T14:48:02.576527-03:00",
     "lote": "L20261205-063046-3747",
     "indice": 2,
@@ -1665,6 +1665,8 @@
       "publicacoes/P20261206-144800-f4bc/slide06.png"
     ],
     "story": "publicacoes/P20261206-144800-f4bc/story.png",
-    "msg_id": 836
+    "msg_id": 836,
+    "publicar_em": "2026-12-17T11:30:00-03:00",
+    "aprovado_em": "2026-12-06T14:48:35.951983-03:00"
   }
 }
