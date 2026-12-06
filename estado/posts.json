@@ -1622,5 +1622,26 @@
     "msg_id": 816,
     "publicar_em": "2026-12-16T19:30:00-03:00",
     "aprovado_em": "2026-12-06T14:43:25.312283-03:00"
+  },
+  "P20261206-144455-f2ef": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T14:44:57.185052-03:00",
+    "lote": "L20261205-063046-3747",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Fim da escala 6x1 e as novas regras de jornada"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Novas regras do Ministério do Trabalho trazem diretrizes sobre jornadas especiais e descanso para categorias como telemarketing e jornalistas. É fundamental acompanhar o que muda na sua profissão e consultar as normas aplicáveis ao seu setor. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #JornadaDeTrabalho #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261206-144455-f2ef/slide01.png",
+      "publicacoes/P20261206-144455-f2ef/slide02.png",
+      "publicacoes/P20261206-144455-f2ef/slide03.png",
+      "publicacoes/P20261206-144455-f2ef/slide04.png",
+      "publicacoes/P20261206-144455-f2ef/slide05.png"
+    ],
+    "story": "publicacoes/P20261206-144455-f2ef/story.png",
+    "msg_id": 825
   }
 }

@@ -1,0 +1,52 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Ministério do Trabalho",
+      "titulo": "Novas regras para jornadas e descanso profissional",
+      "destaque": "jornadas",
+      "subtitulo": "Entenda o impacto da portaria em categorias com regimes especiais de trabalho."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a portaria",
+      "corpo": "O Ministério do Trabalho publicou normas sobre jornadas de trabalho e descanso semanal para categorias com regras próprias, como operadores de telemarketing e jornalistas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Categorias afetadas",
+      "itens": [
+        "Operadores de telemarketing e atendimento.",
+        "Profissionais do jornalismo e radialistas.",
+        "Outros setores com jornadas especiais previstas em lei."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regra geral de descanso",
+      "corpo": "A legislação trabalhista garante o direito ao descanso semanal remunerado, que deve coincidir preferencialmente com os domingos, conforme a atividade exercida."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Verifique as regras específicas da sua categoria profissional.",
+        "Acompanhe prazos definidos pelo seu sindicato."
+      ],
+      "cta": "Compartilhe este post para informar outros profissionais."
+    }
+  ],
+  "legenda": "Novas regras do Ministério do Trabalho trazem diretrizes sobre jornadas especiais e descanso para categorias como telemarketing e jornalistas. É fundamental acompanhar o que muda na sua profissão e consultar as normas aplicáveis ao seu setor. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #JornadaDeTrabalho #ParagrafoUnico",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A revisão jurídica automática não rodou: confira tudo com atenção redobrada.",
+    "Verificar o número exato e a data da portaria publicada pelo Ministério do Trabalho e Emprego citada na notícia.",
+    "Conferir a lista completa de todas as categorias profissionais abrangidas pelo texto normativo."
+  ],
+  "revisao": [],
+  "provedor": "gemini"
+}
