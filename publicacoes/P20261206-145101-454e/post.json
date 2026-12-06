@@ -1,0 +1,54 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STF DECIDIU",
+      "titulo": "Parentes agora podem ser punidos em crimes patrimoniais",
+      "destaque": "crimes patrimoniais",
+      "subtitulo": "Supremo afastou regras antigas do Código Penal que livravam familiares de punição em certas situações."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que o STF decidiu",
+      "corpo": "O STF concluiu o julgamento das ADPFs 1.185 e 1.241 em 18 de novembro de 2026. A Corte declarou que os artigos 181 e 182 do Código Penal não foram recebidos pela Constituição de 1988."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Entenda a diferença",
+      "itens": [
+        "Artigo 181: Isentava de pena quem cometia crime patrimonial sem violência ou grave ameaça contra cônjuge na constância do casamento, ascendentes ou descendentes.",
+        "Artigo 182: Não isentava de pena, mas exigia que a vítima representasse criminalmente para punir crimes contra irmãos, tios, sobrinhos ou cônjuges separados."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como fica a punição",
+      "corpo": "Com o afastamento dos dois artigos, esses crimes passam a seguir o regime comum. A decisão afasta as regras antigas, mas há debates nos tribunais sobre como aplicar a mudança para fatos ocorridos antes de 18/11/2026."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve saber",
+      "itens": [
+        "A decisão vale, como regra, a partir de 18/11/2026.",
+        "Processos com decisão definitiva estão preservados.",
+        "Casos anteriores geram debates sobre a aplicação de regras penais mais rigorosas."
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas sobre o tema."
+    }
+  ],
+  "legenda": "O Supremo Tribunal Federal concluiu o julgamento das ADPFs 1.185 e 1.241, declarando não recepcionados os artigos 181 e 182 do Código Penal. Na prática, caem as regras que isentavam de pena ou exigiam representação em crimes patrimoniais sem violência entre parentes. Conteúdo informativo. Não substitui consulta a um advogado. #STF #DireitoPenal",
+  "fontes": [
+    "https://conjur.com.br/2026-dec-05/o-fim-das-escusas-absolutorias-e-os-fatil-anteriores-ao-julgamento/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir no acórdão se a ação penal passa a ser incondicionada também nas hipóteses do art. 182 do Código Penal.",
+    "Conferir no acórdão como fica exatamente o tratamento dado a um fato anterior a 18/11/2026 que ainda não gerou processo em andamento."
+  ],
+  "revisao": [
+    "Corrigido o slide 3 para diferenciar com precisão o Art. 181 (isenção de pena) e o Art. 182 (exigência de representação), conforme apontado pelo advogado.",
+    "Ajustado o subtítulo da capa e o texto do slide 4 para evitar generalizações indevidas e refletir a modulação e os debates sobre fatos anteriores.",
+    "Garantido que nenhum slide utiliza travessão e que a legenda respeita o limite de emojis."
+  ],
+  "provedor": "gemini"
+}

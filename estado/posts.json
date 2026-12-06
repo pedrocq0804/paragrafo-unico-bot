@@ -1670,7 +1670,7 @@
     "aprovado_em": "2026-12-06T14:48:35.951983-03:00"
   },
   "P20261206-144903-1b87": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-06T14:49:04.433115-03:00",
     "lote": "L20261205-143049-728c",
     "indice": 1,
@@ -1689,6 +1689,27 @@
     ],
     "story": "publicacoes/P20261206-144903-1b87/story.png",
     "msg_id": 845,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261206-145101-454e": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T14:51:22.301174-03:00",
+    "lote": "L20261205-143049-728c",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Fim das escusas absolutórias no Código Penal"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Supremo Tribunal Federal concluiu o julgamento das ADPFs 1.185 e 1.241, declarando não recepcionados os artigos 181 e 182 do Código Penal. Na prática, caem as regras que isentavam de pena ou exigiam representação em crimes patrimoniais sem violência entre parentes. Conteúdo informativo. Não substitui consulta a um advogado. #STF #DireitoPenal",
+    "imagens": [
+      "publicacoes/P20261206-145101-454e/slide01.png",
+      "publicacoes/P20261206-145101-454e/slide02.png",
+      "publicacoes/P20261206-145101-454e/slide03.png",
+      "publicacoes/P20261206-145101-454e/slide04.png",
+      "publicacoes/P20261206-145101-454e/slide05.png"
+    ],
+    "story": "publicacoes/P20261206-145101-454e/story.png",
+    "msg_id": 855
   }
 }
