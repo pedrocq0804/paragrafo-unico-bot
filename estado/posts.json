@@ -1715,7 +1715,7 @@
     "aprovado_em": "2026-12-06T14:51:30.190270-03:00"
   },
   "P20261206-152917-c068": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-06T15:29:39.653294-03:00",
     "lote": "L20261206-150816-4bc4",
     "indice": 0,
@@ -1733,6 +1733,8 @@
       "publicacoes/P20261206-152917-c068/slide05.png"
     ],
     "story": "publicacoes/P20261206-152917-c068/story.png",
-    "msg_id": 865
+    "msg_id": 865,
+    "publicar_em": "2026-12-18T11:30:00-03:00",
+    "aprovado_em": "2026-12-06T15:30:44.189246-03:00"
   }
 }
