@@ -1713,5 +1713,26 @@
     "msg_id": 855,
     "publicar_em": "2026-12-17T19:30:00-03:00",
     "aprovado_em": "2026-12-06T14:51:30.190270-03:00"
+  },
+  "P20261206-152917-c068": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T15:29:39.653294-03:00",
+    "lote": "L20261206-150816-4bc4",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Mala extraviada que depois é devolvida gera indenização?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Perdeu a mala na viagem mas a companhia aérea achou e devolveu dias depois? Saiba que a devolução posterior não anula o problema. A falha no serviço aconteceu e você ainda pode buscar reparação pelos transtornos e gastos que teve enquanto ficou sem seus pertences.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#direitodoconsumidor #viagem",
+    "imagens": [
+      "publicacoes/P20261206-152917-c068/slide01.png",
+      "publicacoes/P20261206-152917-c068/slide02.png",
+      "publicacoes/P20261206-152917-c068/slide03.png",
+      "publicacoes/P20261206-152917-c068/slide04.png",
+      "publicacoes/P20261206-152917-c068/slide05.png"
+    ],
+    "story": "publicacoes/P20261206-152917-c068/story.png",
+    "msg_id": 865
   }
 }

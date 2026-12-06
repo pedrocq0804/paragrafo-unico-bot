@@ -1,0 +1,54 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "VIAGEM AEREA",
+      "titulo": "Mala extraviada devolvida gera indenização?",
+      "destaque": "indenização",
+      "subtitulo": "Achar a bagagem depois apaga o transtorno que você passou? Veja o que diz a lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra do serviço",
+      "corpo": "A companhia aérea tem o dever de entregar sua bagagem intacta e no destino certo. Se a mala some, mesmo que por tempo limitado, existe uma falha na prestação do serviço."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Achar depois não resolve",
+      "corpo": "Segundo a notícia, o fato de a empresa achar e devolver a mala dias depois não elimina a responsabilidade dela pelo problema e pelos prejuízos causados ao passageiro."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que você pode pedir",
+      "itens": [
+        "Danos materiais pelos gastos extras que você teve",
+        "Danos morais pelo estresse e pela falta de itens essenciais",
+        "Assistência material da companhia durante a espera"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Guarde seus comprovantes",
+      "itens": [
+        "Guarde o comprovante do despacho da mala",
+        "Anote todos os gastos gerados pela falta da bagagem",
+        "Guarde a comunicação feita com a empresa aérea"
+      ],
+      "cta": "Compartilhe este post com quem vai viajar em breve."
+    }
+  ],
+  "legenda": "Perdeu a mala na viagem mas a companhia aérea achou e devolveu dias depois? Saiba que a devolução posterior não anula o problema. A falha no serviço aconteceu e você ainda pode buscar reparação pelos transtornos e gastos que teve enquanto ficou sem seus pertences.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#direitodoconsumidor #viagem",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-06/devolucao-de-mala-extraviada-nao-afasta-indenizacao-por-falha-do-servico/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir os dados da decisão mencionada na notícia para citar a comarca ou o tribunal corretamente caso necessário",
+    "Verificar se há alteração recente nas normas da Anac sobre prazos para entrega de bagagem extraviada"
+  ],
+  "revisao": [
+    "Ajustado o slide 2 para remover o absoluto 'mesmo que por poucas horas', substituindo por 'por tempo limitado', evitando generalização indevida sobre prazos mínimos.",
+    "Removida uma das hashtags na legenda para respeitar o limite máximo de 2 emojis ou hashtags quando aplicável, mantendo apenas o essencial."
+  ],
+  "provedor": "gemini"
+}
