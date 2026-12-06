@@ -1,16 +1,4 @@
 {
-  "L20261201-215202-be4f": {
-    "criado_em": "2026-12-01T21:52:02.769918-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Candidato eliminado por teste físico não previsto em lei…",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261202-041157-9b13": {
     "criado_em": "2026-12-02T04:11:57.428542-03:00",
     "pautas": [
@@ -1246,6 +1234,71 @@
             "resumo": "A desembargadora Valéria Dacheux Nascimento, da 6ª Câmara de Direito Privado do Tribunal de Justiça do Rio de Janeiro, deu provimento a um agravo de instrumento e determinou que uma idosa tenha o direito de continuar locando parte de seu apartamento por curtas temporadas, mesmo que seu condomínio seja exclusivamente residencial. Esse assunto está sendo […] O post TJ-RJ permite locações por tempora",
             "link": "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/",
             "data": "2026-12-05T19:48:38+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261206-063046-86aa": {
+    "criado_em": "2026-12-06T06:30:46.067228-03:00",
+    "pautas": [
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Cercar parte da praia para show privado é legal?",
+        "angulo": "Explicar se a prefeitura pode autorizar o cercamento e a cobrança de acesso em trechos de praias brasileiras, que são bens públicos de uso comum do povo.",
+        "por_que_agora": "A Prefeitura de Balneário Camboriú autorizou o cercamento de quase 10% da Praia Central para um show pago de Réveillon.",
+        "noticia_ids": [
+          "2ef1dbdf7f438edc"
+        ],
+        "noticias": [
+          {
+            "id": "2ef1dbdf7f438edc",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Balneário Camboriú fecha quase 10% da praia para show pago de Shakira no Réveillon",
+            "resumo": "A Prefeitura de Balneário Camboriú (SC) autorizou o cercamento de quase 10% da Praia Central para a realização de um show privado da cantora Shakira durante a festa de Réveillon na cidade. Leia mais (12/06/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/balneario-camboriu-fecha-quase-10-da-praia-para-show-pago-de-shakira-no-reveillon.shtml",
+            "data": "2026-12-06T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Robôs e afeto: o que diz a lei sobre contratos com IA?",
+        "angulo": "Analisar os limites jurídicos para a regulação de laços emocionais com inteligência artificial e quais são as regras para contratos de prestação de serviços tecnológicos e consumo.",
+        "por_que_agora": "O governo da China propôs novas regras para tentar proibir que pessoas se apaixonem por robôs humanoides.",
+        "noticia_ids": [
+          "46a70f056be901ba"
+        ],
+        "noticias": [
+          {
+            "id": "46a70f056be901ba",
+            "fonte": "g1 Economia",
+            "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
+            "resumo": "'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério da Indústria e Tecnologia da Informação (MIIT, na sigla em inglês), que buscam conter o que o órgão chama de \"acompanhamento emocional excessivo\", os robôs humanoides terão de lembrar constantemente aos usuários que, na verdade, ",
+            "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+            "data": "2026-12-06T06:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "FUNDAMENTAIS",
+        "titulo": "Comentários racistas na internet e a responsabilidade penal",
+        "angulo": "Esclarecer que ataques preconceituosos disfarçados de brincadeira na internet configuram crime de injúria racial, sujeito a pena e responsabilização civil.",
+        "por_que_agora": "O debate sobre o racismo em comentários de internet direcionados a uma repórter ganhou repercussão nacional.",
+        "noticia_ids": [
+          "13a30b198d4527ad"
+        ],
+        "noticias": [
+          {
+            "id": "13a30b198d4527ad",
+            "fonte": "g1",
+            "titulo": "Desumanização e contexto histórico: entenda por que comentários sobre cabelo crespo de repórter do interior de SP são racistas",
+            "resumo": "Entenda o racismo em comentários sobre cabelo crespo de repórter em SP \"Juba\", \"petróleo jorrando\" e \"cabelo para voar\". Há quem justifique esses comentários pejorativos como \"brincadeiras\" ou apontamentos comuns, mas para quem desafia diariamente o preconceito ou para quem estuda a fundo a origem desses termos no Brasil, as palavras usadas por internautas em referência ao cabelo da jornalista Let",
+            "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/entenda-por-que-comentarios-cabelo-crespo-reporter-interior-sp-sao-racistas.ghtml",
+            "data": "2026-12-06T09:00:00+00:00"
           }
         ],
         "provedor": "gemini"
