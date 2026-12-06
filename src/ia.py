@@ -66,6 +66,49 @@ def gerar(sistema: str, usuario: str, temperatura: float | None = None) -> tuple
     raise SemProvedorDisponivel("Todos os provedores falharam:\n" + "\n".join(erros))
 
 
+def pesquisar(sistema: str, pergunta: str) -> tuple[str, list[dict]]:
+    """Pesquisa na web com o Google Search do Gemini (grounding).
+
+    Devolve (texto, fontes), em que fontes é uma lista de {"titulo", "url"}.
+    Usa a API nativa do Gemini, porque a busca não existe no formato OpenAI-compatível.
+    Levanta RuntimeError se não houver GEMINI_API_KEY ou se a busca falhar.
+    """
+    cfg = config()["ia"].get("pesquisa", {})
+    chave = env(cfg.get("chave_env", "GEMINI_API_KEY"))
+    if not chave:
+        raise RuntimeError("Sem GEMINI_API_KEY: a apuração na web precisa do Gemini.")
+    erros = []
+    for modelo in cfg.get("modelos", ["gemini-flash-latest", "gemini-flash-lite-latest"]):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
+        corpo = {
+            "systemInstruction": {"parts": [{"text": sistema}]},
+            "contents": [{"role": "user", "parts": [{"text": pergunta}]}],
+            "tools": [{"google_search": {}}],
+            "generationConfig": {"temperature": 0.2},
+        }
+        try:
+            log(f"IA: pesquisando na web com {modelo}")
+            resp = requests.post(url, headers={"x-goog-api-key": chave, "Content-Type": "application/json"},
+                                 json=corpo, timeout=180)
+            if resp.status_code >= 400:
+                raise RuntimeError(f"{modelo} respondeu {resp.status_code}: {resp.text[:300]}")
+            cand = (resp.json().get("candidates") or [{}])[0]
+            texto = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", [])).strip()
+            if not texto:
+                raise RuntimeError(f"{modelo} devolveu resposta vazia")
+            fontes, vistos = [], set()
+            for ch in cand.get("groundingMetadata", {}).get("groundingChunks", []):
+                web = ch.get("web") or {}
+                if web.get("uri") and web["uri"] not in vistos:
+                    vistos.add(web["uri"])
+                    fontes.append({"titulo": web.get("title", ""), "url": web["uri"]})
+            return texto, fontes
+        except Exception as e:  # noqa: BLE001
+            erros.append(str(e))
+            log(f"IA: pesquisa falhou em {modelo}: {e}")
+    raise RuntimeError("A pesquisa na web falhou:\n" + "\n".join(erros))
+
+
 def extrair_json(texto: str):
     """Extrai o primeiro objeto JSON de uma resposta (tolerando ```json ... ```)."""
     texto = texto.strip()
