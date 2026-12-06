@@ -1,16 +1,4 @@
 {
-  "L20261202-094256-7858": {
-    "criado_em": "2026-12-02T09:42:56.219525-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Gol perde recurso, e STJ reconhece que milhas são transferíveis a herdeiros",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261202-103543-ff1e": {
     "criado_em": "2026-12-02T10:35:43.708678-03:00",
     "pautas": [
@@ -1305,6 +1293,18 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261206-193558-20fa": {
+    "criado_em": "2026-12-06T19:35:58.139507-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "publicitário pode ser mei? Regras para atividade de marketing e publicidade",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": []
       }
     ]
   }

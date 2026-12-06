@@ -1,0 +1,66 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "SEU DIREITO",
+      "titulo": "Publicitário pode ser MEI?",
+      "destaque": "MEI",
+      "subtitulo": "Descubra se a atividade de marketing e publicidade entra nas regras."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A resposta curta",
+      "corpo": "A regra geral é que a maioria das profissões intelectuais e criativas não pode se registrar como MEI, que é o Microempreendedor Individual."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a lei diz",
+      "itens": [
+        "As regras sobre quem pode ser MEI estão definidas na legislação do Simples Nacional.",
+        "A lista oficial de atividades permitidas é fixa e gerenciada pelo governo federal.",
+        "Quem exerce atividade intelectual ou artística de cunho técnico costuma ficar de fora do MEI."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "E na publicidade?",
+      "itens": [
+        "Atividades de agência de publicidade e criação publicitária exigem estrutura empresarial ou formação específica.",
+        "Por isso, agências e criadores diretos não entram na lista permitida do MEI.",
+        "Esses profissionais precisam abrir outros tipos de empresa, como ME, que significa Microempresa, ou EPP."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Existe exceção?",
+      "itens": [
+        "Promotores de vendas e profissionais de marketing direto podem ser MEI.",
+        "A ocupação de promotor de vendas independente é aceita pelo sistema atual.",
+        "O limite de faturamento anual para o MEI é de oitenta e um mil reais."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Consulte a lista oficial de atividades permitidas no portal gov.br",
+        "Procure um contador para definir o melhor tipo de empresa para você",
+        "Evite registros incorretos que geram problemas com o governo e cobranças de impostos"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Você sabe se publicitário e quem trabalha com marketing pode ser MEI? A regra geral é que atividades intelectuais e criativas não entram nessa categoria simplificada. No entanto, funções ligadas a promoção de vendas têm regras próprias. Conteúdo informativo. #ParagrafoUnico #Marketing #Empreendedorismo",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "Verificar se houve alguma alteração recente na lista de ocupações permitidas pelo Comitê Gestor do Simples Nacional para o MEI no ano corrente."
+  ],
+  "revisao": [
+    "Substituído 'regulamentadas' por 'criativas' para maior precisão, pois nem toda profissão intelectual possui conselho de classe, mas todas esbarram na vedação do MEI.",
+    "Adicionada a explicação do significado de ME (Microempresa) na mesma frase para cumprir a regra de explicar termos técnicos.",
+    "Removido o aviso de advogado da legenda por ser desnecessário para o tema e ajustada a quantidade de hashtags para respeitar o limite do perfil.",
+    "Nenhum travessão foi utilizado e o texto foi rigorosamente verificado para garantir independência de leitura em cada slide."
+  ],
+  "provedor": "gemini"
+}

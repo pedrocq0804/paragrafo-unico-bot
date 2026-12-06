@@ -1740,5 +1740,27 @@
     "msg_id": 865,
     "publicar_em": "2026-12-18T11:30:00-03:00",
     "aprovado_em": "2026-12-06T15:30:44.189246-03:00"
+  },
+  "P20261206-193603-2ad1": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T19:36:23.960582-03:00",
+    "lote": "L20261206-193558-20fa",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "publicitário pode ser mei? Regras para atividade de marketing e publicidade"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabe se publicitário e quem trabalha com marketing pode ser MEI? A regra geral é que atividades intelectuais e criativas não entram nessa categoria simplificada. No entanto, funções ligadas a promoção de vendas têm regras próprias. Conteúdo informativo. #ParagrafoUnico #Marketing #Empreendedorismo",
+    "imagens": [
+      "publicacoes/P20261206-193603-2ad1/slide01.png",
+      "publicacoes/P20261206-193603-2ad1/slide02.png",
+      "publicacoes/P20261206-193603-2ad1/slide03.png",
+      "publicacoes/P20261206-193603-2ad1/slide04.png",
+      "publicacoes/P20261206-193603-2ad1/slide05.png",
+      "publicacoes/P20261206-193603-2ad1/slide06.png"
+    ],
+    "story": "publicacoes/P20261206-193603-2ad1/story.png",
+    "msg_id": 878
   }
 }
