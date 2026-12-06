@@ -1,0 +1,51 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Praia pública",
+      "titulo": "Cercar a praia para show privado é legal?",
+      "destaque": "legal",
+      "subtitulo": "Entenda o que a lei diz sobre o uso de trechos de praias brasileiras para eventos fechados."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "De quem é a praia?",
+      "corpo": "As praias brasileiras são bens públicos de uso comum do povo. Isso significa que a circulação e o acesso ao mar devem ser livres e gratuitos para todas as pessoas, sem distinção."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Regras para eventos",
+      "itens": [
+        "Em regra geral, a prefeitura pode autorizar o uso temporário de espaços públicos para eventos.",
+        "Mesmo com autorização, o fechamento não pode impedir totalmente o acesso livre da população."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Existe exceção?",
+      "corpo": "A autorização depende de regras locais e da avaliação do impacto na rotina da cidade, mas o uso privado nunca deve excluir o direito coletivo de forma permanente ou abusiva."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Fique atento",
+      "itens": [
+        "Verifique as regras do seu município sobre uso de áreas públicas.",
+        "Participe de conselhos locais ou audiências públicas sobre eventos na cidade."
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas sobre os direitos nas praias."
+    }
+  ],
+  "legenda": "Cercar trechos da praia para eventos privados gera debates sobre o uso de espaços públicos. Como regra geral, as praias são bens de uso comum do povo, com livre acesso garantido. Quando a prefeitura autoriza um evento temporário, o fechamento não pode eliminar o direito de circulação da população de forma abusiva. Conteúdo informativo. #PraiaPublica #EspacoPublico",
+  "fontes": [
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/balneario-camboriu-fecha-quase-10-da-praia-para-show-pago-de-shakira-no-reveillon.shtml"
+  ],
+  "pontos_a_verificar": [
+    "Conferir a legislação municipal específica de Balneário Camboriú sobre cessão de uso de areia da praia para eventos.",
+    "Verificar se existe entendimento consolidado em tribunais estaduais sobre percentuais máximos permitidos para cercamento de praias em eventos."
+  ],
+  "revisao": [
+    "Nenhuma alteração necessária. O conteúdo original cumpre todas as regras do perfil, evita termos técnicos sem explicação, não faz promessas nem cita decisões sem material de suporte e mantém tom estritamente informativo."
+  ],
+  "provedor": "gemini"
+}

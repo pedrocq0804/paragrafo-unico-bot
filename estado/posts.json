@@ -1599,5 +1599,26 @@
     "msg_id": 807,
     "publicar_em": "2026-12-16T11:30:00-03:00",
     "aprovado_em": "2026-12-06T14:40:27.408701-03:00"
+  },
+  "P20261206-144112-63e4": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T14:41:35.022232-03:00",
+    "lote": "L20261206-063046-86aa",
+    "indice": 0,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Cercar parte da praia para show privado é legal?"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Cercar trechos da praia para eventos privados gera debates sobre o uso de espaços públicos. Como regra geral, as praias são bens de uso comum do povo, com livre acesso garantido. Quando a prefeitura autoriza um evento temporário, o fechamento não pode eliminar o direito de circulação da população de forma abusiva. Conteúdo informativo. #PraiaPublica #EspacoPublico",
+    "imagens": [
+      "publicacoes/P20261206-144112-63e4/slide01.png",
+      "publicacoes/P20261206-144112-63e4/slide02.png",
+      "publicacoes/P20261206-144112-63e4/slide03.png",
+      "publicacoes/P20261206-144112-63e4/slide04.png",
+      "publicacoes/P20261206-144112-63e4/slide05.png"
+    ],
+    "story": "publicacoes/P20261206-144112-63e4/story.png",
+    "msg_id": 816
   }
 }
