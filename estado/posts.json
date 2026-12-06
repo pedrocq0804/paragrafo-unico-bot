@@ -1692,7 +1692,7 @@
     "aguardando_instrucao": false
   },
   "P20261206-145101-454e": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-06T14:51:22.301174-03:00",
     "lote": "L20261205-143049-728c",
     "indice": 1,
@@ -1710,6 +1710,8 @@
       "publicacoes/P20261206-145101-454e/slide05.png"
     ],
     "story": "publicacoes/P20261206-145101-454e/story.png",
-    "msg_id": 855
+    "msg_id": 855,
+    "publicar_em": "2026-12-17T19:30:00-03:00",
+    "aprovado_em": "2026-12-06T14:51:30.190270-03:00"
   }
 }
