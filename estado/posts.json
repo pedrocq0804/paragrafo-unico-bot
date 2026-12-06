@@ -1668,5 +1668,26 @@
     "msg_id": 836,
     "publicar_em": "2026-12-17T11:30:00-03:00",
     "aprovado_em": "2026-12-06T14:48:35.951983-03:00"
+  },
+  "P20261206-144903-1b87": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T14:49:04.433115-03:00",
+    "lote": "L20261205-143049-728c",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Fim das escusas absolutórias no Código Penal"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "No último dia 18 de novembro, o STF concluiu o julgamento das ADPFs 1.185 e 1.241, sob relatoria do ministro Dias Toffoli, declarando não recepcionados os artigos 181 e 182 do Código Penal. A decisão altera o tratamento dado a furtos e crimes patrimoniais sem violência cometidos entre parentes. Conteúdo informativo. #DireitoPenal #STF #Familia #Justica",
+    "imagens": [
+      "publicacoes/P20261206-144903-1b87/slide01.png",
+      "publicacoes/P20261206-144903-1b87/slide02.png",
+      "publicacoes/P20261206-144903-1b87/slide03.png",
+      "publicacoes/P20261206-144903-1b87/slide04.png",
+      "publicacoes/P20261206-144903-1b87/slide05.png"
+    ],
+    "story": "publicacoes/P20261206-144903-1b87/story.png",
+    "msg_id": 845
   }
 }

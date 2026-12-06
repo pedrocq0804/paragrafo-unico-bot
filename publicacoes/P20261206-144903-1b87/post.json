@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STF DECIDIU",
+      "titulo": "Parentes agora podem responder por furtos e crimes patrimoniais",
+      "destaque": "crimes",
+      "subtitulo": "Supremo derruba regra que isentava de punição familiares em furtos sem violência"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que mudou na lei",
+      "corpo": "O STF declarou não recepcionados pela Constituição de 1988 os artigos 181 e 182 do Código Penal, em julgamento relatado pelo ministro Dias Toffoli. Antes, parentes próximos como cônjuges, pais e filhos não podiam ser punidos por furtos e outros crimes patrimoniais sem violência cometidos entre si."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como era e como fica",
+      "itens": [
+        "Antes: furtos sem violência e outros crimes patrimoniais entre familiares geravam imunidade penal automática, sem possibilidade de punição.",
+        "Agora: com a queda da regra pelo STF nas ADPFs 1.185 e 1.241, a Justiça passa a analisar cada caso, pois a isenção automática deixou de valer."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Fatos anteriores ao julgamento",
+      "corpo": "Como a decisão retira uma imunidade penal, geram-se debates jurídicos sobre o alcance temporal para fatos ocorridos antes do julgamento, já que decisões que prejudicam o réu costumam ter regras específicas de aplicação."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve saber",
+      "itens": [
+        "Acompanhe a repercussão da decisão nos tribunais.",
+        "Em caso de dúvidas sobre um processo ou situação concreta, procure orientação jurídica."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "No último dia 18 de novembro, o STF concluiu o julgamento das ADPFs 1.185 e 1.241, sob relatoria do ministro Dias Toffoli, declarando não recepcionados os artigos 181 e 182 do Código Penal. A decisão altera o tratamento dado a furtos e crimes patrimoniais sem violência cometidos entre parentes. Conteúdo informativo. #DireitoPenal #STF #Familia #Justica",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-05/o-fim-das-escusas-absolutorias-e-os-fatos-anteriores-ao-julgamento/"
+  ],
+  "pontos_a_verificar": [
+    "Conferir modulação de efeitos ex tunc ou ex nunc definida pelo STF nas ADPFs 1.185 e 1.241 quanto aos fatos anteriores.",
+    "Confirmar a abrangência exata dos crimes alcançados pela decisão (furto, dano, apropriação indébita sem violência)."
+  ],
+  "revisao": [
+    "Slide 1: alterado o título e o subtítulo para adicionar precisão ('podem responder' e 'isentava' em vez de 'perdoava'), evitando afirmações absolutas e incorretas.",
+    "Slide 2: inserido o relator ministro Dias Toffoli e o termo técnico correto ('não recepcionados') conforme a notícia, substituindo 'roubos' por 'crimes patrimoniais sem violência' (roubo envolve violência, logo nunca esteve nas escusas absolutórias).",
+    "Slide 3: corrigido o termo 'roubos' para 'crimes patrimoniais sem violência', pois roubo sempre teve punição.",
+    "Slide 4: ajustado o texto sobre fatos anteriores para refletir com exatidão o debate trazido na matéria jornalística sem criar regra absoluta.",
+    "Legenda: adicionados os dados completos do julgamento (data, ADPFs e relator) que constavam na notícia mas faltavam na versão original."
+  ],
+  "provedor": "gemini"
+}
