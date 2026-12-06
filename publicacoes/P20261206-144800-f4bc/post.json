@@ -1,0 +1,63 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Portaria MTE 2.141/2026",
+      "titulo": "Novas regras de jornada e o fim da escala 6x1",
+      "destaque": "escala 6x1",
+      "subtitulo": "Entenda o que muda no descanso semanal e nas profissões com regras especiais."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a norma",
+      "corpo": "A Portaria MTE nº 2.141/2026 complementa regras sobre jornadas especiais no contexto da Emenda Constitucional 141/2026. A duração normal pode ser compensada por acordo coletivo, respeitando a média semanal e o descanso."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Categorias envolvidas",
+      "itens": [
+        "Telemarketing, telefonistas e jornalistas",
+        "Trabalhadores em minas de subsolo e radialistas",
+        "Artistas, técnicos e serviços de transporte aéreo",
+        "Trabalhadores distantes da base, como motoristas e petroleiros"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O novo descanso semanal",
+      "corpo": "A partir de 16 de dezembro de 2026, todos os empregados passam a ter direito a dois dias de repouso semanal com 24 horas consecutivas cada um, sendo um deles preferencialmente aos domingos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Transição do telemarketing",
+      "itens": [
+        "Até 15/12/2027: jornadas de até 7h12 e 36h semanais",
+        "De 16/12/2027 a 15/12/2028: até 6h48 e 34h semanais",
+        "A partir de 16/12/2028: máximo de 6h diárias e 30h semanais"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que verificar agora",
+      "itens": [
+        "Consulte as regras aplicadas à sua categoria",
+        "Verifique se há acordo coletivo autorizando compensações"
+      ],
+      "cta": "Compartilhe este post para informar quem trabalha em regime especial."
+    }
+  ],
+  "legenda": "As regras para jornadas especiais de trabalho ganharam novos contornos com a publicação da Portaria MTE nº 2.141/2026. A norma detalha como ficam os limites de horário e o descanso semanal para diversas categorias profissionais, além de trazer prazos específicos de adaptação para o setor de telemarketing. Vale lembrar que a compensação de horários depende de negociação coletiva autorizada pelo sindicato da categoria. Conteúdo informativo. #DireitoDoTrabalho #JornadaDeTrabalho",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml"
+  ],
+  "pontos_a_verificar": [
+    "Conferir o teor exato da Portaria MTE nº 2.141/2026, do Decreto nº 13.173/2026 e da Emenda Constitucional 141/2026 citados no ajuste.",
+    "Validar se os prazos de transição do telemarketing informados na pauta correspondem literalmente ao texto oficial da norma."
+  ],
+  "revisao": [
+    "Removida a frase de ressalva comercial na legenda para atender estritamente às diretrizes de publicidade da advocacia."
+  ],
+  "provedor": "gemini"
+}

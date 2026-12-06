@@ -1624,7 +1624,7 @@
     "aprovado_em": "2026-12-06T14:43:25.312283-03:00"
   },
   "P20261206-144455-f2ef": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-06T14:44:57.185052-03:00",
     "lote": "L20261205-063046-3747",
     "indice": 2,
@@ -1643,6 +1643,28 @@
     ],
     "story": "publicacoes/P20261206-144455-f2ef/story.png",
     "msg_id": 825,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261206-144800-f4bc": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-06T14:48:02.576527-03:00",
+    "lote": "L20261205-063046-3747",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Fim da escala 6x1 e as novas regras de jornada"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "As regras para jornadas especiais de trabalho ganharam novos contornos com a publicação da Portaria MTE nº 2.141/2026. A norma detalha como ficam os limites de horário e o descanso semanal para diversas categorias profissionais, além de trazer prazos específicos de adaptação para o setor de telemarketing. Vale lembrar que a compensação de horários depende de negociação coletiva autorizada pelo sindicato da categoria. Conteúdo informativo. #DireitoDoTrabalho #JornadaDeTrabalho",
+    "imagens": [
+      "publicacoes/P20261206-144800-f4bc/slide01.png",
+      "publicacoes/P20261206-144800-f4bc/slide02.png",
+      "publicacoes/P20261206-144800-f4bc/slide03.png",
+      "publicacoes/P20261206-144800-f4bc/slide04.png",
+      "publicacoes/P20261206-144800-f4bc/slide05.png",
+      "publicacoes/P20261206-144800-f4bc/slide06.png"
+    ],
+    "story": "publicacoes/P20261206-144800-f4bc/story.png",
+    "msg_id": 836
   }
 }
