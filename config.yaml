@@ -39,6 +39,14 @@ ia:
       modelo: "claude-haiku-5-5"
       chave_env: "ANTHROPIC_API_KEY"
 
+  # Apuração na web (Google Search do Gemini): antes de escrever, o robô procura a
+  # fonte primária (Diário Oficial, STF, Planalto etc.) e passa os fatos ao redator
+  # e ao revisor. Usa a mesma GEMINI_API_KEY. Desligue com ligada: false.
+  pesquisa:
+    ligada: true
+    chave_env: "GEMINI_API_KEY"
+    modelos: ["gemini-flash-latest", "gemini-flash-lite-latest"]
+
 # ---------------------------------------------------------------------
 #  Radar de notícias (feeds RSS). Pode acrescentar ou tirar à vontade.
 #  Se algum feed parar de funcionar, o robô só ignora e segue.

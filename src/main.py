@@ -18,6 +18,7 @@ import os
 import subprocess
 import sys
 import time
+from pathlib import Path
 from datetime import datetime, timedelta
 
 from . import artes, calendario, conteudo, ia, instagram, radar, telegram
@@ -109,9 +110,29 @@ def _resumo_post(post: dict) -> str:
     linhas = [f"<b>Prévia pronta</b> · {ROTULO.get(post['quadro'], '')}",
               f"<b>{html.escape(capa.get('titulo', ''))}</b>", "",
               "<b>Legenda:</b>", html.escape(post.get("legenda", ""))[:1800]]
+    linhas += ["", "🧾 <b>Revisão automática</b>"]
+    veredito = post.get("veredito")
+    if veredito == "ok":
+        linhas.append("⚖️ Jurídico: nenhuma correção necessária.")
+    elif veredito == "sem_revisao":
+        linhas.append("⚖️ Jurídico: a revisão não rodou (veja abaixo).")
     if post.get("revisao"):
-        linhas += ["", "🔎 <b>Revisão jurídica automática corrigiu:</b>"]
+        linhas.append("⚖️ Jurídico: corrigi o seguinte:")
         linhas += [f"• {html.escape(x)}" for x in post["revisao"][:6]]
+    if post.get("formatacao"):
+        linhas.append("🎨 Formatação: ainda há problemas, ajuste com 🔁 Refazer:")
+        linhas += [f"• {html.escape(x)}" for x in post["formatacao"][:6]]
+    elif post.get("formatacao_ajustada"):
+        linhas.append("🎨 Formatação: havia texto vazando ou letra pequena; encurtei os slides e agora está ok.")
+        linhas += [f"• {html.escape(x)}" for x in post.get("ajustes_formatacao", [])[:4]]
+    else:
+        linhas.append("🎨 Formatação: tudo dentro dos quadros e legível.")
+    if post.get("fontes_apuracao"):
+        nomes = []
+        for f in post["fontes_apuracao"][:5]:
+            nome = html.escape(f.get("titulo") or "fonte")
+            nomes.append(f'<a href="{html.escape(f.get("url", ""), quote=True)}">{nome}</a>' if f.get("url") else nome)
+        linhas.append("🔍 Apurado em: " + ", ".join(nomes))
     if post.get("pontos_a_verificar"):
         linhas += ["", "⚠️ <b>Confira antes de aprovar:</b>"]
         linhas += [f"• {html.escape(x)}" for x in post["pontos_a_verificar"][:8]]
@@ -229,17 +250,53 @@ def cmd_pautas() -> None:
     telegram.enviar_texto("\n".join(linhas), botoes)
 
 
+def _juntar(*dicts: dict) -> dict[int, list[str]]:
+    saida: dict[int, list[str]] = {}
+    for d in dicts:
+        for k, v in d.items():
+            saida.setdefault(int(k), [])
+            saida[int(k)] += [x for x in v if x not in saida[int(k)]]
+    return {k: v for k, v in sorted(saida.items()) if v}
+
+
+def _renderizar(post: dict, pasta: Path) -> tuple[list[Path], dict[int, list[str]]]:
+    for antigo in pasta.glob("slide*.png") if pasta.exists() else []:
+        antigo.unlink()
+    da_imagem: dict = {}
+    imagens = artes.gerar_imagens(post, pasta, da_imagem)
+    return imagens, _juntar(artes.checar_texto(post), da_imagem)
+
+
+def _gerar_artes_checadas(post: dict, pasta: Path) -> tuple[dict, list[Path]]:
+    """Gera as artes e confere a formatação. Se algo vazar ou ficar ilegível, pede à IA para encurtar
+    os slides com problema e gera de novo (uma vez). O que sobrar vai para o resumo do Telegram."""
+    imagens, problemas = _renderizar(post, pasta)
+    post["formatacao_ajustada"] = False
+    if problemas:
+        log(f"Formatação: problemas em {sorted(problemas)}; pedindo ajuste")
+        ajustado = conteudo.encurtar(post, problemas)
+        if ajustado is not post:
+            post = ajustado
+            post["formatacao_ajustada"] = True
+            imagens, problemas = _renderizar(post, pasta)
+    post["formatacao"] = [f"Slide {n}: {x}" for n, lista in problemas.items() for x in lista]
+    return post, imagens
+
+
 def _gerar_post(lote_id: str, indice: int, instrucao: str | None = None, pid: str | None = None, aviso=True) -> str:
     lotes = ler_estado("pautas", {})
     pauta = lotes[lote_id]["pautas"][indice]
     if aviso and telegram.configurado():
         telegram.enviar_texto(f"✍️ Escrevendo: <b>{html.escape(pauta.get('titulo', ''))}</b>…")
     post = conteudo.escrever_post(pauta, instrucao)
+    if pauta.get("apuracao") is not None:  # guarda a apuração para o "Refazer" não pesquisar de novo
+        lotes = ler_estado("pautas", {})
+        if lote_id in lotes:
+            lotes[lote_id]["pautas"][indice]["apuracao"] = pauta["apuracao"]
+            salvar_estado("pautas", lotes)
     pid = pid or novo_id("P")
     pasta = SAIDA_DIR / pid
-    for antigo in pasta.glob("slide*.png") if pasta.exists() else []:
-        antigo.unlink()
-    imagens = artes.gerar_imagens(post, pasta)
+    post, imagens = _gerar_artes_checadas(post, pasta)
     story = None
     if config()["rotina"].get("story_apos_post", False) and imagens:
         try:
@@ -680,8 +737,11 @@ def cmd_teste_ia() -> None:
 
 def cmd_exemplo() -> None:
     post = json.loads((RAIZ / "exemplos" / "post_13o.json").read_text(encoding="utf-8"))
-    imagens = artes.gerar_imagens(post, SAIDA_DIR / "exemplo")
+    problemas: dict = {}
+    imagens = artes.gerar_imagens(post, SAIDA_DIR / "exemplo", problemas)
     print("\n".join(str(i) for i in imagens))
+    for n, lista in _juntar(artes.checar_texto(post), problemas).items():
+        print(f"Slide {n}: " + "; ".join(lista))
 
 
 COMANDOS = {n[4:]: f for n, f in globals().items() if n.startswith("cmd_")}

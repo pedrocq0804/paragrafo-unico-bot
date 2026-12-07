@@ -58,7 +58,7 @@ p,h1,h2{margin:0}
     {% else %}<span class="pag">{{ indice }}/{{ total }}</span>{% endif %}
   </div>
 
-  <div class="area" id="area" data-max="{{ 36 if s.tipo == 'capa' else 44 }}">
+  <div class="area" id="area" data-max="{{ 36 if s.tipo == 'capa' else 44 }}" data-min="{{ 30 if s.tipo == 'capa' else 27 }}">
   {% if s.tipo == 'capa' %}
     {% if s.kicker %}<p class="kicker">{{ s.kicker }}</p>{% endif %}
     <h1 class="titulo">{{ s.titulo_html | safe }}</h1>
@@ -97,6 +97,33 @@ document.fonts.ready.then(function () {
   var cabe = function () { return a.scrollHeight <= a.clientHeight + 1; };
   while (cabe() && fs < max) { fs += 1; a.style.fontSize = fs + 'px'; }
   while (!cabe() && fs > 18) { fs -= 1; a.style.fontSize = fs + 'px'; }
+  // O kicker da capa é enorme: se uma palavra não couber na largura, diminui só ele
+  var k = document.querySelector('.kicker');
+  if (k) {
+    var kf = 5.4;
+    while (k.scrollWidth > k.clientWidth + 1 && kf > 2.4) { kf -= 0.1; k.style.fontSize = kf.toFixed(1) + 'em'; }
+    while (!cabe() && fs > 18) { fs -= 1; a.style.fontSize = fs + 'px'; }
+  }
+  // Checagem de formatação: o robô lê window.__checagem depois de gerar a imagem
+  var problemas = [];
+  if (!cabe()) problemas.push('o texto não coube na área do slide e ficou cortado ou sobreposto');
+  var minimo = +(a.dataset.min || 27);
+  if (fs < minimo) problemas.push('a letra ficou pequena demais para o celular (' + fs + 'px; mínimo ' + minimo + 'px)');
+  var slide = document.querySelector('.slide').getBoundingClientRect();
+  var topo = document.querySelector('.topo').getBoundingClientRect();
+  var rodape = document.querySelector('.rodape').getBoundingClientRect();
+  var dentro = { l: slide.left + 79, r: slide.right - 79, t: topo.bottom - 1, b: rodape.top + 1 };
+  a.querySelectorAll('h1, h2, p').forEach(function (el) {
+    var r = el.getBoundingClientRect(), nome = (el.textContent || '').trim().slice(0, 40);
+    if (r.left < dentro.l || r.right > dentro.r) problemas.push('o trecho "' + nome + '" passa da margem lateral');
+    if (r.top < dentro.t || r.bottom > dentro.b) problemas.push('o trecho "' + nome + '" invade o topo ou o rodapé');
+    if (el.scrollWidth > el.clientWidth + 1) problemas.push('o trecho "' + nome + '" tem palavra longa demais que vaza do quadro');
+  });
+  document.querySelectorAll('.topo span, .rodape span').forEach(function (el) {
+    var r = el.getBoundingClientRect();
+    if (r.width && (r.left < slide.left + 40 || r.right > slide.right - 40)) problemas.push('o topo ou o rodapé saiu da margem');
+  });
+  window.__checagem = { fonte: fs, problemas: problemas.filter(function (x, i, l) { return l.indexOf(x) === i; }) };
   document.title = 'pronto';
 });
 </script>

@@ -86,6 +86,25 @@ Prazos automáticos já incluídos: 5º dia útil (sábado conta, domingo e feri
 
 Basta mudar a ordem em `config.yaml › ia › provedores` ou cadastrar outra chave. Se você parar de assinar qualquer serviço, o robô usa o próximo da lista. Para usar o Grok, cadastre `XAI_API_KEY`; para o Claude, `ANTHROPIC_API_KEY`.
 
+## Revisão automática antes da prévia
+
+Cada post passa por três checagens antes de chegar no Telegram:
+
+1. **Apuração na fonte primária.** Antes de escrever, o robô usa a busca do Google pelo Gemini para achar o ato
+   oficial (Diário Oficial, Planalto, STF etc.): número, datas, listas completas, regras de transição e modulação.
+   O redator e o revisor usam essa apuração; as notícias viram só contexto. Desligue em
+   `config.yaml › ia › pesquisa › ligada`.
+2. **Revisão jurídica e editorial.** Uma segunda passada da IA confere o texto contra a apuração: generalizações,
+   dispositivos misturados, listas vagas, regra antiga apresentada como atual, títulos de slide imprecisos,
+   passos finais genéricos e selo do quadro. Corrige o que dá e lista o resto em "Confira antes de aprovar".
+   Se falhar, tenta de novo antes de desistir.
+3. **Checagem de formatação.** Depois de gerar as artes, o robô mede cada slide: texto vazando do quadro,
+   palavra cortada na margem, letra pequena demais para o celular, campos vazios, travessão e emoji. Se achar
+   algo, pede à IA para encurtar só os slides com problema e gera as artes de novo.
+
+O resumo no Telegram mostra o resultado de cada etapa (⚖️ jurídico, 🎨 formatação, 🔍 fontes apuradas).
+Para testar sem internet: `python -m testes.teste_revisao`.
+
 ## Segurança e responsabilidade
 
 - Todo post passa pela sua aprovação. Leia sempre o bloco **"Confira antes de aprovar"**: a IA pode errar número de artigo ou detalhe da notícia.
