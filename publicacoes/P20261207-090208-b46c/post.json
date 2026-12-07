@@ -1,0 +1,59 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Seguro no financiamento",
+      "titulo": "Financiamento e seguro: o que é venda casada?",
+      "destaque": "venda casada",
+      "subtitulo": "Entenda quando a contratação conjunta é legal e quando ela se torna proibida."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Contratar um seguro junto com um financiamento não é proibido por si só. As instituições financeiras podem oferecer esse tipo de proteção, desde que respeitadas as normas aplicáveis."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O ponto central",
+      "corpo": "A prática só se torna ilegal, configurando venda casada, se o consumidor não tiver liberdade de escolha. Ou seja, se o banco obrigar a contratação do seguro específico da própria instituição sem alternativa."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como funciona na prática",
+      "itens": [
+        "O consumidor precisa provar que não teve liberdade de escolha",
+        "A análise depende das condições oferecidas no momento da contratação",
+        "Se houver opção por outras seguradoras, a prática é lícita"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Guarde todos os documentos e propostas do financiamento",
+        "Verifique se houve imposição de seguradora específica",
+        "Consulte o contrato para avaliar as opções oferecidas"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Muita gente confunde a contratação de seguro em financiamentos com venda casada. A regra geral é que o banco pode oferecer o produto, desde que você tenha liberdade para escolher onde quer contratar.\n\nPara que a prática seja considerada ilegal, segundo a notícia, é preciso demonstrar que a instituição financeira tirou essa liberdade de escolha e impôs o produto próprio. Cada contrato exige uma análise cuidadosa das condições oferecidas.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoConsumidor #Financiamento #ParagrafoUnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-06/consumidor-deve-demonstrar-ausencia-de-liberdade-de-escolha-para-comprovar-venda-casada/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir os dados completos da decisão mencionada (Juíza Karen Francis Schubert, 1º Juizado Especial Cível da Comarca), pois os dados no material da notícia estavam incompletos.",
+    "Conferir o entendimento consolidado do STJ sobre venda casada de seguros em financiamentos bancários",
+    "Verificar se há regulação específica da Susep ou do Banco Central sobre a liberdade de escolha de seguradoras pelo consumidor"
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Legenda: Adicionado 'segundo a notícia' para respeitar a regra 8, já que a decisão citada na matéria não possui identificação completa de tribunal superior ou processo.",
+    "Legenda: Removida uma hashtag para adequação ao limite máximo de 2 emojis ou ajuste no padrão do perfil (mantidas as hashtags permitidas sem excessos)."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
