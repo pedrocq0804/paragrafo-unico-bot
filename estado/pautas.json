@@ -1,69 +1,4 @@
 {
-  "L20261202-103845-97a6": {
-    "criado_em": "2026-12-02T10:38:45.932037-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "O que acontece quando o neto quer herdar no lugar do pai desaparecido?",
-        "angulo": "Explicar as regras do direito das sucessões sobre a impossibilidade de o neto assumir a herança diretamente pelo desaparecimento do pai, detalhando os requisitos da ausência declarada em juízo.",
-        "por_que_agora": "Decisão recente do Tribunal de Justiça de Santa Catarina manteve a partilha sem a participação direta do neto.",
-        "noticia_ids": [
-          "d79fcb8268563164"
-        ],
-        "noticias": [
-          {
-            "id": "d79fcb8268563164",
-            "fonte": "Conjur",
-            "titulo": "Filho não pode assumir herança no lugar de pai desaparecido",
-            "resumo": "A 9ª Câmara Civil do Tribunal de Justiça de Santa Catarina manteve a sentença que homologou a partilha dos bens de um homem morto em 2018, apesar da contestação apresentada por um dos netos do inventariado. De acordo com a decisão, o descendente de um herdeiro desaparecido não pode assumir diretamente a posição sucessória do […] O post Filho não pode assumir herança no lugar de pai desaparecido ap",
-            "link": "https://conjur.com.br/2026-dez-02/descendente-de-herdeiro-nao-pode-assumir-sucessao-sem-declaracao-judicial/",
-            "data": "2026-12-02T10:31:12+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Proibição de ultraprocessados em escolas: o projeto já está valendo?",
-        "angulo": "Esclarecer que a aprovação pela Comissão de Assuntos Sociais do Senado é um passo importante, mas a proposta ainda precisa passar por outras etapas antes de virar lei.",
-        "por_que_agora": "A Comissão de Assuntos Sociais do Senado aprovou nesta semana o projeto que proíbe a venda desses alimentos em cantinas escolares.",
-        "noticia_ids": [
-          "98795da11d21e7d3"
-        ],
-        "noticias": [
-          {
-            "id": "98795da11d21e7d3",
-            "fonte": "g1",
-            "titulo": "Comissão do Senado aprova projeto que proíbe venda de ultraprocessados em escolas",
-            "resumo": "A Comissão de Assuntos Sociais (CAS) do Senado aprovou nesta quarta-feira (2) um projeto de lei (PL) que proíbe a venda de alimentos ultraprocessados, como refrigerantes, salgadinhos e biscoitos recheados, nas cantinas de escolas públicas e privadas de todo o país. 🔎O projeto ainda não é lei. A proposta foi aprovada em caráter terminativo, o que significa que poderá seguir diretamente para a Câmar",
-            "link": "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml",
-            "data": "2026-12-02T13:35:43+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Trabalhar após registrar o fim do expediente: o que diz a lei?",
-        "angulo": "Explicar que o empregador não pode exigir serviços após a batida do ponto e que o tempo à disposição deve ser integralmente pago como hora extra.",
-        "por_que_agora": "O Tribunal Superior do Trabalho manteve condenação recente de banco por exigir trabalho após o registro do fim do expediente.",
-        "noticia_ids": [
-          "07409e51f87fa060"
-        ],
-        "noticias": [
-          {
-            "id": "07409e51f87fa060",
-            "fonte": "g1 Economia",
-            "titulo": "Bradesco é condenado a pagar R$ 800 mil por exigir trabalho após bater ponto",
-            "resumo": "Ilustração de logo do Bradesco. Reuters O Tribunal Superior do Trabalho (TST) manteve a condenação do Bradesco por exigir que funcionários de uma agência no Rio de Janeiro continuassem trabalhando mesmo após registrar o fim do expediente. A prática fazia com que parte das horas extras não fosse registrada e nem paga. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 A decisão foi tomada pela 2",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/bradesco-e-condenado-por-exigir-trabalho-apos-bater-ponto.ghtml",
-            "data": "2026-12-02T12:02:19+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261202-111326-888e": {
     "criado_em": "2026-12-02T11:13:26.105340-03:00",
     "pautas": [
@@ -1400,6 +1335,80 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261207-143059-e5e0": {
+    "criado_em": "2026-12-07T14:30:59.191099-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Culpa do trabalhador afasta estabilidade após acidente?",
+        "angulo": "O Tribunal Superior do Trabalho definiu que a culpa exclusiva do empregado por acidente de trabalho não retira a estabilidade acidentária, explicando os limites desse direito trabalhista.",
+        "por_que_agora": "Decisão recente da 6ª Turma do TST sobre o tema.",
+        "noticia_ids": [
+          "e15635ab9014bab8"
+        ],
+        "noticias": [
+          {
+            "id": "e15635ab9014bab8",
+            "fonte": "Conjur",
+            "titulo": "Culpa exclusiva do empregado por acidente de trabalho não afasta estabilidade",
+            "resumo": "A 6ª Turma do Tribunal Superior do Trabalho manteve a estabilidade acidentária de um operador eletromecânico de uma empresa de envasamento de Garanhuns (PE), que se machucou ao se pendurar e se balançar no corrimão de uma escada na empresa. Ele não teve direito à indenização por danos morais e materiais, porque o acidente ocorreu […] O post Culpa exclusiva do empregado por acidente de trabalho não",
+            "link": "https://conjur.com.br/2026-dez-07/culpa-exclusiva-por-acidente-de-trabalho-nao-afasta-estabilidade/",
+            "data": "2026-12-07T16:02:38+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Pensão provisória alta demais pode ser reduzida?",
+        "angulo": "A Justiça pode reduzir liminarmente o valor da pensão alimentícia provisória se ficar comprovado que o montante é incompatível com o trinômio necessidade, possibilidade e proporcionalidade.",
+        "por_que_agora": "Recente decisão de desembargador sobre revisão de alimentos provisórios.",
+        "noticia_ids": [
+          "858bd0a9286919d9"
+        ],
+        "noticias": [
+          {
+            "id": "858bd0a9286919d9",
+            "fonte": "Conjur",
+            "titulo": "Desembargador reduz pensão alimentícia provisória em 11 vezes",
+            "resumo": "O cálculo de alimentos provisórios, que são estabelecidos logo no início da ação até a fixação do valor definitivo da pensão, deve observar o trinômio necessidade, possibilidade e proporcionalidade, à luz dos documentos apresentados no processo. O arbitramento de um valor incompatível com a capacidade econômica exige redução liminar. Esta foi a conclusão do desembargador […] O post Desembargador r",
+            "link": "https://conjur.com.br/2026-dez-07/desembargador-reduz-pensao-alimenticia-em-11-vezes-de-maneira-provisoria/",
+            "data": "2026-12-07T14:48:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Projeto criminaliza bancos que fecham contas de investigados",
+        "angulo": "Tramita no Congresso projeto de lei que pode transformar em crime a recusa de instituições financeiras em abrir ou manter contas de pessoas investigadas, gerando forte debate entre bancos e legisladores.",
+        "por_que_agora": "Discussão e votação pautada no Senado Federal.",
+        "noticia_ids": [
+          "154e35c3466acc4e",
+          "ee3f1510f25b465d"
+        ],
+        "noticias": [
+          {
+            "id": "154e35c3466acc4e",
+            "fonte": "g1 Economia",
+            "titulo": "Entidades alertam que projeto criminaliza fechamento de contas de qualquer pessoa investigada, não só de políticos",
+            "resumo": "Um projeto de lei que está na pauta de votação do Senado pode impedir que bancos encerrem contas não apenas de pessoas politicamente expostas (PEPs), como políticos e autoridades, mas também de qualquer pessoa que seja alvo de investigação penal, civil ou administrativa. A proposta (PL 2.720/2023) prevê ainda punições criminais para instituições financeiras que descumprirem a medida. O alerta foi ",
+            "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
+            "data": "2026-12-07T13:20:01+00:00"
+          },
+          {
+            "id": "ee3f1510f25b465d",
+            "fonte": "Agência Senado",
+            "titulo": "Plenário vota na terça projeto que pune discriminação bancária contra políticos",
+            "resumo": "O Plenário do Senado vota na terça-feira (8), a partir das 14h, projetos que tornam crime a recusa de abrir conta bancária para políticos e investigados, o uso de celular por preso dentro da prisão e a posse de embalagens usadas para falsificar alimentos. O Projeto de Lei (PL) 2.905/2022 criminaliza a manutenção de aparelho telefônico pelo preso durante o cumprimento de pena em regime fechado. A p",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/plenario-vota-na-terca-projeto-que-pune-discriminacao-bancaria-contra-politicos",
+            "data": "2026-12-07T13:21:32+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
