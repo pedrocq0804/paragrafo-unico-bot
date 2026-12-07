@@ -532,8 +532,27 @@ def cmd_ciclo(espera: int = 0) -> int:
                 _tratar_texto(u["message"])
         except Exception as e:  # noqa: BLE001
             log(f"Erro processando novidade: {e}")
-            telegram.enviar_texto(f"❌ Deu erro: {html.escape(str(e))[:500]}")
+            _avisar_erro(u, e)
     return len(novidades)
+
+
+def _avisar_erro(update: dict, e: Exception) -> None:
+    """Explica o erro em português e, quando dá, oferece um botão para tentar de novo a mesma ação."""
+    bruto = str(e)
+    rede = any(x in bruto for x in ("Connection", "Timeout", "timed out", "Sem conexão", "reset by peer"))
+    texto = ("❌ A conexão caiu no meio do caminho (falha de rede passageira, não é erro seu nem do conteúdo)."
+             if rede else f"❌ Deu erro: {html.escape(bruto)[:500]}")
+    botoes = None
+    dados = (update.get("callback_query") or {}).get("data", "")
+    if dados.startswith("p|"):
+        texto += "\n\nNada foi perdido: é só tocar abaixo para eu escrever esta pauta de novo."
+        botoes = [[("🔁 Tentar de novo", dados)]]
+    elif "message" in update and (update["message"].get("text") or "").startswith(("/tema", "/usar", "/pautas")):
+        texto += "\n\nMande o mesmo comando de novo para tentar outra vez."
+    try:
+        telegram.enviar_texto(texto, botoes)
+    except Exception as e2:  # noqa: BLE001
+        log(f"Não consegui nem avisar o erro no Telegram: {e2}")
 
 
 def _git(*args: str) -> bool:
@@ -680,15 +699,27 @@ def cmd_metricas() -> None:
     limite = agora() - timedelta(days=30)
     por_quadro: dict[str, list] = {}
     linhas = []
+    falhas = 0
     for pid, p in posts.items():
         if p["status"] != "publicado" or datetime.fromisoformat(p["publicado_em"]) < limite:
             continue
         m = instagram.metricas(p["ig_id"])
+        if not m:
+            falhas += 1
+            continue
         p["metricas"] = m
         alcance = m.get("reach") or m.get("views") or 0
         por_quadro.setdefault(p["quadro"], []).append((alcance, m.get("saved", 0), m.get("shares", 0)))
         linhas.append((alcance, p["pauta"].get("titulo", ""), m))
     _salvar_posts(posts)
+    if falhas and not linhas:
+        erro = instagram.ultimo_erro_metricas or "motivo desconhecido"
+        log(f"Métricas: nenhuma leitura funcionou ({erro})")
+        if telegram.configurado():
+            telegram.enviar_texto("📊 Não consegui ler as métricas desta semana: a Meta recusou a consulta.\n\n"
+                                  f"💡 {html.escape(instagram.explicar_texto(erro))}\n\n"
+                                  f"<i>Detalhe técnico: {html.escape(erro)[:300]}</i>")
+        return
     linhas.sort(reverse=True)
     medias = {q: round(sum(x[0] for x in v) / len(v)) for q, v in por_quadro.items() if v}
     resumo = "Alcance médio por quadro (30 dias): " + ", ".join(

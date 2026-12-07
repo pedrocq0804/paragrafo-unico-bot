@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import time
 from pathlib import Path
 
 import requests
@@ -14,13 +15,24 @@ def configurado() -> bool:
 
 
 def _api(metodo: str, arquivos=None, **params):
+    """Chama a API do Telegram. Em falha de rede (conexão caída, tempo esgotado), tenta de novo até 3 vezes."""
     token = env("TELEGRAM_BOT_TOKEN")
     url = f"https://api.telegram.org/bot{token}/{metodo}"
-    if arquivos:
-        resp = requests.post(url, data=params, files=arquivos, timeout=120)
-    else:
-        resp = requests.post(url, json=params, timeout=60)
-    dados = resp.json()
+    for tentativa in range(3):
+        try:
+            if arquivos:
+                for _, arq, _ in arquivos.values():
+                    arq.seek(0)
+                resp = requests.post(url, data=params, files=arquivos, timeout=120)
+            else:
+                resp = requests.post(url, json=params, timeout=60)
+            dados = resp.json()
+            break
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if tentativa == 2:
+                raise RuntimeError(f"Sem conexão com o Telegram depois de 3 tentativas ({e.__class__.__name__}).") from e
+            log(f"Telegram: falha de rede em {metodo} ({e.__class__.__name__}); tentando de novo…")
+            time.sleep(3 * (tentativa + 1))
     if not dados.get("ok"):
         raise RuntimeError(f"Telegram {metodo}: {dados}")
     return dados["result"]

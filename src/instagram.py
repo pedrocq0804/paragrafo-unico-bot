@@ -122,16 +122,52 @@ def publicar_story(url: str) -> dict:
     return {"id": pub["id"]}
 
 
-def metricas(media_id: str) -> dict:
-    """Métricas de um post. Os nomes de métricas da Meta mudam às vezes; erros viram campos vazios."""
+METRICAS = ("reach", "views", "likes", "comments", "saved", "shares")
+ultimo_erro_metricas: str | None = None
+
+
+def _ler_valores(dados: dict) -> dict:
     saida = {}
-    for metrica in ("reach", "views", "likes", "comments", "saved", "shares"):
-        try:
-            d = _req("GET", f"{media_id}/insights", metric=metrica)
-            saida[metrica] = d["data"][0]["values"][0]["value"]
-        except Exception:  # noqa: BLE001
-            continue
+    for item in dados.get("data", []):
+        valores = item.get("values") or [{}]
+        valor = item.get("total_value", {}).get("value", valores[0].get("value"))
+        if valor is not None:
+            saida[item.get("name")] = valor
     return saida
+
+
+def metricas(media_id: str) -> dict:
+    """Métricas de um post. Tenta numa chamada só; se falhar, usa a rota alternativa (?ids=), que contorna
+    uma instabilidade conhecida da Meta; por fim, métrica por métrica. Dicionário vazio = não deu para ler."""
+    global ultimo_erro_metricas
+    tentativas = [
+        lambda: _ler_valores(_req("GET", f"{media_id}/insights", metric=",".join(METRICAS))),
+        lambda: _ler_valores(_req("GET", "", ids=media_id,
+                                  fields=f"insights.metric({','.join(METRICAS)})").get(media_id, {}).get("insights", {})),
+    ]
+    for tentativa in tentativas:
+        try:
+            m = tentativa()
+            if m:
+                return m
+        except Exception as e:  # noqa: BLE001
+            ultimo_erro_metricas = str(e)
+    saida = {}
+    for metrica in METRICAS:  # algumas métricas podem não existir para o tipo de post
+        try:
+            saida.update(_ler_valores(_req("GET", f"{media_id}/insights", metric=metrica)))
+        except Exception as e:  # noqa: BLE001
+            ultimo_erro_metricas = str(e)
+    return saida
+
+
+def explicar_texto(erro: str) -> str:
+    if "190" in erro:
+        return "O token expirou ou foi invalidado. Gere um novo e atualize o Secret IG_ACCESS_TOKEN."
+    if "(#10)" in erro or "'code': 10" in erro or "permission" in erro.lower() or "'code': 200" in erro:
+        return ("Falta a permissão de métricas no token (instagram_manage_insights ou "
+                "instagram_business_manage_insights). Gere o token de novo marcando essa permissão.")
+    return "Pode ser instabilidade passageira da Meta; na próxima semana tento de novo."
 
 
 def renovar_token() -> str | None:
