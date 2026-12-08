@@ -1,69 +1,4 @@
 {
-  "L20261203-085812-52bf": {
-    "criado_em": "2026-12-03T08:58:12.601257-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Acessar e-mail sem ordem judicial",
-        "angulo": "Explicar que a polícia e as autoridades não podem acessar e-mails e endereços de IP sem autorização prévia da Justiça, sob risco de anular as provas e a denúncia.",
-        "por_que_agora": "Decisão recente da Justiça Federal em São Paulo que rejeitou denúncia obtida com acesso irregular a e-mail.",
-        "noticia_ids": [
-          "1ec5a79431d3ad90"
-        ],
-        "noticias": [
-          {
-            "id": "1ec5a79431d3ad90",
-            "fonte": "Conjur",
-            "titulo": "Acessar e-mail sem autorização judicial impede recebimento da denúncia",
-            "resumo": "Embora a polícia tenha autoridade para requisitar diretamente certas informações de usuários na internet, a discricionariedade não alcança dados como endereço eletrônico e IP. A obtenção dessas informações exige autorização judicial prévia. Com esse entendimento, a juíza Lisa Taublembatt, da 6ª Vara Federal de Santos (SP), rejeitou uma denúncia contra um homem acusado de simular […] O post Acessar",
-            "link": "https://conjur.com.br/2026-dez-03/obter-endereco-eletronico-e-ip-sem-autorizacao-judicial-anula-provas/",
-            "data": "2026-12-03T10:31:07+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Novas regras do Estatuto do Aprendiz",
-        "angulo": "Esclarecer quem pode ser contratado como aprendiz, a faixa etária abrangida e as regras sobre a cota nas empresas.",
-        "por_que_agora": "Aprovação do projeto que institui o Estatuto do Aprendiz pelo Senado Federal.",
-        "noticia_ids": [
-          "1cded8cf5b9a1daf"
-        ],
-        "noticias": [
-          {
-            "id": "1cded8cf5b9a1daf",
-            "fonte": "Agência Senado",
-            "titulo": "Áudio: Senado aprova, com alterações, o Estatuto do Aprendiz",
-            "resumo": "O Senado aprovou com alterações na quarta-feira (2) projeto que institui o Estatuto do Aprendiz, ao unificar as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O PL 6.461/2019 exclui da base de cálculo da cota de aprendizes numa empresa, por exemplo, as funções incompatíveis com o trabalho",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-com-alteracoes-o-estatuto-do-aprendiz",
-            "data": "2026-12-03T11:34:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Riscos psicossociais e a nova NR-1",
-        "angulo": "Mostrar que a nova norma trabalhista obriga as empresas a gerenciarem riscos relacionados à saúde mental e ao estresse dos funcionários no ambiente de trabalho.",
-        "por_que_agora": "Debates e imbróglio jurídico em torno da nova redação da NR-1 e seu impacto nos locais de trabalho.",
-        "noticia_ids": [
-          "3deb233826b4c03b"
-        ],
-        "noticias": [
-          {
-            "id": "3deb233826b4c03b",
-            "fonte": "Conjur",
-            "titulo": "NR-1 cria novo ambiente de trabalho — e um imbróglio no STF",
-            "resumo": "*Reportagem publicada no Anuário da Justiça do Trabalho 2026, lançado na última semana. A edição está à venda na Livraria ConJur (clique aqui). Depois de seguidos adiamentos, uma nova redação da NR-1 obriga o empregador a considerar os Fatores de Riscos Psicossociais Relacionados ao Trabalho (FRPRT) na hora de produzir seu gerenciamento de riscos ocupacionais. Agora, […] O post NR-1 cria novo ambi",
-            "link": "https://conjur.com.br/2026-dez-03/nr-1-cria-novo-ambiente-de-trabalho-e-um-imbroglio-no-stf/",
-            "data": "2026-12-03T11:30:38+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261203-143055-3bdb": {
     "criado_em": "2026-12-03T14:30:55.137629-03:00",
     "pautas": [
@@ -1371,6 +1306,89 @@
         "por_que_agora": "Sugestão do autor",
         "noticias": [],
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261208-063055-3e6f": {
+    "criado_em": "2026-12-08T06:30:55.368415-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Cobrança de IOF sobre LCI, LCA e CRI",
+        "angulo": "Explicar como o novo decreto do governo afeta a rentabilidade e a tributação de investimentos que antes eram isentos de Imposto de Renda e IOF para pessoas físicas.",
+        "por_que_agora": "O anúncio do pacote de ajuste fiscal incluiu a cobrança de IOF sobre títulos incentivados.",
+        "noticia_ids": [
+          "9bf66a7fdf4241a4",
+          "5278cddbef58fae9",
+          "eb0e69eb7e1c4252"
+        ],
+        "noticias": [
+          {
+            "id": "9bf66a7fdf4241a4",
+            "fonte": "Folha Mercado",
+            "titulo": "Mercado imobiliário projeta perda de empregos e mais dificuldade para financiamento com medida do ajuste fiscal",
+            "resumo": "O pacote fiscal do governo Lula (PT) prevê um decreto presidencial para cobrar IOF (Imposto sobre Operações Financeiras) sobre novas aplicações em títulos incentivados, hoje isentos de imposto de renda para pessoas físicas, como CRI (Certificados de Recebíveis Imobiliários), CRA (Certificados de Recebíveis do Agronegócio), LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio).",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mercado-imobiliario-projeta-perda-de-empregos-e-mais-dificuldade-para-financiamento-com-medida-do-ajuste-fiscal.shtml",
+            "data": "2026-12-08T07:00:00+00:00"
+          },
+          {
+            "id": "5278cddbef58fae9",
+            "fonte": "Folha Mercado",
+            "titulo": "Novo pacote de ajuste do governo inclui cobrança de IOF sobre títulos como LCA e LCI",
+            "resumo": "O novo pacote de medidas fiscais do governo do presidente Luiz Inácio Lula da Silva ( PT ) inclui a cobrança de IOF (Imposto sobre Operações Financeiras) de títulos incentivados, como LCAs (Letras de Crédito do Agronegócio) e LCIs (Letras de Crédito Imobiliário). Leia mais (12/07/2026 - 15h24)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml",
+            "data": "2026-12-07T18:24:00+00:00"
+          },
+          {
+            "id": "eb0e69eb7e1c4252",
+            "fonte": "Folha Mercado",
+            "titulo": "Novo pacote de ajuste do governo Lula propõe aumento de tributo e trava mais dura para crescimento dos gastos",
+            "resumo": "O governo Luiz Inácio Lula da Silva (PT) apresentou nesta segunda-feira (7) uma nova rodada de medidas de ajuste nas contas públicas que inclui uma PEC (proposta de emenda à Constituição) para impor limites mais duros aos gastos e corte de emendas parlamentares , além de projeto de lei e decreto para aumentar tributos sobre bancos , títulos incentivados de investimento e big techs . Leia mais (12/",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml",
+            "data": "2026-12-07T18:22:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Acordo entre empresa pública e OpenAI",
+        "angulo": "Esclarecer os limites da Lei Geral de Proteção de Dados (LGPD) no compartilhamento de informações confidenciais de cidadãos com inteligência artificial.",
+        "por_que_agora": "Um acordo entre a Prodam e a OpenAI gerou alerta sobre o uso de dados municipais.",
+        "noticia_ids": [
+          "5ddb740befed8a60"
+        ],
+        "noticias": [
+          {
+            "id": "5ddb740befed8a60",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Acordo entre empresa municipal de SP e OpenAI prevê uso de dados confidenciais",
+            "resumo": "Um acordo assinado entre a Prodam , empresa pública que administra dados da Prefeitura de São Paulo , e a OpenAI , criadora do ChatGPT , prevê a possibilidade de compartilhamento de informações confidenciais, inclusive dados pessoais protegidos pela LGPD ( Lei Geral de Proteção de Dados ). Leia mais (12/08/2026 - 06h00)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/acordo-entre-empresa-municipal-de-sp-e-openai-preve-uso-de-dados-confidenciais.shtml",
+            "data": "2026-12-08T09:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Recesso forense e prazos na advocacia militar",
+        "angulo": "Mostrar como funcionam as regras de contagem de prazos em processos administrativos militares durante o final de ano, diferentemente da Justiça comum.",
+        "por_que_agora": "A proximidade do recesso de dezembro reacende o debate sobre a continuidade de sindicâncias e conselhos militares.",
+        "noticia_ids": [
+          "aa35fc84a36dbf8a"
+        ],
+        "noticias": [
+          {
+            "id": "aa35fc84a36dbf8a",
+            "fonte": "Conjur",
+            "titulo": "Recesso para quem? Advocacia militarista e os prazos que não param",
+            "resumo": "No dia 20 de dezembro, boa parte da advocacia brasileira poderá fechar o escritório sem medo de perder prazo. Quem defende militares das Forças Armadas em processos administrativos, porém, não terá a mesma sorte. Sindicâncias, conselhos de disciplina e de justificação, apurações de transgressão e processos de ressarcimento ao erário seguirão correndo no Natal, no […] O post Recesso para quem? Advo",
+            "link": "https://conjur.com.br/2026-dez-08/recesso-para-quem-a-advocacia-militarista-e-os-prazos-que-nao-param/",
+            "data": "2026-12-08T09:02:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
