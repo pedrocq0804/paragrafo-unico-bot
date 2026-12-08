@@ -1952,7 +1952,7 @@
     "msg_id": 960
   },
   "P20261208-070420-6ecb": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-08T07:04:58.696523-03:00",
     "lote": "L20261208-022916-5d7a",
     "indice": 1,
