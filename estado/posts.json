@@ -1793,5 +1793,25 @@
     "publicado_em": "2026-12-06T19:37:32.809898-03:00",
     "story_id": "17979414425942881",
     "metricas": {}
+  },
+  "P20261207-235346-3c02": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-07T23:54:07.189483-03:00",
+    "lote": "L20261207-063043-45df",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Prazo para indenização após morte"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "O Supremo Tribunal Federal vai definir qual é o prazo correto para que famílias de trabalhadores falecidos possam pedir indenização por dano moral contra as empresas empregadoras. O julgamento deve unificar o entendimento sobre o tempo limite para essas ações. Conteúdo informativo. #STF #Indenização",
+    "imagens": [
+      "publicacoes/P20261207-235346-3c02/slide01.png",
+      "publicacoes/P20261207-235346-3c02/slide02.png",
+      "publicacoes/P20261207-235346-3c02/slide03.png",
+      "publicacoes/P20261207-235346-3c02/slide04.png"
+    ],
+    "story": "publicacoes/P20261207-235346-3c02/story.png",
+    "msg_id": 900
   }
 }

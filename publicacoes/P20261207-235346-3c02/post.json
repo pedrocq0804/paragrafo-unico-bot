@@ -1,0 +1,48 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STF VAI JULGAR",
+      "titulo": "Prazo para pedir indenização após morte",
+      "destaque": "indenização",
+      "subtitulo": "O Supremo Tribunal Federal vai definir o tempo que as famílias têm para buscar reparação."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que está em disputa",
+      "corpo": "A discussão no STF gira em torno do tempo que os parentes de um trabalhador falecido têm para cobrar indenização por dano moral da empresa empregadora."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Dois prazos possíveis",
+      "corpo": "A dúvida jurídica está entre aplicar o prazo cível, que é maior, ou o prazo trabalhista, que é mais curto. O tribunal vai definir qual regra vale para esses casos."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Acompanhe o julgamento do STF para saber a regra definitiva",
+        "Reúna documentos e registros sobre o caso com antecedência",
+        "Consulte um advogado para avaliar a sua situação específica"
+      ],
+      "cta": "Compartilhe este post para informar outras pessoas."
+    }
+  ],
+  "legenda": "O Supremo Tribunal Federal vai definir qual é o prazo correto para que famílias de trabalhadores falecidos possam pedir indenização por dano moral contra as empresas empregadoras. O julgamento deve unificar o entendimento sobre o tempo limite para essas ações. Conteúdo informativo. #STF #Indenização",
+  "fontes": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/stf-ira-julgar-prazo-para-familias-pedirem-indenizacao-por-dano-moral-apos-morte-de-trabalhador-entenda.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo no STF e a tese exata em discussão para detalhar os prazos específicos de dois ou três anos após a decisão do tribunal."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 4: Corrigido o erro gramatical de \"Reúne\" para \"Reúna\" no item 2.",
+    "Legenda: Removido um emoji e ajustada a quantidade para o limite de no máximo 2."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
