@@ -1349,7 +1349,8 @@
             "data": "2026-12-08T15:20:21+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "POLEMICA",

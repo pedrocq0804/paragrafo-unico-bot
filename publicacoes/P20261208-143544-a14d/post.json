@@ -1,0 +1,58 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: corrigido o texto para remover a palavra 'culpa', pois a responsabilidade objetiva do Estado (art. 37, parágrafo 6º, da CF) independe de culpa, conforme a jurisprudência e o próprio material.",
+    "Legenda: incluídos os dados completos da decisão (juiz Bruno Nascimento Troccoli, 3ª Vara da Fazenda Pública de Santos) conforme exigido pela regra 8 para menção a decisões judiciais."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Justiça de São Paulo",
+      "titulo": "Tiro acidental da polícia gera o dever de indenizar?",
+      "destaque": "indenizar",
+      "subtitulo": "Entenda como funciona a responsabilidade do Estado em ações policiais."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra geral",
+      "corpo": "Segundo a Constituição Federal, o Estado responde pelos danos que seus agentes, nessa qualidade, causam a terceiros. É a chamada responsabilidade objetiva."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda no tiro acidental",
+      "corpo": "O fato de o disparo ter sido indesejado não afasta nem isenta o Estado de pagar indenização. A Justiça entende que o risco faz parte da atividade policial exercida."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a família precisa",
+      "itens": [
+        "Comprovar o nexo entre a ação policial e a morte.",
+        "Apresentar documentos que comprovem o parentesco.",
+        "Aguardar a tramitação do processo judicial de reparação."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Registre um boletim de ocorrência imediatamente.",
+        "Guarde documentos e laudos sobre o ocorrido.",
+        "Busque orientação jurídica especializada para o caso."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Uma decisão recente do juiz Bruno Nascimento Troccoli, da 3ª Vara da Fazenda Pública da Comarca de Santos, definiu que o disparo acidental de policial não tira a obrigação do Estado de indenizar a família da vítima. A regra geral é que o governo responde pelos atos de seus agentes, mesmo quando o resultado não era o planejado. O caso reforça que o risco inerente à atividade policial atrai a responsabilidade estatal.\n\nConteúdo informativo. Não substitui consulta a um advogado. #DireitoAdministrativo #ParágrafoÚnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-08/disparo-acidental-nao-afasta-dever-de-indenizar-familia-de-morto-pela-policia/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o número exato do processo na 3ª Vara da Fazenda Pública de Santos se for necessário citá-lo integralmente.",
+    "Verificar se há recurso pendente contra a decisão do juiz Bruno Nascimento Troccoli."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

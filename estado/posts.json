@@ -1970,5 +1970,26 @@
     ],
     "story": "publicacoes/P20261208-070420-6ecb/story.png",
     "msg_id": 968
+  },
+  "P20261208-143544-a14d": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-08T14:38:24.699258-03:00",
+    "lote": "L20261208-143056-ec0d",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Disparo acidental da polícia e o direito de indenização"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Uma decisão recente do juiz Bruno Nascimento Troccoli, da 3ª Vara da Fazenda Pública da Comarca de Santos, definiu que o disparo acidental de policial não tira a obrigação do Estado de indenizar a família da vítima. A regra geral é que o governo responde pelos atos de seus agentes, mesmo quando o resultado não era o planejado. O caso reforça que o risco inerente à atividade policial atrai a responsabilidade estatal.\n\nConteúdo informativo. Não substitui consulta a um advogado. #DireitoAdministrativo #ParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261208-143544-a14d/slide01.png",
+      "publicacoes/P20261208-143544-a14d/slide02.png",
+      "publicacoes/P20261208-143544-a14d/slide03.png",
+      "publicacoes/P20261208-143544-a14d/slide04.png",
+      "publicacoes/P20261208-143544-a14d/slide05.png"
+    ],
+    "story": "publicacoes/P20261208-143544-a14d/story.png",
+    "msg_id": 981
   }
 }
