@@ -1,0 +1,56 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1: alterado o kicker para '13º SALÁRIO' e subtítulo ajustado para respeitar limite de caracteres.",
+    "Slide 2: alterado o título para 'O prazo limite' e ajustado o corpo para o limite de 280 caracteres sem travessão.",
+    "Slide 3: ajustado o texto para refletir exatamente que o depósito deve ocorrer até 18 de dezembro, com saldo disponível até as 23h59, conforme pedido do advogado.",
+    "Slide 4: ajustado o corpo para explicar os descontos legais na segunda parcela dentro do limite.",
+    "Slide 5: ajustados os itens práticos para o limite de 100 caracteres por item.",
+    "Legenda: revisada para remover travessão e garantir clareza e conformidade com o Provimento 205/2021."
+  ],
+  "quadro": "PRAZO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "13º SALÁRIO",
+      "titulo": "Segunda parcela do 13º",
+      "destaque": "13º",
+      "subtitulo": "Saiba quando o dinheiro deve cair na conta e quais descontos incidem neste pagamento."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O prazo limite",
+      "corpo": "A lei determina o dia 20 de dezembro como limite. Se a data cair em dia sem expediente bancário, o pagamento deve ser antecipado para garantir que os valores estejam disponíveis no prazo correto."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regra para este ano",
+      "corpo": "As empresas devem depositar a segunda parcela até o dia 18 de dezembro. O saldo precisa estar disponível na conta dos trabalhadores até as 23h59 desta mesma data."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Os descontos da parcela",
+      "corpo": "É nesta segunda parcela que acontecem os descontos obrigatórios por lei, como o Imposto de Renda e a contribuição para o INSS, calculados sobre o valor total do 13º salário."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Confira o extrato bancário até o dia 18 de dezembro.",
+        "Compare o valor recebido com os descontos previstos.",
+        "Caso o pagamento não ocorra, procure o RH da empresa."
+      ],
+      "cta": "Salve este post para não esquecer os prazos e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "O prazo para o pagamento da segunda parcela do décimo terceiro salário exige atenção neste ano. Embora o dia 20 de dezembro seja a data limite geral, o pagamento precisa ser antecipado para que o dinheiro esteja efetivamente na conta até o dia 18 de dezembro, às 23h59. Vale lembrar que é nesta segunda parcela que são aplicados os descontos legais obrigatórios, como o INSS e o Imposto de Renda. Conteúdo informativo e educativo.\n\n#direitotrabalhista #decimoterceiro",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o dia da semana em que recai o dia 20 de dezembro no ano corrente para validar a regra de antecipação por expediente bancário.",
+    "Verificar se existe convenção coletiva específica da categoria que determine prazo mais benéfico para o pagamento."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

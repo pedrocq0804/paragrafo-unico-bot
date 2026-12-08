@@ -1837,7 +1837,7 @@
     "aprovado_em": "2026-12-07T23:55:27.174341-03:00"
   },
   "P20261207-235733-4628": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-07T23:57:35.108776-03:00",
     "lote": "L20261207-235722-d9e0",
     "indice": 0,
@@ -1855,6 +1855,27 @@
     ],
     "story": "publicacoes/P20261207-235733-4628/story.png",
     "msg_id": 921,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261207-235850-b5af": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-07T23:58:51.935571-03:00",
+    "lote": "L20261207-235722-d9e0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "último dia para pagar a seg da parcela do 13º"
+    },
+    "quadro": "PRAZO",
+    "legenda": "O prazo para o pagamento da segunda parcela do décimo terceiro salário exige atenção neste ano. Embora o dia 20 de dezembro seja a data limite geral, o pagamento precisa ser antecipado para que o dinheiro esteja efetivamente na conta até o dia 18 de dezembro, às 23h59. Vale lembrar que é nesta segunda parcela que são aplicados os descontos legais obrigatórios, como o INSS e o Imposto de Renda. Conteúdo informativo e educativo.\n\n#direitotrabalhista #decimoterceiro",
+    "imagens": [
+      "publicacoes/P20261207-235850-b5af/slide01.png",
+      "publicacoes/P20261207-235850-b5af/slide02.png",
+      "publicacoes/P20261207-235850-b5af/slide03.png",
+      "publicacoes/P20261207-235850-b5af/slide04.png",
+      "publicacoes/P20261207-235850-b5af/slide05.png"
+    ],
+    "story": "publicacoes/P20261207-235850-b5af/story.png",
+    "msg_id": 931
   }
 }
