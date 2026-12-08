@@ -1998,7 +1998,7 @@
     "story_id": "18087831407398508"
   },
   "P20261208-183421-9c38": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-08T18:34:57.452117-03:00",
     "lote": "L20261208-183203-6f4d",
     "indice": 0,
@@ -2016,6 +2016,8 @@
       "publicacoes/P20261208-183421-9c38/slide05.png"
     ],
     "story": "publicacoes/P20261208-183421-9c38/story.png",
-    "msg_id": 993
+    "msg_id": 993,
+    "publicar_em": "2026-12-19T19:30:00-03:00",
+    "aprovado_em": "2026-12-08T18:35:26.925188-03:00"
   }
 }
