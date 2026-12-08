@@ -1,69 +1,4 @@
 {
-  "L20261203-143055-3bdb": {
-    "criado_em": "2026-12-03T14:30:55.137629-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Não avisar sobre o direito a advogado anula o interrogatório?",
-        "angulo": "Explicar que a falta de aviso prévio sobre o direito de ser assistido por um advogado na delegacia invalida o depoimento prestado, conforme entendimento recente no STF.",
-        "por_que_agora": "Decisão do STF reforçou que a prerrogativa deve ser comunicada antes do início das perguntas, e não no final.",
-        "noticia_ids": [
-          "26f8a64a92c7e785"
-        ],
-        "noticias": [
-          {
-            "id": "26f8a64a92c7e785",
-            "fonte": "Conjur",
-            "titulo": "Não informar direito a advogado anula interrogatório policial",
-            "resumo": "A informação de direito a advogado constitui garantia fundamental da fase investigatória, ao lado do direito de permanecer em silêncio e do direito à assistência da família. Se a autoridade avisa o investigado sobre essa prerrogativa apenas ao final do interrogatório, o ato se torna nulo. O ministro Gilmar Mendes, do Supremo Tribunal Federal, usou […] O post Não informar direito a advogado anula i",
-            "link": "https://conjur.com.br/2026-dez-03/nao-informar-direito-a-advogado-anula-interrogatorio-policial/",
-            "data": "2026-12-03T14:51:59+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Redes sociais e responsabilidade por vídeos falsos feitos com inteligência artificial",
-        "angulo": "Esclarecer quando plataformas de internet podem ser responsabilizadas civilmente por manter no ar conteúdos fraudulentos, como vídeos de falsos profissionais criados por IA, após receberem notificação.",
-        "por_que_agora": "Decisão recente da Justiça condenou o Google por não remover vídeos de falsos médicos criados por inteligência artificial após aviso extrajudicial.",
-        "noticia_ids": [
-          "7c6e6b3d902e3309"
-        ],
-        "noticias": [
-          {
-            "id": "7c6e6b3d902e3309",
-            "fonte": "Conjur",
-            "titulo": "Google é condenado por não remover vídeos de falsos médicos criados por IA",
-            "resumo": "A manutenção de conteúdos com falsos médicos criados por inteligência artificial após notificação extrajudicial atrai a responsabilidade solidária do provedor de internet. Por essa razão, a omissão culposa diante de fraudes sanitárias direcionadas a idosos enseja dano moral coletivo. Com base neste entendimento, a juíza Andrea de Abreu, da 10ª Vara Cível do Foro Central […] O post Google é condena",
-            "link": "https://conjur.com.br/2026-dez-03/google-e-condenado-por-nao-remover-videos-de-falsos-medicos-criados-por-ia/",
-            "data": "2026-12-03T13:42:59+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Redução da escala de trabalho e contratação de trabalhadores fora de cadastro em portos",
-        "angulo": "Explicar as novas regras que permitem a contratação excepcional de trabalhadores não cadastrados nos órgãos gestores para ajudar portos a se adaptarem às novas jornadas de trabalho.",
-        "por_que_agora": "O STF liberou recentemente essa modalidade de contratação para que os terminais portuários consigam se adaptar às mudanças nas escalas de trabalho.",
-        "noticia_ids": [
-          "abfe08e0917e6d75"
-        ],
-        "noticias": [
-          {
-            "id": "abfe08e0917e6d75",
-            "fonte": "Folha Mercado",
-            "titulo": "STF libera contratação fora de cadastro para portos se adaptarem a fim da 6x1",
-            "resumo": "O STF (Supremo Tribunal Federal) autorizou terminais portuários privados e, em caráter excepcional, operadores de portos públicos a contratar trabalhadores que não estejam registrados nos Ogmos (órgãos gestores de mão de obra do setor). Leia mais (12/03/2026 - 12h05)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-libera-contratacao-fora-de-cadastro-para-portos-se-adaptarem-a-fim-da-6x1.shtml",
-            "data": "2026-12-03T15:05:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261203-153300-5c33": {
     "criado_em": "2026-12-03T15:33:00.381033-03:00",
     "pautas": [
@@ -1387,6 +1322,71 @@
             "resumo": "No dia 20 de dezembro, boa parte da advocacia brasileira poderá fechar o escritório sem medo de perder prazo. Quem defende militares das Forças Armadas em processos administrativos, porém, não terá a mesma sorte. Sindicâncias, conselhos de disciplina e de justificação, apurações de transgressão e processos de ressarcimento ao erário seguirão correndo no Natal, no […] O post Recesso para quem? Advo",
             "link": "https://conjur.com.br/2026-dez-08/recesso-para-quem-a-advocacia-militarista-e-os-prazos-que-nao-param/",
             "data": "2026-12-08T09:02:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261208-143056-ec0d": {
+    "criado_em": "2026-12-08T14:30:56.718028-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Disparo acidental da polícia e o direito de indenização",
+        "angulo": "O Estado responde de forma objetiva por mortes em ações policiais, mesmo que o disparo tenha sido acidental.",
+        "por_que_agora": "Decisão recente da Justiça de São Paulo reforçou o dever de indenizar a família de vítima atingida por tiro acidental.",
+        "noticia_ids": [
+          "9d49c9e91885c0c5"
+        ],
+        "noticias": [
+          {
+            "id": "9d49c9e91885c0c5",
+            "fonte": "Conjur",
+            "titulo": "Disparo acidental não afasta dever de indenizar família de morto pela polícia",
+            "resumo": "A responsabilidade objetiva do Estado por mortes em ações policiais é configurada mesmo que o tiro tenha sido acidental. O fato de o disparo ter sido indesejado não descaracteriza a situação como fortuito interno. Com base neste entendimento, o juiz Bruno Nascimento Troccoli, da 3ª Vara da Fazenda Pública da Comarca de Santos (SP), condenou […] O post Disparo acidental não afasta dever de indeniza",
+            "link": "https://conjur.com.br/2026-dez-08/disparo-acidental-nao-afasta-dever-de-indenizar-familia-de-morto-pela-policia/",
+            "data": "2026-12-08T15:20:21+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Prisão preventiva automática após PEC da Segurança",
+        "angulo": "Discussão jurídica sobre a nova Emenda Constitucional que autoriza a lei a restringir a liberdade de integrantes de facções.",
+        "por_que_agora": "A promulgação da EC 142 gerou intenso debate entre juristas sobre os limites da prisão preventiva e a presunção de inocência.",
+        "noticia_ids": [
+          "485333e1db0f3e79"
+        ],
+        "noticias": [
+          {
+            "id": "485333e1db0f3e79",
+            "fonte": "Conjur",
+            "titulo": "Prisão preventiva ‘automática’ (?) após a PEC da Segurança Pública",
+            "resumo": "O Congresso promulgou, no último dia 3 de dezembro, a Emenda Constitucional nº 142, originada da PEC 18/2025, conhecida como PEC da Segurança Pública. Entre as inúmeras matérias tratadas, encontra-se a autorização para que a lei restrinja ou vede a liberdade provisória de integrantes de facções e milícias. No mesmo sentido, a Lei 15.358/2026 — […] O post Prisão preventiva ‘automática’ (?) após a P",
+            "link": "https://conjur.com.br/2026-dez-08/prisao-preventiva-automatica-apos-a-pec-da-seguranca-publica/",
+            "data": "2026-12-08T16:22:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Contribuição para o INSS no mês do auxílio-doença",
+        "angulo": "O segurado tem direito a ter computada a contribuição feita no mês anterior ou parcial ao benefício por incapacidade, sem perda total do valor.",
+        "por_que_agora": "Entendimento recente do STJ esclareceu como o INSS deve lidar com o recolhimento em períodos concomitantes.",
+        "noticia_ids": [
+          "fb2b5d72ef1e9ab7"
+        ],
+        "noticias": [
+          {
+            "id": "fb2b5d72ef1e9ab7",
+            "fonte": "Conjur",
+            "titulo": "INSS deve computar contribuição no mês anterior a auxílio-doença",
+            "resumo": "Quando um segurado passa a receber benefício por incapacidade, a sua contribuição facultativa deixa de ser computada, a fim de evitar a contagem duplicada do mesmo período para fins previdenciários. Isso não significa, porém, que uma a contribuição recolhida possa ser integralmente descartada quando a concomitância ocorre apenas em uma parte do mês. Com esse […] O post INSS deve computar contribui",
+            "link": "https://conjur.com.br/2026-dez-08/inss-nao-pode-descartar-mes-inteiro-de-contribuicao-por-auxilio-doenca-em-parte-do-periodo/",
+            "data": "2026-12-08T13:40:04+00:00"
           }
         ],
         "provedor": "gemini"
