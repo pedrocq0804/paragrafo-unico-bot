@@ -1,69 +1,4 @@
 {
-  "L20261203-153300-5c33": {
-    "criado_em": "2026-12-03T15:33:00.381033-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Saque-Aniversário do FGTS em 2027",
-        "angulo": "Explicar como funciona o calendário do saque-aniversário, quais são as regras para adesão e o impacto de escolher essa modalidade na hora de uma eventual demissão.",
-        "por_que_agora": "A Caixa Econômica Federal divulgou o calendário oficial dos pagamentos do saque-aniversário para 2027.",
-        "noticia_ids": [
-          "03ae98c8c332a51b"
-        ],
-        "noticias": [
-          {
-            "id": "03ae98c8c332a51b",
-            "fonte": "Folha Mercado",
-            "titulo": "Caixa divulga calendário do saque-aniversário do FGTS para 2027; veja as datas",
-            "resumo": "A Caixa Econômica Federal divulgou o calendário oficial do Saque-Aniversário do FGTS (Fundo de Garantia do Tempo de Serviço) para 2027. Os pagamentos começam no dia 4 de janeiro para os nascidos no primeiro mês do ano e seguem até fevereiro de 2028. Leia mais (12/03/2026 - 10h20)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/caixa-divulga-calendario-do-saque-aniversario-do-fgts-para-2027-veja-as-datas.shtml",
-            "data": "2026-12-03T13:20:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "União Europeia e a responsabilidade das redes sociais por golpes",
-        "angulo": "Explicar a responsabilidade das plataformas digitais perante anúncios fraudulentos e como a legislação aborda a segurança do usuário na internet.",
-        "por_que_agora": "A União Europeia acusou a Meta de expor usuários a milhões de anúncios de golpes, deixando a empresa sujeita a multas pesadas.",
-        "noticia_ids": [
-          "e99b03262c184a50"
-        ],
-        "noticias": [
-          {
-            "id": "e99b03262c184a50",
-            "fonte": "Folha Mercado",
-            "titulo": "UE diz que Meta expôs usuários a milhões de anúncios de golpes e pode ser multada",
-            "resumo": "A União Europeia acusou a Meta nesta quinta-feira (3) de não proteger os usuários contra anúncios fraudulentos no Facebook e no Instagram , deixando a empresa sujeita a uma multa de grande valor. Leia mais (12/03/2026 - 09h59)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/ue-diz-que-meta-expos-usuarios-a-milhoes-de-anuncios-de-golpes-e-pode-ser-multada.shtml",
-            "data": "2026-12-03T12:59:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Riscos e cuidados na compra de produtos piratas",
-        "angulo": "Esclarecer os aspectos legais envolvidos na aquisição de mercadorias sem procedência e os riscos para o consumidor.",
-        "por_que_agora": "Uma nova pesquisa apontou que metade dos brasileiros comprou ao menos um produto ilegal ou de origem duvidosa no último ano.",
-        "noticia_ids": [
-          "1f7f5b2375028d4d"
-        ],
-        "noticias": [
-          {
-            "id": "1f7f5b2375028d4d",
-            "fonte": "Folha Mercado",
-            "titulo": "Metade dos brasileiros comprou produto pirata no último ano, diz pesquisa",
-            "resumo": "Metade dos brasileiros comprou ao menos um produto ilegal ou de origem duvidosa nos últimos 12 meses, aponta pesquisa da Nexus, Pesquisa e Inteligência de Dados, em parceria com o FNCP (Fórum Nacional contra a Pirataria e a Ilegalidade). Leia mais (12/03/2026 - 09h26)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/metade-dos-brasileiros-comprou-produto-pirata-no-ultimo-ano-diz-pesquisa.shtml",
-            "data": "2026-12-03T12:26:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261203-195238-3496": {
     "criado_em": "2026-12-03T19:52:38.655561-03:00",
     "pautas": [
@@ -1388,6 +1323,71 @@
             "resumo": "Quando um segurado passa a receber benefício por incapacidade, a sua contribuição facultativa deixa de ser computada, a fim de evitar a contagem duplicada do mesmo período para fins previdenciários. Isso não significa, porém, que uma a contribuição recolhida possa ser integralmente descartada quando a concomitância ocorre apenas em uma parte do mês. Com esse […] O post INSS deve computar contribui",
             "link": "https://conjur.com.br/2026-dez-08/inss-nao-pode-descartar-mes-inteiro-de-contribuicao-por-auxilio-doenca-em-parte-do-periodo/",
             "data": "2026-12-08T13:40:04+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261208-183203-6f4d": {
+    "criado_em": "2026-12-08T18:32:03.065633-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Pensão por gravidez após falha em laqueadura",
+        "angulo": "Explica que o hospital pode ser condenado a pagar pensão mensal à família quando há falha de informação ou erro em procedimento de laqueadura, ajudando o leigo a entender seus direitos em caso de erro médico.",
+        "por_que_agora": "Decisão recente da 3ª Turma do STJ determinou que hospital pague pensão por bebê gestado após laqueadura.",
+        "noticia_ids": [
+          "25a0726bc011ed13"
+        ],
+        "noticias": [
+          {
+            "id": "25a0726bc011ed13",
+            "fonte": "Conjur",
+            "titulo": "STJ manda hospital pagar pensão por bebê gestado após laqueadura",
+            "resumo": "Um hospital foi condenado a pagar a uma família pensão mensal como forma de mitigar os danos causados pelas consequências da falta de informação sobre o procedimento de laqueadura feito em uma paciente. A condenação foi estabelecida pela 3ª Turma do Superior Tribunal de Justiça, que deu provimento ao recurso especial para determinar o pensionamento […] O post STJ manda hospital pagar pensão por be",
+            "link": "https://conjur.com.br/2026-dez-08/stj-manda-hospital-pagar-pensao-por-bebe-gestado-apos-laqueadura/",
+            "data": "2026-12-08T19:51:35+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Dispensa de vistoria em veículo zero km",
+        "angulo": "Esclarece as novas regras para o primeiro emplacamento de carros e motos novos, informando o cidadão sobre a dispensa de vistoria prévia.",
+        "por_que_agora": "O Detran do Ceará liberou a dispensa de vistoria para veículos zero quilômetro no primeiro emplacamento a partir de 7 de dezembro.",
+        "noticia_ids": [
+          "b5010a6bb9949758"
+        ],
+        "noticias": [
+          {
+            "id": "b5010a6bb9949758",
+            "fonte": "g1",
+            "titulo": "Carros e motos zero km são liberados de vistoria do primeiro emplacamento no Ceará",
+            "resumo": "Quem comprar um carro ou uma moto zero quilômetro no Ceará já pode fazer o primeiro emplacamento sem precisar levar o veículo para vistoria. A mudança começou a valer nesta segunda-feira (7), conforme o Departamento Estadual de Trânsito do Ceará (Detran-CE). Até então, o primeiro emplacamento exigia uma vistoria do veículo antes da liberação da placa. A dispensa vale tanto para carros quanto para ",
+            "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/08/carros-e-motos-zero-km-sao-liberados-de-vistoria-do-primeiro-emplacamento-no-ceara.ghtml",
+            "data": "2026-12-08T21:26:30+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Fim do regime de caixa no Simples Nacional",
+        "angulo": "Orienta pequenas empresas sobre o fim do regime de caixa e a apuração de dezembro, detalhando os impactos práticos para quem vende a prazo.",
+        "por_que_agora": "Publicação de resolução recente do CGSN altera regras de apuração e afeta o planejamento tributário das empresas do Simples.",
+        "noticia_ids": [
+          "63566301bce9720b"
+        ],
+        "noticias": [
+          {
+            "id": "63566301bce9720b",
+            "fonte": "Conjur",
+            "titulo": "Fim do regime de caixa e apuração de dezembro no Simples Nacional",
+            "resumo": "Imagine uma pequena distribuidora que apura o Simples Nacional pelo regime de caixa e vende mercadorias em dezembro de 2026, com pagamento em três parcelas entre fevereiro e abril de 2027. Enquanto aguarda os pagamentos, a empresa precisa honrar os compromissos com os fornecedores e manter a operação. Ocorre que, pela Resolução CGSN nº 196/2026, […] O post Fim do regime de caixa e apuração de deze",
+            "link": "https://conjur.com.br/2026-dez-08/fim-do-regime-de-caixa-e-apuracao-de-dezembro-no-simples-nacional/",
+            "data": "2026-12-08T20:24:38+00:00"
           }
         ],
         "provedor": "gemini"
