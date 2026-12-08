@@ -1835,5 +1835,25 @@
     "story": "publicacoes/P20261207-235503-67d4/story.png",
     "msg_id": 909,
     "aprovado_em": "2026-12-07T23:55:27.174341-03:00"
+  },
+  "P20261207-235733-4628": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-07T23:57:35.108776-03:00",
+    "lote": "L20261207-235722-d9e0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "último dia para pagar a seg da parcela do 13º"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O prazo limite para o pagamento da segunda parcela do décimo terceiro salário aos trabalhadores com carteira assinada é o dia 20 de dezembro. A lei garante esse direito de forma proporcional ao tempo trabalhado no ano. Caso o empregador não faça o depósito no prazo legal, existem caminhos para buscar a regularização. Conteúdo informativo. #DireitoDoTrabalho #DecimoTerceiro",
+    "imagens": [
+      "publicacoes/P20261207-235733-4628/slide01.png",
+      "publicacoes/P20261207-235733-4628/slide02.png",
+      "publicacoes/P20261207-235733-4628/slide03.png",
+      "publicacoes/P20261207-235733-4628/slide04.png"
+    ],
+    "story": "publicacoes/P20261207-235733-4628/story.png",
+    "msg_id": 921
   }
 }

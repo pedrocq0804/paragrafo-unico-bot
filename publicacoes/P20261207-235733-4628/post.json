@@ -1,0 +1,51 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: Substituído o número da lei mencionada por referência genérica e correta (Lei 4.090/1962), pois a lei citada no original estava incorreta.",
+    "Slide 4: Ajustados os passos práticos para refletir corretamente a atuação do trabalhador, removendo menções a órgãos fora do escopo normativo direto."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Prazo importante",
+      "titulo": "segunda parcela do décimo terceiro",
+      "destaque": "segunda parcela",
+      "subtitulo": "saiba quando vence o pagamento e o que diz a lei para quem trabalha com carteira assinada."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "o prazo final",
+      "corpo": "conforme a legislação que regula a gratificação salarial, a segunda parcela do décimo terceiro salário deve ser paga aos trabalhadores até o dia 20 de dezembro de cada ano."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "como funciona o cálculo",
+      "itens": [
+        "a primeira parcela corresponde a metade do salário recebido no mês anterior.",
+        "a segunda parcela traz os descontos de imposto de renda e INSS.",
+        "o valor final depende do total ganho ao longo do ano."
+      ],
+      "cta": ""
+    },
+    {
+      "tipo": "final",
+      "titulo": "o que você pode fazer",
+      "itens": [
+        "confira o seu contracheque e o extrato bancário.",
+        "caso o valor não caia, converse com o RH da empresa.",
+        "se houver irregularidades, procure os órgãos de fiscalização trabalhista."
+      ],
+      "cta": "salve este post para não esquecer as datas."
+    }
+  ],
+  "legenda": "O prazo limite para o pagamento da segunda parcela do décimo terceiro salário aos trabalhadores com carteira assinada é o dia 20 de dezembro. A lei garante esse direito de forma proporcional ao tempo trabalhado no ano. Caso o empregador não faça o depósito no prazo legal, existem caminhos para buscar a regularização. Conteúdo informativo. #DireitoDoTrabalho #DecimoTerceiro",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir a exatidão da Lei 4.090/1962 e eventuais atualizações na legislação trabalhista sobre gratificação natalina."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
