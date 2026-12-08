@@ -1295,7 +1295,8 @@
             "data": "2026-12-07T16:02:38+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "SEU_DIREITO",

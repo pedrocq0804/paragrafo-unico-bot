@@ -1815,5 +1815,26 @@
     "msg_id": 900,
     "publicar_em": "2026-12-18T19:30:00-03:00",
     "aprovado_em": "2026-12-07T23:54:42.534363-03:00"
+  },
+  "P20261207-235503-67d4": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-07T23:55:05.641958-03:00",
+    "lote": "L20261207-143059-e5e0",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Culpa do trabalhador afasta estabilidade após acidente?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você sabe o que acontece com a estabilidade no emprego em caso de acidente de trabalho? A Sexta Turma do Tribunal Superior do Trabalho definiu que a culpa exclusiva do empregado pelo acidente não elimina a estabilidade provisória de doze meses após o retorno do auxílio-doença acidentário. No caso julgado, o trabalhador perdeu o direito à indenização por danos morais porque a culpa pelo acidente foi dele, mas a garantia no emprego foi mantida pela Justiça.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoTrabalho #AcidenteDeTrabalho",
+    "imagens": [
+      "publicacoes/P20261207-235503-67d4/slide01.png",
+      "publicacoes/P20261207-235503-67d4/slide02.png",
+      "publicacoes/P20261207-235503-67d4/slide03.png",
+      "publicacoes/P20261207-235503-67d4/slide04.png",
+      "publicacoes/P20261207-235503-67d4/slide05.png"
+    ],
+    "story": "publicacoes/P20261207-235503-67d4/story.png",
+    "msg_id": 909
   }
 }

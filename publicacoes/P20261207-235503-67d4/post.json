@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TST",
+      "titulo": "Culpa do trabalhador afasta a estabilidade no emprego?",
+      "destaque": "estabilidade",
+      "subtitulo": "Entenda o que a Justiça decidiu sobre acidente de trabalho e garantia de emprego."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra da estabilidade",
+      "corpo": "Quem sofre acidente de trabalho e fica afastado pelo INSS por mais de 15 dias tem direito a 12 meses de estabilidade no emprego após o retorno, conforme a lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que o TST definiu",
+      "corpo": "Segundo decisão da 6ª Turma do Tribunal Superior do Trabalho, a culpa exclusiva do empregado pelo acidente não tira o direito à estabilidade provisória."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O caso julgado",
+      "itens": [
+        "Trabalhador se machucou ao se pendurar em escada",
+        "Empresa foi condenada a manter a estabilidade",
+        "Trabalhador perdeu indenização por danos morais"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Guarde todos os atestados médicos do INSS",
+        "Verifique o prazo de 12 meses após a volta",
+        "Procure orientação jurídica em caso de demissão"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Você sabe o que acontece com a estabilidade no emprego em caso de acidente de trabalho? A Sexta Turma do Tribunal Superior do Trabalho definiu que a culpa exclusiva do empregado pelo acidente não elimina a estabilidade provisória de doze meses após o retorno do auxílio-doença acidentário. No caso julgado, o trabalhador perdeu o direito à indenização por danos morais porque a culpa pelo acidente foi dele, mas a garantia no emprego foi mantida pela Justiça.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoTrabalho #AcidenteDeTrabalho",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-07/culpa-exclusiva-por-acidente-de-trabalho-nao-afasta-estabilidade/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número exato do processo julgado pela 6ª Turma do TST na decisão de dezembro de 2026.",
+    "Verificar se há divergência entre turmas do TST sobre culpa exclusiva afastar ou não a estabilidade acidentária."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
