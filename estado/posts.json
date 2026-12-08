@@ -1858,7 +1858,7 @@
     "aguardando_instrucao": false
   },
   "P20261207-235850-b5af": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-07T23:58:51.935571-03:00",
     "lote": "L20261207-235722-d9e0",
     "indice": 0,
@@ -1876,6 +1876,8 @@
       "publicacoes/P20261207-235850-b5af/slide05.png"
     ],
     "story": "publicacoes/P20261207-235850-b5af/story.png",
-    "msg_id": 931
+    "msg_id": 931,
+    "publicar_em": "2026-12-18T11:30:00-03:00",
+    "aprovado_em": "2026-12-07T23:59:20.252483-03:00"
   }
 }
