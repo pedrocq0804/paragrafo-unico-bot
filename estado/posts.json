@@ -1972,7 +1972,7 @@
     "msg_id": 968
   },
   "P20261208-143544-a14d": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-08T14:38:24.699258-03:00",
     "lote": "L20261208-143056-ec0d",
     "indice": 0,
@@ -1990,6 +1990,7 @@
       "publicacoes/P20261208-143544-a14d/slide05.png"
     ],
     "story": "publicacoes/P20261208-143544-a14d/story.png",
-    "msg_id": 981
+    "msg_id": 981,
+    "publicar_em": "2026-12-08T14:40:35.925063-03:00"
   }
 }
