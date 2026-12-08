@@ -1,16 +1,4 @@
 {
-  "L20261202-112314-7df9": {
-    "criado_em": "2026-12-02T11:23:14.085885-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Reforma Tributária: o que muda para as pessoas jurídicas?",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261202-112558-fd1e": {
     "criado_em": "2026-12-02T11:25:58.042715-03:00",
     "pautas": [
@@ -1430,6 +1418,71 @@
         "por_que_agora": "Sugestão do autor",
         "noticias": [],
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261208-022916-5d7a": {
+    "criado_em": "2026-12-08T02:29:16.182540-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Militar grávida e atraso em promoção",
+        "angulo": "O post vai explicar que afastar ou atrasar a promoção de uma militar por causa da gravidez configura discriminação indireta, garantindo o direito ao reposicionamento na carreira.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça de Santa Catarina reconheceu o direito ao ressarcimento por preterição de policial militar.",
+        "noticia_ids": [
+          "d54dd152f5b02427"
+        ],
+        "noticias": [
+          {
+            "id": "d54dd152f5b02427",
+            "fonte": "Conjur",
+            "titulo": "TJ-SC vê discriminação indireta em regra que atrasou promoção de militar grávida",
+            "resumo": "A 4ª Câmara de Direito Público do Tribunal de Justiça de Santa Catarina reconheceu o direito de uma militar estadual ao ressarcimento por preterição após seu afastamento do Curso de Formação de Sargentos em razão de sua gravidez. O colegiado determinou o reposicionamento da servidora no Almanaque de Praças, com a mesma referência funcional da […] O post TJ-SC vê discriminação indireta em regra que",
+            "link": "https://conjur.com.br/2026-dez-07/afastamento-por-gravidez-nao-pode-prejudicar-carreira-militar-da-mulher/",
+            "data": "2026-12-08T00:45:48+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Concurso público com vagas para o Direito",
+        "angulo": "O post vai detalhar o prazo final de inscrições e os requisitos do novo concurso público da agência reguladora, voltado para profissionais da área jurídica.",
+        "por_que_agora": "As inscrições para o concurso da SP Águas ficam abertas até o próximo dia 17.",
+        "noticia_ids": [
+          "f2720b46d09a07f9"
+        ],
+        "noticias": [
+          {
+            "id": "f2720b46d09a07f9",
+            "fonte": "Conjur",
+            "titulo": "Concurso da SP Águas tem 190 vagas, incluindo área do Direito",
+            "resumo": "A SP Águas (Agência de Águas do Estado de São Paulo) está com inscrições abertas até o próximo dia 17 para concurso público com 190 vagas de nível superior, incluindo oportunidades para quem é formado em Direito. Os interessados devem se inscrever pelo site da FGV Conhecimento, banca responsável pelo processo seletivo. A taxa é […] O post Concurso da SP Águas tem 190 vagas, incluindo área do Direi",
+            "link": "https://conjur.com.br/2026-dez-07/concurso-da-sp-aguas-tem-190-vagas-incluindo-area-do-direito/",
+            "data": "2026-12-07T23:37:26+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Desistência de candidatura e cota de gênero",
+        "angulo": "O post vai explicar como a Justiça Eleitoral avalia a desistência de candidatas por motivo de força maior, como cuidar de um familiar doente, sem que isso invalide a chapa inteira.",
+        "por_que_agora": "O Tribunal Superior Eleitoral reconheceu recentemente a desistência tácita em caso de força maior, afastando acusação de fraude à cota de gênero.",
+        "noticia_ids": [
+          "3e5d562c8a567a6f"
+        ],
+        "noticias": [
+          {
+            "id": "3e5d562c8a567a6f",
+            "fonte": "Conjur",
+            "titulo": "TSE reconhece desistência tácita de candidata para cuidar da mãe doente",
+            "resumo": "É possível reconhecer a desistência tácita da candidatura da mulher que se vê obrigada a abandonar a campanha para cuidar da mãe doente, o que afasta a ocorrência de fraude à cota de gênero nas eleições. A conclusão é do Tribunal Superior Eleitoral, que manteve a chapa do MDB que concorreu ao cargo de vereador […] O post TSE reconhece desistência tácita de candidata para cuidar da mãe doente apare",
+            "link": "https://conjur.com.br/2026-dez-07/tse-reconhece-desistencia-tacita-de-candidata-para-cuidar-da-mae-doente/",
+            "data": "2026-12-07T22:51:12+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
