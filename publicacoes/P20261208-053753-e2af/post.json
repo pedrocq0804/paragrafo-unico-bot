@@ -1,0 +1,44 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Prazo",
+      "titulo": "Quanto tempo para pedir indenização por morte",
+      "destaque": "indenização",
+      "subtitulo": "Entenda qual é o prazo legal para buscar reparação após a perda de alguém."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "A regra geral para pedir indenização por danos morais ou materiais na Justiça é de três anos, contados a partir da data do fato, segundo o Código Civil."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E se for contra o governo?",
+      "corpo": "Se a morte envolveu órgãos públicos, como hospitais do Estado ou viaturas oficiais, o prazo para cobrar indenização do poder público é de cinco anos."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Reúne documentos e certidões da morte",
+        "Guarde provas dos danos e gastos",
+        "Procure orientação jurídica a tempo"
+      ],
+      "cta": "Salve este post para não perder o prazo."
+    }
+  ],
+  "legenda": "Muita gente tem dúvidas sobre o tempo que existe para buscar reparação na Justiça após a perda de um familiar. A regra principal do Código Civil define um prazo de três anos para casos gerais, enquanto situações envolvendo o poder público podem ter prazo de cinco anos. É fundamental ficar atento a essas datas para não perder o direito de reclamar. Conteúdo informativo. Não substitui consulta a um advogado. #Prazo #Indenizacao #DireitoCivil #Familia",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "A revisão jurídica automática não rodou (O carrossel precisa começar por uma capa.): confira tudo com atenção redobrada.",
+    "Confirmar contagem exata do prazo em situações específicas que envolvam menores de idade"
+  ],
+  "revisao": [],
+  "veredito": "sem_revisao",
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

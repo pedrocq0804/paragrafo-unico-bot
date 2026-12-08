@@ -1,0 +1,57 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 4: Removida menção genérica a jurisprudência sem número de processo ou súmula específica, conforme regra 8 e 9.",
+    "Legenda: Removida menção genérica a decisões da Justiça do Trabalho para evitar generalização indevida.",
+    "Pontos a verificar: Mantido o alerta sobre a Súmula 378 do TST e a comprovação da culpa exclusiva."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DIREITOS DO TRABALHADOR",
+      "titulo": "Culpa exclusiva afasta a estabilidade no emprego?",
+      "destaque": "estabilidade",
+      "subtitulo": "Entenda quando o acidente de trabalho garante o direito e quando não garante."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Quem sofre acidente de trabalho e recebe auxílio doença acidentário tem garantia de emprego por 12 meses após o fim do benefício, conforme a Lei nº 8.213 de 1991, artigo 118."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Requisitos da lei",
+      "itens": [
+        "Afastamento superior a 15 dias.",
+        "Recebimento do auxílio doença acidentário pelo INSS.",
+        "Retorno ao trabalho com garantia de 12 meses."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A exceção da culpa",
+      "corpo": "Se ficar provado em processo que o trabalhador causou o acidente por culpa exclusiva e desrespeito a normas de segurança devidamente comprovadas, a estabilidade não se aplica."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Guarde os laudos médicos e os comprovantes do INSS.",
+        "Procure o setor responsável na empresa se houver dúvidas.",
+        "Busque orientação jurídica especializada se for demitido."
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber."
+    }
+  ],
+  "legenda": "A estabilidade no emprego após um acidente de trabalho é um direito importante, mas existem regras e exceções que precisam ser observadas.\n\nA regra geral garante 12 meses de estabilidade para quem se afasta por mais de 15 dias e recebe o auxílio doença acidentário do INSS. Contudo, se ficar provado que o trabalhador deu causa exclusiva ao acidente por descumprimento de normas de segurança, o direito pode ser afastado.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#direitotrabalhista #estabilidade",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o entendimento exato da Súmula 378 do TST sobre a estabilidade acidentária e a exigência de afastamento superior a 15 dias.",
+    "Verificar a comprovação da culpa exclusiva do trabalhador nos tribunais."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

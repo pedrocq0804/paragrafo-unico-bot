@@ -1,0 +1,66 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Direitos do passageiro",
+      "titulo": "Mala extraviada e devolvida depois gera indenização?",
+      "destaque": "indenização",
+      "subtitulo": "Entenda o que diz a regra quando a bagagem some por alguns dias e depois aparece."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra",
+      "corpo": "A companhia aérea tem o dever de entregar a bagagem no mesmo voo. Se a mala não chega, ocorre o extravio temporário que exige rápida solução da empresa."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Prazos de devolução",
+      "itens": [
+        "Em voos nacionais, a empresa tem até 7 dias para devolver a mala localizada.",
+        "Em voos internacionais, o prazo máximo é de 21 dias para a devolução."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Ajuda de custo",
+      "corpo": "Enquanto a mala não chega e você estiver fora de casa, tem direito a receber assistência material para itens de primeira necessidade, como produtos de higiene."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O dano moral",
+      "itens": [
+        "A devolução posterior da mala não elimina o problema de forma automática.",
+        "A justiça avalia se o atraso causou prejuízos graves e transtornos excepcionais."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Guarde o comprovante do despacho da mala recebido no check-in.",
+        "Faça o Registro de Irregularidade de Bagagem no balcão da cia aérea.",
+        "Guarde notas fiscais de gastos feitos devido à falta da bagagem."
+      ],
+      "cta": "Salve este post para não esquecer os seus direitos ao viajar."
+    }
+  ],
+  "legenda": "Sua mala sumiu, a companhia aérea encontrou e devolveu dias depois. Mesmo com a devolução, será que você tem direito a uma indenização por danos morais? A resposta depende de cada caso e do tamanho do transtorno. A regra estabelece prazos para a devolução e garante assistência material imediata para itens essenciais enquanto você estiver sem a bagagem longe de casa. Conteúdo informativo. #DireitoDoPassageiro #Viagem",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar se há novas resoluções da Anac sobre valores diários de assistência material.",
+    "Confirmar o entendimento atual dos tribunais sobre dano moral em extravio temporário de bagagem."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1: alterado 'diz a lei' para 'diz a regra' no subtítulo para maior precisão, já que o tema é regulado por normas e convenções internacionais além de leis.",
+    "Slide 2: substituído 'A regra geral é que' por 'A companhia aérea tem o dever de' para simplificar e evitar termos vagos.",
+    "Slide 4: ajustado o texto para incluir a condição 'se você estiver fora de casa' no mesmo bloco, conforme exigência de clareza.",
+    "Slide 5: substituído 'estresse extremo' por 'transtornos excepcionais' para manter um tom jurídico mais adequado e sóbrio.",
+    "Legenda: removida generalização vaga e garantido o limite de hashtags e tom informativo."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

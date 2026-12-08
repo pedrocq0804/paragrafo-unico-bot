@@ -1,155 +1,4 @@
 {
-  "L20261202-112558-fd1e": {
-    "criado_em": "2026-12-02T11:25:58.042715-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Reforma Tributária: o que muda para as pessoas jurídicas?",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
-  "L20261202-143043-0aff": {
-    "criado_em": "2026-12-02T14:30:43.022479-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Acessibilidade em sites e apps",
-        "angulo": "Explicar a aprovação do projeto que amplia as exigências de acessibilidade para sites e aplicativos no Brasil, mostrando quais recursos as plataformas devem oferecer.",
-        "por_que_agora": "Aprovação do PL 981/2022 pela Comissão de Ciência e Tecnologia do Senado.",
-        "noticia_ids": [
-          "9e8eeb7f5e91ea17"
-        ],
-        "noticias": [
-          {
-            "id": "9e8eeb7f5e91ea17",
-            "fonte": "Agência Senado",
-            "titulo": "Avança projeto que amplia acessibilidade em sites e aplicativos",
-            "resumo": "Sites e aplicativos de internet mantidos por empresas com sede ou representação comercial no Brasil e por órgãos públicos deverão oferecer recursos de acessibilidade para pessoas com deficiência. A exigência está prevista no PL 981/2022, aprovado nesta quarta-feira (2) em decisão terminativa pela Comissão de Ciência e Tecnologia (CCT). A proposta altera a Lei Brasileira de Inclusão (Lei 13.146, de",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/avanca-projeto-que-amplia-acessibilidade-em-sites-e-aplicativos",
-            "data": "2026-12-02T15:22:58+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Consulta a antecedentes de parceiros",
-        "angulo": "Esclarecer o funcionamento da nova lei do Amazonas que permite a consulta de antecedentes policiais de parceiros e como isso impacta a segurança e a privacidade.",
-        "por_que_agora": "Sanção e publicação da nova lei no Diário Oficial do Amazonas.",
-        "noticia_ids": [
-          "7b19529d853d9d20"
-        ],
-        "noticias": [
-          {
-            "id": "7b19529d853d9d20",
-            "fonte": "g1",
-            "titulo": "Mulheres poderão consultar antecedentes policiais de parceiros no Amazonas, prevê nova lei",
-            "resumo": "Vítima de violência contra a mulher Reprodução/EPTV Mulheres que mantêm ou pretendem manter um relacionamento afetivo poderão solicitar informações sobre antecedentes policiais de parceiros no Amazonas. A medida foi sancionada pelo governador Roberto Cidade e publicada no Diário Oficial do Estado. A lei entrou em vigor na segunda-feira (30) e tem como objetivo prevenir casos de violência doméstica",
-            "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/02/mulheres-poderao-consultar-antecedentes-policiais-de-parceiros-no-amazonas-preve-nova-lei.ghtml",
-            "data": "2026-12-02T17:24:36+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Uso de inteligência artificial e prisão preventiva",
-        "angulo": "Discutir os limites legais e as diretrizes do Conselho Nacional de Justiça no uso de ferramentas de inteligência artificial para avaliar periculosidade em prisões preventivas.",
-        "por_que_agora": "Debate jurídico gerado após alterações recentes na legislação e discussões no âmbito do STJ e tribunais.",
-        "noticia_ids": [
-          "22340566e64c3ba5"
-        ],
-        "noticias": [
-          {
-            "id": "22340566e64c3ba5",
-            "fonte": "Conjur",
-            "titulo": "Prisão preventiva: até onde o CNJ permite usar inteligência artificial?",
-            "resumo": "A Lei 15.272/2025 deu ao Código de Processo Penal uma lista de critérios para aferir a periculosidade do agente na prisão preventiva. O artigo 312, § 3º, manda considerar o modus operandi, a participação em organização criminosa, a natureza, a quantidade e a variedade de drogas, armas ou munições apreendidas e o fundado receio de […] O post Prisão preventiva: até onde o CNJ permite usar inteligênc",
-            "link": "https://conjur.com.br/2026-dez-02/prisao-preventiva-ate-onde-o-cnj-permite-usar-inteligencia-artificial/",
-            "data": "2026-12-02T16:23:56+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
-  "L20261203-063046-b407": {
-    "criado_em": "2026-12-03T06:30:46.997004-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Plano de saúde empresarial com só a família",
-        "angulo": "Explicar que planos de saúde empresariais formados apenas por familiares podem ter reajustes abusivos limitados pela Justiça, aplicando as regras de proteção ao consumidor dos planos individuais.",
-        "por_que_agora": "Decisão recente da Justiça abordou a revisão de reajustes e a devolução de valores nesses contratos.",
-        "noticia_ids": [
-          "06753161532a3e84"
-        ],
-        "noticias": [
-          {
-            "id": "06753161532a3e84",
-            "fonte": "Conjur",
-            "titulo": "Plano de saúde empresarial só com familiares? Justiça abre caminho para revisão de reajustes e devolução de valores",
-            "resumo": "Imagine uma família que mantém seu plano de saúde há anos, paga as mensalidades regularmente e, a cada aniversário do contrato, precisa reorganizar o orçamento para suportar novos aumentos. Embora o plano esteja registrado no CNPJ de uma empresa, os únicos beneficiários são pais, filhos ou outros integrantes do mesmo núcleo familiar. Essa situação, bastante […] O post Plano de saúde empresarial só",
-            "link": "https://conjur.com.br/2026-dez-02/plano-de-saude-empresarial-so-com-familiares-justica-abre-caminho-para-revisao-de-reajustes-e-devolucao-de-valores/",
-            "data": "2026-12-02T21:21:59+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Dispensa de alvará para negócios de baixo risco",
-        "angulo": "Esclarecer que a lei dispensa alvarás e licenças prévias para atividades econômicas consideradas de baixo risco, facilitando a abertura de pequenos negócios.",
-        "por_que_agora": "O STF validou recentemente os dispositivos da Lei da Liberdade Econômica sobre esse tema.",
-        "noticia_ids": [
-          "4581169e09eca438"
-        ],
-        "noticias": [
-          {
-            "id": "4581169e09eca438",
-            "fonte": "Conjur",
-            "titulo": "STF valida dispensa de alvará ambiental para atividade econômica de baixo risco",
-            "resumo": "São constitucionais os dispositivos da Lei da Liberdade Econômica (Lei 13.874/2019) que dispensam alvarás e autorizações prévias para atividades de baixo risco e permitem a aprovação tácita de pedidos administrativos quando o poder público não se manifesta no prazo legal. Isso porque, na avaliação da maioria dos ministros do Supremo Tribunal Federal, a norma representa […] O post STF valida dispen",
-            "link": "https://conjur.com.br/2026-dez-02/stf-valida-dispensa-de-alvara-ambiental-para-atividade-economica-de-baixo-risco/",
-            "data": "2026-12-02T23:45:54+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Justificar ausência nas eleições",
-        "angulo": "Lembrar o prazo final para o eleitor que não votou no primeiro turno justificar sua ausência à Justiça Eleitoral e evitar pendências no CPF.",
-        "por_que_agora": "O prazo para a regularização termina nesta quinta-feira.",
-        "noticia_ids": [
-          "41f7e76877be505e",
-          "802d01af1ac14a5f"
-        ],
-        "noticias": [
-          {
-            "id": "41f7e76877be505e",
-            "fonte": "g1",
-            "titulo": "Mais de 2 milhões eleitores da Bahia não votaram no primeiro turno das eleições; prazo para justificar termina hoje",
-            "resumo": "Os eleitores que não votaram no primeiro turno das eleições deste ano têm até esta quinta-feira (3) para justificar a ausência. Na Bahia, a abstenção foi de 19,98%, ou seja, pouco mais de 2,2 milhões de pessoas aptas para votar não compareceram ao local de votação.",
-            "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/03/justificativa-ausencia-eleicoes-bahia.ghtml",
-            "data": "2026-12-03T09:27:59+00:00"
-          },
-          {
-            "id": "802d01af1ac14a5f",
-            "fonte": "g1",
-            "titulo": "Prazo para justificar ausência no 1º turno das eleições de 2026 termina nesta quinta-feira (3)",
-            "resumo": "Prazo para justificar ausência no 1º das Eleições 2026 termina dia 3 de dezembro Bruna Bonfim/g1 Eleitores que não votaram no 1º turno das Eleições 2026, realizado em 4 de outubro, têm até esta quinta-feira (3) para justificar a ausência à Justiça Eleitoral. O procedimento pode ser feito pela internet ou presencialmente em um cartório eleitoral. 📱 Clique aqui para seguir o canal do g1 TO no WhatsA",
-            "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/03/prazo-para-justificar-ausencia-no-1o-turno-das-eleicoes-de-2026-termina-nesta-quinta-feira-3.ghtml",
-            "data": "2026-12-03T09:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261203-085812-52bf": {
     "criado_em": "2026-12-03T08:58:12.601257-03:00",
     "pautas": [
@@ -1483,6 +1332,45 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261208-053702-0fc2": {
+    "criado_em": "2026-12-08T05:37:02.190295-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Mala extraviada que depois é devolvida gera indenização?",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": [],
+        "apuracao": {}
+      }
+    ]
+  },
+  "L20261208-053747-b46b": {
+    "criado_em": "2026-12-08T05:37:47.348491-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prazo para indenização após morte.",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": [],
+        "apuracao": {}
+      }
+    ]
+  },
+  "L20261208-053758-9bfa": {
+    "criado_em": "2026-12-08T05:37:58.161902-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Culpa do trabalhador afasta estabilidade após acidente?",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": [],
+        "apuracao": {}
       }
     ]
   }

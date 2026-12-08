@@ -1879,5 +1879,68 @@
     "msg_id": 931,
     "publicar_em": "2026-12-18T11:30:00-03:00",
     "aprovado_em": "2026-12-07T23:59:20.252483-03:00"
+  },
+  "P20261208-053710-fd30": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-08T05:37:44.096649-03:00",
+    "lote": "L20261208-053702-0fc2",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Mala extraviada que depois é devolvida gera indenização?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Sua mala sumiu, a companhia aérea encontrou e devolveu dias depois. Mesmo com a devolução, será que você tem direito a uma indenização por danos morais? A resposta depende de cada caso e do tamanho do transtorno. A regra estabelece prazos para a devolução e garante assistência material imediata para itens essenciais enquanto você estiver sem a bagagem longe de casa. Conteúdo informativo. #DireitoDoPassageiro #Viagem",
+    "imagens": [
+      "publicacoes/P20261208-053710-fd30/slide01.png",
+      "publicacoes/P20261208-053710-fd30/slide02.png",
+      "publicacoes/P20261208-053710-fd30/slide03.png",
+      "publicacoes/P20261208-053710-fd30/slide04.png",
+      "publicacoes/P20261208-053710-fd30/slide05.png",
+      "publicacoes/P20261208-053710-fd30/slide06.png"
+    ],
+    "story": "publicacoes/P20261208-053710-fd30/story.png",
+    "msg_id": 945
+  },
+  "P20261208-053753-e2af": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-08T05:37:55.110174-03:00",
+    "lote": "L20261208-053747-b46b",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Prazo para indenização após morte."
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Muita gente tem dúvidas sobre o tempo que existe para buscar reparação na Justiça após a perda de um familiar. A regra principal do Código Civil define um prazo de três anos para casos gerais, enquanto situações envolvendo o poder público podem ter prazo de cinco anos. É fundamental ficar atento a essas datas para não perder o direito de reclamar. Conteúdo informativo. Não substitui consulta a um advogado. #Prazo #Indenizacao #DireitoCivil #Familia",
+    "imagens": [
+      "publicacoes/P20261208-053753-e2af/slide01.png",
+      "publicacoes/P20261208-053753-e2af/slide02.png",
+      "publicacoes/P20261208-053753-e2af/slide03.png",
+      "publicacoes/P20261208-053753-e2af/slide04.png"
+    ],
+    "story": "publicacoes/P20261208-053753-e2af/story.png",
+    "msg_id": 952
+  },
+  "P20261208-053803-1d13": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-08T05:38:05.358573-03:00",
+    "lote": "L20261208-053758-9bfa",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Culpa do trabalhador afasta estabilidade após acidente?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A estabilidade no emprego após um acidente de trabalho é um direito importante, mas existem regras e exceções que precisam ser observadas.\n\nA regra geral garante 12 meses de estabilidade para quem se afasta por mais de 15 dias e recebe o auxílio doença acidentário do INSS. Contudo, se ficar provado que o trabalhador deu causa exclusiva ao acidente por descumprimento de normas de segurança, o direito pode ser afastado.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#direitotrabalhista #estabilidade",
+    "imagens": [
+      "publicacoes/P20261208-053803-1d13/slide01.png",
+      "publicacoes/P20261208-053803-1d13/slide02.png",
+      "publicacoes/P20261208-053803-1d13/slide03.png",
+      "publicacoes/P20261208-053803-1d13/slide04.png",
+      "publicacoes/P20261208-053803-1d13/slide05.png"
+    ],
+    "story": "publicacoes/P20261208-053803-1d13/story.png",
+    "msg_id": 960
   }
 }
