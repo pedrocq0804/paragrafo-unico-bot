@@ -1,0 +1,51 @@
+{
+  "quadro": "PRAZO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Até o próximo dia 17",
+      "titulo": "Concurso da SP Águas tem vagas para o Direito",
+      "destaque": "Direito",
+      "subtitulo": "Prazo de inscrições termina em breve para a seleção que exige nível superior."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O concurso",
+      "corpo": "A Agência de Águas do Estado de São Paulo abriu concurso público com 190 vagas para nível superior. Há oportunidades específicas para profissionais formados em Direito."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como participar",
+      "itens": [
+        "Inscrições abertas até o próximo dia 17.",
+        "A seleção é organizada pela banca FGV Conhecimento.",
+        "O cadastro deve ser feito diretamente no site da banca organizadora."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Verifique o edital completo no site da FGV.",
+        "Confira se você atende a todos os requisitos.",
+        "Faça a sua inscrição dentro do prazo limite."
+      ],
+      "cta": "Salve este post para não esquecer a data."
+    }
+  ],
+  "legenda": "As inscrições para o concurso da SP Águas acabam no próximo dia 17 de dezembro. A seleção oferece 190 vagas de nível superior, com oportunidades voltadas para quem é formado em Direito. O processo é organizado pela FGV Conhecimento e as inscrições devem ser feitas pelo site da banca. Leia o edital completo antes de se inscrever.\n\nConteúdo informativo.\n\n#concursopublico #direito",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-07/concurso-da-sp-aguas-tem-190-vagas-incluindo-area-do-direito/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o valor exato da taxa de inscrição e o link direto da página da FGV Conhecimento, caso o leitor precise da informação detalhada."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Legenda: removida menção a OAB/RJ e termo de consulta a advogado, pois se trata de notícia sobre concurso público e a publicidade da advocacia deve ser estritamente informativa sem apelo comercial ou captação, além de ajustar o excesso de hashtags."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

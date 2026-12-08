@@ -1942,5 +1942,25 @@
     ],
     "story": "publicacoes/P20261208-053803-1d13/story.png",
     "msg_id": 960
+  },
+  "P20261208-070420-6ecb": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-08T07:04:58.696523-03:00",
+    "lote": "L20261208-022916-5d7a",
+    "indice": 1,
+    "pauta": {
+      "quadro": "PRAZO",
+      "titulo": "Concurso público com vagas para o Direito"
+    },
+    "quadro": "PRAZO",
+    "legenda": "As inscrições para o concurso da SP Águas acabam no próximo dia 17 de dezembro. A seleção oferece 190 vagas de nível superior, com oportunidades voltadas para quem é formado em Direito. O processo é organizado pela FGV Conhecimento e as inscrições devem ser feitas pelo site da banca. Leia o edital completo antes de se inscrever.\n\nConteúdo informativo.\n\n#concursopublico #direito",
+    "imagens": [
+      "publicacoes/P20261208-070420-6ecb/slide01.png",
+      "publicacoes/P20261208-070420-6ecb/slide02.png",
+      "publicacoes/P20261208-070420-6ecb/slide03.png",
+      "publicacoes/P20261208-070420-6ecb/slide04.png"
+    ],
+    "story": "publicacoes/P20261208-070420-6ecb/story.png",
+    "msg_id": 968
   }
 }
