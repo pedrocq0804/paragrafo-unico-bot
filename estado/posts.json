@@ -1996,5 +1996,26 @@
     "link": "https://www.instagram.com/p/DgskElVoUUQ/",
     "publicado_em": "2026-12-08T14:41:18.746044-03:00",
     "story_id": "18087831407398508"
+  },
+  "P20261208-183421-9c38": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-08T18:34:57.452117-03:00",
+    "lote": "L20261208-183203-6f4d",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Pensão por gravidez após falha em laqueadura"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A 3ª Turma do Superior Tribunal de Justiça determinou que um hospital pague pensão mensal a uma família após uma gravidez ocorrida depois de uma laqueadura. O caso envolveu falha no dever de informação no procedimento médico. Cada situação depende da análise detalhada das provas pelo Poder Judiciário.\n\nConteúdo informativo. ⚖️\n\n#DireitoMédico #STJ",
+    "imagens": [
+      "publicacoes/P20261208-183421-9c38/slide01.png",
+      "publicacoes/P20261208-183421-9c38/slide02.png",
+      "publicacoes/P20261208-183421-9c38/slide03.png",
+      "publicacoes/P20261208-183421-9c38/slide04.png",
+      "publicacoes/P20261208-183421-9c38/slide05.png"
+    ],
+    "story": "publicacoes/P20261208-183421-9c38/story.png",
+    "msg_id": 993
   }
 }

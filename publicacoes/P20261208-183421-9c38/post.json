@@ -1,0 +1,59 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ decidiu",
+      "titulo": "Pensão por bebê gestado após laqueadura",
+      "destaque": "laqueadura",
+      "subtitulo": "Entenda quando o hospital pode ser condenado a pagar pensão mensal à família"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a decisão",
+      "corpo": "A 3ª Turma do Superior Tribunal de Justiça determinou que um hospital pague pensão mensal a uma família. O motivo foi a falha de informação sobre um procedimento de laqueadura feito em uma paciente."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A responsabilidade do hospital",
+      "corpo": "Quando há falha na prestação do serviço médico, como falta de informação clara ao paciente sobre os riscos ou sobre a eficácia do procedimento, o hospital ou clínica pode ser responsabilizado pelos danos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que é avaliado",
+      "itens": [
+        "A comprovação de falha no dever de informação ou erro médico",
+        "A análise de cada caso concreto pelo Poder Judiciário",
+        "A demonstração dos prejuízos materiais e morais sofridos pela família"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Reúna exames, prontuários e comprovantes de despesas médicas",
+        "Busque orientação jurídica para analisar o seu caso específico"
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "A 3ª Turma do Superior Tribunal de Justiça determinou que um hospital pague pensão mensal a uma família após uma gravidez ocorrida depois de uma laqueadura. O caso envolveu falha no dever de informação no procedimento médico. Cada situação depende da análise detalhada das provas pelo Poder Judiciário.\n\nConteúdo informativo. ⚖️\n\n#DireitoMédico #STJ",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-08/stj-manda-hospital-pagar-pensao-por-bebe-gestado-apos-laqueadura/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número exato do Recurso Especial julgado pela 3ª Turma do STJ e a data precisa da sessão de julgamento mencionados na notícia.",
+    "Verificar se o acórdão traz teses específicas sobre falha no dever de informação em laqueadura que exijam cautela na generalização."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: alterado o título de 'O que dizia a notícia' para 'O que diz a decisão' para refletir rigorosamente o julgamento do STJ.",
+    "Slide 3: ajustado o texto para especificar que a responsabilidade decorre da falta de informação clara sobre riscos ou eficácia, conforme a notícia.",
+    "Slide 4: corrigido o título da lista para 'O que é avaliado' e ajustado o item 3 para incluir danos materiais e morais.",
+    "Legenda: removido tom redundante e ajustado o número de emojis para o limite máximo permitido pelas regras."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
