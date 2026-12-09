@@ -1,16 +1,4 @@
 {
-  "L20261203-195238-3496": {
-    "criado_em": "2026-12-03T19:52:38.655561-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Redes sociais e responsabilidade por vídeos falsos feitos com inteligência artificial",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261203-200124-bc31": {
     "criado_em": "2026-12-03T20:01:24.973509-03:00",
     "pautas": [
@@ -1389,6 +1377,71 @@
             "resumo": "Imagine uma pequena distribuidora que apura o Simples Nacional pelo regime de caixa e vende mercadorias em dezembro de 2026, com pagamento em três parcelas entre fevereiro e abril de 2027. Enquanto aguarda os pagamentos, a empresa precisa honrar os compromissos com os fornecedores e manter a operação. Ocorre que, pela Resolução CGSN nº 196/2026, […] O post Fim do regime de caixa e apuração de deze",
             "link": "https://conjur.com.br/2026-dez-08/fim-do-regime-de-caixa-e-apuracao-de-dezembro-no-simples-nacional/",
             "data": "2026-12-08T20:24:38+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261208-231311-21ec": {
+    "criado_em": "2026-12-08T23:13:11.897421-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Uso de dados fiscais sem autorização judicial",
+        "angulo": "Explicar em que situações a Receita Federal pode compartilhar dados fiscais com outros órgãos de investigação sem precisar de ordem da Justiça.",
+        "por_que_agora": "Voto do ministro Alexandre de Moraes no STF validou o uso de dados fiscais sem aval judicial em apuração eleitoral.",
+        "noticia_ids": [
+          "3e923f51d9183f8c"
+        ],
+        "noticias": [
+          {
+            "id": "3e923f51d9183f8c",
+            "fonte": "Conjur",
+            "titulo": "Alexandre vota pelo uso de dados fiscais sem aval judicial em apuração eleitoral",
+            "resumo": "A prova obtida por meio do compartilhamento de dados fiscais entre a Receita Federal e o Ministério Público Eleitoral, sem a necessidade de autorização judicial prévia, é lícita para a fiscalização do cumprimento dos limites legais de doações eleitorais. Esse entendimento é do ministro Alexandre de Moraes, do Supremo Tribunal Federal, que abriu divergência no […] O post Alexandre vota pelo uso de ",
+            "link": "https://conjur.com.br/2026-dez-08/moraes-vota-pelo-uso-de-dados-fiscais-sem-aval-judicial-em-apuracao-eleitoral/",
+            "data": "2026-12-08T23:53:14+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Demissão por humilhar alunos: quando é válida?",
+        "angulo": "Esclarecer as regras para a demissão de servidores públicos e funcionários após processos administrativos por conduta abusiva.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça de São Paulo validou a demissão de professora municipal por humilhação.",
+        "noticia_ids": [
+          "50fcc12cb1beb00c"
+        ],
+        "noticias": [
+          {
+            "id": "50fcc12cb1beb00c",
+            "fonte": "Conjur",
+            "titulo": "TJ-SP valida demissão de professora de escola municipal por humilhar alunos",
+            "resumo": "A 3ª Câmara de Direito Público do Tribunal de Justiça de São Paulo ratificou a decisão da 2ª Vara da Fazenda Pública de São Bernardo do Campo (SP), proferida pela juíza Ida Inês Del Cid, que validou o processo administrativo que culminou na demissão de uma professora da rede municipal da cidade do ABC por […] O post TJ-SP valida demissão de professora de escola municipal por humilhar alunos aparec",
+            "link": "https://conjur.com.br/2026-dez-08/tj-sp-valida-demissao-de-professora-de-escola-municipal-por-humilhar-alunos/",
+            "data": "2026-12-09T00:45:16+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Motéis e o cadastro obrigatório no turismo",
+        "angulo": "Mostrar a obrigação legal de estabelecimentos hospedeiros e motéis se registrarem no cadastro oficial do Ministério do Turismo.",
+        "por_que_agora": "O Plenário do Senado aprovou projeto que obriga motéis a se registrarem no Cadastur.",
+        "noticia_ids": [
+          "74a56670bcd3d385"
+        ],
+        "noticias": [
+          {
+            "id": "74a56670bcd3d385",
+            "fonte": "Agência Senado",
+            "titulo": "Motéis terão de se registrar no cadastro de serviços turísticos, decide Senado",
+            "resumo": "Motéis terão de se registrar obrigatoriamente no Cadastro de Prestadores de Serviços Turísticos (Cadastur), mantido pelo Ministério do Turismo. O projeto que estabelece a regra foi aprovado pelo Plenário do Senado nesta terça-feira (8) e segue para sanção. O PL 1.383/2024, do deputado Gilson Daniel (Podemos-ES), recebeu parecer favorável da senadora Soraya Thronicke (PSB-MS) na Comissão de Constit",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/moteis-terao-de-se-registrar-no-cadastro-de-servicos-turisticos-decide-senado",
+            "data": "2026-12-09T00:16:42+00:00"
           }
         ],
         "provedor": "gemini"
