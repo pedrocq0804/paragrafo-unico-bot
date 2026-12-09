@@ -1,16 +1,4 @@
 {
-  "L20261203-200124-bc31": {
-    "criado_em": "2026-12-03T20:01:24.973509-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "convívio em condomínio custos de manutenção das áreas comuns",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261204-063047-561a": {
     "criado_em": "2026-12-04T06:30:47.604969-03:00",
     "pautas": [
@@ -1442,6 +1430,71 @@
             "resumo": "Motéis terão de se registrar obrigatoriamente no Cadastro de Prestadores de Serviços Turísticos (Cadastur), mantido pelo Ministério do Turismo. O projeto que estabelece a regra foi aprovado pelo Plenário do Senado nesta terça-feira (8) e segue para sanção. O PL 1.383/2024, do deputado Gilson Daniel (Podemos-ES), recebeu parecer favorável da senadora Soraya Thronicke (PSB-MS) na Comissão de Constit",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/moteis-terao-de-se-registrar-no-cadastro-de-servicos-turisticos-decide-senado",
             "data": "2026-12-09T00:16:42+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261209-063050-c151": {
+    "criado_em": "2026-12-09T06:30:50.719597-03:00",
+    "pautas": [
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Taxa sobre big techs pode encarecer serviços digitais",
+        "angulo": "Explicar como a criação de uma Cide sobre big techs pode impactar o bolso do consumidor com o repasse de custos em streaming, transporte e delivery.",
+        "por_que_agora": "O debate sobre a contribuição das big techs e seus reflexos nos preços ao consumidor ganhou força com o novo pacote de medidas fiscais.",
+        "noticia_ids": [
+          "c4ad45ae584da3ec"
+        ],
+        "noticias": [
+          {
+            "id": "c4ad45ae584da3ec",
+            "fonte": "Folha Mercado",
+            "titulo": "Contribuição de big techs pode encarecer streaming, delivery e Uber, dizem entidades",
+            "resumo": "A criação de uma Cide (Contribuição de Intervenção no Domínio Econômico) pelo novo pacote de medidas fiscais a ser cobrada das big techs tende a ser repassada ao consumidor por meio de aumentos de preços de serviços como streaming, transporte por aplicativo e delivery, segundo entidades desses setores. Leia mais (12/09/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/contribuicao-de-big-techs-pode-encarecer-streaming-delivery-e-uber-dizem-entidades.shtml",
+            "data": "2026-12-09T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Fim do prazo para saque do abono salarial PIS/Pasep",
+        "angulo": "Lembrar o trabalhador sobre o prazo final para sacar o benefício e explicar quem tem direito e como realizar o resgate dos valores.",
+        "por_que_agora": "Centenas de milhares de trabalhadores ainda não retiraram o abono e o prazo se encerra no final de dezembro.",
+        "noticia_ids": [
+          "5bab405463efb7d6"
+        ],
+        "noticias": [
+          {
+            "id": "5bab405463efb7d6",
+            "fonte": "g1 Economia",
+            "titulo": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda não sacaram o benefício",
+            "resumo": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber Mais de 265 mil trabalhadores ainda não sacaram o abono salarial PIS/Pasep de 2026. Ao todo, R$ 291,1 milhões estão disponíveis para retirada, segundo levantamento do Ministério do Trabalho e Emprego (MTE). 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 O prazo para sacar o benefício termina em 30 de dezembr",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
+            "data": "2026-12-09T03:02:14+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Contagem de prazos processuais com intimação dupla",
+        "angulo": "Esclarecer qual data vale para o início dos prazos processuais quando a intimação acontece tanto pelo portal eletrônico quanto pelo Diário de Justiça Eletrônico.",
+        "por_que_agora": "O Superior Tribunal de Justiça definiu recentemente a regra sobre o tema sob o rito dos recursos repetitivos (Tema 1.180).",
+        "noticia_ids": [
+          "02e890da19c8b5ca"
+        ],
+        "noticias": [
+          {
+            "id": "02e890da19c8b5ca",
+            "fonte": "Conjur",
+            "titulo": "Tema 1.180 do STJ: portal eletrônico, Djen e segurança jurídica",
+            "resumo": "A Corte Especial do Superior Tribunal de Justiça, ao julgar os Recurso Especial nº 1.995.908/DF e 2.004.485/SP sob o rito dos recursos repetitivos (Tema nº 1.180), definiu o termo inicial dos prazos processuais quando o mesmo ato é objeto de intimação pelo portal eletrônico e de publicação no Diário de Justiça Eletrônico (DJe ou Djen). […] O post Tema 1.180 do STJ: portal eletrônico, Djen e segura",
+            "link": "https://conjur.com.br/2026-dez-09/tema-1-180-do-stj-portal-eletronico-djen-e-seguranca-juridica/",
+            "data": "2026-12-09T09:02:37+00:00"
           }
         ],
         "provedor": "gemini"
