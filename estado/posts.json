@@ -851,7 +851,7 @@
     "erro": "Instagram 17841457367676130/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AVBmkb256FdTW8N82x12CRh'}"
   },
   "P20261202-070238-3981": {
-    "status": "agendado",
+    "status": "publicado",
     "criado_em": "2026-12-02T07:02:57.169951-03:00",
     "lote": "L20261202-041157-9b13",
     "indice": 0,
@@ -871,7 +871,11 @@
     "story": "publicacoes/P20261202-070238-3981/story.png",
     "msg_id": 420,
     "publicar_em": "2026-12-09T19:30:00-03:00",
-    "aprovado_em": "2026-12-02T07:06:25.112840-03:00"
+    "aprovado_em": "2026-12-02T07:06:25.112840-03:00",
+    "ig_id": "18039829763883498",
+    "link": "https://www.instagram.com/p/DgvqF5Tl8JF/",
+    "publicado_em": "2026-12-09T19:31:39.549583-03:00",
+    "story_id": "18081607190492115"
   },
   "P20261202-094301-4e89": {
     "status": "publicado",
