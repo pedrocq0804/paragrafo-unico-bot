@@ -1,0 +1,46 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Câmara dos Deputados",
+      "titulo": "Cancelar a assinatura deve ficar mais simples",
+      "destaque": "simples",
+      "subtitulo": "Projeto aprovado visa facilitar o fim de serviços após o período de teste gratuito."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O problema atual",
+      "corpo": "Muitas empresas oferecem um mês grátis de serviços por assinatura, mas exigem um caminho difícil e cheio de burocracia para cancelar antes da cobrança."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda na prática",
+      "corpo": "O projeto aprovado obriga as empresas a permitirem o cancelamento da mesma forma simples e rápida que foi usada para fazer a contratação."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "O texto ainda precisa passar pelo Senado Federal",
+        "Acompanhe a tramitação para ver futuras regras",
+        "Guarde comprovantes de tentativa de cancelamento"
+      ],
+      "cta": "Compartilhe este post com quem vive esquecendo assinaturas ativas."
+    }
+  ],
+  "legenda": "Cancelar um serviço por assinatura após o período de teste gratuito deve ficar mais fácil. A Câmara dos Deputados aprovou um projeto de lei que obriga as empresas a simplificarem esse processo para os consumidores, evitando burocracias desnecessárias na hora de encerrar o contrato.\n\nConteúdo informativo.\n\n#DireitoDoConsumidor #Assinaturas",
+  "fontes": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-que-facilita-cancelar-assinatura-depois-do-mes-gratis.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número exato do projeto de lei aprovado na Câmara.",
+    "Confirmar se o texto prevê sanções específicas para descumprimento."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

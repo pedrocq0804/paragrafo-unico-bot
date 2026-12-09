@@ -2053,5 +2053,25 @@
     "msg_id": 1010,
     "publicar_em": "2026-12-20T11:30:00-03:00",
     "aprovado_em": "2026-12-09T19:33:30.835059-03:00"
+  },
+  "P20261209-193400-ad43": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-09T19:34:02.150155-03:00",
+    "lote": "L20261209-143054-ae4b",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Cancelamento fácil após o mês grátis"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Cancelar um serviço por assinatura após o período de teste gratuito deve ficar mais fácil. A Câmara dos Deputados aprovou um projeto de lei que obriga as empresas a simplificarem esse processo para os consumidores, evitando burocracias desnecessárias na hora de encerrar o contrato.\n\nConteúdo informativo.\n\n#DireitoDoConsumidor #Assinaturas",
+    "imagens": [
+      "publicacoes/P20261209-193400-ad43/slide01.png",
+      "publicacoes/P20261209-193400-ad43/slide02.png",
+      "publicacoes/P20261209-193400-ad43/slide03.png",
+      "publicacoes/P20261209-193400-ad43/slide04.png"
+    ],
+    "story": "publicacoes/P20261209-193400-ad43/story.png",
+    "msg_id": 1018
   }
 }
