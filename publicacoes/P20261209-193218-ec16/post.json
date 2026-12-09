@@ -1,0 +1,44 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Senado aprovou",
+      "titulo": "Motéis vão entrar no cadastro do turismo",
+      "destaque": "cadastro",
+      "subtitulo": "Projeto aprovado pelo Plenário obriga estabelecimentos a integrarem o Cadastur."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda na prática",
+      "corpo": "O Plenário do Senado aprovou o projeto que torna obrigatório o registro de motéis no Cadastro de Prestadores de Serviços Turísticos, o Cadastur, gerenciado pelo Ministério do Turismo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Próximo passo da lei",
+      "corpo": "A proposta, que é o Projeto de Lei número 1.383 de 2024, foi aprovada na terça-feira dia 8 e agora segue para a sanção presidencial antes de virar lei definitiva."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que acontece agora",
+      "itens": [
+        "Aguarde a sanção presidencial para a nova regra valer",
+        "Estabelecimentos turísticos devem acompanhar as exigências"
+      ],
+      "cta": "Salve este post para lembrar da regra e compartilhe com alguém que precisa saber."
+    }
+  ],
+  "legenda": "O Plenário do Senado aprovou nesta terça-feira o projeto que obriga motéis a se registrarem no Cadastur, que é o Cadastro de Prestadores de Serviços Turísticos do Ministério do Turismo. O texto, que veio da Câmara e passou pelo Senado, agora segue para a sanção presidencial antes de entrar em vigor.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Direito #Turismo",
+  "fontes": [
+    "https://www12.senado.leg.br/noticias/materias/2026/12/08/moteis-terao-de-se-registrar-no-cadastro-de-servicos-turisticos-decide-senado"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar se a sanção presidencial ocorreu e qual o prazo de adequação previsto na lei após a publicação"
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

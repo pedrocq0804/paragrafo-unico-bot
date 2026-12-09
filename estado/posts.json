@@ -2031,5 +2031,25 @@
     "msg_id": 993,
     "publicar_em": "2026-12-19T19:30:00-03:00",
     "aprovado_em": "2026-12-08T18:35:26.925188-03:00"
+  },
+  "P20261209-193218-ec16": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-09T19:32:42.370643-03:00",
+    "lote": "L20261208-231311-21ec",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Motéis e o cadastro obrigatório no turismo"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Plenário do Senado aprovou nesta terça-feira o projeto que obriga motéis a se registrarem no Cadastur, que é o Cadastro de Prestadores de Serviços Turísticos do Ministério do Turismo. O texto, que veio da Câmara e passou pelo Senado, agora segue para a sanção presidencial antes de entrar em vigor.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Direito #Turismo",
+    "imagens": [
+      "publicacoes/P20261209-193218-ec16/slide01.png",
+      "publicacoes/P20261209-193218-ec16/slide02.png",
+      "publicacoes/P20261209-193218-ec16/slide03.png",
+      "publicacoes/P20261209-193218-ec16/slide04.png"
+    ],
+    "story": "publicacoes/P20261209-193218-ec16/story.png",
+    "msg_id": 1010
   }
 }
