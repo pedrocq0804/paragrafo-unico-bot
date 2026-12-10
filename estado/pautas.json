@@ -1,78 +1,4 @@
 {
-  "L20261204-143046-1bbc": {
-    "criado_em": "2026-12-04T14:30:46.365602-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Parentesco e guarda das cinzas",
-        "angulo": "Explicar que parentesco por si só não garante o direito de ficar com as cinzas de um familiar falecido, pois a vontade expressa em vida pelo falecido deve prevalecer.",
-        "por_que_agora": "Decisão recente da Justiça destacou que restos mortais não são patrimônio econômico e exigem respeito à vontade de quem partiu.",
-        "noticia_ids": [
-          "e21721932e98b159"
-        ],
-        "noticias": [
-          {
-            "id": "e21721932e98b159",
-            "fonte": "Conjur",
-            "titulo": "Parentesco não garante, por si só, guarda das cinzas de falecido",
-            "resumo": "O parentesco com um falecido não permite automaticamente ter a guarda das cinzas da pessoa morta. A urna e os restos mortais não são patrimônio econômico, e seu destino deve respeitar a eventual manifestação de vontade do falecido. Com esse entendimento, o juiz Fernando Seara Hickel, da Vara de Sucessões e Registros Públicos da Comarca […] O post Parentesco não garante, por si só, guarda das cinza",
-            "link": "https://conjur.com.br/2026-dez-04/parentesco-nao-garante-por-si-so-guarda-das-cinzas-de-falecido/",
-            "data": "2026-12-04T14:45:26+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Exigência de Imposto de Renda para saque de cripto",
-        "angulo": "Esclarecer se plataformas ou órgãos podem condicionar a liberação de saques em dinheiro à apresentação de declarações fiscais recentes.",
-        "por_que_agora": "A Justiça afastou recentemente a exigência de declaração de IR como condição para liberar saques de valores mantidos em criptoativos.",
-        "noticia_ids": [
-          "4ae5c546bcc1bf05"
-        ],
-        "noticias": [
-          {
-            "id": "4ae5c546bcc1bf05",
-            "fonte": "Conjur",
-            "titulo": "Juiz afasta exigência de declaração de IR para saques por criptoativos",
-            "resumo": "A 22ª Vara Cível de Brasília declarou abusiva a exigência da Declaração de Imposto de Renda Pessoa Física (DIRPF) de 2026 como condição para a liberação de saque em reais de valores mantidos por uma advogada em uma plataforma de criptoativos. O juiz confirmou a tutela de urgência concedida anteriormente e determinou que a restrição […] O post Juiz afasta exigência de declaração de IR para saques p",
-            "link": "https://conjur.com.br/2026-dez-04/justica-considera-abusiva-exigencia-de-ir-para-saque-criptoativos/",
-            "data": "2026-12-04T16:02:17+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Fim da escala 6x1 e novas jornadas",
-        "angulo": "Orientar sobre a transição para a nova jornada semanal e as regras específicas para categorias com regimes especiais publicadas pelo governo.",
-        "por_que_agora": "O Ministério do Trabalho publicou novas portarias detalhando regras para jornadas especiais de trabalho com o avanço do fim da escala 6x1.",
-        "noticia_ids": [
-          "37965c26fd44f1b1",
-          "2af1cc13690be275"
-        ],
-        "noticias": [
-          {
-            "id": "37965c26fd44f1b1",
-            "fonte": "g1 Economia",
-            "titulo": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
-            "resumo": "O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialistas, operadores de telemarketing e trabalhadores da mineração. A medida faz parte da regulamentação do fim da escala 6x1, que prevê a redução gradual da jornada de trabalho de 44 p",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml",
-            "data": "2026-12-04T11:38:13+00:00"
-          },
-          {
-            "id": "2af1cc13690be275",
-            "fonte": "Folha Mercado",
-            "titulo": "Veja o que muda para telemarketing, petroleiro, caminhoneiro e mais 9 profissões com o fim da escala 6x1",
-            "resumo": "O MTE ( Ministério do Trabalho e Emprego) publicou nova portaria sobre o fim da escala 6x1 , com regulamentações para 12 categorias com jornadas especiais de trabalho. A partir de 16 de dezembro, a carga horária no país deve cair de 44 horas para 42 horas, com dois descansos remunerados por semana, sem redução de salário. Leia mais (12/04/2026 - 13h52)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml",
-            "data": "2026-12-04T16:52:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261204-151730-0a18": {
     "criado_em": "2026-12-04T15:17:30.646468-03:00",
     "pautas": [
@@ -1636,6 +1562,61 @@
             "resumo": "As aposentadorias do INSS (Instituto Nacional do Seguro Social) e demais benefícios acima do salário mínimo podem ter reajuste de 5,36% em 2027 caso a previsão de inflação feita pelo Ministério da Fazenda se confirme. Com isso, o teto da Previdência Social subiria dos atuais 8.475,55 para R$ 8.929,84. Leia mais (12/10/2026 - 04h00)",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aposentadorias-do-inss-podem-subir-536-e-ampliar-teto-para-r-8930-em-2027.shtml",
             "data": "2026-12-10T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261210-143055-ec0a": {
+    "criado_em": "2026-12-10T14:30:55.225463-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Dia Internacional dos Direitos Humanos",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prazo para processar por abuso na infância",
+        "angulo": "Explica que vítimas de crimes sexuais na infância ou adolescência agora têm até 20 anos, contados a partir dos 18 anos de idade, para pedir reparação financeira na Justiça.",
+        "por_que_agora": "Foi publicada no Diário Oficial da União a Lei 15.579, de 2026, que alterou o Código Civil para estender esse prazo.",
+        "noticia_ids": [
+          "6bb4a2684a75129a"
+        ],
+        "noticias": [
+          {
+            "id": "6bb4a2684a75129a",
+            "fonte": "Agência Senado",
+            "titulo": "Lei estende para 20 anos prazo de reparação civil para abuso sexual",
+            "resumo": "Pessoas que sofreram crimes contra a dignidade sexual durante a infância ou a adolescência terão 20 anos, a partir dos 18 anos de idade, para pedir reparação financeira pelos danos sofridos. A medida está prevista em lei publicada no Diário Oficial da União nesta quinta-feira (10). A Lei 15.579, de 2026, altera o Código Civil, que estabelecia prazo de três anos para o ajuizamento de ação de repara",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/lei-estende-para-20-anos-prazo-de-reparacao-civil-para-abuso-sexual",
+            "data": "2026-12-10T14:46:45+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Milhas aéreas vão para herdeiros?",
+        "angulo": "Esclarece que as milhas acumuladas em programas de fidelidade integram o patrimônio do titular e podem ser transmitidas aos herdeiros após o falecimento.",
+        "por_que_agora": "A Terceira Turma do Superior Tribunal de Justiça (STJ) confirmou esse entendimento ao julgar um caso envolvendo companhia aérea.",
+        "noticia_ids": [
+          "8723136d759a7252"
+        ],
+        "noticias": [
+          {
+            "id": "8723136d759a7252",
+            "fonte": "Conjur",
+            "titulo": "STJ valida transmissão de milhas aéreas aos herdeiros do titular",
+            "resumo": "As milhas aéreas acumuladas em programa de fidelidade, quando têm valor econômico, integram o patrimônio do titular e são transmitidas aos herdeiros com a sua morte. Com esse entendimento, a 3ª Turma do Superior Tribunal de Justiça, por unanimidade, negou o recurso de uma companhia aérea e manteve a decisão que declarou nulas as disposições […] O post STJ valida transmissão de milhas aéreas aos he",
+            "link": "https://conjur.com.br/2026-dez-10/stj-valida-transmissao-de-milhas-aereas-aos-herdeiros-do-titular/",
+            "data": "2026-12-10T13:14:31+00:00"
           }
         ],
         "provedor": "gemini"
