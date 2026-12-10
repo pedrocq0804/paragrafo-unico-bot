@@ -1,16 +1,4 @@
 {
-  "L20261204-072336-cce0": {
-    "criado_em": "2026-12-04T07:23:36.153636-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "o caso dos nomes das mulheres afegãs e a desinformação que veio depois",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261204-094131-4bb3": {
     "criado_em": "2026-12-04T09:41:31.467422-03:00",
     "pautas": [
@@ -1550,6 +1538,61 @@
             "resumo": "São constitucionais as normas da Convenção 169 da Organização Internacional do Trabalho (OIT) que garantem aos povos indígenas o direito à consulta prévia, livre e informada sobre medidas legislativas e administrativas capazes de afetá-los diretamente. Para o Supremo Tribunal Federal, a consulta é um direito fundamental de participação nas decisões que podem afetar seus territórios, […] O post STF",
             "link": "https://conjur.com.br/2026-dez-09/stf-valida-consulta-previa-a-indigenas-antes-de-obras-que-afetem-suas-comunidades/",
             "data": "2026-12-09T21:46:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261210-032918-fba5": {
+    "criado_em": "2026-12-10T03:29:18.562977-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Dia Internacional dos Direitos Humanos",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Festa da firma: o que pode e o que dá justa causa?",
+        "angulo": "Explicar que eventos da empresa fora do expediente ainda exigem respeito às regras de convivência e que excessos podem gerar punições trabalhistas, mas exageros de lazer não justificam demissão imediata sem gravidade.",
+        "por_que_agora": "É a temporada de confraternizações de fim de ano nas empresas.",
+        "noticia_ids": [
+          "98f1ef38ad2c087d"
+        ],
+        "noticias": [
+          {
+            "id": "98f1ef38ad2c087d",
+            "fonte": "g1 Economia",
+            "titulo": "Festa da firma: pode beber, flertar e dançar? Veja como evitar gafes",
+            "resumo": "A confraternização da empresa é um evento social para integrar e motivar colaboradores fora do ambiente de trabalho. Freepik/ Reprodução O convite para a festa da firma chegou? As confraternizações de fim de ano são uma oportunidade de celebrar as conquistas dos últimos meses e interagir com colegas e líderes fora da rotina de trabalho. Mas o que deveria ser um momento de descontração também pode ",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
+            "data": "2026-12-10T06:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Aprovada a regulação do streaming: quais são os seus direitos?",
+        "angulo": "Explicar o impacto da nova lei que regulamenta os serviços de vídeo sob demanda, estabelecendo cotas de conteúdo nacional e taxas anuais para as plataformas.",
+        "por_que_agora": "O Senado aprovou o projeto de lei que regulamenta os serviços de streaming no mercado brasileiro.",
+        "noticia_ids": [
+          "ee0192784117acd9"
+        ],
+        "noticias": [
+          {
+            "id": "ee0192784117acd9",
+            "fonte": "Agência Senado",
+            "titulo": "Senado aprova regulação do streaming, que vai à sanção",
+            "resumo": "O Plenário aprovou nesta quarta-feira (9), em regime de urgência, o projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. A proposta estabelece cota de exibição de conteúdo nacional e determina o pagamento de uma taxa anual pelas plataformas — uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Cond",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
+            "data": "2026-12-10T01:02:41+00:00"
           }
         ],
         "provedor": "gemini"
