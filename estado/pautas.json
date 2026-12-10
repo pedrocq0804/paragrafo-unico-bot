@@ -1,16 +1,4 @@
 {
-  "L20261204-094131-4bb3": {
-    "criado_em": "2026-12-04T09:41:31.467422-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Aposentadoria em 2027: o que muda nas regras do INSS a partir de 1º de janeiro, quem é afetado pelas regras de transição da Reforma da Previdência e como garantir o direito adquirido ainda em 2026.",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261204-143046-1bbc": {
     "criado_em": "2026-12-04T14:30:46.365602-03:00",
     "pautas": [
@@ -1593,6 +1581,61 @@
             "resumo": "O Plenário aprovou nesta quarta-feira (9), em regime de urgência, o projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. A proposta estabelece cota de exibição de conteúdo nacional e determina o pagamento de uma taxa anual pelas plataformas — uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Cond",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
             "data": "2026-12-10T01:02:41+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261210-063045-cb78": {
+    "criado_em": "2026-12-10T06:30:45.936426-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Dia Internacional dos Direitos Humanos",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Comprei e não recebi: o que fazer?",
+        "angulo": "A explicação jurídica sobre o direito de receber de volta o valor pago atualizado e pedir indenização por danos morais quando a compra pela internet não é entregue.",
+        "por_que_agora": "Decisão recente da Justiça de São Paulo condenou vendedor a devolver dinheiro e pagar danos morais após golpe em compra pela internet.",
+        "noticia_ids": [
+          "ba99558cfb016b3f"
+        ],
+        "noticias": [
+          {
+            "id": "ba99558cfb016b3f",
+            "fonte": "g1",
+            "titulo": "Justiça condena vendedor a devolver R$ 18 mil e pagar indenização a casal que não recebeu carro",
+            "resumo": "Casal comprou carro em Registro (SP) por R$ 18 mil mas não recebeu veículo Arquivo Pessoal A Justiça de São Paulo condenou um vendedor a devolver R$ 18 mil e pagar R$ 10 mil por danos morais a um casal que não recebeu um carro comprado em Registro, no interior de São Paulo. Segundo a sentença, o valor foi pago via Pix, em duas transferências, de R$ 10 mil e R$ 8 mil, mas o veículo nunca foi entreg",
+            "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/justica-condena-vendedor-a-devolver-r-18-mil-e-pagar-indenizacao-a-casal-que-nao-recebeu-carro.ghtml",
+            "data": "2026-12-10T08:53:30+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Reajuste do INSS em 2027",
+        "angulo": "Como funciona o cálculo de reajuste dos benefícios acima do salário mínimo e qual é a projeção do teto da Previdência Social para o próximo ano.",
+        "por_que_agora": "Projeções econômicas apontam o índice de correção das aposentadorias do INSS para 2027 com base na inflação esperada.",
+        "noticia_ids": [
+          "6046bde7b8d79b09"
+        ],
+        "noticias": [
+          {
+            "id": "6046bde7b8d79b09",
+            "fonte": "Folha Mercado",
+            "titulo": "Aposentadorias do INSS podem subir 5,36% e ampliar teto para R$ 8.930 em 2027",
+            "resumo": "As aposentadorias do INSS (Instituto Nacional do Seguro Social) e demais benefícios acima do salário mínimo podem ter reajuste de 5,36% em 2027 caso a previsão de inflação feita pelo Ministério da Fazenda se confirme. Com isso, o teto da Previdência Social subiria dos atuais 8.475,55 para R$ 8.929,84. Leia mais (12/10/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aposentadorias-do-inss-podem-subir-536-e-ampliar-teto-para-r-8930-em-2027.shtml",
+            "data": "2026-12-10T07:00:00+00:00"
           }
         ],
         "provedor": "gemini"
