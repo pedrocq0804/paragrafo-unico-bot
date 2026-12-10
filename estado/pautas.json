@@ -1,16 +1,4 @@
 {
-  "L20261204-070040-dbe9": {
-    "criado_em": "2026-12-04T07:00:40.359333-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Paranapuã VS Prefeitura do Rio: transporte público em foque",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261204-072336-cce0": {
     "criado_em": "2026-12-04T07:23:36.153636-03:00",
     "pautas": [
@@ -1500,6 +1488,71 @@
         ],
         "provedor": "gemini",
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261209-211926-1942": {
+    "criado_em": "2026-12-09T21:19:26.247211-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Câmeras e gravações nos parlatórios",
+        "angulo": "O Supremo Tribunal Federal começou a julgar a legalidade do monitoramento de conversas entre presos e advogados em presídios federais, discutindo o sigilo profissional.",
+        "por_que_agora": "O STF iniciou nesta quarta-feira (9) o julgamento da ação proposta pela OAB.",
+        "noticia_ids": [
+          "dbed321b26314f95"
+        ],
+        "noticias": [
+          {
+            "id": "dbed321b26314f95",
+            "fonte": "Conjur",
+            "titulo": "STF começa a julgar monitoramento de conversas entre presos e advogados",
+            "resumo": "O Plenário do Supremo Tribunal Federal começou a julgar nesta quarta-feira (9/12) uma ação que discute a constitucionalidade do monitoramento de conversas entre presos e seus advogados nos parlatórios de penitenciárias federais de segurança máxima. Proposta pelo Conselho Federal da Ordem dos Advogados do Brasil, a ação questiona dispositivos introduzidos pela Lei Anticrime (Lei 13.964/2019), […] O",
+            "link": "https://conjur.com.br/2026-dez-09/stf-comeca-a-julgar-monitoramento-de-conversas-entre-presos-e-advogados/",
+            "data": "2026-12-09T22:45:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Feminicídio e estupro sem prazo para punir",
+        "angulo": "O Senado aprovou projeto que torna imprescritíveis os crimes de feminicídio e estupro, significando que os criminosos poderão ser punidos a qualquer tempo.",
+        "por_que_agora": "A Comissão de Constituição e Justiça do Senado aprovou a proposta nesta quarta-feira (9).",
+        "noticia_ids": [
+          "6f4c4b56e556524f"
+        ],
+        "noticias": [
+          {
+            "id": "6f4c4b56e556524f",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Senado aprova tornar feminicídio e estupro crimes sem prazo para punição",
+            "resumo": "A CCJ (Comissão de Constituição e Justiça) do Senado aprovou nesta quarta-feira (9) um projeto de lei que torna imprescritíveis os crimes de feminicídio , estupro e estupro de vulnerável (contra menores de 14 anos). Se virar lei, os responsáveis pelos delitos poderão ser punidos mesmo anos após o ocorrido. Leia mais (12/09/2026 - 18h23)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/senado-aprova-tornar-feminicidio-e-estupro-crimes-sem-prazo-para-punicao.shtml",
+            "data": "2026-12-09T21:23:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Direito de consulta prévia a povos indígenas",
+        "angulo": "O STF validou as normas que garantem aos povos indígenas o direito à consulta prévia, livre e informada antes de medidas que afetem suas comunidades.",
+        "por_que_agora": "O Supremo Tribunal Federal reafirmou a constitucionalidade da Convenção 169 da OIT em decisão recente.",
+        "noticia_ids": [
+          "1e50ea6d5c8e6a0b"
+        ],
+        "noticias": [
+          {
+            "id": "1e50ea6d5c8e6a0b",
+            "fonte": "Conjur",
+            "titulo": "STF valida consulta prévia a indígenas antes de obras que afetem suas comunidades",
+            "resumo": "São constitucionais as normas da Convenção 169 da Organização Internacional do Trabalho (OIT) que garantem aos povos indígenas o direito à consulta prévia, livre e informada sobre medidas legislativas e administrativas capazes de afetá-los diretamente. Para o Supremo Tribunal Federal, a consulta é um direito fundamental de participação nas decisões que podem afetar seus territórios, […] O post STF",
+            "link": "https://conjur.com.br/2026-dez-09/stf-valida-consulta-previa-a-indigenas-antes-de-obras-que-afetem-suas-comunidades/",
+            "data": "2026-12-09T21:46:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
