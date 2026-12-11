@@ -2111,7 +2111,7 @@
     "story_id": "17890139583626654"
   },
   "P20261210-235312-39af": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-10T23:53:13.974288-03:00",
     "lote": "L20261210-032918-fba5",
     "indice": 1,
@@ -2129,7 +2129,9 @@
       "publicacoes/P20261210-235312-39af/slide05.png"
     ],
     "story": "publicacoes/P20261210-235312-39af/story.png",
-    "msg_id": 1047
+    "msg_id": 1047,
+    "publicar_em": "2026-12-21T11:30:00-03:00",
+    "aprovado_em": "2026-12-10T23:53:33.186600-03:00"
   },
   "P20261210-235327-f8d6": {
     "status": "aguardando_aprovacao",
