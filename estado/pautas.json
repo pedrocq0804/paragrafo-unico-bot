@@ -1,69 +1,4 @@
 {
-  "L20261204-203543-3381": {
-    "criado_em": "2026-12-04T20:35:43.023326-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Autista grau leve pode receber BPC?",
-        "angulo": "Explicar que o Benefício de Prestação Continuada não exige incapacidade total para o trabalho e que o grau leve do autismo não exclui o direito ao auxílio, segundo decisão recente.",
-        "por_que_agora": "Decisão recente do TRF-3 garantiu o benefício para pessoas com autismo nível 1 que possuem capacidade laboral.",
-        "noticia_ids": [
-          "be09ecaa48d9e904"
-        ],
-        "noticias": [
-          {
-            "id": "be09ecaa48d9e904",
-            "fonte": "Conjur",
-            "titulo": "Autista pode receber BPC mesmo com capacidade laboral, decide TRF-3",
-            "resumo": "Ainda que uma pessoa com Transtorno do Espectro Autista tenha a condição em seu grau mais leve (nível 1) e apresente capacidade para trabalhar, isso não impede que ela receba o Benefício de Prestação Continuada (BPC). O auxílio não exige incapacidade nem discrimina os níveis das deficiências. Com esse entendimento, a 8ª Turma do Tribunal […] O post Autista pode receber BPC mesmo com capacidade lab",
-            "link": "https://conjur.com.br/2026-dez-04/autista-nivel-1-pode-receber-bpc-mesmo-tendo-capacidade-laboral/",
-            "data": "2026-12-04T22:57:55+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Recusa de DNA gera presunção de paternidade",
-        "angulo": "Esclarecer que se a pessoa se recusa a fazer o teste de DNA na Justiça, a paternidade pode ser presumida verdadeira com base nas provas do processo.",
-        "por_que_agora": "Caso julgado recentemente em Santa Catarina reforçou que a ausência injustificada para a coleta de material justifica o reconhecimento da paternidade.",
-        "noticia_ids": [
-          "1bfcd849a2770bd1"
-        ],
-        "noticias": [
-          {
-            "id": "1bfcd849a2770bd1",
-            "fonte": "Conjur",
-            "titulo": "Recusa a submeter-se a exame de DNA justifica paternidade presumida",
-            "resumo": "A 1ª Vara Cível de Porto União (SC) reconheceu a paternidade de uma criança após o suposto pai não comparecer duas vezes para a coleta de amostra de DNA. A ausência de contestação e os demais elementos reunidos no processo foram considerados para o reconhecimento da paternidade presumida. Consta nos autos que a genitora afirmou […] O post Recusa a submeter-se a exame de DNA justifica paternidade p",
-            "link": "https://conjur.com.br/2026-dez-04/recusa-a-submeter-se-a-exame-de-dna-justifica-paternidade-presumida/",
-            "data": "2026-12-04T21:58:33+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prazo para revisar benefício do INSS não renova",
-        "angulo": "Explicar a regra do prazo decadencial de dez anos para revisar a concessão de benefícios do INSS e esclarecer que pedidos administrativos não reiniciam esse contador.",
-        "por_que_agora": "Entendimento recente reafirmado pela Justiça sobre o prazo único e fatal de dez anos para a revisão previdenciária.",
-        "noticia_ids": [
-          "e0cc8d5cc065c9d8"
-        ],
-        "noticias": [
-          {
-            "id": "e0cc8d5cc065c9d8",
-            "fonte": "Conjur",
-            "titulo": "Prazo para revisar ato que concede benefício do INSS não se renova",
-            "resumo": "O prazo decadencial para a revisão do ato de concessão de benefício previdenciário é único, de dez anos, contado do dia primeiro do mês seguinte ao do recebimento da primeira prestação. Ele não se suspende, não se interrompe, nem se renova pela formulação de pedido de revisão na via administrativa. A conclusão é da 1ª […] O post Prazo para revisar ato que concede benefício do INSS não se renova ap",
-            "link": "https://conjur.com.br/2026-dez-04/prazo-para-revisar-ato-que-concede-beneficio-do-inss-nao-se-renova/",
-            "data": "2026-12-04T21:39:10+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261204-224031-fef3": {
     "criado_em": "2026-12-04T22:40:31.234237-03:00",
     "pautas": [
@@ -1613,6 +1548,71 @@
         ],
         "provedor": "gemini",
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261211-051624-bf1b": {
+    "criado_em": "2026-12-11T05:16:24.809156-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Negócios de baixo risco sem alvará",
+        "angulo": "O post vai explicar o alcance da decisão do STF que confirmou a dispensa de alvará para atividades econômicas de baixo risco e quais critérios a lei exige.",
+        "por_que_agora": "O Supremo Tribunal Federal confirmou no início de dezembro a validade das regras da Lei de Liberdade Econômica.",
+        "noticia_ids": [
+          "c7667200e07eb35a"
+        ],
+        "noticias": [
+          {
+            "id": "c7667200e07eb35a",
+            "fonte": "g1 Economia",
+            "titulo": "STF confirma dispensa de alvará para negócios de baixo risco; veja quais atividades se enquadram",
+            "resumo": "Comércio de Feira de Santana (BA) Celso Tavares/g1 Uma decisão do Supremo Tribunal Federal (STF) confirmou, no início de dezembro, a validade de regras da Lei de Liberdade Econômica que permitem a abertura de negócios de baixo risco sem necessidade de alvará. A legislação surgiu de uma medida provisória editada pelo ex-presidente Jair Bolsonaro (PL) e aprovada pelo Congresso em 2019. O objetivo é ",
+            "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/11/stf-confirma-dispensa-de-alvara-para-negocios-de-baixo-risco-veja-quais-atividades-se-enquadram.ghtml",
+            "data": "2026-12-11T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Adolescentes de 16 e 17 anos ao volante",
+        "angulo": "O post vai explicar a proposta aprovada na Câmara que permite a CNH para menores de idade sob supervisão, detalhando as regras e o que falta para virar lei.",
+        "por_que_agora": "A Comissão Especial sobre Alteração no Código de Trânsito Brasileiro aprovou a proposta recentemente.",
+        "noticia_ids": [
+          "5f26337a551d09ae"
+        ],
+        "noticias": [
+          {
+            "id": "5f26337a551d09ae",
+            "fonte": "g1 Economia",
+            "titulo": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+            "resumo": "Carteira Nacional de Habilitação (CNH) Mateus Xavier/ g1 BA A Comissão Especial sobre Alteração no Código de Trânsito Brasileiro, da Câmara dos Deputados, aprovou, na quarta-feira (9), uma proposta que permite que adolescentes de 16 e 17 anos dirijam. O menor de idade só poderia conduzir o veículo sob a supervisão de um adulto habilitado, que também estaria sujeito a procedimentos de fiscalização,",
+            "link": "https://g1.globo.com/carros/noticia/2026/12/11/cnh-para-dirigir-aos-16-anos-entenda-como-seria-a-permissao-e-o-que-falta-para-virar-lei.ghtml",
+            "data": "2026-12-11T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Assistência jurídica gratuita para atingidos por enchentes",
+        "angulo": "O post vai orientar cidadãos sobre como buscar auxílio jurídico gratuito na Defensoria Pública para pleitear indenizações e auxílios após desastres naturais.",
+        "por_que_agora": "A Defensoria Pública passou a oferecer o atendimento especializado para moradores afetados por alagamentos recentes.",
+        "noticia_ids": [
+          "f0ab3046eb0ed823"
+        ],
+        "noticias": [
+          {
+            "id": "f0ab3046eb0ed823",
+            "fonte": "g1",
+            "titulo": "Teve a casa atingida pela enchente? Veja como receber auxílio jurídico de forma gratuita",
+            "resumo": "Famílias perderam pertences após alagamentos em Piracicaba Reprodução/EPTV A Defensoria Pública do Estado de São Paulo passou a oferecer auxílio jurídico para os moradores de Piracicaba (SP) que tiveram a casa atingida ou foram prejudicados de alguma forma pelas enchentes que atingiram o município entre os dias 5 e 7 de Dezembro. O programa pode ajudar famílias a receberem auxílios e indenizações ",
+            "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/teve-a-casa-atingida-pela-enchente-veja-como-receber-auxilio-juridico-de-forma-gratuita.ghtml",
+            "data": "2026-12-11T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
