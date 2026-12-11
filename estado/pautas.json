@@ -1,69 +1,4 @@
 {
-  "L20261204-151730-0a18": {
-    "criado_em": "2026-12-04T15:17:30.646468-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Barulho de aerogeradores gera indenização",
-        "angulo": "Explicar que moradores vizinhos a parques eólicos têm direito a reparação por danos morais se o nível de ruído ultrapassar os limites legais permitidos para a região.",
-        "por_que_agora": "Empresa eólica foi condenada a indenizar morador no RN devido ao barulho excessivo de aerogeradores.",
-        "noticia_ids": [
-          "e9151740bf481dc7"
-        ],
-        "noticias": [
-          {
-            "id": "e9151740bf481dc7",
-            "fonte": "g1",
-            "titulo": "Empresa eólica é condenada a indenizar morador por barulho de aerogeradores no RN",
-            "resumo": "Perícia detectou barulho acima do limite estadual noturno shutterStock (foto ilustrativa) Uma empresa do setor de energia eólica foi condenada a pagar R$ 20 mil de indenização por danos morais a um morador da zona rural de Lagoa Nova, na região Seridó potiguar, devido ao barulho provocado por aerogeradores instalados nas proximidades da residência. A decisão, divulgada pelo Tribunal de Justiça do ",
-            "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/04/empresa-eolica-e-condenada-a-indenizar-morador-por-barulho-de-aerogeradores-no-rn.ghtml",
-            "data": "2026-12-04T17:45:11+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Anulação de absolvição no Tribunal do Júri",
-        "angulo": "Esclarecer que a anulação de uma decisão do júri não significa condenação automática, mas sim que um novo julgamento deverá ser realizado.",
-        "por_que_agora": "A Justiça de São Paulo anulou a absolvição de ex-policial acusado de matar o lutador Leandro Lo.",
-        "noticia_ids": [
-          "b824f6d70bdb13a7"
-        ],
-        "noticias": [
-          {
-            "id": "b824f6d70bdb13a7",
-            "fonte": "Folha Cotidiano",
-            "titulo": "Justiça anula absolvição de PM acusado de matar lutador Leandro Lo",
-            "resumo": "A Justiça anulou, nesta quinta-feira (3), a decisão que havia absolvido o ex-policial militar Henrique Otávio Oliveira Velozo , acusado de matar o lutador Leandro Lo em 2022. A decisão da 8ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo acolheu os argumentos do Ministério Público estadual e decidiu que a sentença do tribunal do júri não terá mais efeito. Cabe recurso. Leia mais (1",
-            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-anula-absolvicao-de-pm-acusado-de-matar-lutador-leandro-lo.shtml",
-            "data": "2026-12-03T19:36:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Refúgio e direitos de imigrantes no aeroporto",
-        "angulo": "Detalhar o alcance de pedidos de habeas corpus coletivo para garantir o direito básico de imigrantes solicitarem refúgio ao chegar ao país.",
-        "por_que_agora": "A 2ª Turma do Superior Tribunal de Justiça vai julgar habeas corpus coletivo sobre restrições a pedidos de refúgio em aeroporto.",
-        "noticia_ids": [
-          "a1d26e48992f2825"
-        ],
-        "noticias": [
-          {
-            "id": "a1d26e48992f2825",
-            "fonte": "Conjur",
-            "titulo": "STJ julga Habeas Corpus coletivo contra restrição a pedidos de refúgio de imigrantes",
-            "resumo": "A 2ª Turma do Superior Tribunal de Justiça vai julgar um pedido de Habeas Corpus coletivo que busca assegurar a imigrantes em situação irregular a possibilidade de solicitar refúgio e asilo político ao governo brasileiro ao desembarcar no Aeroporto Internacional de Guarulhos. O pedido foi feito pela Defensoria Pública da União e rejeitado pelo Tribunal […] O post STJ julga Habeas Corpus coletivo c",
-            "link": "https://conjur.com.br/2026-dez-04/stj-avalia-hc-coletivo-para-garantir-a-imigrantes-pedido-de-refugio/",
-            "data": "2026-12-04T17:13:14+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261204-203543-3381": {
     "criado_em": "2026-12-04T20:35:43.023326-03:00",
     "pautas": [
@@ -1617,6 +1552,61 @@
             "resumo": "As milhas aéreas acumuladas em programa de fidelidade, quando têm valor econômico, integram o patrimônio do titular e são transmitidas aos herdeiros com a sua morte. Com esse entendimento, a 3ª Turma do Superior Tribunal de Justiça, por unanimidade, negou o recurso de uma companhia aérea e manteve a decisão que declarou nulas as disposições […] O post STJ valida transmissão de milhas aéreas aos he",
             "link": "https://conjur.com.br/2026-dez-10/stj-valida-transmissao-de-milhas-aereas-aos-herdeiros-do-titular/",
             "data": "2026-12-10T13:14:31+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261210-235058-d3c2": {
+    "criado_em": "2026-12-10T23:50:58.350547-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Dia Internacional dos Direitos Humanos",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Perícia médica do INSS em casa",
+        "angulo": "Explica que segurados do INSS com dificuldade de locomoção podem solicitar a realização de perícia médica em domicílio ou no hospital, detalhando como funciona o direito e quem pode pedir.",
+        "por_que_agora": "Nova norma publicada recentemente no Diário Oficial da União facilita o atendimento para quem tem problemas de acessibilidade.",
+        "noticia_ids": [
+          "25d5c803d5f0bd73"
+        ],
+        "noticias": [
+          {
+            "id": "25d5c803d5f0bd73",
+            "fonte": "g1 Economia",
+            "titulo": "Perícia médica poderá ser realizada em casa ou no hospital para segurados do INSS que tiverem dificuldade de locomoção",
+            "resumo": "Fachada do edifício-sede do Instituto Nacional do Seguro Social (INSS) em Brasília (DF) Wilton Junior/Estadão Conteúdo Segurados do Instituto Nacional do Seguro Social (INSS) com dificuldades de locomoção ou que enfrentam problemas de acessibilidade nas agências poderão passar por perícia médica em casa ou no hospital. A possibilidade está prevista em norma publicada no Diário Oficial da União (DO",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/10/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-do-inss-que-tiverem-dificuldade-de-locomocao.ghtml",
+            "data": "2026-12-10T17:42:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Militar com HIV sem sintomas",
+        "angulo": "Esclarece a decisão do STF que proíbe a transferência obrigatória para a inatividade de militares diagnosticados com HIV mas que não apresentam sintomas da doença.",
+        "por_que_agora": "O Plenário do Supremo Tribunal Federal fixou tese com repercussão geral sobre o tema.",
+        "noticia_ids": [
+          "a98c85a39d03b941"
+        ],
+        "noticias": [
+          {
+            "id": "a98c85a39d03b941",
+            "fonte": "Conjur",
+            "titulo": "STF proíbe reforma automática de militar com HIV que não apresenta sintomas",
+            "resumo": "O Plenário do Supremo Tribunal Federal decidiu, nesta quinta-feira (10/12), que militares com o vírus HIV que não apresentam sintomas da Aids não podem ser transferidos obrigatoriamente para a inatividade apenas em razão do diagnóstico. A decisão tem repercussão geral (Tema 1.310). Por unanimidade, a corte acompanhou o voto do relator, ministro Alexandre de Moraes. […] O post STF proíbe reforma au",
+            "link": "https://conjur.com.br/2026-dez-10/stf-proibe-reforma-automatica-de-militar-com-hiv-que-nao-apresenta-sintomas/",
+            "data": "2026-12-10T22:45:11+00:00"
           }
         ],
         "provedor": "gemini"
