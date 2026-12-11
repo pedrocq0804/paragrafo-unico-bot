@@ -1,16 +1,4 @@
 {
-  "L20261204-224031-fef3": {
-    "criado_em": "2026-12-04T22:40:31.234237-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Terminou namoro? Saiba como recuperar bens na posse do(a) ex",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261205-063046-3747": {
     "criado_em": "2026-12-05T06:30:46.854642-03:00",
     "pautas": [
@@ -1613,6 +1601,59 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261211-063053-2a69": {
+    "criado_em": "2026-12-11T06:30:53.945836-03:00",
+    "pautas": [
+      {
+        "quadro": "POLEMICA",
+        "titulo": "INSS pode deixar de pagar atrasados?",
+        "angulo": "Explicar a discussão trazida pela PEC do ajuste fiscal sobre a possibilidade de o INSS não pagar valores reconhecidos pela Justiça, esclarecendo o que são precatórios e RPVs.",
+        "por_que_agora": "A aprovação no Senado da PEC do ajuste fiscal que prevê essa medida para o INSS.",
+        "noticia_ids": [
+          "b59660e5a781e6a8"
+        ],
+        "noticias": [
+          {
+            "id": "b59660e5a781e6a8",
+            "fonte": "Folha Mercado",
+            "titulo": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
+            "resumo": "A PEC (proposta de emenda à Constituição ) do ajuste fiscal aprovada pelo Senado na manhã desta quinta-feira (10) prevê que o INSS (Instituto Nacional do Seguro Social) pode deixar de pagar precatórios ou RPVs (Requisições de Pequeno Valor) mesmo após o segurado ganhar ação na Justiça com trânsito em julgado, ou seja, sem possibilidade de recursos. Leia mais (12/10/2026 - 14h54)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
+            "data": "2026-12-10T17:54:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "O que fazer se a conta de água vier alta sem fornecimento?",
+        "angulo": "Orientar o consumidor sobre os direitos e os passos práticos ao receber uma cobrança abusiva de serviços essenciais quando há falha ou interrupção no abastecimento.",
+        "por_que_agora": "O caso recente de morador que recebeu conta seis vezes mais cara durante seca em Roraima.",
+        "noticia_ids": [
+          "6b12ee4dd31af79b"
+        ],
+        "noticias": [
+          {
+            "id": "6b12ee4dd31af79b",
+            "fonte": "g1",
+            "titulo": "Morador sem água em casa recebe conta 6 vezes mais cara no interior de Roraima: 'pagando por vento'",
+            "resumo": "Morador denuncia aumento no valor da conta de água mesmo sem o fornecimento regular em Pacaraima João Kleber Borges/Arquivo pessoal O empresário João Kleber Borges, morador de Pacaraima, afirma ter recebido uma conta de água seis vezes mais cara, apesar de não ter abastecimento regular em casa. O município é um dos que enfrenta a seca intensificada pelo El Niño e está em situação de emergência. \"T",
+            "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/morador-sem-agua-em-casa-recebe-conta-6-vezes-mais-cara-no-interior-de-roraima-pagando-por-vento.ghtml",
+            "data": "2026-12-11T09:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
