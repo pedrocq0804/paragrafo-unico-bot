@@ -2083,5 +2083,26 @@
     "msg_id": 1018,
     "publicar_em": "2026-12-20T19:30:00-03:00",
     "aprovado_em": "2026-12-09T19:36:11.578356-03:00"
+  },
+  "P20261210-235131-7822": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-10T23:52:02.202797-03:00",
+    "lote": "L20261209-211926-1942",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Direito de consulta prévia a povos indígenas"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Supremo Tribunal Federal reafirmou a validade das normas que garantem aos povos indígenas o direito de serem consultados antes de obras ou medidas administrativas que afetem suas comunidades. Segundo a decisão, a consulta deve ser prévia, livre e informada, servindo como instrumento fundamental de participação nas decisões sobre seus territórios.\n\nConteúdo informativo e educativo.\n\n#ParagrafoUnico #DireitoIndigena",
+    "imagens": [
+      "publicacoes/P20261210-235131-7822/slide01.png",
+      "publicacoes/P20261210-235131-7822/slide02.png",
+      "publicacoes/P20261210-235131-7822/slide03.png",
+      "publicacoes/P20261210-235131-7822/slide04.png",
+      "publicacoes/P20261210-235131-7822/slide05.png"
+    ],
+    "story": "publicacoes/P20261210-235131-7822/story.png",
+    "msg_id": 1036
   }
 }

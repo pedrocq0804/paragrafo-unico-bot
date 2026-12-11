@@ -1,0 +1,55 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide de capa: Ajustado o título para descrever corretamente uma decisão judicial (regra 18)."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STF decidiu",
+      "titulo": "Consulta prévia a indígenas",
+      "destaque": "Consulta",
+      "subtitulo": "Supremo confirma regras sobre obras que afetam comunidades tradicionais."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a Convenção",
+      "corpo": "O Supremo Tribunal Federal validou as regras da Convenção 169 da Organização Internacional do Trabalho. A norma garante aos povos indígenas o direito à consulta prévia, livre e informada antes de medidas que os afetem."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como deve ser a consulta",
+      "itens": [
+        "Prévia: feita antes de tomar a decisão ou iniciar a obra",
+        "Livre: sem pressões ou coações sobre a comunidade",
+        "Informada: com dados claros sobre os impactos previstos"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando a consulta é obrigatória",
+      "corpo": "A consulta é obrigatória sempre que houver medidas legislativas ou administrativas capazes de afetar diretamente os territórios e os modos de vida dos povos indígenas."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que acontece agora",
+      "itens": [
+        "Obras e medidas que afetem terras indígenas precisam seguir a regra",
+        "A decisão reforça a proteção aos direitos fundamentais dos povos originários"
+      ],
+      "cta": "Compartilhe este post para espalhar informação jurídica clara."
+    }
+  ],
+  "legenda": "O Supremo Tribunal Federal reafirmou a validade das normas que garantem aos povos indígenas o direito de serem consultados antes de obras ou medidas administrativas que afetem suas comunidades. Segundo a decisão, a consulta deve ser prévia, livre e informada, servindo como instrumento fundamental de participação nas decisões sobre seus territórios.\n\nConteúdo informativo e educativo.\n\n#ParagrafoUnico #DireitoIndigena",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-09/stf-valida-consulta-previa-a-indigenas-antes-de-obras-que-afetem-suas-comunidades/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo julgado pelo STF e o nome do relator na decisão recente citada na notícia, dados que não constavam no material fornecido."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
