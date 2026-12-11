@@ -2109,5 +2109,47 @@
     "link": "https://www.instagram.com/p/DgysyAHD6uf/",
     "publicado_em": "2026-12-10T23:52:50.046912-03:00",
     "story_id": "17890139583626654"
+  },
+  "P20261210-235312-39af": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-10T23:53:13.974288-03:00",
+    "lote": "L20261210-032918-fba5",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Festa da firma: o que pode e o que dá justa causa?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A temporada de festas de fim de ano chegou e com ela surgem muitas dúvidas sobre o comportamento na festa da firma. Mesmo sendo um momento de lazer fora do escritório, o evento ainda está ligado à relação de emprego. O respeito às regras de convivência é fundamental, e excessos graves podem gerar punições trabalhistas. Conteúdo informativo. #DireitoDoTrabalho #FestaDaFirma",
+    "imagens": [
+      "publicacoes/P20261210-235312-39af/slide01.png",
+      "publicacoes/P20261210-235312-39af/slide02.png",
+      "publicacoes/P20261210-235312-39af/slide03.png",
+      "publicacoes/P20261210-235312-39af/slide04.png",
+      "publicacoes/P20261210-235312-39af/slide05.png"
+    ],
+    "story": "publicacoes/P20261210-235312-39af/story.png",
+    "msg_id": 1047
+  },
+  "P20261210-235327-f8d6": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-10T23:53:28.965291-03:00",
+    "lote": "L20261210-032918-fba5",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Festa da firma: o que pode e o que dá justa causa?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A temporada de confraternizações de fim de ano chegou, e com ela surgem dúvidas sobre o que é permitido em festas da empresa. Embora seja um momento de lazer fora do expediente, o evento mantém ligação com o trabalho e o respeito continua obrigatório. Por outro lado, pequenos excessos ou gafes leves não justificam demissão por justa causa, que exige falta grave comprovada. Conteúdo informativo, não substitui consulta a um advogado. #DireitoDoTrabalho #FestaDaFirma",
+    "imagens": [
+      "publicacoes/P20261210-235327-f8d6/slide01.png",
+      "publicacoes/P20261210-235327-f8d6/slide02.png",
+      "publicacoes/P20261210-235327-f8d6/slide03.png",
+      "publicacoes/P20261210-235327-f8d6/slide04.png",
+      "publicacoes/P20261210-235327-f8d6/slide05.png"
+    ],
+    "story": "publicacoes/P20261210-235327-f8d6/story.png",
+    "msg_id": 1055
   }
 }

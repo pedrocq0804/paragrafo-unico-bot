@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Festa da firma",
+      "titulo": "O que pode e o que dá justa causa?",
+      "destaque": "justa causa",
+      "subtitulo": "Eventos da empresa fora do expediente ainda exigem regras de convivência."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O ambiente da festa",
+      "corpo": "A festa da firma é promovida pela empresa, mesmo que aconteça fora do escritório e em horário de lazer. Por isso, a regra geral é que as normas básicas de respeito e convivência continuam valendo."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a lei exige",
+      "itens": [
+        "O comportamento inadequado grave pode gerar punições.",
+        "A demissão por justa causa exige falta grave comprovada.",
+        "Brincadeiras de mau gosto ou ofensas podem trazer problemas."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Excesso e gravidade",
+      "corpo": "Beber ou dançar não são motivos para punição. A demissão imediata só acontece em casos extremos de falta grave, como agressão física ou assédio, e depende de apuração rigorosa."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Cuidados práticos",
+      "itens": [
+        "Mantenha o respeito com colegas e chefes na festa.",
+        "Evite exageros que possam comprometer sua imagem profissional.",
+        "Compartilhe com quem vai à festa da firma."
+      ],
+      "cta": "Compartilhe com quem vai à festa da firma."
+    }
+  ],
+  "legenda": "A temporada de festas de fim de ano chegou e com ela surgem muitas dúvidas sobre o comportamento na festa da firma. Mesmo sendo um momento de lazer fora do escritório, o evento ainda está ligado à relação de emprego. O respeito às regras de convivência é fundamental, e excessos graves podem gerar punições trabalhistas. Conteúdo informativo. #DireitoDoTrabalho #FestaDaFirma",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir se há normas internas específicas da empresa sobre eventos corporativos e código de conduta."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 5: Removida a frase 'Guarde este post para lembrar das regras de convivência' do último item da lista para adequar ao padrão de passos práticos corretos, substituindo pelo item CTA."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

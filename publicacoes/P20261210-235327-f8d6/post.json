@@ -1,0 +1,59 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1 (capa): subtítulo ajustado para caber no limite de 90 caracteres.",
+    "Slide 3 (lista): corrigido o item 1 para evitar a palavra automática (regra 10), focando em regra e exceção.",
+    "Slide 4 (texto): ajustado o corpo para o limite de 280 caracteres.",
+    "Legenda: removido o travessão e mantido o limite de 2 emojis."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TEMPORADA DE FESTAS",
+      "titulo": "Festa da firma: o que pode e o que dá justa causa?",
+      "destaque": "justa causa",
+      "subtitulo": "Saiba quando o comportamento em festas da empresa pode gerar punições."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O ambiente da festa",
+      "corpo": "A festa da empresa, mesmo fora do expediente e em outro local, ainda é considerada uma extensão do ambiente de trabalho. Por isso, as regras básicas de convivência, respeito e ética continuam valendo para todos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Excesso e gravidade",
+      "itens": [
+        "Beber e se divertir não geram demissão se não houver conduta grave.",
+        "A justa causa exige falta grave, como agressão física ou assédio.",
+        "Brincadeiras de mau gosto ou ofensas podem justificar punições."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O poder do empregador",
+      "corpo": "A empresa não pode punir o trabalhador por simples gafes ou excessos leves. Para a justa causa, o empregador deve provar que houve conduta grave que quebrou a confiança necessária para o contrato."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Dicas para a festa",
+      "itens": [
+        "Mantenha o bom senso no consumo de bebidas alcoólicas.",
+        "Lembre-se de que chefes e colegas continuam sendo colegas.",
+        "Evite piadas ofensivas, comentários políticos ou excessos."
+      ],
+      "cta": "Compartilhe este post com quem vai na festa da firma."
+    }
+  ],
+  "legenda": "A temporada de confraternizações de fim de ano chegou, e com ela surgem dúvidas sobre o que é permitido em festas da empresa. Embora seja um momento de lazer fora do expediente, o evento mantém ligação com o trabalho e o respeito continua obrigatório. Por outro lado, pequenos excessos ou gafes leves não justificam demissão por justa causa, que exige falta grave comprovada. Conteúdo informativo, não substitui consulta a um advogado. #DireitoDoTrabalho #FestaDaFirma",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir se há atualizações na jurisprudência dos Tribunais Regionais do Trabalho sobre festas da empresa fora do horário no ano corrente."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
