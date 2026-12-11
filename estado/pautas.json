@@ -1,70 +1,4 @@
 {
-  "L20261205-063046-3747": {
-    "criado_em": "2026-12-05T06:30:46.854642-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Hoje é o 5º dia útil: prazo para a empresa pagar o salário do mês anterior",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "O 5º dia útil de 12/2026 é 05/12/2026.",
-          "CLT, art. 459, § 1º: o salário mensal deve ser pago até o 5º dia útil do mês seguinte.",
-          "Na contagem para pagamento de salário, o sábado conta como dia útil; domingos e feriados, não (entendimento do Ministério do Trabalho)."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Escola deve pagar terapeuta para aluno autista?",
-        "angulo": "Explicar a diferença entre apoio pedagógico, que a escola é obrigada a fornecer, e atendimento terapêutico de saúde, que é responsabilidade da família e do plano de saúde ou Estado.",
-        "por_que_agora": "Decisão recente da Justiça sobre obrigações de instituições de ensino em relação a alunos com TEA.",
-        "noticia_ids": [
-          "fee066557ef650dd"
-        ],
-        "noticias": [
-          {
-            "id": "fee066557ef650dd",
-            "fonte": "Conjur",
-            "titulo": "Escola deve oferecer a aluno autista apoio pedagógico, não terapêutico",
-            "resumo": "A legislação destinada à proteção da pessoa com transtorno do espectro autista (TEA) assegura o acompanhamento especializado no contexto escolar, mas essa garantia não significa que a instituição de ensino é obrigada a disponibilizar profissional especificamente destinado ao tratamento de saúde do aluno. Com esse entendimento, a 29ª Câmara de Direito Privado do Tribunal de […] O post Escola deve o",
-            "link": "https://conjur.com.br/2026-dez-04/escola-precisa-assegurar-apoio-pedagogico-para-aluno-com-tea-mas-nao-terapeutico/",
-            "data": "2026-12-05T00:45:24+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Fim da escala 6x1 e as novas regras de jornada",
-        "angulo": "Esclarecer o que muda na prática com a portaria do Ministério do Trabalho para categorias específicas e como funcionam as regras de descanso semanal.",
-        "por_que_agora": "Publicação de portaria do Ministério do Trabalho regulamentando jornadas especiais para categorias como telemarketing.",
-        "noticia_ids": [
-          "a3d3af26b10b2d32",
-          "f9084a7944d5a249"
-        ],
-        "noticias": [
-          {
-            "id": "a3d3af26b10b2d32",
-            "fonte": "g1 Economia",
-            "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
-            "resumo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialistas, operadores de telemarketing e trabalhadores da m",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-            "data": "2026-12-05T06:00:01+00:00"
-          },
-          {
-            "id": "f9084a7944d5a249",
-            "fonte": "Folha Mercado",
-            "titulo": "Sindicatos e associações aprovam regras do fim da 6x1, mas criticam prazo apertado",
-            "resumo": "Entidades sindicais e representantes patronais avaliaram como um avanço a portaria do Ministério do Trabalho e Emprego que regulamentou jornadas especiais no âmbito do fim da escala 6x1 . Apesar da recepção positiva, representantes de setores como telemarketing, aviação e mineração apontam ressalvas sobre prazos, manutenção de benefícios e limites de exposição a riscos. Leia mais (12/05/2026 - 04h",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml",
-            "data": "2026-12-05T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261205-143049-728c": {
     "criado_em": "2026-12-05T14:30:49.486995-03:00",
     "pautas": [
@@ -1654,6 +1588,71 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261211-143049-65c3": {
+    "criado_em": "2026-12-11T14:30:49.334010-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Estabilidade após pedir demissão grávida",
+        "angulo": "Explicar que a estabilidade da gestante vale mesmo se a mulher pediu demissão sem saber que estava grávida, segundo decisão recente.",
+        "por_que_agora": "O Tribunal Superior do Trabalho garantiu recentemente esse direito a uma trabalhadora.",
+        "noticia_ids": [
+          "448ef8ea8bed28c5"
+        ],
+        "noticias": [
+          {
+            "id": "448ef8ea8bed28c5",
+            "fonte": "Conjur",
+            "titulo": "TST garante estabilidade a mulher que trabalhou dois meses grávida sem saber",
+            "resumo": "A 7ª Turma do Tribunal Superior do Trabalho reconheceu o direito de uma atendente à estabilidade no emprego de um fast food de São Carlos (SP). O motivo é que ela, sem saber da gestação, pediu demissão enquanto estava grávida. Conforme a Constituição e a CLT, é proibida a dispensa sem justa causa da empregada […] O post TST garante estabilidade a mulher que trabalhou dois meses grávida sem saber a",
+            "link": "https://conjur.com.br/2026-dez-11/atendente-que-trabalhou-dois-meses-gravida-sem-saber-da-gestacao-consegue-estabilidade/",
+            "data": "2026-12-11T14:48:25+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Cachorro pode ser indenizado por maus-tratos?",
+        "angulo": "Esclarecer a decisão judicial que reconheceu um cachorro como sujeito de direitos e fixou indenização por danos causados ao animal.",
+        "por_que_agora": "Houve recente condenação inédita na Justiça envolvendo um cão e erros em procedimento de castração.",
+        "noticia_ids": [
+          "bb929bd3b6ad0a4d"
+        ],
+        "noticias": [
+          {
+            "id": "bb929bd3b6ad0a4d",
+            "fonte": "Conjur",
+            "titulo": "Cachorro é sujeito de direitos e pode ser indenizado por maus-tratos, decide juiz",
+            "resumo": "O Juiz Leonardo Michelin Pinto, da 1ª Vara Cível da Comarca de Sapiranga (RS), reconheceu o cão Theo, da raça Shih Tzu, como sujeito de direitos e condenou sua antiga tutora ao pagamento de R$ 9,6 mil em indenizações pelos danos causados ao animal após um procedimento irregular de castração. O magistrado também determinou a […] O post Cachorro é sujeito de direitos e pode ser indenizado por maus-t",
+            "link": "https://conjur.com.br/2026-dez-11/cachorro-e-sujeito-de-direitos-e-pode-ser-indenizado-por-maus-tratos-decide-juiz/",
+            "data": "2026-12-11T15:50:12+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Novas custas para recorrer ao STJ",
+        "angulo": "Alertar sobre a mudança nas regras e nos valores para interpor recursos no Superior Tribunal de Justiça a partir de janeiro.",
+        "por_que_agora": "A nova tabela de custas processuais do tribunal entra em vigor no dia 1º de janeiro de 2027.",
+        "noticia_ids": [
+          "bb2d1589446b211c"
+        ],
+        "noticias": [
+          {
+            "id": "bb2d1589446b211c",
+            "fonte": "Conjur",
+            "titulo": "Alerta aos licitantes: novas custas restringem o acesso ao STJ",
+            "resumo": "A partir de 1º de janeiro de 2027, recorrer ao Superior Tribunal de Justiça deixará de ser uma decisão essencialmente técnica e passará a ser, antes de tudo, uma decisão de caixa. Para quem litiga em licitações e contratos administrativos, sejam empresas, consórcios, servidores ou gestores alcançados por tomadas de contas, o impacto é mais […] O post Alerta aos licitantes: novas custas restringem ",
+            "link": "https://conjur.com.br/2026-dez-11/alerta-aos-licitantes-novas-custas-restringem-o-acesso-ao-stj/",
+            "data": "2026-12-11T14:20:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
