@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "10/12/2026",
+      "titulo": "Militar com HIV sem sintomas não vai para a inatividade",
+      "destaque": "HIV",
+      "subtitulo": "O Supremo Tribunal Federal definiu nova regra para militares diagnosticados."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisão do STF",
+      "corpo": "O Plenário do Supremo Tribunal Federal decidiu que militares com o vírus HIV, mas que não apresentam sintomas da Aids, não podem ser transferidos obrigatoriamente para a reserva ou reforma apenas pelo diagnóstico."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a tese",
+      "corpo": "A decisão vale para todo o país com repercussão geral, Tema 1.310. O julgamento ocorreu em 10 de dezembro de 2026, com voto do relator ministro Alexandre de Moraes aprovado por unanimidade."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que muda agora",
+      "itens": [
+        "Proibição da transferência automática para a inatividade",
+        "Avaliação baseada na capacidade física real para o serviço",
+        "Fim da exclusão apenas pelo diagnóstico positivo do vírus"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Verifique a situação da sua corporação",
+        "Busque orientação jurídica se houver ato de afastamento",
+        "Compartilhe esta informação importante"
+      ],
+      "cta": "Salve este post para não esquecer."
+    }
+  ],
+  "legenda": "O Supremo Tribunal Federal definiu que militares diagnosticados com HIV, mas sem sintomas da Aids, não podem ser transferidos obrigatoriamente para a inatividade apenas por causa da doença. A decisão foi tomada pelo Plenário em 10 de dezembro de 2026, com repercussão geral sob o Tema 1.310, seguindo o voto do relator ministro Alexandre de Moraes.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#STF #DireitoMilitar",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-10/stf-proibe-reforma-automatica-de-militar-com-hiv-que-nao-apresenta-sintomas/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o texto exato da tese fixada no Tema 1.310 da repercussão geral do STF.",
+    "Verificar se há modulação de efeitos ou situações anteriores preservadas na decisão do relator ministro Alexandre de Moraes."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

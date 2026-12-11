@@ -2153,5 +2153,26 @@
     ],
     "story": "publicacoes/P20261210-235327-f8d6/story.png",
     "msg_id": 1055
+  },
+  "P20261210-235405-8b55": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-10T23:54:06.326505-03:00",
+    "lote": "L20261210-235058-d3c2",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Militar com HIV sem sintomas"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Supremo Tribunal Federal definiu que militares diagnosticados com HIV, mas sem sintomas da Aids, não podem ser transferidos obrigatoriamente para a inatividade apenas por causa da doença. A decisão foi tomada pelo Plenário em 10 de dezembro de 2026, com repercussão geral sob o Tema 1.310, seguindo o voto do relator ministro Alexandre de Moraes.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#STF #DireitoMilitar",
+    "imagens": [
+      "publicacoes/P20261210-235405-8b55/slide01.png",
+      "publicacoes/P20261210-235405-8b55/slide02.png",
+      "publicacoes/P20261210-235405-8b55/slide03.png",
+      "publicacoes/P20261210-235405-8b55/slide04.png",
+      "publicacoes/P20261210-235405-8b55/slide05.png"
+    ],
+    "story": "publicacoes/P20261210-235405-8b55/story.png",
+    "msg_id": 1064
   }
 }
