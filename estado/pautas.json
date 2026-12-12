@@ -1,61 +1,4 @@
 {
-  "L20261205-152129-86c0": {
-    "criado_em": "2026-12-05T15:21:29.780523-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Hoje é o 5º dia útil: prazo para a empresa pagar o salário do mês anterior",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "O 5º dia útil de 12/2026 é 05/12/2026.",
-          "CLT, art. 459, § 1º: o salário mensal deve ser pago até o 5º dia útil do mês seguinte.",
-          "Na contagem para pagamento de salário, o sábado conta como dia útil; domingos e feriados, não (entendimento do Ministério do Trabalho)."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "OAB no STF contra o sigilo de 100 anos",
-        "angulo": "Explicar o que diz a Lei de Acesso à Informação sobre documentos públicos, quais são as regras para restringir dados pessoais e quando o sigilo pode ser aplicado.",
-        "por_que_agora": "O Conselho Federal da OAB protocolou uma ação no Supremo Tribunal Federal para questionar o uso indiscriminado do sigilo de 100 anos.",
-        "noticia_ids": [
-          "d0e0d050d6903326"
-        ],
-        "noticias": [
-          {
-            "id": "d0e0d050d6903326",
-            "fonte": "Conjur",
-            "titulo": "OAB vai ao STF contra ‘uso indiscriminado’ do sigilo de 100 anos",
-            "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil (CFOAB) propôs, na última sexta-feira (4/12), uma ação no Supremo Tribunal Federal para impedir a aplicação automática do artigo 31, parágrafo 1º, inciso I, da Lei de Acesso à Informação (LAI), que permite restringir o acesso a documentos públicos por até 100 anos com base na […] O post OAB vai ao STF contra ‘uso indiscriminado’ do sigilo de 100 ",
-            "link": "https://conjur.com.br/2026-dez-05/oab-vai-ao-stf-contra-uso-indiscriminado-do-sigilo-de-100-anos/",
-            "data": "2026-12-05T17:28:47+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "O que acontece com bens apreendidos em operações policiais?",
-        "angulo": "Esclarecer qual é o destino jurídico de bens e equipamentos apreendidos em operações contra o crime, explicando a diferença entre a guarda provisória e o confisco definitivo após a condenação.",
-        "por_que_agora": "A repercussão da transferência de equipamentos de musculação apreendidos para uso de uma academia de polícia.",
-        "noticia_ids": [
-          "780dbd18033620c3"
-        ],
-        "noticias": [
-          {
-            "id": "780dbd18033620c3",
-            "fonte": "g1",
-            "titulo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI",
-            "resumo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI Divulgação/SSP-PI Equipamentos de musculação apreendidos durante a operação contra um grupo criminoso que movimentou cerca de R$ 300 milhões, passaram a integrar a Academia de Polícia Civil do Piauí. O material foi transferido para a corporação na noite de sexta-feira (4), após decisão ",
-            "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/aparelhos-de-academia-operacao.ghtml",
-            "data": "2026-12-05T18:07:12+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261205-195314-e932": {
     "criado_em": "2026-12-05T19:53:14.956271-03:00",
     "pautas": [
@@ -1658,6 +1601,71 @@
             "resumo": "Nos contratos de corretagem com cláusula de exclusividade, o corretor tem direito à comissão integral mesmo que o imóvel seja vendido sem a sua intermediação, a não ser que fique comprovado que ele ficou inerte ou ocioso. Com esse fundamento, a juíza Regina Aparecida Soares Ferreira, da 2ª Vara Cível da Comarca de Joinville (SC), […] O post Juíza garante comissão a imobiliária em venda feita por o",
             "link": "https://conjur.com.br/2026-dez-11/exclusividade-garante-comissao-a-corretor-mesmo-sem-intermediar-a-venda/",
             "data": "2026-12-11T23:40:13+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261212-053024-7a54": {
+    "criado_em": "2026-12-12T05:30:24.249557-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Uso do celular no trabalho e justa causa",
+        "angulo": "Explicar quando o uso do celular durante o expediente pode justificar uma demissão por justa causa, focando na gravidade e no risco à segurança.",
+        "por_que_agora": "Decisão judicial recente manteve justa causa de vigilante de cofre que usava o celular excessivamente.",
+        "noticia_ids": [
+          "d83ceffc641e7bbd"
+        ],
+        "noticias": [
+          {
+            "id": "d83ceffc641e7bbd",
+            "fonte": "g1",
+            "titulo": "Vigilante de cofre em agência bancária é demitido por justa causa por uso excessivo do celular em Uberlândia",
+            "resumo": "Pessoa mexendo no celular Reprodução/ RBS TV Um vigilante armado, responsável pela segurança do cofre de uma agência do Banco do Brasil em Uberlândia, foi demitido por justa causa por usar o celular excessivamente durante o expediente. A dispensa ocorreu em abril de 2024, e um recurso contra a decisão foi negado em 2025. A decisão foi divulgada na quarta-feira (9) pelo Tribunal Regional do Trabalh",
+            "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/vigilante-de-cofre-em-agencia-bancaria-e-demitido-por-justa-causa-por-uso-excessivo-do-celular-em-uberlandia.ghtml",
+            "data": "2026-12-12T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo para pagamento em conflitos de planos de saúde",
+        "angulo": "Esclarecer os prazos legais e contratuais envolvidos em cobranças entre operadoras e redes credenciadas antes de medidas drásticas.",
+        "por_que_agora": "Notificação recente entre prestadora de saúde e operadora cobrando valores milionários em prazo curto.",
+        "noticia_ids": [
+          "cac74f09bab3631b"
+        ],
+        "noticias": [
+          {
+            "id": "cac74f09bab3631b",
+            "fonte": "Folha Mercado",
+            "titulo": "Oncoclínicas notifica Unimed para pagar R$ 91,7 milhões em cinco dias e ameaça rescisão",
+            "resumo": "A Oncoclínicas informou que notificou a Unimed do Brasil para que pague R$ 91,7 milhões em valores vencidos e não quitados referentes a um contrato firmado em novembro de 2025. Leia mais (12/11/2026 - 09h04)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/oncoclinicas-notifica-unimed-para-pagar-r-917-milhoes-em-cinco-dias-e-ameaca-rescisao.shtml",
+            "data": "2026-12-11T12:04:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Controle de acesso em praias públicas",
+        "angulo": "Analisar a legalidade de medidas municipais que restringem o acesso a praias públicas para combater crimes.",
+        "por_que_agora": "Anúncio de prefeitura sobre controle de acesso e revistas em praias turísticas durante o verão.",
+        "noticia_ids": [
+          "b8db6809fa0373d4"
+        ],
+        "noticias": [
+          {
+            "id": "b8db6809fa0373d4",
+            "fonte": "g1",
+            "titulo": "Praia mais visitada por turistas estrangeiros no Rio, Copacabana lidera registros de roubos e furtos na orla, que terá controle de acesso",
+            "resumo": "Rio anuncia operação de combate a furtos e roubos na orla da cidade As praias mais visitadas por turistas estrangeiros no Rio de Janeiro estão entre as que terão controle de acesso e revistas durante o verão, conforme anunciado pela prefeitura nesta sexta-feira (11). Copacabana, um dos principais destinos turísticos da cidade, também lidera o número de registros de roubos e furtos entre os dez bai",
+            "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/numeros-crimes-zona-sul-prefeitura.ghtml",
+            "data": "2026-12-12T08:00:00+00:00"
           }
         ],
         "provedor": "gemini"
