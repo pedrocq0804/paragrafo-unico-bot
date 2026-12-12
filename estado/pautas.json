@@ -1,61 +1,4 @@
 {
-  "L20261205-195314-e932": {
-    "criado_em": "2026-12-05T19:53:14.956271-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Hoje é o 5º dia útil: prazo para a empresa pagar o salário do mês anterior",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "O 5º dia útil de 12/2026 é 05/12/2026.",
-          "CLT, art. 459, § 1º: o salário mensal deve ser pago até o 5º dia útil do mês seguinte.",
-          "Na contagem para pagamento de salário, o sábado conta como dia útil; domingos e feriados, não (entendimento do Ministério do Trabalho)."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Cobrar dívida inexistente gera indenização?",
-        "angulo": "Explicar em que situações a cobrança indevida por mensagem privada gera direito a danos morais e quando a Justiça entende que não há compensação financeira.",
-        "por_que_agora": "Decisão recente do Conjur sobre cobranças por mensagem sem publicidade.",
-        "noticia_ids": [
-          "407592478255ae9d"
-        ],
-        "noticias": [
-          {
-            "id": "407592478255ae9d",
-            "fonte": "Conjur",
-            "titulo": "Cobrar dívida inexistente por mensagem não gera indenização por danos morais",
-            "resumo": "Cobrar uma dívida inexistente de uma pessoa não gera, por si só, o dever de pagar por danos morais. Esse tipo de indenização serve para reparar o dano sofrido da esfera patrimonial da vítima, mas se a cobrança se deu em esfera privada, sem qualquer publicidade, protesto de títulos ou inscrição em órgãos de proteção […] O post Cobrar dívida inexistente por mensagem não gera indenização por danos mo",
-            "link": "https://conjur.com.br/2026-dez-05/cobrar-divida-inexistente-por-mensagem-nao-gera-indenizacao-por-danos-morais/",
-            "data": "2026-12-05T18:54:35+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Locação por temporada em condomínio residencial",
-        "angulo": "Esclarecer o conflito entre o direito de propriedade do condômino de alugar seu imóvel por curtas temporadas e as regras de convenção de condomínios residenciais.",
-        "por_que_agora": "Decisão recente do Tribunal de Justiça do Rio de Janeiro sobre o tema enquanto o STJ não define a questão.",
-        "noticia_ids": [
-          "c96e5070204b8bc6"
-        ],
-        "noticias": [
-          {
-            "id": "c96e5070204b8bc6",
-            "fonte": "Conjur",
-            "titulo": "TJ-RJ permite locações por temporada enquanto STJ não define o tema",
-            "resumo": "A desembargadora Valéria Dacheux Nascimento, da 6ª Câmara de Direito Privado do Tribunal de Justiça do Rio de Janeiro, deu provimento a um agravo de instrumento e determinou que uma idosa tenha o direito de continuar locando parte de seu apartamento por curtas temporadas, mesmo que seu condomínio seja exclusivamente residencial. Esse assunto está sendo […] O post TJ-RJ permite locações por tempora",
-            "link": "https://conjur.com.br/2026-dez-05/tj-rj-permite-locacoes-por-temporada-enquanto-stj-nao-define-o-tema/",
-            "data": "2026-12-05T19:48:38+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261206-063046-86aa": {
     "criado_em": "2026-12-06T06:30:46.067228-03:00",
     "pautas": [
@@ -1666,6 +1609,71 @@
             "resumo": "Rio anuncia operação de combate a furtos e roubos na orla da cidade As praias mais visitadas por turistas estrangeiros no Rio de Janeiro estão entre as que terão controle de acesso e revistas durante o verão, conforme anunciado pela prefeitura nesta sexta-feira (11). Copacabana, um dos principais destinos turísticos da cidade, também lidera o número de registros de roubos e furtos entre os dez bai",
             "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/numeros-crimes-zona-sul-prefeitura.ghtml",
             "data": "2026-12-12T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261212-063058-dffa": {
+    "criado_em": "2026-12-12T06:30:58.517216-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Divulgar imagem de menor como criminoso",
+        "angulo": "O Estado pode ser condenado a pagar indenização quando agentes públicos expõem indevidamente a imagem de crianças e adolescentes em redes sociais associando-os a crimes.",
+        "por_que_agora": "Condenação recente de prefeitura e estado ao pagamento de indenização por exposição de crianças.",
+        "noticia_ids": [
+          "c34a1be82395c565"
+        ],
+        "noticias": [
+          {
+            "id": "c34a1be82395c565",
+            "fonte": "g1",
+            "titulo": "Uberlândia e MG são condenados a pagar R$ 100 mil por expor crianças como 'líderes de gangue' nas redes sociais",
+            "resumo": "A investigação no processo apontou que o registro ocorreu enquanto as crianças estavam sob custódia de agentes públicos Robert Leal/TJMG A divulgação indevida da imagem de duas crianças nas redes sociais e em grupos de WhatsApp, acompanhada de um texto que as apontava como supostas líderes de uma gangue envolvida em assaltos, levou à condenação dos governos de Uberlândia e de Minas Gerais. O Tribu",
+            "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/uberlandia-e-mg-sao-condenados-a-pagar-r-100-mil-por-expor-criancas-como-lideres-de-gangue-nas-redes-sociais.ghtml",
+            "data": "2026-12-12T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Despejo de sede de empresas",
+        "angulo": "A Justiça pode determinar prazos para desocupação de imóveis e entrega da posse em casos de disputas imobiliárias corporativas.",
+        "por_que_agora": "Decisão judicial recente determinando prazo para desocupação de sede de veículo de imprensa no Distrito Federal.",
+        "noticia_ids": [
+          "e623212e0eb4f94d"
+        ],
+        "noticias": [
+          {
+            "id": "e623212e0eb4f94d",
+            "fonte": "Folha Mercado",
+            "titulo": "Juíza do DF manda Correio Braziliense desocupar edifício onde funciona sede do jornal",
+            "resumo": "A juíza Ana Letícia Martins Santini, da 23ª Vara Cível de Brasília , determinou que o jornal Correio Braziliense desocupe sua sede em 60 dias e entregue a posse do prédio à Casaforte Construções, empresa dirigida por filhos do ex-senador Luiz Estevão, dono do portal Metrópoles. Leia mais (12/11/2026 - 08h28)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/juiza-do-df-manda-correio-braziliense-desocupar-edificio-onde-funciona-sede-do-jornal.shtml",
+            "data": "2026-12-11T11:28:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Cobrança rápida de condomínio",
+        "angulo": "Condomínios possuem meios legais ágeis de cobrança judicial para taxas atrasadas, sem a necessidade de aguardar anos de inadimplência.",
+        "por_que_agora": "Discussão jurídica recente sobre a celeridade que os condomínios têm para cobrar dívidas em atraso.",
+        "noticia_ids": [
+          "9b50a05536b127c3"
+        ],
+        "noticias": [
+          {
+            "id": "9b50a05536b127c3",
+            "fonte": "Conjur",
+            "titulo": "Condomínio não precisa esperar anos para receber atrasados",
+            "resumo": "Em muitos condomínios, a inadimplência é tratada como fatalidade. A dívida cresce, a assembleia lamenta e quem paga em dia cobre a diferença com rateios extras. O curioso é que o condomínio dispõe de meios de cobrança que poucos credores têm. Na maior parte dos casos, o que falta não é lei. É disposição para […] O post Condomínio não precisa esperar anos para receber atrasados apareceu primeiro em",
+            "link": "https://conjur.com.br/2026-dez-12/condominio-nao-precisa-esperar-anos-para-receber-atrasados/",
+            "data": "2026-12-12T09:02:28+00:00"
           }
         ],
         "provedor": "gemini"
