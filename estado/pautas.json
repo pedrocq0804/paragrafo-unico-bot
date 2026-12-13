@@ -1,69 +1,4 @@
 {
-  "L20261206-143043-3d1c": {
-    "criado_em": "2026-12-06T14:30:43.739437-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Reconhecimento fotográfico errado anula condenação?",
-        "angulo": "Explicar a obrigatoriedade das regras do artigo 226 do Código de Processo Penal para o reconhecimento de suspeitos na delegacia e o impacto de falhas nessa prova, conforme entendimento recente do STJ.",
-        "por_que_agora": "O STJ reforçou recentemente a nulidade de condenações baseadas em erros no reconhecimento fotográfico, tornando o tema urgente para a garantia de direitos.",
-        "noticia_ids": [
-          "974b1fb5120aee1f"
-        ],
-        "noticias": [
-          {
-            "id": "974b1fb5120aee1f",
-            "fonte": "Conjur",
-            "titulo": "Erro em regras de reconhecimento fotográfico invalida condenação",
-            "resumo": "As regras do artigo 226 do Código de Processo Penal (CPP) são de observância obrigatória, sob pena de invalidade da prova, segundo o Tema 1.258 do Superior Tribunal de Justiça. O dispositivo reforça que o reconhecimento de pessoas é prova irrepetível, na medida em que um reconhecimento inicialmente falho ou viciado tem o potencial de […] O post Erro em regras de reconhecimento fotográfico invalida",
-            "link": "https://conjur.com.br/2026-dez-06/falha-em-regras-de-reconhecimento-fotografico-invalida-condenacao/",
-            "data": "2026-12-06T16:48:47+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Criança deve morar com o pai se há suspeita de abandono da mãe?",
-        "angulo": "Esclarecer como a Justiça de Família decide a guarda provisória de filhos menores diante de investigações ou denúncias de abandono, priorizando sempre a segurança e o bem-estar da criança.",
-        "por_que_agora": "Decisão recente de vara de família analisou o tema em meio a inquérito policial, gerando dúvidas sobre a guarda provisória.",
-        "noticia_ids": [
-          "be558762fb68e9d5"
-        ],
-        "noticias": [
-          {
-            "id": "be558762fb68e9d5",
-            "fonte": "Conjur",
-            "titulo": "Criança deve continuar morando com o pai se há suspeita de abandono da mãe",
-            "resumo": "A existência de um inquérito para apurar se uma criança foi deixada sozinha à noite na casa da mãe, ainda sem conclusão sobre a ocorrência de crime, não impede que o juízo mantenha, provisoriamente, a residência da criança na casa do pai. Com esse entendimento, o juiz Marcos Santos Maciel, da 1ª Vara de Família […] O post Criança deve continuar morando com o pai se há suspeita de abandono da mãe a",
-            "link": "https://conjur.com.br/2026-dez-06/crianca-deve-continuar-morando-com-o-pai-se-ha-suspeita-de-abandono-da-mae/",
-            "data": "2026-12-06T15:48:53+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Uso de inteligência artificial em concursos públicos é crime?",
-        "angulo": "Detalhar as consequências jurídicas e penais para candidatos que utilizam dispositivos eletrônicos e ferramentas de inteligência artificial para fraudar provas e concursos públicos.",
-        "por_que_agora": "A prisão em flagrante de um candidato usando IA em concurso público evidencia o avanço dessa fraude e a resposta rigorosa da polícia.",
-        "noticia_ids": [
-          "2a73be6cecec1a3e"
-        ],
-        "noticias": [
-          {
-            "id": "2a73be6cecec1a3e",
-            "fonte": "g1",
-            "titulo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso da Polícia Civil do MA",
-            "resumo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso no MA Um candidato de 25 anos foi preso em flagrante pela Polícia Civil do Maranhão (PC-MA), suspeito de usar um celular e uma ferramenta de inteligência artificial para responder às questões da prova do concurso público para o cargo de oficial investigador de polícia. 📲 Clique aqui e se inscreva no canal do g1 Maranhã",
-            "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/06/candidato-e-preso-suspeito-de-usar-inteligencia-artificial-em-prova-de-concurso-da-policia-civil-do-ma.ghtml",
-            "data": "2026-12-06T17:21:48+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261206-150816-4bc4": {
     "criado_em": "2026-12-06T15:08:16.415053-03:00",
     "pautas": [
@@ -1674,6 +1609,71 @@
             "resumo": "Dependendo do contexto, expressões racializadas podem assumir significado depreciativo e constituir violação à igualdade e à dignidade humana, especialmente quando associadas a formas de tratamento historicamente empregadas para inferiorizar pessoas negras. Com esse entendimento, o juiz Anderson Valente, da 3ª Vara Cível de Ribeirão Preto (SP), condenou um homem ao pagamento de R$ 10 mil […] O pos",
             "link": "https://conjur.com.br/2026-dez-12/contexto-define-carater-depreciativo-de-expressao-racializada-e-gera-dano-moral/",
             "data": "2026-12-12T11:54:07+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261212-222726-7b92": {
+    "criado_em": "2026-12-12T22:27:26.021174-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Previdência privada no divórcio",
+        "angulo": "Explicar como o saldo de um plano de previdência privada acumulado durante o casamento é dividido em caso de divórcio, dependendo do regime de bens.",
+        "por_que_agora": "Dúvida frequente de casais em processo de separação sobre a partilha de investimentos de longo prazo.",
+        "noticia_ids": [
+          "ba8fbf2e3f721b07"
+        ],
+        "noticias": [
+          {
+            "id": "ba8fbf2e3f721b07",
+            "fonte": "Folha Mercado",
+            "titulo": "O que acontece com sua previdência privada quando você se divorcia?",
+            "resumo": "Imagine que, durante 30 anos de casamento, você tenha reservado parte de seu salário para investir em um plano de previdência privada. Seu cônjuge nunca realizou uma contribuição para esse plano, que está exclusivamente em seu nome. Hoje, o saldo é de R$ 4 milhões. Em caso de divórcio, quanto desse patrimônio ficaria com você? Leia mais (12/12/2026 - 18h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/o-que-acontece-com-sua-previdencia-privada-quando-voce-se-divorcia.shtml",
+            "data": "2026-12-12T21:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Posse de arma herdada na fazenda",
+        "angulo": "Esclarecer o que a lei exige para quem guarda uma arma antiga de família em propriedade rural e quais são os limites para evitar problemas criminais.",
+        "por_que_agora": "Decisão recente da Justiça absolveu homem por posse de arma herdada em sítio.",
+        "noticia_ids": [
+          "9f7692bef1a1fbc0"
+        ],
+        "noticias": [
+          {
+            "id": "9f7692bef1a1fbc0",
+            "fonte": "Conjur",
+            "titulo": "Homem é absolvido por manter espingarda herdada em propriedade rural",
+            "resumo": "A Vara Única de Nhandeara (SP) absolveu homem acusado de posse irregular de arma de fogo após a apreensão de uma antiga espingarda herdada da família, em seu sítio, na zona rural do município. Na decisão, o juiz Wendel Alves Branco destacou que, embora a conduta imputada ao acusado se adeque ao tipo penal previsto […] O post Homem é absolvido por manter espingarda herdada em propriedade rural apar",
+            "link": "https://conjur.com.br/2026-dez-12/homem-e-absolvido-por-manter-espingarda-herdada-em-propriedade-rural/",
+            "data": "2026-12-12T20:45:39+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Teletrabalho por motivo de saúde",
+        "angulo": "Mostrar se o empregado com diagnóstico de doença crônica tem direito de pedir adaptação na jornada ou trabalho remoto para preservar a saúde.",
+        "por_que_agora": "Decisão da Justiça do Trabalho determinou teletrabalho parcial para empregada com fibromialgia.",
+        "noticia_ids": [
+          "feb28f7b44aef608"
+        ],
+        "noticias": [
+          {
+            "id": "feb28f7b44aef608",
+            "fonte": "Conjur",
+            "titulo": "Justiça determina teletrabalho parcial a empregada com fibromialgia",
+            "resumo": "Para reduzir o desgaste físico e emocional provocado pelos deslocamentos diários em transporte público, a 6ª Vara do Trabalho da Zona Leste de São Paulo determinou que a Caixa Econômica Federal mantenha em teletrabalho parcial empregada diagnosticada com fibromialgia. Concedida em caráter temporário, a medida prevê a redução progressiva dos dias de trabalho remoto até […] O post Justiça determina ",
+            "link": "https://conjur.com.br/2026-dez-12/justica-determina-teletrabalho-parcial-a-empregada-com-fibromialgia/",
+            "data": "2026-12-12T19:30:44+00:00"
           }
         ],
         "provedor": "gemini"
