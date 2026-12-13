@@ -1,16 +1,4 @@
 {
-  "L20261206-193558-20fa": {
-    "criado_em": "2026-12-06T19:35:58.139507-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "publicitário pode ser mei? Regras para atividade de marketing e publicidade",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": []
-      }
-    ]
-  },
   "L20261206-195941-1374": {
     "criado_em": "2026-12-06T19:59:42.004041-03:00",
     "pautas": [
@@ -1677,6 +1665,59 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261213-063045-468d": {
+    "criado_em": "2026-12-13T06:30:45.827934-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Compra parcelada e a ilusão do preço menor",
+        "angulo": "Explicar como o Código de Defesa do Consumidor trata a transparência nos preços e o direito à informação clara sobre o valor total à vista versus o valor parcelado.",
+        "por_que_agora": "Estudo recente de economia comportamental sobre a percepção de preços em compras parceladas.",
+        "noticia_ids": [
+          "417f84155d094e73"
+        ],
+        "noticias": [
+          {
+            "id": "417f84155d094e73",
+            "fonte": "g1 Economia",
+            "titulo": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
+            "resumo": "Por que o brasileiro parcela tudo? Segundo a economia comportamental, dividir o pagamento reduz a percepção do gasto. Com isso, o cérebro tende a dar mais peso ao valor da parcela do que ao custo total da compra, influenciando a decisão do consumidor (saiba mais no vídeo acima). Ou seja, o parcelamento pode dar a sensação de que você está gastando menos, mesmo quando o valor total da compra é o me",
+            "link": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
+            "data": "2026-12-13T07:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Cide-Digital: novo tributo sobre serviços digitais",
+        "angulo": "Esclarecer o debate jurídico sobre a natureza jurídica da nova contribuição aprovada pelo Senado e sua diferença em relação a impostos e taxas.",
+        "por_que_agora": "Aprovação recente da PEC do ajuste fiscal e do projeto da Cide-Digital pelo Senado.",
+        "noticia_ids": [
+          "97dab14fa7727d3c"
+        ],
+        "noticias": [
+          {
+            "id": "97dab14fa7727d3c",
+            "fonte": "Conjur",
+            "titulo": "Cide-Digital entre taxa, imposto e contribuição",
+            "resumo": "O Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital, de 5% sobre a receita bruta de serviços digitais. O projeto se apoia no § 5º que a PEC pretende acrescentar ao artigo 149 da Constituição, segundo o qual a contribuição se destina […] O post Cide-Digital entre taxa, imposto e contribuição apareceu primeiro em Consultor ",
+            "link": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
+            "data": "2026-12-13T09:03:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
