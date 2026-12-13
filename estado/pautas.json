@@ -1,70 +1,4 @@
 {
-  "L20261206-195941-1374": {
-    "criado_em": "2026-12-06T19:59:42.004041-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Financiamento e seguro: quando existe venda casada?",
-        "angulo": "Explicar que contratar seguro junto com um financiamento não é proibido por si só, mas o consumidor precisa ter liberdade de escolha para não configurar venda casada.",
-        "por_que_agora": "Decisão recente abordou a necessidade de o consumidor demonstrar a ausência de liberdade de escolha para comprovar a ilegalidade.",
-        "noticia_ids": [
-          "6758a9cb211ced45"
-        ],
-        "noticias": [
-          {
-            "id": "6758a9cb211ced45",
-            "fonte": "Conjur",
-            "titulo": "Consumidor deve demonstrar ausência de liberdade de escolha para comprovar venda casada",
-            "resumo": "A contratação de seguros em operações de financiamento não é, por si só, considerada ilegal. Para determinar se houve venda casada em um financiamento, a análise depende das condições oferecidas ao consumidor e da existência da liberdade de escolha. Com esse entendimento, a juíza Karen Francis Schubert, do 1º Juizado Especial Cível da Comarca de […] O post Consumidor deve demonstrar ausência de li",
-            "link": "https://conjur.com.br/2026-dez-06/consumidor-deve-demonstrar-ausencia-de-liberdade-de-escolha-para-comprovar-venda-casada/",
-            "data": "2026-12-06T20:58:09+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prisão preventiva em outro caso impede progressão de regime?",
-        "angulo": "Esclarecer que a existência de uma ordem de prisão preventiva em outro processo não barra o direito à progressão de regime no processo em que a pessoa já foi condenada.",
-        "por_que_agora": "Decisão recente reforçou que a presunção de inocência impede que uma prisão cautelar atrapalhe o cumprimento da pena em outra ação.",
-        "noticia_ids": [
-          "ab0a7e9744d8e3d2"
-        ],
-        "noticias": [
-          {
-            "id": "ab0a7e9744d8e3d2",
-            "fonte": "Conjur",
-            "titulo": "Prisão preventiva em outro processo não impede progressão de regime",
-            "resumo": "A existência de uma prisão preventiva não obsta a progressão de regime do apenado em um processo alheio àquele, isto porque, constitucionalmente, a presunção de inocência atua a favor do réu. Além disso, a cautelar tem finalidade própria e não se confunde com falta disciplinar. Esta tese constou na decisão do desembargador Rubens Hideo Arai, […] O post Prisão preventiva em outro processo não imped",
-            "link": "https://conjur.com.br/2026-dez-06/prisao-preventiva-em-outro-processo-nao-impede-progressao-de-regime/",
-            "data": "2026-12-06T19:58:30+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Empregado CLT punido pela empresa: qual Justiça decide?",
-        "angulo": "Explicar que a Justiça comum é a competente para julgar processos administrativos disciplinares que questionam punições a empregados públicos contratados pelo regime da CLT.",
-        "por_que_agora": "Discussão sobre competência da Justiça comum em matéria administrativa de servidores celetistas ganhou destaque em análise jurídica recente.",
-        "noticia_ids": [
-          "9ee3e4d834996904"
-        ],
-        "noticias": [
-          {
-            "id": "9ee3e4d834996904",
-            "fonte": "Conjur",
-            "titulo": "Justiça comum deve julgar ato disciplinar de servidor celetista em matéria administrativa",
-            "resumo": "Cabe à Justiça comum julgar ações que questionam a legalidade de processos administrativos disciplinares, mesmo quando os empregados públicos são contratados pelo regime da Consolidação das Leis do Trabalho (CLT), segundo a jurisprudência consolidada na Ação Direta de Inconstitucionalidade 3.395 e no Tema 1.143 de Repercussão Geral, do Supremo Tribunal Federal. Com esse entendimento, o […] O post ",
-            "link": "https://conjur.com.br/2026-dez-06/justica-comum-deve-julgar-ato-disciplinar-de-servidor-celetista-em-materia-administrativa/",
-            "data": "2026-12-06T18:49:36+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261207-063043-45df": {
     "criado_em": "2026-12-07T06:30:43.604038-03:00",
     "pautas": [
@@ -1718,6 +1652,71 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261213-143048-88b7": {
+    "criado_em": "2026-12-13T14:30:48.177629-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Alvará para expor filhos na internet",
+        "angulo": "Explicar a exigência de autorização judicial para menores em perfis de influenciadores e quais os limites legais da exposição de crianças e adolescentes.",
+        "por_que_agora": "A Meta começou a cobrar alvará judicial de pais para exibir crianças e adolescentes em perfis nas redes sociais sob risco de bloqueio.",
+        "noticia_ids": [
+          "af8160ddf626a242"
+        ],
+        "noticias": [
+          {
+            "id": "af8160ddf626a242",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Meta cobra alvará judicial de pais para exibir crianças e adolescentes em perfis; entenda",
+            "resumo": "Influenciadores que publicam imagens de crianças e adolescentes nas redes sociais receberam notificações da Meta para apresentar, em até 20 dias, um alvará judicial que autorize a exibição dos menores nos perfis. Quem não entregar o documento poderá ter a conta bloqueada no Brasil. Leia mais (12/13/2026 - 11h42)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/meta-cobra-alvara-judicial-de-pais-para-exibir-criancas-e-adolescentes-em-perfis-entenda.shtml",
+            "data": "2026-12-13T14:42:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Defeito em carro zero km",
+        "angulo": "Esclarecer a responsabilidade solidária entre fabricante e concessionária quando um veículo novo apresenta falhas graves e recorrentes.",
+        "por_que_agora": "A Justiça manteve condenação para fabricante e concessionárias devolverem dinheiro de cliente por falhas em carro zero km.",
+        "noticia_ids": [
+          "2918268c90dcc7b4"
+        ],
+        "noticias": [
+          {
+            "id": "2918268c90dcc7b4",
+            "fonte": "Conjur",
+            "titulo": "Fabricante e concessionárias devem indenizar cliente por falhas em carro 0 km",
+            "resumo": "A 10ª Câmara Cível do Tribunal de Justiça de Minas Gerais manteve a rescisão do contrato de compra de um veículo 0 km que, no período de cerca de seis meses, apresentou falhas no sistema de freios. A fabricante Hyundai e duas concessionárias que prestaram atendimento foram condenadas, de forma solidária, a restituir os R$ […] O post Fabricante e concessionárias devem indenizar cliente por falhas e",
+            "link": "https://conjur.com.br/2026-dez-13/fabricante-e-concessionarias-devem-indenizar-cliente-por-falhas-em-carro-0-km/",
+            "data": "2026-12-13T14:45:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Brinquedos seguros no Natal",
+        "angulo": "Detalhar as regras de certificação obrigatória do Inmetro e os direitos do consumidor na compra de presentes para crianças.",
+        "por_que_agora": "Com a proximidade do Natal, órgãos oficiais reforçam a importância de verificar selos de segurança para evitar acidentes infantis.",
+        "noticia_ids": [
+          "cd955210d2d64ebc"
+        ],
+        "noticias": [
+          {
+            "id": "cd955210d2d64ebc",
+            "fonte": "Agência Brasil",
+            "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
+            "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como intoxicação e engasgo . No Brasil, brinquedos para crianças de até 14 anos precisam ser registrados pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro). O selo do órgão indica que o pro",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+            "data": "2026-12-13T12:40:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
