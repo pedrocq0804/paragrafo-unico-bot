@@ -1,69 +1,4 @@
 {
-  "L20261206-150816-4bc4": {
-    "criado_em": "2026-12-06T15:08:16.415053-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Mala extraviada que depois é devolvida gera indenização?",
-        "angulo": "Explicar que a devolução posterior da bagagem pela companhia aérea não elimina a falha no serviço e o direito de pedir indenização por danos morais e materiais.",
-        "por_que_agora": "Decisão recente do Judiciário reforçou que achar a mala depois não apaga o transtorno do passageiro.",
-        "noticia_ids": [
-          "13b0443c1ff14f40"
-        ],
-        "noticias": [
-          {
-            "id": "13b0443c1ff14f40",
-            "fonte": "Conjur",
-            "titulo": "Devolução de mala extraviada não afasta indenização por falha do serviço",
-            "resumo": "No caso do extravio de bagagem em viagens aéreas, mesmo que a companhia responsável localize e retorne o item posteriormente, esse fato não afasta sua responsabilidade objetiva pela falha na prestação do serviço. Com esse entendimento, a juíza Shauhanna Oliveira de Sousa Costa, da 2ª Vara Cível, Criminal, de Família, das Fazendas Públicas, de Registros […] O post Devolução de mala extraviada não a",
-            "link": "https://conjur.com.br/2026-dez-06/devolucao-de-mala-extraviada-nao-afasta-indenizacao-por-falha-do-servico/",
-            "data": "2026-12-06T17:29:15+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Deixar crianças sozinhas no carro: o que diz a lei?",
-        "angulo": "Abordar as consequências jurídicas e criminais para os responsáveis que deixam crianças trancadas e sozinhas em veículos.",
-        "por_que_agora": "Caso recente de resgate de crianças desacordadas de dentro de um carro trancado no Distrito Federal.",
-        "noticia_ids": [
-          "a9b36d38172a83f6"
-        ],
-        "noticias": [
-          {
-            "id": "a9b36d38172a83f6",
-            "fonte": "g1",
-            "titulo": "VÍDEO: duas crianças são resgatadas de carro trancado no DF; uma estava desacordada",
-            "resumo": "VÍDEO: duas crianças são resgatadas de carro trancado no DF; uma estava desacordada Duas crianças, uma de 7 meses e outra de dois anos, foram resgatadas de um carro trancado na madrugada deste domingo (6), em Samambaia, no Distrito Federal. Uma delas estava desacordada (veja vídeo acima). Segundo a Polícia Militar (PMDF), os pais compareceram ao local minutos depois e relataram que haviam deixado ",
-            "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/video-duas-criancas-sao-resgatadas-de-carro-trancado-no-df-uma-estava-desacordada.ghtml",
-            "data": "2026-12-06T17:44:45+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Multa ambiental por desmatamento: o que acontece com o dono da terra?",
-        "angulo": "Esclarecer a responsabilidade do proprietário rural por danos ambientais na sua terra e como funciona a fiscalização e a punição.",
-        "por_que_agora": "Notícia sobre dono de propriedade no Paraná multado em valor elevado por desmatamento de vegetação nativa.",
-        "noticia_ids": [
-          "328d7b3f1f6fa778"
-        ],
-        "noticias": [
-          {
-            "id": "328d7b3f1f6fa778",
-            "fonte": "g1",
-            "titulo": "Dono de propriedade rural do Paraná é multado em R$ 62 mil por desmatar florestas dentro e fora de área de preservação",
-            "resumo": "Dono de propriedade rural do Paraná é multado em R$ 62 mil por desmatar florestas O dono de uma propriedade da área rural de Palmital, cidade da região central do Paraná, foi multado em R$ 62 mil por desmatar 6,89 hectares de vegetação nativa do Bioma Mata Atlântica. A área corresponde a 68,9 mil m², o equivalente ao tamanho de mais de nove campos de futebol. De acordo com a Polícia Militar Ambien",
-            "link": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/06/dono-de-propriedade-rural-do-parana-e-multado-em-r-62-mil-por-desmatar-florestas-dentro-e-fora-de-area-de-preservacao.ghtml",
-            "data": "2026-12-06T17:45:52+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261206-193558-20fa": {
     "criado_em": "2026-12-06T19:35:58.139507-03:00",
     "pautas": [
@@ -1674,6 +1609,71 @@
             "resumo": "Para reduzir o desgaste físico e emocional provocado pelos deslocamentos diários em transporte público, a 6ª Vara do Trabalho da Zona Leste de São Paulo determinou que a Caixa Econômica Federal mantenha em teletrabalho parcial empregada diagnosticada com fibromialgia. Concedida em caráter temporário, a medida prevê a redução progressiva dos dias de trabalho remoto até […] O post Justiça determina ",
             "link": "https://conjur.com.br/2026-dez-12/justica-determina-teletrabalho-parcial-a-empregada-com-fibromialgia/",
             "data": "2026-12-12T19:30:44+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261213-034047-5ece": {
+    "criado_em": "2026-12-13T03:40:47.178745-03:00",
+    "pautas": [
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Maioridade penal no STF",
+        "angulo": "Explicar se o Supremo pode declarar inconstitucional uma eventual mudança na lei feita pelo Congresso e como funciona o controle de constitucionalidade.",
+        "por_que_agora": "Ministros do STF avaliam que o debate sobre a redução da maioridade penal deve chegar à Corte caso seja aprovado pelo Congresso.",
+        "noticia_ids": [
+          "da40e484bc23bbb4"
+        ],
+        "noticias": [
+          {
+            "id": "da40e484bc23bbb4",
+            "fonte": "g1",
+            "titulo": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
+            "resumo": "Ministros do Supremo Tribunal Federal (STF) avaliam que a eventual aprovação da redução da maioridade penal pelo Congresso deve levar a Corte a ser provocada para um debate sobre a constitucionalidade da medida. Segundo ministros ouvidos de forma reservada, a questão é polêmica e não haveria um consenso fechado no tribunal sobre o tema e nem a indicação de uma maioria. A eventual discussão no Supr",
+            "link": "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml",
+            "data": "2026-12-13T05:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Benefícios por transtorno mental no INSS",
+        "angulo": "Explicar quais são os requisitos legais para que um trabalhador afastar-se pelo INSS devido a diagnósticos como ansiedade, depressão ou esquizofrenia.",
+        "por_que_agora": "Dados revelam que o governo gastou bilhões com benefícios por transtorno mental pagos pelo INSS.",
+        "noticia_ids": [
+          "83fdcbc890e99d3d"
+        ],
+        "noticias": [
+          {
+            "id": "83fdcbc890e99d3d",
+            "fonte": "Folha Mercado",
+            "titulo": "União gasta 63 vezes mais com benefícios por transtorno mental do que com prevenção",
+            "resumo": "O governo federal gastou em 2025 cerca de 63 vezes mais pagando benefícios do que com políticas de prevenção e promoção da saúde mental . Os auxílios, aposentadorias e BPCs (Benefício de Prestação Continuada) que o INSS pagou por diagnósticos como depressão , ansiedade e esquizofrenia somaram R$ 21,2 bilhões. Para prevenção foram R$ 330 milhões. Leia mais (12/12/2026 - 23h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/uniao-gasta-63-vezes-mais-com-beneficios-por-transtorno-mental-do-que-com-prevencao.shtml",
+            "data": "2026-12-13T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Caneta emagrecedora pelo SUS",
+        "angulo": "Explicar quais são os critérios jurídicos e médicos exigidos para que um paciente tenha direito a tratamentos de alto custo pelo SUS.",
+        "por_que_agora": "A repercussão do primeiro paciente a receber caneta emagrecedora pelo SUS e os reflexos na fila de espera.",
+        "noticia_ids": [
+          "d9d8e3cd450b1063"
+        ],
+        "noticias": [
+          {
+            "id": "d9d8e3cd450b1063",
+            "fonte": "g1",
+            "titulo": "Primeiro paciente a receber caneta emagrecedora pelo SUS emagreceu mais de 15 kg em seis meses: 'Estava estagnado'",
+            "resumo": "Piloto com canetas emagrecedoras pode ser 'ponte' para cirurgia bariátrica O tratamento com canetas emagrecedoras pelo Sistema Único de Saúde (SUS) começou há pouco menos de seis meses e teve como primeiro paciente Guilherme Henrique Panichi, em Porto Alegre. O motorista de aplicativo de 39 anos estava na fila do SUS havia mais de mil dias e diz que já conseguiu emagrecer 15 kg graças ao tratament",
+            "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/primeiro-paciente-caneta-emagrecedora-sus-emagreceu-meses.ghtml",
+            "data": "2026-12-13T06:00:00+00:00"
           }
         ],
         "provedor": "gemini"
