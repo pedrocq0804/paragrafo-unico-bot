@@ -1,58 +1,4 @@
 {
-  "L20261207-063043-45df": {
-    "criado_em": "2026-12-07T06:30:43.604038-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prazo para indenização após morte",
-        "angulo": "Explicar qual é o prazo que as famílias têm para pedir indenização por dano moral contra a empresa após a morte de um trabalhador, tema que será definido pelo STF.",
-        "por_que_agora": "O Supremo Tribunal Federal vai julgar o prazo aplicável para esses pedidos de indenização.",
-        "noticia_ids": [
-          "9a5d37433683ca38"
-        ],
-        "noticias": [
-          {
-            "id": "9a5d37433683ca38",
-            "fonte": "Folha Mercado",
-            "titulo": "STF irá julgar prazo para famílias pedirem indenização por dano moral após morte de trabalhador; entenda",
-            "resumo": "O STF (Supremo Tribunal Federal) irá julgar se famílias de trabalhadores mortos podem reivindicar danos morais das empregadoras em dois ou três anos. Leia mais (12/07/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-ira-julgar-prazo-para-familias-pedirem-indenizacao-por-dano-moral-apos-morte-de-trabalhador-entenda.shtml",
-            "data": "2026-12-07T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Aumento no preço de anúncios",
-        "angulo": "Esclarecer as regras sobre reajustes de preços em contratos de prestação de serviços digitais e publicidade, abordando a legalidade de repasses tributários.",
-        "por_que_agora": "O Google anunciou um reajuste de até 15% nos custos de publicidade no Brasil a partir de 1º de janeiro de 2027.",
-        "noticia_ids": [
-          "4777c70a75844157"
-        ],
-        "noticias": [
-          {
-            "id": "4777c70a75844157",
-            "fonte": "Folha Mercado",
-            "titulo": "Google eleva preço de anúncios em 2027, e aumento pode chegar a quase 15% com tributos",
-            "resumo": "O Google fará um reajuste que pode chegar a quase 15% sobre os custos atuais de publicidade no Brasil a partir de 1º de janeiro de 2027. O aumento será aplicado ao Google Ads e ao Reservas YouTube, as duas principais modalidades de anúncios da companhia. Leia mais (12/06/2026 - 23h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/google-eleva-preco-de-anuncios-em-2027-e-aumento-pode-chegar-a-quase-15-com-tributos.shtml",
-            "data": "2026-12-07T02:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261207-143059-e5e0": {
     "criado_em": "2026-12-07T14:30:59.191099-03:00",
     "pautas": [
@@ -1714,6 +1660,80 @@
             "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como intoxicação e engasgo . No Brasil, brinquedos para crianças de até 14 anos precisam ser registrados pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro). O selo do órgão indica que o pro",
             "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
             "data": "2026-12-13T12:40:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261213-221745-0c10": {
+    "criado_em": "2026-12-13T22:17:45.185568-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Bagagem de mão despachada à força",
+        "angulo": "Explicar os direitos do passageiro quando a companhia aérea obriga a despachar a bagagem de mão e ela é extraviada.",
+        "por_que_agora": "Decisão recente da Justiça condenou companhia aérea após extravio de mala de mão obrigada a ir no porão.",
+        "noticia_ids": [
+          "ac317203f460aec7"
+        ],
+        "noticias": [
+          {
+            "id": "ac317203f460aec7",
+            "fonte": "Conjur",
+            "titulo": "Passageira será indenizada por extravio de bagagem de mão após despacho obrigatório",
+            "resumo": "A 1ª Vara de Itapoá (SC) condenou uma companhia aérea a indenizar uma passageira pelo extravio definitivo de sua bagagem de mão durante uma viagem internacional. O volume foi entregue por orientação de um funcionário durante uma conexão em Guarulhos e não foi recuperado. A passageira embarcou em Madri com destino a Guarulhos e, depois, […] O post Passageira será indenizada por extravio de bagagem ",
+            "link": "https://conjur.com.br/2026-dez-13/passageira-sera-indenizada-por-extravio-de-bagagem-de-mao-apos-despacho-obrigatorio/",
+            "data": "2026-12-13T19:30:16+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Golpe das falsas promessas de investimento",
+        "angulo": "Mostrar os cuidados jurídicos essenciais antes de investir dinheiro em promessas de lucros fáceis e fora do mercado regulado.",
+        "por_que_agora": "Investigação policial recente revelou esquema milionário de golpe com promessas de retornos absurdos.",
+        "noticia_ids": [
+          "65b26c3983beab16"
+        ],
+        "noticias": [
+          {
+            "id": "65b26c3983beab16",
+            "fonte": "g1",
+            "titulo": "Golpe das bolsas de luxo: casal é investigado por captar até R$ 50 milhões com promessa de lucros de 300%",
+            "resumo": "Vítimas amargam perdas milionárias em golpe com bolsas de luxo Bolsas raras, feitas à mão com couro de crocodilo, detalhes em ouro e até diamantes. No mercado de luxo, alguns desses modelos podem custar mais de R$ 2 milhões. A fabricação limitada e a dificuldade de conseguir determinadas peças fazem com que os preços disparem no mercado de segunda mão. Foi a promessa de ganhar dinheiro com a reven",
+            "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/golpe-das-bolsas-de-luxo.ghtml",
+            "data": "2026-12-14T01:05:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "O que muda na jornada de trabalho",
+        "angulo": "Esclarecer o cronograma e as regras práticas do início da transição na jornada de trabalho e o impacto para os trabalhadores.",
+        "por_que_agora": "Ministro do STF manteve o cronograma de transição da escala com início previsto para esta semana.",
+        "noticia_ids": [
+          "552c184b230a8d46",
+          "48f0edd0a03a48a6"
+        ],
+        "noticias": [
+          {
+            "id": "552c184b230a8d46",
+            "fonte": "Folha Mercado",
+            "titulo": "Flávio Dino antecipa voto e defende manter início da escala 5x2 na quarta (16)",
+            "resumo": "O ministro Flávio Dino , do STF (Supremo Tribunal Federal), antecipou neste domingo (13) o seu voto no julgamento sobre a transição da escala 6x1 e defendeu manter o início da redução da jornada para a quarta-feira (16). Leia mais (12/13/2026 - 17h56)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+            "data": "2026-12-13T20:56:00+00:00"
+          },
+          {
+            "id": "48f0edd0a03a48a6",
+            "fonte": "Conjur",
+            "titulo": "Dino rejeita adiar transição e mantém cronograma que reduz jornada 6×1",
+            "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, antecipou, neste domingo (13/12), seu voto como relator das ações que questionam a constitucionalidade da emenda que estabeleceu o fim da escala 6×1 de trabalho. Assim como na liminar proferida em novembro, ele votou para manter o início da transição no próximo dia 16, com jornada de […] O post Dino rejeita adiar transição e mantém cronograma qu",
+            "link": "https://conjur.com.br/2026-dez-13/dino-rejeita-adiar-transicao-e-mantem-cronograma-que-reduz-jornada-6x1/",
+            "data": "2026-12-13T22:13:58+00:00"
           }
         ],
         "provedor": "gemini"
