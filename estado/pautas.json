@@ -1,87 +1,4 @@
 {
-  "L20261207-201211-0ccc": {
-    "criado_em": "2026-12-07T20:12:11.866881-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Postagens ofensivas e o dever das redes sociais",
-        "angulo": "Explicar que, segundo a jurisprudência, manter postagens com acusações sem provas após ordem judicial gera dever de indenizar por dano moral.",
-        "por_que_agora": "Decisão recente destacou a responsabilidade de plataformas digitais por omissão após notificação.",
-        "noticia_ids": [
-          "ad953ef4f821700f"
-        ],
-        "noticias": [
-          {
-            "id": "ad953ef4f821700f",
-            "fonte": "Conjur",
-            "titulo": "Rede social responde por não remover acusação sem prova após ordem judicial",
-            "resumo": "A liberdade de expressão e o direito de crítica não autorizam a imputação categórica de condutas criminosas e fraudes a profissionais sem suporte probatório idôneo. Logo, manter postagens ofensivas em rede social após notificação judicial individualizada configura omissão ilícita da plataforma digital e gera o dever de indenizar por dano moral. Esse foi o entendimento que norteou […] O post Rede s",
-            "link": "https://conjur.com.br/2026-dez-07/liberdade-de-expressao-nao-autoriza-acusacao-de-crime-sem-prova/",
-            "data": "2026-12-07T19:46:55+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Nova lei de compartilhamento de postes",
-        "angulo": "Explicar como a nova legislação organiza o uso de postes por empresas e o impacto nas regras do setor.",
-        "por_que_agora": "A Lei 15.570 foi publicada recentemente no Diário Oficial da União.",
-        "noticia_ids": [
-          "e8ce506af0c163bf"
-        ],
-        "noticias": [
-          {
-            "id": "e8ce506af0c163bf",
-            "fonte": "Conjur",
-            "titulo": "Nova lei organiza compartilhamento de postes de energia no Brasil",
-            "resumo": "Publicada no Diário Oficial da União nesta segunda-feira (7/12), a Lei 15.570/2026 estabelece uma nova disciplina para o compartilhamento de postes entre distribuidoras de energia elétrica e outras empresas. A norma autoriza a definição de um valor máximo para essa exploração de infraestrutura, cuja metodologia será definida em conjunto pela Agência Nacional de Energia Elétrica […] O post Nova lei",
-            "link": "https://conjur.com.br/2026-dez-07/lei-organiza-compartilhamento-de-postes-de-energia-no-brasil/",
-            "data": "2026-12-07T21:38:17+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Taxação de investimentos isentos com IOF",
-        "angulo": "Esclarecer a proposta do governo de aplicar IOF em títulos como LCI e LCA e como isso afeta o mercado.",
-        "por_que_agora": "O tema ganhou repercussão com o anúncio do novo pacote fiscal.",
-        "noticia_ids": [
-          "a2de06b80e6dc7a3",
-          "1d8c735d9294b98b",
-          "c46a7a3d78af80ce"
-        ],
-        "noticias": [
-          {
-            "id": "a2de06b80e6dc7a3",
-            "fonte": "g1 Economia",
-            "titulo": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
-            "resumo": "Da esquerda para a direita: o ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan, participam de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O novo pacote do governo para tentar trazer as contas públicas de volta ao azul contempla também a taxação dos chamados títulos incentivados, como LCI e LCA, com o Imposto Sobre Operações Financeiras (IOF). Atualmente,",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
-            "data": "2026-12-07T19:11:20+00:00"
-          },
-          {
-            "id": "1d8c735d9294b98b",
-            "fonte": "Folha Mercado",
-            "titulo": "Cobrança de IOF sobre títulos isentos pode encarecer crédito, mas reduz competição com o Tesouro",
-            "resumo": "A cobrança de IOF (Imposto sobre Operações Financeiras) sobre títulos de investimento isentos, como LCIs, LCAs, CRIs, CRAs e debêntures incentivadas , pode elevar elevar o custo de captação de empresas dos setores imobiliário, do agronegócio e de infraestrutura, segundo especialistas ouvidos pela Folha , ao mesmo tempo em que ampliará a arrecadação do governo federal e limitará a concorrência dess",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml",
-            "data": "2026-12-07T19:45:00+00:00"
-          },
-          {
-            "id": "c46a7a3d78af80ce",
-            "fonte": "Agência Brasil",
-            "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-            "resumo": "O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota exata de IOF ainda não foi anunciada, mas será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dari",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
-            "data": "2026-12-07T20:49:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261207-235722-d9e0": {
     "criado_em": "2026-12-07T23:57:22.217862-03:00",
     "pautas": [
@@ -1724,6 +1641,71 @@
             "resumo": "Novas emissões de títulos de renda fixa atualmente isentos, como LCIs (Letras de Crédito Imobiliário) e LCAs (Letras de Crédito do Agronegócio ), adquiridos por pessoas físicas, passarão a sofrer a incidência de 5% de Imposto de Renda sobre os rendimentos em 2027, uma medida que demandará taxas maiores ofertadas pelos papéis para compensar a redução do retorno líquido. Leia mais (12/13/2026 - 23h0",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nova-tributacao-reduz-vantagem-de-titulos-incentivados-mas-investimentos-seguem-competitivos.shtml",
             "data": "2026-12-14T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261214-063048-b500": {
+    "criado_em": "2026-12-14T06:30:48.153381-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo da segunda parcela do 13º salário",
+        "angulo": "Como o dia 20 de dezembro cai em um domingo, o pagamento da segunda parcela deve ser feito até sexta-feira. Vamos explicar as regras de desconto e o que fazer se o patrão atrasar.",
+        "por_que_agora": "A antecipação do pagamento para esta sexta-feira (18) altera a rotina de milhões de trabalhadores e empregadores.",
+        "noticia_ids": [
+          "3729a70b3ac33c25"
+        ],
+        "noticias": [
+          {
+            "id": "3729a70b3ac33c25",
+            "fonte": "Folha Mercado",
+            "titulo": "Segunda parcela do 13º é antecipada para sexta (18), e tem descontos; veja valor e quem recebe",
+            "resumo": "Trabalhadores com carteira assinada e servidores públicos recebem nesta sexta-feira (18) a segunda parcela do 13º salário . O pagamento da gratificação natalina será antecipado neste ano porque o prazo final previsto em lei, 20 de dezembro, cai no domingo. Leia mais (12/14/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/segunda-parcela-do-13o-e-antecipada-para-sexta-18-e-tem-descontos-veja-valor-e-quem-recebe.shtml",
+            "data": "2026-12-14T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Dinheiro depositado em juízo e a inflação",
+        "angulo": "Explicar como funciona a correção do dinheiro que fica guardado em processos judiciais e o que muda com a decisão do STF sobre a inflação e o poder de compra.",
+        "por_que_agora": "A discussão sobre o Tema 1.016 do STF voltou a evidenciar a perda de valor do dinheiro em contas judiciais.",
+        "noticia_ids": [
+          "6cc51d6a62e00196"
+        ],
+        "noticias": [
+          {
+            "id": "6cc51d6a62e00196",
+            "fonte": "Conjur",
+            "titulo": "Com Tema 1.016, a inflação ganhou a causa no STF",
+            "resumo": "Quem vence na Justiça também pode perder para um adversário improvável: a inflação. Isso acontece quando o dinheiro depositado em juízo é devolvido com uma atualização insuficiente para preservar seu poder de compra, fazendo com que a vitória no processo conviva com a perda de parte do patrimônio confiado à custódia judicial. É justamente essa […] O post Com Tema 1.016, a inflação ganhou a causa n",
+            "link": "https://conjur.com.br/2026-dez-14/com-tema-1-016-a-inflacao-ganhou-a-causa-no-stf/",
+            "data": "2026-12-14T09:02:23+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Instabilidade em redes sociais e prejuízos",
+        "angulo": "Analisar se empresas ou usuários que dependem de plataformas como Instagram e WhatsApp para trabalhar têm direito a indenização quando o serviço cai.",
+        "por_que_agora": "A queda global que afetou os serviços da Meta nesta segunda-feira gerou prejuízos para muitos negócios.",
+        "noticia_ids": [
+          "75a13864638fe9e4"
+        ],
+        "noticias": [
+          {
+            "id": "75a13864638fe9e4",
+            "fonte": "Folha Mercado",
+            "titulo": "Meta enfrenta instabilidade global que afeta Instagram e WhatsApp",
+            "resumo": "Usuários do Instagram , WhatsApp e de outras plataformas operadas pela Meta relataram interrupções nos serviços nesta segunda-feira (14) em várias partes do mundo. Leia mais (12/14/2026 - 03h48)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/meta-enfrenta-instabilidade-global-que-afeta-instagram-e-whatsapp.shtml",
+            "data": "2026-12-14T06:48:00+00:00"
           }
         ],
         "provedor": "gemini"
