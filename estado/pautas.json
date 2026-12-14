@@ -1,79 +1,4 @@
 {
-  "L20261207-143059-e5e0": {
-    "criado_em": "2026-12-07T14:30:59.191099-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Culpa do trabalhador afasta estabilidade após acidente?",
-        "angulo": "O Tribunal Superior do Trabalho definiu que a culpa exclusiva do empregado por acidente de trabalho não retira a estabilidade acidentária, explicando os limites desse direito trabalhista.",
-        "por_que_agora": "Decisão recente da 6ª Turma do TST sobre o tema.",
-        "noticia_ids": [
-          "e15635ab9014bab8"
-        ],
-        "noticias": [
-          {
-            "id": "e15635ab9014bab8",
-            "fonte": "Conjur",
-            "titulo": "Culpa exclusiva do empregado por acidente de trabalho não afasta estabilidade",
-            "resumo": "A 6ª Turma do Tribunal Superior do Trabalho manteve a estabilidade acidentária de um operador eletromecânico de uma empresa de envasamento de Garanhuns (PE), que se machucou ao se pendurar e se balançar no corrimão de uma escada na empresa. Ele não teve direito à indenização por danos morais e materiais, porque o acidente ocorreu […] O post Culpa exclusiva do empregado por acidente de trabalho não",
-            "link": "https://conjur.com.br/2026-dez-07/culpa-exclusiva-por-acidente-de-trabalho-nao-afasta-estabilidade/",
-            "data": "2026-12-07T16:02:38+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Pensão provisória alta demais pode ser reduzida?",
-        "angulo": "A Justiça pode reduzir liminarmente o valor da pensão alimentícia provisória se ficar comprovado que o montante é incompatível com o trinômio necessidade, possibilidade e proporcionalidade.",
-        "por_que_agora": "Recente decisão de desembargador sobre revisão de alimentos provisórios.",
-        "noticia_ids": [
-          "858bd0a9286919d9"
-        ],
-        "noticias": [
-          {
-            "id": "858bd0a9286919d9",
-            "fonte": "Conjur",
-            "titulo": "Desembargador reduz pensão alimentícia provisória em 11 vezes",
-            "resumo": "O cálculo de alimentos provisórios, que são estabelecidos logo no início da ação até a fixação do valor definitivo da pensão, deve observar o trinômio necessidade, possibilidade e proporcionalidade, à luz dos documentos apresentados no processo. O arbitramento de um valor incompatível com a capacidade econômica exige redução liminar. Esta foi a conclusão do desembargador […] O post Desembargador r",
-            "link": "https://conjur.com.br/2026-dez-07/desembargador-reduz-pensao-alimenticia-em-11-vezes-de-maneira-provisoria/",
-            "data": "2026-12-07T14:48:06+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Projeto criminaliza bancos que fecham contas de investigados",
-        "angulo": "Tramita no Congresso projeto de lei que pode transformar em crime a recusa de instituições financeiras em abrir ou manter contas de pessoas investigadas, gerando forte debate entre bancos e legisladores.",
-        "por_que_agora": "Discussão e votação pautada no Senado Federal.",
-        "noticia_ids": [
-          "154e35c3466acc4e",
-          "ee3f1510f25b465d"
-        ],
-        "noticias": [
-          {
-            "id": "154e35c3466acc4e",
-            "fonte": "g1 Economia",
-            "titulo": "Entidades alertam que projeto criminaliza fechamento de contas de qualquer pessoa investigada, não só de políticos",
-            "resumo": "Um projeto de lei que está na pauta de votação do Senado pode impedir que bancos encerrem contas não apenas de pessoas politicamente expostas (PEPs), como políticos e autoridades, mas também de qualquer pessoa que seja alvo de investigação penal, civil ou administrativa. A proposta (PL 2.720/2023) prevê ainda punições criminais para instituições financeiras que descumprirem a medida. O alerta foi ",
-            "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
-            "data": "2026-12-07T13:20:01+00:00"
-          },
-          {
-            "id": "ee3f1510f25b465d",
-            "fonte": "Agência Senado",
-            "titulo": "Plenário vota na terça projeto que pune discriminação bancária contra políticos",
-            "resumo": "O Plenário do Senado vota na terça-feira (8), a partir das 14h, projetos que tornam crime a recusa de abrir conta bancária para políticos e investigados, o uso de celular por preso dentro da prisão e a posse de embalagens usadas para falsificar alimentos. O Projeto de Lei (PL) 2.905/2022 criminaliza a manutenção de aparelho telefônico pelo preso durante o cumprimento de pena em regime fechado. A p",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/plenario-vota-na-terca-projeto-que-pune-discriminacao-bancaria-contra-politicos",
-            "data": "2026-12-07T13:21:32+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261207-201211-0ccc": {
     "criado_em": "2026-12-07T20:12:11.866881-03:00",
     "pautas": [
@@ -1734,6 +1659,71 @@
             "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, antecipou, neste domingo (13/12), seu voto como relator das ações que questionam a constitucionalidade da emenda que estabeleceu o fim da escala 6×1 de trabalho. Assim como na liminar proferida em novembro, ele votou para manter o início da transição no próximo dia 16, com jornada de […] O post Dino rejeita adiar transição e mantém cronograma qu",
             "link": "https://conjur.com.br/2026-dez-13/dino-rejeita-adiar-transicao-e-mantem-cronograma-que-reduz-jornada-6x1/",
             "data": "2026-12-13T22:13:58+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261214-035025-1cf1": {
+    "criado_em": "2026-12-14T03:50:25.189102-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Amigo secreto na firma: sou obrigado a participar?",
+        "angulo": "Explicar que a participação em brincadeiras de fim de ano é voluntária e a recusa não pode gerar punição trabalhista ou prejuízo profissional.",
+        "por_que_agora": "O tema é recorrente no final do ano e gera dúvidas sobre limites do poder diretivo da empresa.",
+        "noticia_ids": [
+          "2935d1c5b2a14cc0"
+        ],
+        "noticias": [
+          {
+            "id": "2935d1c5b2a14cc0",
+            "fonte": "g1 Economia",
+            "titulo": "Amigo secreto na firma: sou obrigado a participar? Veja como recusar sem prejudicar sua carreira",
+            "resumo": "Presente de Natal amigo secreto Porapak Apichodilok/Pexels O fim de ano chegou e, com ele, as tradicionais confraternizações entre colegas de trabalho. Entre as brincadeiras mais comuns desse período está o amigo secreto da firma. Embora seja encarada por muitos como uma oportunidade de integração, a atividade pode gerar desconforto para quem não deseja participar, seja pelo gasto com o presente o",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/amigo-secreto-na-firma-veja-como-recusar.ghtml",
+            "data": "2026-12-14T05:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Como dividir as despesas do casal quando os ganhos são diferentes?",
+        "angulo": "Esclarecer que a legislação não obriga uma divisão matemática igualitária e que o regime de bens do casamento ou união estável define as regras patrimoniais.",
+        "por_que_agora": "Discussões sobre equidade financeira nos relacionamentos ganham espaço nos debates de planejamento familiar.",
+        "noticia_ids": [
+          "cb422e711569ae42"
+        ],
+        "noticias": [
+          {
+            "id": "cb422e711569ae42",
+            "fonte": "g1",
+            "titulo": "Quem ganha mais deve pagar mais? Veja como dividir as contas em casal",
+            "resumo": "Como dividir as despesas do casal quando os salários são diferentes? Dividir as contas da casa igualmente é a melhor opção para um casal? Embora pareça a solução mais simples, repartir as despesas meio a meio pode comprometer uma parcela maior do orçamento de quem ganha menos. Uma alternativa é dividir os gastos proporcionalmente à renda de cada um. Assim, quem recebe um salário maior contribui co",
+            "link": "https://g1.globo.com/g1-explica/noticia/2026/12/14/quem-ganha-mais-deve-pagar-mais-veja-como-dividir-as-contas-em-casal.ghtml",
+            "data": "2026-12-14T05:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Títulos isentos de Imposto de Renda: o que muda em 2027",
+        "angulo": "Mostrar as novas regras de tributação de 5% sobre os rendimentos de LCIs e LCAs adquiridas por pessoas físicas a partir do próximo ano.",
+        "por_que_agora": "A proximidade de 2027 altera o planejamento de investimentos em renda fixa para o consumidor.",
+        "noticia_ids": [
+          "56bd055322c7e0ca"
+        ],
+        "noticias": [
+          {
+            "id": "56bd055322c7e0ca",
+            "fonte": "Folha Mercado",
+            "titulo": "Nova tributação reduz vantagem de títulos incentivados, mas investimentos seguem competitivos",
+            "resumo": "Novas emissões de títulos de renda fixa atualmente isentos, como LCIs (Letras de Crédito Imobiliário) e LCAs (Letras de Crédito do Agronegócio ), adquiridos por pessoas físicas, passarão a sofrer a incidência de 5% de Imposto de Renda sobre os rendimentos em 2027, uma medida que demandará taxas maiores ofertadas pelos papéis para compensar a redução do retorno líquido. Leia mais (12/13/2026 - 23h0",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nova-tributacao-reduz-vantagem-de-titulos-incentivados-mas-investimentos-seguem-competitivos.shtml",
+            "data": "2026-12-14T02:00:00+00:00"
           }
         ],
         "provedor": "gemini"
