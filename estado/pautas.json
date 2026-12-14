@@ -1,17 +1,4 @@
 {
-  "L20261207-235722-d9e0": {
-    "criado_em": "2026-12-07T23:57:22.217862-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "último dia para pagar a seg da parcela do 13º",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": [],
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261208-022916-5d7a": {
     "criado_em": "2026-12-08T02:29:16.182540-03:00",
     "pautas": [
@@ -1706,6 +1693,80 @@
             "resumo": "Usuários do Instagram , WhatsApp e de outras plataformas operadas pela Meta relataram interrupções nos serviços nesta segunda-feira (14) em várias partes do mundo. Leia mais (12/14/2026 - 03h48)",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/meta-enfrenta-instabilidade-global-que-afeta-instagram-e-whatsapp.shtml",
             "data": "2026-12-14T06:48:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261214-143053-6deb": {
+    "criado_em": "2026-12-14T14:30:53.116494-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Conta no gov.br obrigatória para tirar passaporte",
+        "angulo": "A Polícia Federal passou a exigir conta individual no gov.br para emitir passaporte de pessoas de todas as idades, inclusive crianças e adolescentes.",
+        "por_que_agora": "A nova exigência entrou em vigor nesta segunda-feira (14).",
+        "noticia_ids": [
+          "dc23a841468dbded",
+          "9cfb8e164dc7d469"
+        ],
+        "noticias": [
+          {
+            "id": "dc23a841468dbded",
+            "fonte": "g1 Economia",
+            "titulo": "Como tirar o passaporte? Veja o passo a passo e o que muda com as novas regras da Polícia Federal",
+            "resumo": "Passaporte brasileiro Jeferson Gonçalves/Rede Amazônica A Polícia Federal (PF) passou a exigir, nesta segunda-feira (14), que os brasileiros tenham uma conta individual no gov.br para solicitar a emissão de passaporte. A mudança vale para pessoas de todas as idades, inclusive crianças e adolescentes. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 A novidade faz parte da implementação de um n",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/14/como-tirar-o-passaporte-veja-o-passo-a-passo-e-o-que-muda-com-as-novas-regras-da-policia-federal.ghtml",
+            "data": "2026-12-14T15:39:05+00:00"
+          },
+          {
+            "id": "9cfb8e164dc7d469",
+            "fonte": "g1 Economia",
+            "titulo": "PF passa a exigir conta no gov.br para emissão de passaporte, inclusive de crianças; veja o que muda",
+            "resumo": "Passaporte brasileiro Jeferson Gonçalves/Rede Amazônica A Polícia Federal (PF) passa a exigir, nesta segunda-feira (14), que os brasileiros tenham uma conta individual no gov.br para solicitar a emissão de passaporte. A mudança vale para pessoas de todas as idades, inclusive crianças e adolescentes. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 A novidade faz parte da implementação de um no",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml",
+            "data": "2026-12-14T12:06:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Fim do prazo para a segunda parcela do 13º salário",
+        "angulo": "O prazo final para o pagamento da segunda parcela do décimo terceiro salário aos trabalhadores com carteira assinada termina nesta sexta-feira.",
+        "por_que_agora": "A data limite foi antecipada para esta sexta-feira (18) porque o dia 20 de dezembro cai em um domingo.",
+        "noticia_ids": [
+          "a2c82b9b004c6e4a"
+        ],
+        "noticias": [
+          {
+            "id": "a2c82b9b004c6e4a",
+            "fonte": "g1 Economia",
+            "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
+            "resumo": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque o prazo legal, 20 de dezembro, cai em um domingo. Com isso, as empresas devem realizar o depósito até sexta-feira, último dia útil antes do prazo. O pagament",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+            "data": "2026-12-14T12:08:09+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Golpe da maquininha e a responsabilidade por cobranças abusivas",
+        "angulo": "O uso de artifícios fraudulentos em maquininhas de cartão para cobrar valores exorbitantes de turistas configura crime e gera direito de reparação na justiça.",
+        "por_que_agora": "Turistas estrangeiros foram recentemente vítimas de um golpe em que uma bebida de pequeno valor gerou cobranças indevidas expressivas no Rio de Janeiro.",
+        "noticia_ids": [
+          "6c62a27462755206"
+        ],
+        "noticias": [
+          {
+            "id": "6c62a27462755206",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Bebida de R$ 20 sai por R$ 44 mil; golpe da maquininha lesa 42 turistas estrangeiros no Rio",
+            "resumo": "Um turista chinês comprou uma bebida de R$ 20 de um vendedor ambulante na praia de Copacabana, na zona sul do Rio de Janeiro , no fim da tarde de 7 de dezembro. O vendedor passou o cartão várias vezes numa máquina, alegando falhas. Foram quatro cobranças, que somaram R$ 44.300. Leia mais (12/14/2026 - 07h00)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/bebida-de-r-20-sai-por-r-44-mil-golpe-da-maquininha-lesa-42-turistas-estrangeiros-no-rio.shtml",
+            "data": "2026-12-14T10:00:00+00:00"
           }
         ],
         "provedor": "gemini"
