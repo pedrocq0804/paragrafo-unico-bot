@@ -1,17 +1,4 @@
 {
-  "L20261208-053702-0fc2": {
-    "criado_em": "2026-12-08T05:37:02.190295-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Mala extraviada que depois é devolvida gera indenização?",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": [],
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261208-053747-b46b": {
     "criado_em": "2026-12-08T05:37:47.348491-03:00",
     "pautas": [
@@ -1766,6 +1753,71 @@
             "resumo": "A jornada máxima de trabalho em todo o país passará de 44 para 42 horas semanais a partir da quarta-feira (16), com direito a dois dias de descanso remunerado por semana, sem redução salarial. A mudança marca a primeira etapa da implementação da escala 5x2, de cinco dias de trabalho para dois de descanso. Em 16 de dezembro de 2027, o limite semanal será reduzido para 40 horas. As mudanças estão pr",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
             "data": "2026-12-14T20:51:13+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261215-063050-59bd": {
+    "criado_em": "2026-12-15T06:30:50.125475-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Comprei produto online e veio errado",
+        "angulo": "O que fazer e quais são os seus direitos quando a loja entrega um produto diferente do que você comprou pela internet.",
+        "por_que_agora": "Clientes reclamam de produtos trocados na Amazon após compras recentes.",
+        "noticia_ids": [
+          "695a4c7163b08f07"
+        ],
+        "noticias": [
+          {
+            "id": "695a4c7163b08f07",
+            "fonte": "Folha Mercado",
+            "titulo": "Clientes reclamam de produtos trocados na Amazon; veja o passo a passo para resolver",
+            "resumo": "A bancária Sheila Trovo, 47, aproveitou as ofertas da Black Friday em 23 de novembro para comprar um celular de R$ 4.700 à vista pelo aplicativo da Amazon. No dia seguinte, ao abrir a encomenda, diz que encontrou uma lanterna de R$ 215 no lugar do telefone. Leia mais (12/15/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/clientes-reclamam-de-produtos-trocados-na-amazon-veja-o-passo-a-passo-para-resolver.shtml",
+            "data": "2026-12-15T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Trava de gastos e os servidores públicos",
+        "angulo": "A discussão jurídica sobre a legalidade de travas de gastos com pessoal aprovadas em PEC e a possibilidade de questionamento no STF.",
+        "por_que_agora": "Servidores públicos avaliam ir ao STF contra trava de gastos aprovada em PEC.",
+        "noticia_ids": [
+          "d26d76956796b544"
+        ],
+        "noticias": [
+          {
+            "id": "d26d76956796b544",
+            "fonte": "Folha Mercado",
+            "titulo": "Servidores relatam surpresa e avaliam ir ao STF contra trava de gastos com pessoal aprovada em PEC",
+            "resumo": "As entidades que representam os servidores públicos foram pegas de surpresa a regra que limita o crescimento dos gastos com pessoal , aprovada na PEC (Proposta de Emenda à Constituição) do ajuste fiscal. O trecho foi incluído em uma emenda do senador Rogério Marinho ( PL -RN). Com a tramitação acelerada , as entidades tiveram poucos dias para reagir. Leia mais (12/15/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/servidores-relatam-surpresa-e-avaliam-ir-ao-stf-contra-trava-de-gastos-com-pessoal-aprovada-em-pec.shtml",
+            "data": "2026-12-15T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Atraso no pagamento de rescisão trabalhista",
+        "angulo": "Quais são os direitos do trabalhador e as multas devidas pela empresa quando o pagamento da rescisão do contrato de trabalho atrasa.",
+        "por_que_agora": "Dezenas de ex-funcionários de empresa de apostas denunciam atraso no pagamento de rescisões.",
+        "noticia_ids": [
+          "fafc199b759d7973"
+        ],
+        "noticias": [
+          {
+            "id": "fafc199b759d7973",
+            "fonte": "g1",
+            "titulo": "Mais de 130 ex-funcionários da PixBet denunciam atraso no pagamento de rescisões na PB",
+            "resumo": "Fachada da sede da PixBet em Campina Grande, Agreste da Paraíba Geraldo Jerônimo/TV Paraíba Ao menos 131 ex-funcionários da empresa de apostas esportivas Pixbet denunciam que não receberam o pagamento das verbas rescisórias após serem demitidos. A empresa tem sede em Campina Grande, no Agreste da Paraíba, e foi alvo da Operação Arena, da Polícia Federal, que investiga crimes de evasão de divisas e",
+            "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mais-de-130-ex-funcionarios-da-pixbet-denunciam-atraso-no-pagamento-de-rescisoes-na-pb.ghtml",
+            "data": "2026-12-15T09:17:04+00:00"
           }
         ],
         "provedor": "gemini"
