@@ -1,70 +1,4 @@
 {
-  "L20261208-183203-6f4d": {
-    "criado_em": "2026-12-08T18:32:03.065633-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Pensão por gravidez após falha em laqueadura",
-        "angulo": "Explica que o hospital pode ser condenado a pagar pensão mensal à família quando há falha de informação ou erro em procedimento de laqueadura, ajudando o leigo a entender seus direitos em caso de erro médico.",
-        "por_que_agora": "Decisão recente da 3ª Turma do STJ determinou que hospital pague pensão por bebê gestado após laqueadura.",
-        "noticia_ids": [
-          "25a0726bc011ed13"
-        ],
-        "noticias": [
-          {
-            "id": "25a0726bc011ed13",
-            "fonte": "Conjur",
-            "titulo": "STJ manda hospital pagar pensão por bebê gestado após laqueadura",
-            "resumo": "Um hospital foi condenado a pagar a uma família pensão mensal como forma de mitigar os danos causados pelas consequências da falta de informação sobre o procedimento de laqueadura feito em uma paciente. A condenação foi estabelecida pela 3ª Turma do Superior Tribunal de Justiça, que deu provimento ao recurso especial para determinar o pensionamento […] O post STJ manda hospital pagar pensão por be",
-            "link": "https://conjur.com.br/2026-dez-08/stj-manda-hospital-pagar-pensao-por-bebe-gestado-apos-laqueadura/",
-            "data": "2026-12-08T19:51:35+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Dispensa de vistoria em veículo zero km",
-        "angulo": "Esclarece as novas regras para o primeiro emplacamento de carros e motos novos, informando o cidadão sobre a dispensa de vistoria prévia.",
-        "por_que_agora": "O Detran do Ceará liberou a dispensa de vistoria para veículos zero quilômetro no primeiro emplacamento a partir de 7 de dezembro.",
-        "noticia_ids": [
-          "b5010a6bb9949758"
-        ],
-        "noticias": [
-          {
-            "id": "b5010a6bb9949758",
-            "fonte": "g1",
-            "titulo": "Carros e motos zero km são liberados de vistoria do primeiro emplacamento no Ceará",
-            "resumo": "Quem comprar um carro ou uma moto zero quilômetro no Ceará já pode fazer o primeiro emplacamento sem precisar levar o veículo para vistoria. A mudança começou a valer nesta segunda-feira (7), conforme o Departamento Estadual de Trânsito do Ceará (Detran-CE). Até então, o primeiro emplacamento exigia uma vistoria do veículo antes da liberação da placa. A dispensa vale tanto para carros quanto para ",
-            "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/08/carros-e-motos-zero-km-sao-liberados-de-vistoria-do-primeiro-emplacamento-no-ceara.ghtml",
-            "data": "2026-12-08T21:26:30+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Fim do regime de caixa no Simples Nacional",
-        "angulo": "Orienta pequenas empresas sobre o fim do regime de caixa e a apuração de dezembro, detalhando os impactos práticos para quem vende a prazo.",
-        "por_que_agora": "Publicação de resolução recente do CGSN altera regras de apuração e afeta o planejamento tributário das empresas do Simples.",
-        "noticia_ids": [
-          "63566301bce9720b"
-        ],
-        "noticias": [
-          {
-            "id": "63566301bce9720b",
-            "fonte": "Conjur",
-            "titulo": "Fim do regime de caixa e apuração de dezembro no Simples Nacional",
-            "resumo": "Imagine uma pequena distribuidora que apura o Simples Nacional pelo regime de caixa e vende mercadorias em dezembro de 2026, com pagamento em três parcelas entre fevereiro e abril de 2027. Enquanto aguarda os pagamentos, a empresa precisa honrar os compromissos com os fornecedores e manter a operação. Ocorre que, pela Resolução CGSN nº 196/2026, […] O post Fim do regime de caixa e apuração de deze",
-            "link": "https://conjur.com.br/2026-dez-08/fim-do-regime-de-caixa-e-apuracao-de-dezembro-no-simples-nacional/",
-            "data": "2026-12-08T20:24:38+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261208-231311-21ec": {
     "criado_em": "2026-12-08T23:13:11.897421-03:00",
     "pautas": [
@@ -1912,6 +1846,71 @@
             "resumo": "Fachada do Congresso Nacional Saulo Cruz/Agência Senado O Senado aprovou nesta terça-feira (15) um projeto com regras mais rígidas para corretoras e plataformas que negociam criptomoedas, como o bitcoin, no Brasil. O texto seguirá para sanção do presidente Luiz Inácio Lula da Silva (PT) antes de virar lei. A proposta inclui novas regras na lei que regulamenta a atividade das empresas de criptomoed",
             "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
             "data": "2026-12-16T04:36:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261216-063109-e41c": {
+    "criado_em": "2026-12-16T06:31:09.622154-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Calendário do IPVA 2027 no RJ",
+        "angulo": "O governo do Estado do Rio de Janeiro divulgou as datas de vencimento para o pagamento em cota única e o parcelamento do IPVA, com prazos que começam em janeiro.",
+        "por_que_agora": "O calendário oficial do IPVA 2027 foi publicado no Diário Oficial do Estado.",
+        "noticia_ids": [
+          "6b9ad1f7289dd5b8"
+        ],
+        "noticias": [
+          {
+            "id": "6b9ad1f7289dd5b8",
+            "fonte": "Folha Mercado",
+            "titulo": "Governo do RJ divulga calendário de desconto e parcelamento do IPVA 2027; veja por placa",
+            "resumo": "O governo do Rio de Janeiro publicou, no Diário Oficial desta terça-feira (15), o calendário do IPVA (Imposto sobre a Propriedade de Veículos Automotores) de 2027. Na cota única, os vencimentos começam no dia 19 de janeiro e vão até o dia 3 de fevereiro. Já para quem vai parcelar, os pagamentos seguem até 7 de abril. Leia mais (12/15/2026 - 10h35)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-do-rio-divulga-calendario-de-desconto-e-parcelamento-do-ipva-2027-veja-por-placa.shtml",
+            "data": "2026-12-15T13:35:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Doenças do trabalho e indenização milionária",
+        "angulo": "A Justiça reconheceu o direito de funcionária à indenização e pensão após desenvolver transtornos psiquiátricos relacionados às atividades profissionais.",
+        "por_que_agora": "Uma decisão recente da Justiça condenou um banco a pagar indenização milionária e pensão mensal por adoecimento ligado ao trabalho.",
+        "noticia_ids": [
+          "64aa0d0a86684642"
+        ],
+        "noticias": [
+          {
+            "id": "64aa0d0a86684642",
+            "fonte": "g1",
+            "titulo": "Bradesco é condenado a pagar R$ 1,5 milhão a bancária que desenvolveu quatro transtornos psiquiátricos",
+            "resumo": "O caso ocorreu em uma agência do Bradesco em Cubatão (SP) (IMAGEM ILUSTRATIVA) Reprodução A Justiça condenou o Bradesco a pagar R$ 1,5 milhão a uma bancária que desenvolveu quatro transtornos psiquiátricos relacionados ao trabalho. A decisão também reconheceu o direito da funcionária a uma pensão mensal equivalente a 50% da média de sua remuneração. Procurado pelo g1, o banco informou que não come",
+            "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/bradesco-e-condenado-a-pagar-r-15-milhao-a-bancaria-que-desenvolveu-quatro-transtornos-psiquiatricos.ghtml",
+            "data": "2026-12-16T09:02:54+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Reforma tributária e serviços por pessoa física",
+        "angulo": "Especialistas discutem a constitucionalidade da incidência dos novos tributos IBS e CBS sobre a prestação de serviços realizada por pessoas físicas.",
+        "por_que_agora": "Debates jurídicos apontam complexidades e possíveis ilegalidades trazidas pelas novas regras da reforma tributária na cobrança sobre profissionais autônomos.",
+        "noticia_ids": [
+          "a3f89655f248762e"
+        ],
+        "noticias": [
+          {
+            "id": "a3f89655f248762e",
+            "fonte": "Conjur",
+            "titulo": "Inconstitucionalidade na incidência de IBS e CBS sobre prestação de serviços por pessoas físicas",
+            "resumo": "A Emenda Constitucional 132/2023, embora tenha sido aprovada sob a promessa de simplificação do sistema tributário nacional, tornou-o certamente mais complexo. No plano infraconstitucional, a Lei Complementar 214/2025, ao menos em certos aspectos tratados no presente estudo, tornou o sistema tributário nacional mais injusto. Com a reforma tributária, foram instituídos: o imposto sobre bens e […] O",
+            "link": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/",
+            "data": "2026-12-16T09:02:30+00:00"
           }
         ],
         "provedor": "gemini"
