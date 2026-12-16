@@ -1,70 +1,4 @@
 {
-  "L20261209-143054-ae4b": {
-    "criado_em": "2026-12-09T14:30:54.173675-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Golpe do falso atendente e biometria",
-        "angulo": "Explicar que a entrega de biometria facial sob fraude não valida empréstimos e que o banco responde por falha na segurança ao liberar crédito sem barreiras.",
-        "por_que_agora": "Decisão recente do Judiciário reforçou que empréstimos com biometria cedida a golpistas geram dever de indenizar.",
-        "noticia_ids": [
-          "969eb5f4e0394dee"
-        ],
-        "noticias": [
-          {
-            "id": "969eb5f4e0394dee",
-            "fonte": "Conjur",
-            "titulo": "Biometria facial cedida a falso atendente não valida empréstimo bancário",
-            "resumo": "A biometria facial cedida a golpista que se passa por atendente bancário não comprova vontade consciente de contratar empréstimo. Por essa razão, a liberação de crédito vultoso, seguida de transferências atípicas sem barreira preventiva, configura falha do serviço do banco e gera dever de indenizar. Com base neste entendimento, o juiz Henrique Gomes de Barros […] O post Biometria facial cedida a f",
-            "link": "https://conjur.com.br/2026-dez-09/biometria-facial-cedida-a-falso-atendente-nao-valida-emprestimo-bancario/",
-            "data": "2026-12-09T15:19:46+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Exclusão de perfil em redes sociais",
-        "angulo": "Esclarecer que plataformas digitais não podem banir usuários definitivamente sem apresentar provas, motivação clara e direito de defesa prévio.",
-        "por_que_agora": "Entendimento recente da 3ª Turma do STJ definiu que a falta de indícios que vinculem o usuário ao conteúdo ilícito caracteriza abuso de direito.",
-        "noticia_ids": [
-          "20bb27d457aa74fe"
-        ],
-        "noticias": [
-          {
-            "id": "20bb27d457aa74fe",
-            "fonte": "Conjur",
-            "titulo": "Plataforma não pode excluir perfil sem mostrar provas e permitir defesa",
-            "resumo": "A exclusão definitiva de perfil em plataforma digital exige motivação clara, prova da infração e respeito ao contraditório. Por essa razão, mesmo sob acusação gravíssima, a falta de indícios que vinculem o usuário ao conteúdo ilícito caracteriza abuso de direito e gera dever de indenizar.. A conclusão é da 3ª Turma do Superior Tribunal de […] O post Plataforma não pode excluir perfil sem mostrar p",
-            "link": "https://conjur.com.br/2026-dez-09/plataforma-nao-pode-excluir-perfil-sem-mostrar-provas-e-permitir-defesa/",
-            "data": "2026-12-09T15:51:46+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Cancelamento fácil após o mês grátis",
-        "angulo": "Mostrar as novas regras aprovadas para obrigar empresas a facilitarem o cancelamento de serviços por assinatura com renovação automática.",
-        "por_que_agora": "A Câmara dos Deputados aprovou projeto de lei que simplifica o fim de assinaturas após o período de teste gratuito.",
-        "noticia_ids": [
-          "fc33258a9b9b617d"
-        ],
-        "noticias": [
-          {
-            "id": "fc33258a9b9b617d",
-            "fonte": "Folha Mercado",
-            "titulo": "Câmara aprova projeto que facilita cancelar assinatura depois do mês grátis",
-            "resumo": "A Câmara dos Deputados aprovou nesta terça-feira (8) um projeto de lei que obriga empresas a facilitarem o cancelamento de serviços por assinatura com renovação automática. Leia mais (12/09/2026 - 12h35)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-que-facilita-cancelar-assinatura-depois-do-mes-gratis.shtml",
-            "data": "2026-12-09T15:35:00+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261209-211926-1942": {
     "criado_em": "2026-12-09T21:19:26.247211-03:00",
     "pautas": [
@@ -1910,6 +1844,71 @@
             "resumo": "A concessão do benefício de auxílio por incapacidade temporária exige afastamento mínimo superior a 15 dias consecutivos para todos os segurados. Lapsos de incapacidade iguais ou inferiores a esse patamar não geram direito ao benefício, independentemente da categoria do segurado, à exceção das situações previstas nos parágrafos 3º, 4º e 5º do artigo 75 do […] O post Auxílio por incapacidade tempor",
             "link": "https://conjur.com.br/2026-dez-16/auxilio-por-incapacidade-temporaria-exige-afastamento-minimo-de-15-dias/",
             "data": "2026-12-16T17:44:30+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261216-201610-4792": {
+    "criado_em": "2026-12-16T20:16:10.867529-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Tentativa extrajudicial obrigatória antes de processar?",
+        "angulo": "O Superior Tribunal de Justiça começou a discutir se o consumidor deve comprovar que tentou resolver o problema diretamente com a empresa antes de entrar com uma ação judicial.",
+        "por_que_agora": "O relator propôs a exigência no julgamento do Tema 1.396 dos recursos repetitivos na Corte Especial do STJ.",
+        "noticia_ids": [
+          "6513eb81907365aa"
+        ],
+        "noticias": [
+          {
+            "id": "6513eb81907365aa",
+            "fonte": "Conjur",
+            "titulo": "Relator no STJ propõe exigir tentativa extrajudicial antes de ação de consumo",
+            "resumo": "Em regra, o consumidor precisa comprovar que tentou resolver seu problema extrajudicialmente antes de ajuizar uma ação contra o fornecedor do produto ou do serviço. Essa posição foi sugerida pelo ministro Ricardo Villas Bôas Cueva, relator do Tema 1.396 dos recursos repetitivos, que teve julgamento iniciado pela Corte Especial do Superior Tribunal de Justiça nesta […] O post Relator no STJ propõe ",
+            "link": "https://conjur.com.br/2026-dez-16/relator-no-stj-propoe-tese-que-restringe-processo-do-consumidor/",
+            "data": "2026-12-16T19:45:14+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Bancos criticam lei que pune restrição a políticos",
+        "angulo": "A Câmara aprovou projeto que pune instituições financeiras por restringirem serviços a políticos e parentes, gerando forte reação dos bancos.",
+        "por_que_agora": "O texto foi aprovado pela Câmara dos Deputados após passar pelo Senado, gerando debate sobre o combate ao crime organizado versus garantias.",
+        "noticia_ids": [
+          "abbc6851620198c6"
+        ],
+        "noticias": [
+          {
+            "id": "abbc6851620198c6",
+            "fonte": "Folha Mercado",
+            "titulo": "Bancos criticam projeto de lei que pune restrição de serviços a políticos e parentes",
+            "resumo": "Istituições financeiras criticam o projeto de lei que prevê punir bancos que restringirem serviços a políticos e parentes, aprovado pela Câmara dos Deputados nesta quarta-feira (16) , após passar no Senado na véspera. Em nota, entidades do setor dizem que o projeto de lei pode enfraquecer instrumentos de combate ao crime organizado . Em nota, a Febraban (Federação Brasileira de Bancos) disse ver \"",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bancos-criticam-projeto-de-lei-que-pune-restricao-de-servicos-a-politicos-e-parentes.shtml",
+            "data": "2026-12-16T22:28:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Ofensa sem motivação racial é crime de racismo?",
+        "angulo": "O Tribunal de Justiça de São Paulo decidiu que manifestações ofensivas e grosseiras só configuram crime de racismo se forem cometidas em razão de raça, cor, etnia ou origem.",
+        "por_que_agora": "A decisão foi proferida pela 16ª Câmara de Direito Criminal do TJ-SP em um caso de Habeas Corpus.",
+        "noticia_ids": [
+          "a48f5c1d5aeca516"
+        ],
+        "noticias": [
+          {
+            "id": "a48f5c1d5aeca516",
+            "fonte": "Conjur",
+            "titulo": "Se não for proferida por causa da raça, manifestação ofensiva não é racismo, diz TJ-SP",
+            "resumo": "Para que fique configurado o crime de racismo, a ofensa deve ser cometida em razão de raça, cor, etnia ou origem. O delito não engloba manifestações meramente grosseiras, depreciativas ou potencialmente ofensivas. Com esse entendimento, a 16ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo concedeu ordem em Habeas Corpus impetrada pela […] O post Se não for proferida por causa da ra",
+            "link": "https://conjur.com.br/2026-dez-16/manifestacao-ofensiva-mas-nao-cometida-em-razao-de-raca/",
+            "data": "2026-12-16T21:39:33+00:00"
           }
         ],
         "provedor": "gemini"
