@@ -1,70 +1,4 @@
 {
-  "L20261208-143056-ec0d": {
-    "criado_em": "2026-12-08T14:30:56.718028-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Disparo acidental da polícia e o direito de indenização",
-        "angulo": "O Estado responde de forma objetiva por mortes em ações policiais, mesmo que o disparo tenha sido acidental.",
-        "por_que_agora": "Decisão recente da Justiça de São Paulo reforçou o dever de indenizar a família de vítima atingida por tiro acidental.",
-        "noticia_ids": [
-          "9d49c9e91885c0c5"
-        ],
-        "noticias": [
-          {
-            "id": "9d49c9e91885c0c5",
-            "fonte": "Conjur",
-            "titulo": "Disparo acidental não afasta dever de indenizar família de morto pela polícia",
-            "resumo": "A responsabilidade objetiva do Estado por mortes em ações policiais é configurada mesmo que o tiro tenha sido acidental. O fato de o disparo ter sido indesejado não descaracteriza a situação como fortuito interno. Com base neste entendimento, o juiz Bruno Nascimento Troccoli, da 3ª Vara da Fazenda Pública da Comarca de Santos (SP), condenou […] O post Disparo acidental não afasta dever de indeniza",
-            "link": "https://conjur.com.br/2026-dez-08/disparo-acidental-nao-afasta-dever-de-indenizar-familia-de-morto-pela-policia/",
-            "data": "2026-12-08T15:20:21+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Prisão preventiva automática após PEC da Segurança",
-        "angulo": "Discussão jurídica sobre a nova Emenda Constitucional que autoriza a lei a restringir a liberdade de integrantes de facções.",
-        "por_que_agora": "A promulgação da EC 142 gerou intenso debate entre juristas sobre os limites da prisão preventiva e a presunção de inocência.",
-        "noticia_ids": [
-          "485333e1db0f3e79"
-        ],
-        "noticias": [
-          {
-            "id": "485333e1db0f3e79",
-            "fonte": "Conjur",
-            "titulo": "Prisão preventiva ‘automática’ (?) após a PEC da Segurança Pública",
-            "resumo": "O Congresso promulgou, no último dia 3 de dezembro, a Emenda Constitucional nº 142, originada da PEC 18/2025, conhecida como PEC da Segurança Pública. Entre as inúmeras matérias tratadas, encontra-se a autorização para que a lei restrinja ou vede a liberdade provisória de integrantes de facções e milícias. No mesmo sentido, a Lei 15.358/2026 — […] O post Prisão preventiva ‘automática’ (?) após a P",
-            "link": "https://conjur.com.br/2026-dez-08/prisao-preventiva-automatica-apos-a-pec-da-seguranca-publica/",
-            "data": "2026-12-08T16:22:06+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Contribuição para o INSS no mês do auxílio-doença",
-        "angulo": "O segurado tem direito a ter computada a contribuição feita no mês anterior ou parcial ao benefício por incapacidade, sem perda total do valor.",
-        "por_que_agora": "Entendimento recente do STJ esclareceu como o INSS deve lidar com o recolhimento em períodos concomitantes.",
-        "noticia_ids": [
-          "fb2b5d72ef1e9ab7"
-        ],
-        "noticias": [
-          {
-            "id": "fb2b5d72ef1e9ab7",
-            "fonte": "Conjur",
-            "titulo": "INSS deve computar contribuição no mês anterior a auxílio-doença",
-            "resumo": "Quando um segurado passa a receber benefício por incapacidade, a sua contribuição facultativa deixa de ser computada, a fim de evitar a contagem duplicada do mesmo período para fins previdenciários. Isso não significa, porém, que uma a contribuição recolhida possa ser integralmente descartada quando a concomitância ocorre apenas em uma parte do mês. Com esse […] O post INSS deve computar contribui",
-            "link": "https://conjur.com.br/2026-dez-08/inss-nao-pode-descartar-mes-inteiro-de-contribuicao-por-auxilio-doenca-em-parte-do-periodo/",
-            "data": "2026-12-08T13:40:04+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261208-183203-6f4d": {
     "criado_em": "2026-12-08T18:32:03.065633-03:00",
     "pautas": [
@@ -1904,6 +1838,80 @@
             "resumo": "Por unanimidade, a 1ª Turma do Supremo Tribunal Federal decidiu que não é obrigatório incluir a União como ré em ações judiciais que pedem cirurgias e procedimentos médicos pelo Sistema Único de Saúde (SUS). Na sessão desta terça-feira (15/12), o colegiado analisou três reclamações apresentadas pelo estado do Rio Grande do Sul, condenado a custear […] O post União não precisa ser incluída em ações",
             "link": "https://conjur.com.br/2026-dez-15/uniao-nao-precisa-ser-incluida-em-acoes-judiciais-que-pedem-cirurgias-pelo-sus/",
             "data": "2026-12-15T23:52:02+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261216-044904-7706": {
+    "criado_em": "2026-12-16T04:49:04.280726-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Atualização do contrato doméstico",
+        "angulo": "Explica a obrigação do empregador doméstico de atualizar os dados contratuais e a jornada no eSocial devido às novas regras trabalhistas.",
+        "por_que_agora": "O prazo e a exigência de atualização no eSocial para empregadores domésticos acompanham a entrada em vigor da nova jornada de trabalho.",
+        "noticia_ids": [
+          "89887f8225fae1a6"
+        ],
+        "noticias": [
+          {
+            "id": "89887f8225fae1a6",
+            "fonte": "Folha Mercado",
+            "titulo": "Empregador doméstico terá que atualizar contrato com a nova jornada 5x2; entenda",
+            "resumo": "Os empregadores domésticos precisam atualizar o cadastro de seus funcionários no eSocial até 15 de janeiro de 2027 para se adequar ao fim da escala 6x1 , que entra em vigor nesta quarta-feira (16) . Leia mais (12/16/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/empregador-domestico-tera-que-atualizar-contrato-com-a-nova-jornada-5x2-entenda.shtml",
+            "data": "2026-12-16T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Regras nas praias de verão",
+        "angulo": "Esclarece o que prefeituras municipais podem proibir legalmente na faixa de areia, como churrascos, animais e som alto, com base na legislação local.",
+        "por_que_agora": "Com a chegada da temporada de verão, prefeituras litorâneas passam a fiscalizar e aplicar multas pesadas para quem descumpre as normas das praias.",
+        "noticia_ids": [
+          "b871988fb7a4f425",
+          "9e323013cb638a94"
+        ],
+        "noticias": [
+          {
+            "id": "b871988fb7a4f425",
+            "fonte": "g1",
+            "titulo": "Tendas, música alta e cães: saiba o que é proibido nas praias de Ubatuba durante o verão",
+            "resumo": "Praia Grande, em Ubatuba (SP) Reprodução/EPTV Com a chegada da temporada de verão, a Prefeitura de Ubatuba divulgou as principais regras para moradores e turistas que frequentam as praias e os espaços públicos da cidade. Entre as restrições estão a proibição de tendas e gazebos, churrascos e camping na faixa de areia, além da presença de cães nas praias. Também há regras para o uso de equipamentos",
+            "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/tendas-musica-alta-e-caes-saiba-o-que-e-proibido-nas-praias-de-ubatuba-durante-o-verao.ghtml",
+            "data": "2026-12-16T07:30:00+00:00"
+          },
+          {
+            "id": "9e323013cb638a94",
+            "fonte": "g1",
+            "titulo": "Caixa de som, animais e churrasco: veja o que é proibido nas praias de Caraguatatuba; multas chegam a R$ 3,6 mil",
+            "resumo": "Praia Martim de Sá, em Caraguatatuba Bruna Capasciutti/TV Vanguarda Quem vai aproveitar as praias de Caraguatatuba, no Litoral Norte de SP, durante a temporada de verão precisa ficar atento às regras para o uso da faixa de areia. Isso porque a legislação municipal proíbe algumas práticas comuns entre os banhistas, como levar animais, usar caixas de som, fazer churrasco e montar barracas para acamp",
+            "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/caixa-de-som-animais-e-churrasco-veja-o-que-e-proibido-nas-praias-de-caraguatatuba-multas-chegam-a-r-36-mil.ghtml",
+            "data": "2026-12-16T07:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "FUNDAMENTAIS",
+        "titulo": "Regras mais rígidas para criptomoedas",
+        "angulo": "Explica como o projeto aprovado no Senado altera a regulação das corretoras e plataformas que negociam moedas digitais no Brasil.",
+        "por_que_agora": "O Senado aprovou novas regras de controle para o mercado de criptomoedas, que seguem agora para sanção presidencial.",
+        "noticia_ids": [
+          "55957a032ee39673"
+        ],
+        "noticias": [
+          {
+            "id": "55957a032ee39673",
+            "fonte": "g1 Economia",
+            "titulo": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
+            "resumo": "Fachada do Congresso Nacional Saulo Cruz/Agência Senado O Senado aprovou nesta terça-feira (15) um projeto com regras mais rígidas para corretoras e plataformas que negociam criptomoedas, como o bitcoin, no Brasil. O texto seguirá para sanção do presidente Luiz Inácio Lula da Silva (PT) antes de virar lei. A proposta inclui novas regras na lei que regulamenta a atividade das empresas de criptomoed",
+            "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+            "data": "2026-12-16T04:36:56+00:00"
           }
         ],
         "provedor": "gemini"
