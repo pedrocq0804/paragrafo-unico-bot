@@ -1,0 +1,51 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ analisa",
+      "titulo": "Auxílio-acidente por lesão ao cometer crime",
+      "destaque": "crime",
+      "subtitulo": "A Justiça discute se o INSS deve pagar benefício a quem se machuca na prática de atos ilícitos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que está em discussão",
+      "corpo": "O Superior Tribunal de Justiça começou a julgar se o segurado que sofreu lesão durante a tentativa de praticar um crime tem direito ao auxílio-acidente pago pelo INSS."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O andamento do caso",
+      "corpo": "Segundo a notícia, o julgamento na Primeira Turma teve início nesta semana. O relator, ministro Gurgel de Faria, votou por afastar a obrigação do INSS de pagar o benefício nesse caso."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Julgamento em andamento",
+      "corpo": "Como o tema é inédito no tribunal, a análise foi interrompida após pedido de vista da ministra Regina Helena Costa. Ainda não há uma decisão definitiva sobre o assunto."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Acompanhe o andamento de decisões dos tribunais superiores",
+        "Consulte um profissional para dúvidas sobre benefícios do INSS"
+      ],
+      "cta": "Compartilhe este post para informar outras pessoas."
+    }
+  ],
+  "legenda": "O Superior Tribunal de Justiça começou a debater um tema inédito nesta semana: a concessão de auxílio-acidente do INSS para quem se machuca enquanto tenta cometer um crime. O julgamento na Primeira Turma teve voto do relator contra o pagamento, mas foi interrompido por pedido de vista. O caso ainda será retomado para definição. Conteúdo informativo. Não substitui consulta a um advogado. #INSS #DireitoPrevidenciário #STJ #Benefícios #Justiça",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-16/stj-analisa-se-cabe-auxilio-por-lesao-ao-explodir-caixa-eletronico/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "A revisão jurídica automática não rodou (O carrossel precisa começar por uma capa.): confira tudo com atenção redobrada.",
+    "Verificar o número exato do Recurso Especial em julgamento",
+    "Confirmar a data exata da sessão de julgamento na Primeira Turma do STJ"
+  ],
+  "revisao": [],
+  "veredito": "sem_revisao",
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

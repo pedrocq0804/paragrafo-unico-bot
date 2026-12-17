@@ -2296,5 +2296,26 @@
     "msg_id": 1148,
     "publicar_em": "2026-12-23T11:30:00-03:00",
     "aprovado_em": "2026-12-17T14:33:33.972962-03:00"
+  },
+  "P20261217-143556-4259": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:36:42.736995-03:00",
+    "lote": "L20261217-063057-5eb0",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Auxílio-acidente do INSS é devido por lesão sofrida ao cometer crime?"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "O Superior Tribunal de Justiça começou a debater um tema inédito nesta semana: a concessão de auxílio-acidente do INSS para quem se machuca enquanto tenta cometer um crime. O julgamento na Primeira Turma teve voto do relator contra o pagamento, mas foi interrompido por pedido de vista. O caso ainda será retomado para definição. Conteúdo informativo. Não substitui consulta a um advogado. #INSS #DireitoPrevidenciário #STJ #Benefícios #Justiça",
+    "imagens": [
+      "publicacoes/P20261217-143556-4259/slide01.png",
+      "publicacoes/P20261217-143556-4259/slide02.png",
+      "publicacoes/P20261217-143556-4259/slide03.png",
+      "publicacoes/P20261217-143556-4259/slide04.png",
+      "publicacoes/P20261217-143556-4259/slide05.png"
+    ],
+    "story": "publicacoes/P20261217-143556-4259/story.png",
+    "msg_id": 1157
   }
 }
