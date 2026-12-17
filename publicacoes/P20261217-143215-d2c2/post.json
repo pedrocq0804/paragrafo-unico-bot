@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ VAI JULGAR",
+      "titulo": "Plano de saúde deve pagar o sensor de glicose?",
+      "destaque": "sensor de glicose",
+      "subtitulo": "O Superior Tribunal de Justiça vai definir essa regra para os diabéticos tipo 1."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que está em jogo",
+      "corpo": "A Segunda Seção do Superior Tribunal de Justiça vai julgar se os planos de saúde são obrigados a fornecer o sensor de glicose e outros insumos para o controle do diabetes tipo 1, quando houver prescrição médica."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O regime da relevância",
+      "corpo": "O tribunal afetou o tema ao regime da relevância em sessão virtual encerrada em 16 de dezembro de 2026. Isso significa que a futura decisão servirá como orientação obrigatória para os demais tribunais do país."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que vale agora",
+      "corpo": "Como o julgamento ainda não foi concluído, não existe uma regra definitiva e obrigatória para todos os planos de saúde. Cada caso continua dependendo de análise individual na Justiça."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Acompanhe o andamento do processo no STJ",
+        "Consulte um profissional para avaliar o seu caso",
+        "Guarde a prescrição médica e o pedido negado"
+      ],
+      "cta": "Salve este post para acompanhar a decisão quando ela sair."
+    }
+  ],
+  "legenda": "O Superior Tribunal de Justiça vai definir se os planos de saúde são obrigados a pagar por sensores de glicose e insumos para diabéticos tipo 1. A Segunda Seção afetou a questão ao regime da relevância em decisão desta semana, o que significa que o entendimento final valerá para todo o país. Conteúdo informativo. #PlanoDeSaúde #STJ",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-17/stj-julga-se-plano-de-saude-deve-pagar-sensor-de-glicose-a-diabeticos/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo no STJ e a relatoria do caso para maior precisão jurídica."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1: alterado o kicker de 'STJ DECIDIU' para 'STJ VAI JULGAR', pois o tribunal ainda não concluiu o julgamento (regras 9 e 18).",
+    "Slide 2: ajustado o texto para refletir que o STJ 'vai julgar' e incluída a exigência de prescrição médica conforme a notícia.",
+    "Quadro: alterado de POLEMICA para SEU_DIREITO, pois trata-se de afetação de tema para julgamento futuro, sem controvérsia consolidada ainda (regra 20).",
+    "Legenda: removidos termos opinativos e ajustada para refletir corretamente o estágio atual do processo."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
