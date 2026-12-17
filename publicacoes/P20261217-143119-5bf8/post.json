@@ -1,0 +1,54 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: O título foi corrigido para 'Renegociação não zera o prazo' para refletir corretamente o sentido da tese do STJ, pois o original afirmava falsamente que zera.",
+    "Slide 5: Reorganizado para vir antes da conclusão, detalhando a regra de aplicação para fundos de pensão.",
+    "Slide 6: Removido o slide final duplicado e genérico, mantendo apenas um bloco de passos práticos coeso."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ fixou tese",
+      "titulo": "Prazo para revisar empréstimo previdenciário",
+      "destaque": "empréstimo previdenciário",
+      "subtitulo": "Saiba quando começa a contagem do prazo para contratos de previdência complementar."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que decidiu o STJ",
+      "corpo": "A Segunda Seção do Superior Tribunal de Justiça definiu que o prazo para pedir a revisão de cláusulas abusivas começa na data de assinatura do contrato original."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Entidade fechada",
+      "corpo": "A regra vale especificamente para os contratos de empréstimo celebrados com entidades fechadas de previdência complementar, conhecidas como fundos de pensão."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Renegociação não zera o prazo",
+      "corpo": "Segundo a tese vinculante do Tema 1.471, a simples renegociação ou repactuação da dívida ao longo do tempo não reinicia e nem renova a contagem desse prazo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Verifique a data exata da assinatura do contrato original",
+        "Consulte um advogado especializado para analisar o caso"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "O Superior Tribunal de Justiça definiu uma regra importante para quem tem empréstimo com fundo de pensão. No julgamento do Tema 1.471, a Segunda Seção fixou que o prazo para pedir a revisão de cláusulas abusivas começa na data de assinatura do contrato original. Isso significa que renegociações posteriores da dívida não reiniciam a contagem desse prazo. Conteúdo informativo. #DireitoCivil #STJ",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-17/prazo-para-revisar-emprestimo-previdenciario-comeca-com-o-contrato/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número exato do acórdão e o nome do relator do Tema 1.471 do STJ, dados que não constavam integralmente na notícia.",
+    "Conferir o prazo prescricional específico aplicável citado no voto condutor do acórdão."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
