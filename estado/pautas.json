@@ -1,59 +1,4 @@
 {
-  "L20261210-143055-ec0a": {
-    "criado_em": "2026-12-10T14:30:55.225463-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Dia Internacional dos Direitos Humanos",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prazo para processar por abuso na infância",
-        "angulo": "Explica que vítimas de crimes sexuais na infância ou adolescência agora têm até 20 anos, contados a partir dos 18 anos de idade, para pedir reparação financeira na Justiça.",
-        "por_que_agora": "Foi publicada no Diário Oficial da União a Lei 15.579, de 2026, que alterou o Código Civil para estender esse prazo.",
-        "noticia_ids": [
-          "6bb4a2684a75129a"
-        ],
-        "noticias": [
-          {
-            "id": "6bb4a2684a75129a",
-            "fonte": "Agência Senado",
-            "titulo": "Lei estende para 20 anos prazo de reparação civil para abuso sexual",
-            "resumo": "Pessoas que sofreram crimes contra a dignidade sexual durante a infância ou a adolescência terão 20 anos, a partir dos 18 anos de idade, para pedir reparação financeira pelos danos sofridos. A medida está prevista em lei publicada no Diário Oficial da União nesta quinta-feira (10). A Lei 15.579, de 2026, altera o Código Civil, que estabelecia prazo de três anos para o ajuizamento de ação de repara",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/lei-estende-para-20-anos-prazo-de-reparacao-civil-para-abuso-sexual",
-            "data": "2026-12-10T14:46:45+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Milhas aéreas vão para herdeiros?",
-        "angulo": "Esclarece que as milhas acumuladas em programas de fidelidade integram o patrimônio do titular e podem ser transmitidas aos herdeiros após o falecimento.",
-        "por_que_agora": "A Terceira Turma do Superior Tribunal de Justiça (STJ) confirmou esse entendimento ao julgar um caso envolvendo companhia aérea.",
-        "noticia_ids": [
-          "8723136d759a7252"
-        ],
-        "noticias": [
-          {
-            "id": "8723136d759a7252",
-            "fonte": "Conjur",
-            "titulo": "STJ valida transmissão de milhas aéreas aos herdeiros do titular",
-            "resumo": "As milhas aéreas acumuladas em programa de fidelidade, quando têm valor econômico, integram o patrimônio do titular e são transmitidas aos herdeiros com a sua morte. Com esse entendimento, a 3ª Turma do Superior Tribunal de Justiça, por unanimidade, negou o recurso de uma companhia aérea e manteve a decisão que declarou nulas as disposições […] O post STJ valida transmissão de milhas aéreas aos he",
-            "link": "https://conjur.com.br/2026-dez-10/stj-valida-transmissao-de-milhas-aereas-aos-herdeiros-do-titular/",
-            "data": "2026-12-10T13:14:31+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261210-235058-d3c2": {
     "criado_em": "2026-12-10T23:50:58.350547-03:00",
     "pautas": [
@@ -1948,6 +1893,71 @@
             "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei 2730/2023 que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. Na prática, a medida proíbe que essas instituições recusem a abertura de contas e liberação de crédito a políticos e integrantes do Judiciário, Ministério Público, dirigentes políticos, entre outros. […] O post ",
             "link": "https://conjur.com.br/2026-dez-17/camara-aprova-projeto-que-proibe-bancos-de-nao-abrirem-conta-a-politicos/",
             "data": "2026-12-17T16:35:16+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261217-175121-4761": {
+    "criado_em": "2026-12-17T17:51:21.914264-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prêmios de loteria entram na partilha do divórcio?",
+        "angulo": "Explicar como o regime de bens do casal define se um prêmio de loteria ganho durante o casamento deve ser dividido com o ex-cônjuge.",
+        "por_que_agora": "Análise jurídica recente sobre a comunicabilidade de prêmios no Direito das Famílias.",
+        "noticia_ids": [
+          "92d5dbec9497e1ea"
+        ],
+        "noticias": [
+          {
+            "id": "92d5dbec9497e1ea",
+            "fonte": "Conjur",
+            "titulo": "A comunicabilidade dos prêmios lotéricos no Direito das Famílias",
+            "resumo": "A disciplina dos regimes de bens no Direito brasileiro se encontra assentada em diferentes critérios de atribuição de direitos patrimoniais aos cônjuges. No regime da comunhão parcial de bens, por exemplo, a aquisição onerosa de um bem na constância do casamento, ainda que levada a efeito por apenas um dos cônjuges, dá azo, em regra, […] O post A comunicabilidade dos prêmios lotéricos no Direito d",
+            "link": "https://conjur.com.br/2026-dez-17/a-comunicabilidade-dos-premios-lotericos-no-direito-das-familias/",
+            "data": "2026-12-17T20:19:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Morte do autor no meio do processo trabalhista muda a pensão?",
+        "angulo": "Esclarecer que, se o autor de uma ação morre antes do fim do processo e a empresa descobre depois, os pagamentos mensais de pensão devem ser limitados apenas até a data do óbito.",
+        "por_que_agora": "Decisão recente do Conjur sobre limites de pensão e prova nova de óbito.",
+        "noticia_ids": [
+          "451f3d6833d9c9d3"
+        ],
+        "noticias": [
+          {
+            "id": "451f3d6833d9c9d3",
+            "fonte": "Conjur",
+            "titulo": "Morte ignorada pela empresa durante o processo justifica limitação da pensão",
+            "resumo": "Se na fase de execução da sentença uma empresa descobre que o trabalhador havia morrido antes da decisão do juízo, é possível que a sentença seja parcialmente rescindida e os lucros cessantes (pensão) devidos ao autor sejam limitados à data de sua morte. A certidão de óbito constitui uma prova nova, já existente antes do […] O post Morte ignorada pela empresa durante o processo justifica limitação",
+            "link": "https://conjur.com.br/2026-dez-17/desconhecer-morte-de-funcionario-em-processo-gera-limitacao-da-pensao/",
+            "data": "2026-12-17T19:02:52+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Usar créditos antigos de PIS e Cofins para pagar a nova CBS",
+        "angulo": "Mostrar a proibição impuesta pela Receita Federal para empresas que querem usar créditos judiciais antigos de PIS e Cofins para quitar o novo tributo CBS.",
+        "por_que_agora": "Publicação recente do Parecer Cosit 23/2026 da Receita Federal.",
+        "noticia_ids": [
+          "cc6ee637855d8afe"
+        ],
+        "noticias": [
+          {
+            "id": "cc6ee637855d8afe",
+            "fonte": "Conjur",
+            "titulo": "Receita veda uso de créditos judiciais de PIS e Cofins para quitar CBS",
+            "resumo": "As empresas que possuem créditos decorrentes do pagamento indevido de PIS e Cofins não podem utilizá-los para quitar débitos da Contribuição sobre Bens e Serviços (CBS), ainda que os valores tenham sido reconhecidos judicialmente. Este é o entendimento da Receita Federal, firmado no Parecer Cosit 23/2026, divulgado nesta quarta-feira (16/12). De acordo com a Receita, […] O post Receita veda uso de",
+            "link": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/",
+            "data": "2026-12-17T17:34:39+00:00"
           }
         ],
         "provedor": "gemini"
