@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "10 dias",
+      "titulo": "O prazo limite para receber a rescisão de trabalho",
+      "destaque": "rescisão",
+      "subtitulo": "Entenda quais são os seus direitos e as multas devidas em caso de atraso pelo empregador."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O prazo da lei",
+      "corpo": "Segundo a CLT, o pagamento das verbas rescisórias deve ser feito até o décimo dia contado da data do término do contrato, quando o aviso prévio for indenizado, ou até o décimo dia útil após o fim do aviso, quando trabalhado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A multa por atraso",
+      "corpo": "Se a empresa não pagar a rescisão dentro do prazo legal, o empregador deve pagar uma multa equivalente ao valor do salário do trabalhador, salvo se ficar comprovado que o atraso ocorreu por culpa do ex-funcionário."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique a data de baixa na sua carteira de trabalho digital",
+        "Reúna os documentos e o termo de rescisão",
+        "Busque orientação jurídica especializada para cobrar os valores"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "O atraso no pagamento das verbas rescisórias gera direito a multa para o trabalhador. A regra vale para o término do contrato, respeitando os prazos previstos na legislação trabalhista.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#direitodotrabalho #rescisao",
+  "fontes": [
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mais-de-130-ex-funcionarios-da-pixbet-denunciam-atraso-no-pagamento-de-rescisoes-na-pb.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir se o artigo 477 da CLT permanece inalterado quanto ao prazo e à multa por atraso.",
+    "Verificar se há convenção coletiva aplicável que estabeleça prazos ou penalidades específicas para a categoria."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: corrigido o prazo do art. 477 da CLT para diferenciar aviso prévio trabalhado (10 dias úteis) e indenizado (10 dias corridos), garantindo precisão jurídica.",
+    "Slide 4: corrigido o item 'Reúne' para 'Reúna' (ortografia) e 'Procure' para 'Busque' para evitar tom imperativo de contratação.",
+    "Legenda: removido um emoji para respeitar o limite máximo de 2 emojis."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

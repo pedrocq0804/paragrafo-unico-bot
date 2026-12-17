@@ -1,0 +1,54 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ",
+      "titulo": "WhatsApp e prisão por pensão",
+      "destaque": "WhatsApp",
+      "subtitulo": "Entenda quando a intimação por aplicativo não vale para prender devedor."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisão recente",
+      "corpo": "A Quarta Turma do Superior Tribunal de Justiça definiu que a intimação para cobrança de pensão não pode ser feita apenas por WhatsApp quando o objetivo for a prisão civil."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra da intimação",
+      "corpo": "Para que alguém possa ser preso por dever pensão, a lei exige que a pessoa seja intimada pessoalmente de forma oficial, garantindo que ela recebeu o aviso de fato."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuidados essenciais",
+      "itens": [
+        "Aviso por aplicativo isolado não basta para prisão",
+        "A cobrança de pensão exige regras formais rígidas",
+        "A lei protege o direito à defesa antes de medidas extremas"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Acompanhe processos com ajuda jurídica",
+        "Verifique sempre as intimações oficiais",
+        "Salve este post para não esquecer"
+      ],
+      "cta": "Compartilhe para informar mais pessoas."
+    }
+  ],
+  "legenda": "A Justiça tem limites claros para o uso de tecnologia em cobranças sensíveis. A Quarta Turma do Superior Tribunal de Justiça decidiu que enviar mensagem por aplicativo não substitui a intimação oficial exigida por lei quando se fala em prisão civil por dívida de pensão alimentícia. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDeFamilia #STJ #PensaoAlimenticia #ParagrafoUnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-15/intimacao-por-whatsapp-nao-autoriza-prisao-por-divida-de-pensao/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo do Habeas Corpus julgado pela 4ª Turma do STJ e a data exata do acórdão relatado pelo ministro Raul."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

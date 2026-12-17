@@ -2343,7 +2343,7 @@
     "aprovado_em": "2026-12-17T14:43:25.418718-03:00"
   },
   "P20261217-144412-f0c4": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-17T14:44:14.271452-03:00",
     "lote": "L20261216-143047-6fc8",
     "indice": 1,
@@ -2361,10 +2361,12 @@
       "publicacoes/P20261217-144412-f0c4/slide05.png"
     ],
     "story": "publicacoes/P20261217-144412-f0c4/story.png",
-    "msg_id": 1174
+    "msg_id": 1174,
+    "publicar_em": "2026-12-25T11:30:00-03:00",
+    "aprovado_em": "2026-12-17T14:47:56.617947-03:00"
   },
   "P20261217-144455-c65d": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-17T14:45:40.231304-03:00",
     "lote": "L20261216-163631-2c42",
     "indice": 1,
@@ -2382,10 +2384,12 @@
       "publicacoes/P20261217-144455-c65d/slide05.png"
     ],
     "story": "publicacoes/P20261217-144455-c65d/story.png",
-    "msg_id": 1182
+    "msg_id": 1182,
+    "publicar_em": "2026-12-24T19:30:00-03:00",
+    "aprovado_em": "2026-12-17T14:47:58.155346-03:00"
   },
   "P20261217-144557-c35f": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-17T14:45:59.577795-03:00",
     "lote": "L20261216-063109-e41c",
     "indice": 2,
@@ -2403,10 +2407,12 @@
       "publicacoes/P20261217-144557-c35f/slide05.png"
     ],
     "story": "publicacoes/P20261217-144557-c35f/story.png",
-    "msg_id": 1190
+    "msg_id": 1190,
+    "publicar_em": "2026-12-25T19:30:00-03:00",
+    "aprovado_em": "2026-12-17T14:47:59.669071-03:00"
   },
   "P20261217-144625-012e": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-17T14:46:27.134607-03:00",
     "lote": "L20261216-044904-7706",
     "indice": 2,
@@ -2423,10 +2429,12 @@
       "publicacoes/P20261217-144625-012e/slide04.png"
     ],
     "story": "publicacoes/P20261217-144625-012e/story.png",
-    "msg_id": 1197
+    "msg_id": 1197,
+    "publicar_em": "2026-12-26T11:30:00-03:00",
+    "aprovado_em": "2026-12-17T14:48:01.125359-03:00"
   },
   "P20261217-144648-bc82": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-17T14:46:50.054441-03:00",
     "lote": "L20261216-013031-b15e",
     "indice": 1,
@@ -2443,6 +2451,69 @@
       "publicacoes/P20261217-144648-bc82/slide04.png"
     ],
     "story": "publicacoes/P20261217-144648-bc82/story.png",
-    "msg_id": 1204
+    "msg_id": 1204,
+    "publicar_em": "2026-12-26T19:30:00-03:00",
+    "aprovado_em": "2026-12-17T14:48:02.733112-03:00"
+  },
+  "P20261217-144705-67ab": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:47:06.764181-03:00",
+    "lote": "L20261215-143100-0585",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Presença em audiência sana falta de assinatura?"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Uma falha na assinatura da procuração pode ser resolvida com a presença do advogado na audiência. A 2ª Turma do Tribunal Superior do Trabalho definiu que o comparecimento supre essa irregularidade formal. Conteúdo informativo. ⚖️\n\n#DireitoDoTrabalho #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261217-144705-67ab/slide01.png",
+      "publicacoes/P20261217-144705-67ab/slide02.png",
+      "publicacoes/P20261217-144705-67ab/slide03.png",
+      "publicacoes/P20261217-144705-67ab/slide04.png"
+    ],
+    "story": "publicacoes/P20261217-144705-67ab/story.png",
+    "msg_id": 1211
+  },
+  "P20261217-144735-d053": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:47:36.840181-03:00",
+    "lote": "L20261215-100506-c14a",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Prisão por pensão e WhatsApp"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A Justiça tem limites claros para o uso de tecnologia em cobranças sensíveis. A Quarta Turma do Superior Tribunal de Justiça decidiu que enviar mensagem por aplicativo não substitui a intimação oficial exigida por lei quando se fala em prisão civil por dívida de pensão alimentícia. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDeFamilia #STJ #PensaoAlimenticia #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261217-144735-d053/slide01.png",
+      "publicacoes/P20261217-144735-d053/slide02.png",
+      "publicacoes/P20261217-144735-d053/slide03.png",
+      "publicacoes/P20261217-144735-d053/slide04.png",
+      "publicacoes/P20261217-144735-d053/slide05.png"
+    ],
+    "story": "publicacoes/P20261217-144735-d053/story.png",
+    "msg_id": 1219
+  },
+  "P20261217-144750-75f7": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:47:52.656191-03:00",
+    "lote": "L20261215-063050-59bd",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Atraso no pagamento de rescisão trabalhista"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O atraso no pagamento das verbas rescisórias gera direito a multa para o trabalhador. A regra vale para o término do contrato, respeitando os prazos previstos na legislação trabalhista.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#direitodotrabalho #rescisao",
+    "imagens": [
+      "publicacoes/P20261217-144750-75f7/slide01.png",
+      "publicacoes/P20261217-144750-75f7/slide02.png",
+      "publicacoes/P20261217-144750-75f7/slide03.png",
+      "publicacoes/P20261217-144750-75f7/slide04.png"
+    ],
+    "story": "publicacoes/P20261217-144750-75f7/story.png",
+    "msg_id": 1226
   }
 }

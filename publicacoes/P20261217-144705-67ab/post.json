@@ -1,0 +1,50 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Adicionados os dados completos da decisão conforme as regras (Tribunal Superior do Trabalho, 2ª Turma, em 15 de dezembro de 2026), pois a regra 8 exige identificação precisa do órgão julgador e data presentes no material.",
+    "Slide 4: O item prático vago foi substituído por uma orientação concreta e direta sobre o acompanhamento processual.",
+    "Legenda: Removidas hashtags repetidas e ajustado o texto para refletir exatamente os fatos da notícia sem extrapolar.",
+    "Pontos a verificar: Mantida a checagem do número do processo no acórdão."
+  ],
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TST",
+      "titulo": "Irregularidade na procuração pode ser superada?",
+      "destaque": "superada",
+      "subtitulo": "Entenda quando a presença em audiência resolve falhas no documento."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra",
+      "corpo": "Para que um advogado atue em juízo, a regra geral exige a apresentação de procuração com assinatura válida que comprove os poderes dados pelo cliente."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisão do TST",
+      "corpo": "Segundo julgamento da 2ª Turma do Tribunal Superior do Trabalho divulgado em 15 de dezembro de 2026, comparecer à audiência supre a ausência de assinatura válida."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer na prática",
+      "itens": [
+        "Confira a regularidade dos documentos antes dos prazos processuais.",
+        "Acompanhe o andamento do processo e as decisões do tribunal."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Uma falha na assinatura da procuração pode ser resolvida com a presença do advogado na audiência. A 2ª Turma do Tribunal Superior do Trabalho definiu que o comparecimento supre essa irregularidade formal. Conteúdo informativo. ⚖️\n\n#DireitoDoTrabalho #ParagrafoUnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-15/presenca-de-advogado-a-audiencia-supera-falha-na-assinatura-da-procuracao/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo julgado pela 2ª Turma do TST no acórdão de 15/12/2026.",
+    "Verificar se há exigências específicas de outras turmas do TST sobre o mesmo tema."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
