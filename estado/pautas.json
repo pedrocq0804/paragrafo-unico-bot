@@ -1,60 +1,4 @@
 {
-  "L20261210-063045-cb78": {
-    "criado_em": "2026-12-10T06:30:45.936426-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Dia Internacional dos Direitos Humanos",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Comprei e não recebi: o que fazer?",
-        "angulo": "A explicação jurídica sobre o direito de receber de volta o valor pago atualizado e pedir indenização por danos morais quando a compra pela internet não é entregue.",
-        "por_que_agora": "Decisão recente da Justiça de São Paulo condenou vendedor a devolver dinheiro e pagar danos morais após golpe em compra pela internet.",
-        "noticia_ids": [
-          "ba99558cfb016b3f"
-        ],
-        "noticias": [
-          {
-            "id": "ba99558cfb016b3f",
-            "fonte": "g1",
-            "titulo": "Justiça condena vendedor a devolver R$ 18 mil e pagar indenização a casal que não recebeu carro",
-            "resumo": "Casal comprou carro em Registro (SP) por R$ 18 mil mas não recebeu veículo Arquivo Pessoal A Justiça de São Paulo condenou um vendedor a devolver R$ 18 mil e pagar R$ 10 mil por danos morais a um casal que não recebeu um carro comprado em Registro, no interior de São Paulo. Segundo a sentença, o valor foi pago via Pix, em duas transferências, de R$ 10 mil e R$ 8 mil, mas o veículo nunca foi entreg",
-            "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/justica-condena-vendedor-a-devolver-r-18-mil-e-pagar-indenizacao-a-casal-que-nao-recebeu-carro.ghtml",
-            "data": "2026-12-10T08:53:30+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Reajuste do INSS em 2027",
-        "angulo": "Como funciona o cálculo de reajuste dos benefícios acima do salário mínimo e qual é a projeção do teto da Previdência Social para o próximo ano.",
-        "por_que_agora": "Projeções econômicas apontam o índice de correção das aposentadorias do INSS para 2027 com base na inflação esperada.",
-        "noticia_ids": [
-          "6046bde7b8d79b09"
-        ],
-        "noticias": [
-          {
-            "id": "6046bde7b8d79b09",
-            "fonte": "Folha Mercado",
-            "titulo": "Aposentadorias do INSS podem subir 5,36% e ampliar teto para R$ 8.930 em 2027",
-            "resumo": "As aposentadorias do INSS (Instituto Nacional do Seguro Social) e demais benefícios acima do salário mínimo podem ter reajuste de 5,36% em 2027 caso a previsão de inflação feita pelo Ministério da Fazenda se confirme. Com isso, o teto da Previdência Social subiria dos atuais 8.475,55 para R$ 8.929,84. Leia mais (12/10/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aposentadorias-do-inss-podem-subir-536-e-ampliar-teto-para-r-8930-em-2027.shtml",
-            "data": "2026-12-10T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261210-143055-ec0a": {
     "criado_em": "2026-12-10T14:30:55.225463-03:00",
     "pautas": [
@@ -1927,6 +1871,71 @@
             "resumo": "O presidente da França , Emmanuel Macron, afirmou nesta quinta-feira (17) que seu governo apresentará ao parlamento um projeto de lei revisado para proibir o acesso de menores de 15 anos às redes sociais. Leia mais (12/17/2026 - 12h31)",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/franca-prepara-proibicao-de-redes-sociais-para-menores-de-15-anos-italia-veta-para-menores-de-13.shtml",
             "data": "2026-12-17T15:31:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261217-143044-f1fe": {
+    "criado_em": "2026-12-17T14:30:44.880409-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prazo para revisar empréstimo previdenciário",
+        "angulo": "Explica que a contagem do prazo para pedir a revisão de cláusulas abusivas em contratos de previdência complementar começa na assinatura do contrato e não é renovada em renegociações.",
+        "por_que_agora": "O Superior Tribunal de Justiça fixou tese vinculante sobre o tema no julgamento do Tema 1.471.",
+        "noticia_ids": [
+          "386f3fc7e662b2af"
+        ],
+        "noticias": [
+          {
+            "id": "386f3fc7e662b2af",
+            "fonte": "Conjur",
+            "titulo": "Prazo para revisar empréstimo previdenciário começa com a assinatura do contrato",
+            "resumo": "A prescrição do direito de revisar cláusulas contratuais abusivas em empréstimos celebrados com entidade fechada de previdência complementar começa na data de assinatura do contrato e não é renovada a cada renegociação. A conclusão é da 2ª Seção do Superior Tribunal de Justiça, que fixou tese vinculante no julgamento do Tema 1.471 dos recursos repetitivos, […] O post Prazo para revisar empréstimo ",
+            "link": "https://conjur.com.br/2026-dez-17/prazo-para-revisar-emprestimo-previdenciario-comeca-com-o-contrato/",
+            "data": "2026-12-17T17:13:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Atendimento presencial obrigatório para idosos",
+        "angulo": "Esclarece a nova regra aprovada pelo Congresso que garante aos idosos o direito a atendimento presencial e suporte humano em serviços essenciais como bancos, saúde e energia, mesmo em canais digitais.",
+        "por_que_agora": "A Comissão de Direitos Humanos aprovou o projeto de lei que altera o Estatuto da Pessoa Idosa.",
+        "noticia_ids": [
+          "4b6dc19a61e19aa6"
+        ],
+        "noticias": [
+          {
+            "id": "4b6dc19a61e19aa6",
+            "fonte": "Agência Senado",
+            "titulo": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
+            "resumo": "A Comissão de Direitos Humanos (CDH) aprovou, nesta quinta-feira (17), um projeto de lei que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial e suporte humano no acesso a serviços essenciais, como bancos, saúde, previdência social, água e energia elétrica, mesmo quando oferecidos por canais digitais ou automatizados. O PL 1.159/2026, do senador Jader Barbalho (MDB-PA), determ",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
+            "data": "2026-12-17T16:35:15+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Bancos proibidos de negar contas a políticos",
+        "angulo": "Mostra os limites e as regras da nova proposta aprovada que proíbe instituições financeiras de recusarem abertura de contas e crédito a pessoas politicamente expostas.",
+        "por_que_agora": "A Câmara dos Deputados aprovou o projeto de lei que estabelece punições para essa recusa por parte dos bancos.",
+        "noticia_ids": [
+          "3d57df3cbd6cef79"
+        ],
+        "noticias": [
+          {
+            "id": "3d57df3cbd6cef79",
+            "fonte": "Conjur",
+            "titulo": "Câmara aprova projeto de lei que proíbe bancos de negarem conta a políticos",
+            "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei 2730/2023 que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. Na prática, a medida proíbe que essas instituições recusem a abertura de contas e liberação de crédito a políticos e integrantes do Judiciário, Ministério Público, dirigentes políticos, entre outros. […] O post ",
+            "link": "https://conjur.com.br/2026-dez-17/camara-aprova-projeto-que-proibe-bancos-de-nao-abrirem-conta-a-politicos/",
+            "data": "2026-12-17T16:35:16+00:00"
           }
         ],
         "provedor": "gemini"
