@@ -1,0 +1,59 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "16/12",
+      "titulo": "Atirar em oficial de Justiça gera crime grave",
+      "destaque": "crime",
+      "subtitulo": "Saiba o que diz a lei sobre o cumprimento de ordens e a proibição de violência."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O papel do oficial",
+      "corpo": "Oficiais de Justiça são agentes públicos que executam ordens emitidas pelo Poder Judiciário. Cumprir essas decisões é um dever legal, independentemente de discordâncias."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como recorrer",
+      "corpo": "Ninguém pode impedir a atuação da Justiça por conta própria. Discordâncias sobre decisões devem ser resolvidas com recursos jurídicos, nunca com violência."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Consequências",
+      "itens": [
+        "Resistir a ordem legal com violência é crime autônomo, além de lesão corporal ou tentativa de homicídio.",
+        "O uso de armas contra agentes públicos em serviço eleva severamente as penas no processo penal."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que diz a lei",
+      "itens": [
+        "Ordens judiciais devem ser cumpridas.",
+        "Contestações exigem uso de advogado.",
+        "Salve este post para informar."
+      ],
+      "cta": "Compartilhe para conscientizar."
+    }
+  ],
+  "legenda": "Uma ordem judicial não pode ser contestada com violência. O uso de armas contra oficiais de Justiça em serviço gera crimes graves e penas severas, além da responsabilização penal por cada ato cometido.\n\nConteúdo informativo. ⚖️\n\n#Direito #Justiça",
+  "fontes": [
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/dono-de-oficina-atira-e-fere-dois-para-fugir-de-oficial-de-justica-em-sp.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o enquadramento exato dos tipos penais aplicados ao caso concreto pela autoridade policial.",
+    "Verificar a data exata e o desdobramento processual da ocorrência divulgada pela imprensa."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide capa: ajustado o título para ficar dentro do limite de 60 caracteres e descrever melhor a situação.",
+    "Slide texto 2: ajustado o corpo para o limite de 280 caracteres e tom direto.",
+    "Slide final: removido item genérico e ajustados os passos para o limite de caracteres.",
+    "Legenda: reduzido o número de emojis para cumprir a regra de no máximo 2."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

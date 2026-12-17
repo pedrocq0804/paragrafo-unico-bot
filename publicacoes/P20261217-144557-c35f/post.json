@@ -1,0 +1,54 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "REFORMA TRIBUTÁRIA",
+      "titulo": "Novos impostos sobre serviços geram debate jurídico",
+      "destaque": "debate",
+      "subtitulo": "Especialistas discutem regras para a prestação de serviços por pessoas físicas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que mudou na regra",
+      "corpo": "A Emenda Constitucional 132/2023 e a Lei Complementar 214/2025 criaram o IBS e a CBS. Esses novos tributos passam a incidir sobre a prestação de serviços."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Onde está a polêmica",
+      "corpo": "Especialistas apontam que a cobrança desses novos tributos sobre a prestação de serviços feita por pessoas físicas pode apresentar problemas de constitucionalidade."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O alcance da discussão",
+      "corpo": "A discussão envolve saber se a lei complementar respeita os limites da Constituição ao regulamentar a cobrança sobre quem trabalha de forma autônoma."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "Acompanhe o debate jurídico nos tribunais",
+        "Busque orientação profissional para sua atividade",
+        "Compartilhe esta informação útil"
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "A reforma tributária criou o IBS e a CBS. No entanto, a aplicação dessas regras sobre serviços prestados por pessoas físicas gera debates entre especialistas sobre possíveis conflitos com a Constituição. O tema está em discussão jurídica e exige acompanhamento.\n\nConteúdo informativo.\n\n#ReformaTributaria #DireitoTributario",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o texto exato da Lei Complementar 214/2025 mencionado no artigo da Conjur",
+    "Verificar se há ações diretas de inconstitucionalidade protocoladas no STF sobre o tema"
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 5 (final): Removido o item genérico e ajustado o segundo item para cumprir a regra 19 de passos práticos corretos e concretos.",
+    "Legenda: Removida a frase de ressalva proibida e ajustado o limite de hashtags para no máximo duas, conforme a regra da plataforma."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

@@ -1,0 +1,47 @@
+{
+  "quadro": "FUNDAMENTAIS",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "16/12",
+      "titulo": "Regras mais rígidas para criptomoedas",
+      "destaque": "criptomoedas",
+      "subtitulo": "Senado aprova projeto com novas exigências para corretoras e plataformas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda",
+      "corpo": "O Senado aprovou um projeto que endurece o controle sobre as empresas que negociam moedas digitais no Brasil, como o bitcoin. O texto altera a legislação atual para aumentar a fiscalização sobre essas plataformas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Próximo passo",
+      "corpo": "A proposta segue agora para a análise do presidente da República, que poderá sancionar ou vetar o texto. O projeto só passa a valer como lei após a publicação oficial da sanção."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve saber",
+      "itens": [
+        "O projeto aprovado pelo Senado ainda depende de sanção presidencial.",
+        "As novas regras vão valer para corretoras e plataformas de moedas digitais."
+      ],
+      "cta": "Salve este post para acompanhar as novidades sobre o mercado digital."
+    }
+  ],
+  "legenda": "O Senado aprovou novas regras de controle para corretoras e plataformas que negociam moedas digitais no Brasil, como o bitcoin. O projeto segue agora para a sanção do presidente da República e só vira lei após essa etapa.\n\nConteúdo informativo e educativo.\n\n#criptomoedas #bitcoin",
+  "fontes": [
+    "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número exato do projeto de lei aprovado pelo Senado.",
+    "Conferir os detalhes específicos das obrigações impostas às corretoras no texto aprovado."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Legenda: removida a frase de ressalva sobre consulta a advogado para cumprir as regras do Provimento 205/2021 de publicidade informativa, e ajustadas as hashtags para o limite máximo de 2."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

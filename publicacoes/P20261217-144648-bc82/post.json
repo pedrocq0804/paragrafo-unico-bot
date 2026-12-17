@@ -1,0 +1,48 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TJ-GO",
+      "titulo": "Cobrança indevida após prescrição exige devolução",
+      "destaque": "prescrição",
+      "subtitulo": "O que acontece quando o credor recebe dinheiro de uma dívida que já perdeu o prazo para cobrança."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O fim do prazo",
+      "corpo": "A prescrição é o fim do prazo que o credor tem para cobrar uma dívida na justiça. Quando esse prazo acaba, o direito de exigir o pagamento deixa de existir."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a decisão",
+      "corpo": "Segundo acórdão da 3ª Turma da 11ª Câmara Cível do Tribunal de Justiça de Goiás, se houver bloqueio ou levantamento de valores após a prescrição, o dinheiro deve ser devolvido ao devedor."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique se a dívida cobrada já passou do prazo legal",
+        "Se houve bloqueio indevido, peça a devolução no processo",
+        "Guarde todos os comprovantes dos pagamentos ou bloqueios"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Descubra o que a Justiça determina quando ocorre uma cobrança indevida após o fim do prazo para exigir o pagamento de uma dívida.\n\nConteúdo informativo. Não substitui consulta a um advogado. #paragrafoununico #direitocivil",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-15/credor-deve-restituir-valores-penhorados-apos-prescricao-da-execucao/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo julgado pela 3ª Turma da 11ª Câmara Cível do TJ-GO e o nome do relator, ausentes no resumo da notícia."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Adicionada a identificação do tribunal e órgão julgador para cumprir rigorosamente a regra 8 de citação de decisões.",
+    "Legenda: Removido excesso de hashtags para adequação às regras do perfil."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

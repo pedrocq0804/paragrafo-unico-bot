@@ -2362,5 +2362,87 @@
     ],
     "story": "publicacoes/P20261217-144412-f0c4/story.png",
     "msg_id": 1174
+  },
+  "P20261217-144455-c65d": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:45:40.231304-03:00",
+    "lote": "L20261216-163631-2c42",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Dono de oficina atira em oficial de Justiça durante cumprimento de ordem"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Uma ordem judicial não pode ser contestada com violência. O uso de armas contra oficiais de Justiça em serviço gera crimes graves e penas severas, além da responsabilização penal por cada ato cometido.\n\nConteúdo informativo. ⚖️\n\n#Direito #Justiça",
+    "imagens": [
+      "publicacoes/P20261217-144455-c65d/slide01.png",
+      "publicacoes/P20261217-144455-c65d/slide02.png",
+      "publicacoes/P20261217-144455-c65d/slide03.png",
+      "publicacoes/P20261217-144455-c65d/slide04.png",
+      "publicacoes/P20261217-144455-c65d/slide05.png"
+    ],
+    "story": "publicacoes/P20261217-144455-c65d/story.png",
+    "msg_id": 1182
+  },
+  "P20261217-144557-c35f": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:45:59.577795-03:00",
+    "lote": "L20261216-063109-e41c",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Reforma tributária e serviços por pessoa física"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A reforma tributária criou o IBS e a CBS. No entanto, a aplicação dessas regras sobre serviços prestados por pessoas físicas gera debates entre especialistas sobre possíveis conflitos com a Constituição. O tema está em discussão jurídica e exige acompanhamento.\n\nConteúdo informativo.\n\n#ReformaTributaria #DireitoTributario",
+    "imagens": [
+      "publicacoes/P20261217-144557-c35f/slide01.png",
+      "publicacoes/P20261217-144557-c35f/slide02.png",
+      "publicacoes/P20261217-144557-c35f/slide03.png",
+      "publicacoes/P20261217-144557-c35f/slide04.png",
+      "publicacoes/P20261217-144557-c35f/slide05.png"
+    ],
+    "story": "publicacoes/P20261217-144557-c35f/story.png",
+    "msg_id": 1190
+  },
+  "P20261217-144625-012e": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:46:27.134607-03:00",
+    "lote": "L20261216-044904-7706",
+    "indice": 2,
+    "pauta": {
+      "quadro": "FUNDAMENTAIS",
+      "titulo": "Regras mais rígidas para criptomoedas"
+    },
+    "quadro": "FUNDAMENTAIS",
+    "legenda": "O Senado aprovou novas regras de controle para corretoras e plataformas que negociam moedas digitais no Brasil, como o bitcoin. O projeto segue agora para a sanção do presidente da República e só vira lei após essa etapa.\n\nConteúdo informativo e educativo.\n\n#criptomoedas #bitcoin",
+    "imagens": [
+      "publicacoes/P20261217-144625-012e/slide01.png",
+      "publicacoes/P20261217-144625-012e/slide02.png",
+      "publicacoes/P20261217-144625-012e/slide03.png",
+      "publicacoes/P20261217-144625-012e/slide04.png"
+    ],
+    "story": "publicacoes/P20261217-144625-012e/story.png",
+    "msg_id": 1197
+  },
+  "P20261217-144648-bc82": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:46:50.054441-03:00",
+    "lote": "L20261216-013031-b15e",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Cobrança indevida após prescrição exige devolução"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Descubra o que a Justiça determina quando ocorre uma cobrança indevida após o fim do prazo para exigir o pagamento de uma dívida.\n\nConteúdo informativo. Não substitui consulta a um advogado. #paragrafoununico #direitocivil",
+    "imagens": [
+      "publicacoes/P20261217-144648-bc82/slide01.png",
+      "publicacoes/P20261217-144648-bc82/slide02.png",
+      "publicacoes/P20261217-144648-bc82/slide03.png",
+      "publicacoes/P20261217-144648-bc82/slide04.png"
+    ],
+    "story": "publicacoes/P20261217-144648-bc82/story.png",
+    "msg_id": 1204
   }
 }
