@@ -1,60 +1,4 @@
 {
-  "L20261210-032918-fba5": {
-    "criado_em": "2026-12-10T03:29:18.562977-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Dia Internacional dos Direitos Humanos",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Festa da firma: o que pode e o que dá justa causa?",
-        "angulo": "Explicar que eventos da empresa fora do expediente ainda exigem respeito às regras de convivência e que excessos podem gerar punições trabalhistas, mas exageros de lazer não justificam demissão imediata sem gravidade.",
-        "por_que_agora": "É a temporada de confraternizações de fim de ano nas empresas.",
-        "noticia_ids": [
-          "98f1ef38ad2c087d"
-        ],
-        "noticias": [
-          {
-            "id": "98f1ef38ad2c087d",
-            "fonte": "g1 Economia",
-            "titulo": "Festa da firma: pode beber, flertar e dançar? Veja como evitar gafes",
-            "resumo": "A confraternização da empresa é um evento social para integrar e motivar colaboradores fora do ambiente de trabalho. Freepik/ Reprodução O convite para a festa da firma chegou? As confraternizações de fim de ano são uma oportunidade de celebrar as conquistas dos últimos meses e interagir com colegas e líderes fora da rotina de trabalho. Mas o que deveria ser um momento de descontração também pode ",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
-            "data": "2026-12-10T06:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Aprovada a regulação do streaming: quais são os seus direitos?",
-        "angulo": "Explicar o impacto da nova lei que regulamenta os serviços de vídeo sob demanda, estabelecendo cotas de conteúdo nacional e taxas anuais para as plataformas.",
-        "por_que_agora": "O Senado aprovou o projeto de lei que regulamenta os serviços de streaming no mercado brasileiro.",
-        "noticia_ids": [
-          "ee0192784117acd9"
-        ],
-        "noticias": [
-          {
-            "id": "ee0192784117acd9",
-            "fonte": "Agência Senado",
-            "titulo": "Senado aprova regulação do streaming, que vai à sanção",
-            "resumo": "O Plenário aprovou nesta quarta-feira (9), em regime de urgência, o projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. A proposta estabelece cota de exibição de conteúdo nacional e determina o pagamento de uma taxa anual pelas plataformas — uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Cond",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
-            "data": "2026-12-10T01:02:41+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261210-063045-cb78": {
     "criado_em": "2026-12-10T06:30:45.936426-03:00",
     "pautas": [
@@ -1908,6 +1852,80 @@
             "resumo": "Escala 5x2 começa a valer: veja perguntas e respostas sobre as novas regras 🤔 Trabalhar menos dias na semana significa receber menos vale-refeição, vale-alimentação ou vale-transporte? Com a chegada da escala 5x2, essa é uma das principais dúvidas dos trabalhadores que passaram a ter duas folgas semanais, em vez de apenas uma. A resposta é: depende do benefício e das regras que definem seu pagamen",
             "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
             "data": "2026-12-17T03:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261217-125919-5ad6": {
+    "criado_em": "2026-12-17T12:59:19.254998-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Plano de saúde e sensor de glicose",
+        "angulo": "O Superior Tribunal de Justiça vai definir se os planos de saúde são obrigados a pagar por sensores de glicose e insumos para diabéticos tipo 1.",
+        "por_que_agora": "A Segunda Seção do STJ afetou a questão ao regime da relevância em decisão desta semana.",
+        "noticia_ids": [
+          "1d778ea4d98b15cc"
+        ],
+        "noticias": [
+          {
+            "id": "1d778ea4d98b15cc",
+            "fonte": "Conjur",
+            "titulo": "STJ julga se plano de saúde deve pagar sensor de glicose a diabéticos",
+            "resumo": "A 2ª Seção do Superior Tribunal de Justiça vai definir se os planos de saúde devem pagar por sensor de glicose e demais insumos destinados ao controle do diabetes melittus tipo 1, quando prescritos pelo médico. O colegiado afetou a questão de direito federal ao regime da relevância, em sessão virtual encerrada na quarta-feira (16/12). […] O post STJ julga se plano de saúde deve pagar sensor de gli",
+            "link": "https://conjur.com.br/2026-dez-17/stj-julga-se-plano-de-saude-deve-pagar-sensor-de-glicose-a-diabeticos/",
+            "data": "2026-12-17T15:45:53+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Fim do prazo para cancelar Simples e IBS/CBS",
+        "angulo": "Micro e pequenas empresas têm até o próximo domingo para desistir de opções feitas para o regime tributário de 2027.",
+        "por_que_agora": "O prazo limite encerra-se no domingo, dia 20 de dezembro de 2026.",
+        "noticia_ids": [
+          "db059fc4417b0e44"
+        ],
+        "noticias": [
+          {
+            "id": "db059fc4417b0e44",
+            "fonte": "Folha Mercado",
+            "titulo": "Empresas têm até domingo para cancelar opções pelo Simples e por regime de IBS/CBS",
+            "resumo": "Microempresas e empresas de pequeno porte têm até domingo (20) para cancelar solicitações de opção pelo Simples Nacional em 2027 ou pela apuração do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços) pelo regime regular no primeiro semestre do próximo ano. O prazo vale para contribuintes que fizeram essas escolhas e desejam revê-las antes do início da vigência, em ja",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/empresas-tem-ate-domingo-para-cancelar-opcoes-pelo-simples-e-por-regime-de-ibscbs.shtml",
+            "data": "2026-12-17T15:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Proibição de redes sociais para menores",
+        "angulo": "Novas leis e debates internacionais reacendem a discussão sobre a proibição do acesso de crianças e adolescentes às redes sociais.",
+        "por_que_agora": "Itália e França aprovaram ou preparam restrições severas de idade para uso dessas plataformas esta semana.",
+        "noticia_ids": [
+          "3fd2eb7e68e13827",
+          "de9cb8032f524076"
+        ],
+        "noticias": [
+          {
+            "id": "3fd2eb7e68e13827",
+            "fonte": "g1 Economia",
+            "titulo": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+            "resumo": "Imagem ilustrativa jovens usando o celular Reprodução/ RBS TV A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restrições ao uso dessas plataformas diante das preocupações com os impactos na saúde mental de crianças e adolescentes. A legislação também estabelece restrições para adolescentes de 13 e 14 ",
+            "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
+            "data": "2026-12-17T13:28:16+00:00"
+          },
+          {
+            "id": "de9cb8032f524076",
+            "fonte": "Folha Mercado",
+            "titulo": "França prepara proibição de redes sociais para menores de 15 anos; Itália veta para menores de 13",
+            "resumo": "O presidente da França , Emmanuel Macron, afirmou nesta quinta-feira (17) que seu governo apresentará ao parlamento um projeto de lei revisado para proibir o acesso de menores de 15 anos às redes sociais. Leia mais (12/17/2026 - 12h31)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/franca-prepara-proibicao-de-redes-sociais-para-menores-de-15-anos-italia-veta-para-menores-de-13.shtml",
+            "data": "2026-12-17T15:31:00+00:00"
           }
         ],
         "provedor": "gemini"
