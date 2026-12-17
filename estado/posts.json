@@ -1797,7 +1797,7 @@
     "aguardando_instrucao": false
   },
   "P20261206-145101-454e": {
-    "status": "agendado",
+    "status": "publicado",
     "criado_em": "2026-12-06T14:51:22.301174-03:00",
     "lote": "L20261205-143049-728c",
     "indice": 1,
@@ -1817,7 +1817,11 @@
     "story": "publicacoes/P20261206-145101-454e/story.png",
     "msg_id": 855,
     "publicar_em": "2026-12-17T19:30:00-03:00",
-    "aprovado_em": "2026-12-06T14:51:30.190270-03:00"
+    "aprovado_em": "2026-12-06T14:51:30.190270-03:00",
+    "ig_id": "18437293582146643",
+    "link": "https://www.instagram.com/p/DhEQZJtI320/",
+    "publicado_em": "2026-12-17T19:31:07.198612-03:00",
+    "story_id": "18126807782075915"
   },
   "P20261206-152917-c068": {
     "status": "descartado",
