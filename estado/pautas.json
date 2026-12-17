@@ -1,70 +1,4 @@
 {
-  "L20261209-211926-1942": {
-    "criado_em": "2026-12-09T21:19:26.247211-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Câmeras e gravações nos parlatórios",
-        "angulo": "O Supremo Tribunal Federal começou a julgar a legalidade do monitoramento de conversas entre presos e advogados em presídios federais, discutindo o sigilo profissional.",
-        "por_que_agora": "O STF iniciou nesta quarta-feira (9) o julgamento da ação proposta pela OAB.",
-        "noticia_ids": [
-          "dbed321b26314f95"
-        ],
-        "noticias": [
-          {
-            "id": "dbed321b26314f95",
-            "fonte": "Conjur",
-            "titulo": "STF começa a julgar monitoramento de conversas entre presos e advogados",
-            "resumo": "O Plenário do Supremo Tribunal Federal começou a julgar nesta quarta-feira (9/12) uma ação que discute a constitucionalidade do monitoramento de conversas entre presos e seus advogados nos parlatórios de penitenciárias federais de segurança máxima. Proposta pelo Conselho Federal da Ordem dos Advogados do Brasil, a ação questiona dispositivos introduzidos pela Lei Anticrime (Lei 13.964/2019), […] O",
-            "link": "https://conjur.com.br/2026-dez-09/stf-comeca-a-julgar-monitoramento-de-conversas-entre-presos-e-advogados/",
-            "data": "2026-12-09T22:45:56+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Feminicídio e estupro sem prazo para punir",
-        "angulo": "O Senado aprovou projeto que torna imprescritíveis os crimes de feminicídio e estupro, significando que os criminosos poderão ser punidos a qualquer tempo.",
-        "por_que_agora": "A Comissão de Constituição e Justiça do Senado aprovou a proposta nesta quarta-feira (9).",
-        "noticia_ids": [
-          "6f4c4b56e556524f"
-        ],
-        "noticias": [
-          {
-            "id": "6f4c4b56e556524f",
-            "fonte": "Folha Cotidiano",
-            "titulo": "Senado aprova tornar feminicídio e estupro crimes sem prazo para punição",
-            "resumo": "A CCJ (Comissão de Constituição e Justiça) do Senado aprovou nesta quarta-feira (9) um projeto de lei que torna imprescritíveis os crimes de feminicídio , estupro e estupro de vulnerável (contra menores de 14 anos). Se virar lei, os responsáveis pelos delitos poderão ser punidos mesmo anos após o ocorrido. Leia mais (12/09/2026 - 18h23)",
-            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/senado-aprova-tornar-feminicidio-e-estupro-crimes-sem-prazo-para-punicao.shtml",
-            "data": "2026-12-09T21:23:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Direito de consulta prévia a povos indígenas",
-        "angulo": "O STF validou as normas que garantem aos povos indígenas o direito à consulta prévia, livre e informada antes de medidas que afetem suas comunidades.",
-        "por_que_agora": "O Supremo Tribunal Federal reafirmou a constitucionalidade da Convenção 169 da OIT em decisão recente.",
-        "noticia_ids": [
-          "1e50ea6d5c8e6a0b"
-        ],
-        "noticias": [
-          {
-            "id": "1e50ea6d5c8e6a0b",
-            "fonte": "Conjur",
-            "titulo": "STF valida consulta prévia a indígenas antes de obras que afetem suas comunidades",
-            "resumo": "São constitucionais as normas da Convenção 169 da Organização Internacional do Trabalho (OIT) que garantem aos povos indígenas o direito à consulta prévia, livre e informada sobre medidas legislativas e administrativas capazes de afetá-los diretamente. Para o Supremo Tribunal Federal, a consulta é um direito fundamental de participação nas decisões que podem afetar seus territórios, […] O post STF",
-            "link": "https://conjur.com.br/2026-dez-09/stf-valida-consulta-previa-a-indigenas-antes-de-obras-que-afetem-suas-comunidades/",
-            "data": "2026-12-09T21:46:06+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261210-032918-fba5": {
     "criado_em": "2026-12-10T03:29:18.562977-03:00",
     "pautas": [
@@ -1909,6 +1843,71 @@
             "resumo": "Para que fique configurado o crime de racismo, a ofensa deve ser cometida em razão de raça, cor, etnia ou origem. O delito não engloba manifestações meramente grosseiras, depreciativas ou potencialmente ofensivas. Com esse entendimento, a 16ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo concedeu ordem em Habeas Corpus impetrada pela […] O post Se não for proferida por causa da ra",
             "link": "https://conjur.com.br/2026-dez-16/manifestacao-ofensiva-mas-nao-cometida-em-razao-de-raca/",
             "data": "2026-12-16T21:39:33+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261217-063057-5eb0": {
+    "criado_em": "2026-12-17T06:30:57.658533-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Doença incapacitante mantém qualidade de segurado para pensão por morte",
+        "angulo": "Explica que a perda da qualidade de segurado por falta de contribuições ao INSS não impede a concessão de pensão por morte se a interrupção ocorreu porque a pessoa ficou incapacitada por doença.",
+        "por_que_agora": "Decisão recente da 10ª Turma do Tribunal Regional Federal da 3ª Região reconheceu o direito em caso concreto.",
+        "noticia_ids": [
+          "32e404827f1c5bf7"
+        ],
+        "noticias": [
+          {
+            "id": "32e404827f1c5bf7",
+            "fonte": "Conjur",
+            "titulo": "Incapacidade causada por doença não afasta direito a pensão por morte, diz TRF-3",
+            "resumo": "A 10ª Turma do Tribunal Regional Federal da 3ª Região reconheceu, por unanimidade, o direito à pensão por morte da filha de um segurado que havia deixado de contribuir com a autarquia federal por causa de uma doença incapacitante. O pedido havia sido julgado improcedente sob o fundamento de que o homem perdeu a qualidade […] O post Incapacidade causada por doença não afasta direito a pensão por mo",
+            "link": "https://conjur.com.br/2026-dez-16/incapacidade-de-segurado-com-hiv-nao-afasta-direito-a-pensao-por-morte/",
+            "data": "2026-12-17T00:51:57+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Auxílio-acidente do INSS é devido por lesão sofrida ao cometer crime?",
+        "angulo": "Analisa se o segurado que se machuca durante a prática de um crime tem direito ao benefício previdenciário ou se a conduta ilícita afasta a responsabilidade do INSS.",
+        "por_que_agora": "A 1ª Turma do Superior Tribunal de Justiça começou a julgar o tema em recurso especial nesta semana.",
+        "noticia_ids": [
+          "f19b447bcc2ea7f8"
+        ],
+        "noticias": [
+          {
+            "id": "f19b447bcc2ea7f8",
+            "fonte": "Conjur",
+            "titulo": "STJ analisa se cabe auxílio-acidente por lesão sofrida ao cometer crime",
+            "resumo": "A 1ª Turma do Superior Tribunal de Justiça começou a julgar nesta terça-feira (15/12) se o INSS deve pagar auxílio-acidente ao segurado que se lesiona na tentativa de praticar um crime. Relator do recurso especial, o ministro Gurgel de Faria votou por afastar a obrigação. Como o tema é inédito, a ministra Regina Helena Costa […] O post STJ analisa se cabe auxílio-acidente por lesão sofrida ao come",
+            "link": "https://conjur.com.br/2026-dez-16/stj-analisa-se-cabe-auxilio-por-lesao-ao-explodir-caixa-eletronico/",
+            "data": "2026-12-16T23:57:45+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Vale-refeição e transporte mudam com a nova escala de trabalho?",
+        "angulo": "Esclarece as regras sobre o pagamento de benefícios trabalhistas quando o empregado passa a ter folgas extras na nova jornada semanal.",
+        "por_que_agora": "Dúvida frequente de trabalhadores com o início das discussões e transições sobre novas escalas de trabalho e jornadas.",
+        "noticia_ids": [
+          "7f4f02ef35303ff6"
+        ],
+        "noticias": [
+          {
+            "id": "7f4f02ef35303ff6",
+            "fonte": "g1 Economia",
+            "titulo": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
+            "resumo": "Escala 5x2 começa a valer: veja perguntas e respostas sobre as novas regras 🤔 Trabalhar menos dias na semana significa receber menos vale-refeição, vale-alimentação ou vale-transporte? Com a chegada da escala 5x2, essa é uma das principais dúvidas dos trabalhadores que passaram a ter duas folgas semanais, em vez de apenas uma. A resposta é: depende do benefício e das regras que definem seu pagamen",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
+            "data": "2026-12-17T03:00:00+00:00"
           }
         ],
         "provedor": "gemini"
