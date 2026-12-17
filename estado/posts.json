@@ -2228,5 +2228,25 @@
     "msg_id": 1064,
     "publicar_em": "2026-12-21T19:30:00-03:00",
     "aprovado_em": "2026-12-10T23:54:16.983178-03:00"
+  },
+  "P20261217-133258-5861": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T13:33:21.817952-03:00",
+    "lote": "L20261210-063045-cb78",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Comprei e não recebi: o que fazer?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Comprar pela internet traz praticidade, mas também riscos. Quando o produto simplesmente não chega, a lei garante caminhos para proteger o consumidor. Você pode escolher entre receber o valor pago devidamente atualizado, aceitar outro produto ou exigir o cumprimento da entrega. Em situações mais graves, a Justiça também tem condenado vendedores ao pagamento de indenizações por danos morais. Conteúdo informativo.\n\n#DireitoDoConsumidor #CompraOnline #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261217-133258-5861/slide01.png",
+      "publicacoes/P20261217-133258-5861/slide02.png",
+      "publicacoes/P20261217-133258-5861/slide03.png",
+      "publicacoes/P20261217-133258-5861/slide04.png"
+    ],
+    "story": "publicacoes/P20261217-133258-5861/story.png",
+    "msg_id": 1129
   }
 }

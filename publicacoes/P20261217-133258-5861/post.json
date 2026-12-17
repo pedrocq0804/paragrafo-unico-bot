@@ -1,0 +1,48 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "COMPRA ONLINE",
+      "titulo": "Comprei e não recebi o produto: quais são os meus direitos?",
+      "destaque": "não recebi",
+      "subtitulo": "Entenda o que diz a lei e quais são as reparações possíveis em caso de falha na entrega."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "Quando você compra pela internet e o produto não é entregue, você tem direito garantido pelo Código de Defesa do Consumidor de exigir o cumprimento forçado da entrega, aceitar outro produto equivalente ou cancelar a compra com a devolução integral do valor pago, corrigido e atualizado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Danos morais",
+      "corpo": "Além de receber o dinheiro de volta, a Justiça pode condenar o vendedor a pagar uma indenização por danos morais quando a falha na entrega gera prejuízos graves ou perda de tempo útil, dependendo de uma análise detalhada de cada caso pelo juiz."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Guarde todos os comprovantes de pagamento e conversas",
+        "Tente resolver diretamente com o vendedor ou a plataforma",
+        "Registre uma reclamação nos órgãos de defesa do consumidor"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Comprar pela internet traz praticidade, mas também riscos. Quando o produto simplesmente não chega, a lei garante caminhos para proteger o consumidor. Você pode escolher entre receber o valor pago devidamente atualizado, aceitar outro produto ou exigir o cumprimento da entrega. Em situações mais graves, a Justiça também tem condenado vendedores ao pagamento de indenizações por danos morais. Conteúdo informativo.\n\n#DireitoDoConsumidor #CompraOnline #ParagrafoUnico",
+  "fontes": [
+    "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/justica-condena-vendedor-a-devolver-r-18-mil-e- pagar-indenizacao-a-casal-que-nao-recebeu-carro.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "O material não traz o número do processo, a vara ou o tribunal exato da decisão do TJSP, apenas a notícia jornalística do G1."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: ajustado o texto sobre danos morais para evitar jargões e generalizações vagas sobre jurisprudência, mantendo a dependência do caso concreto conforme a regra 9.",
+    "Legenda: removida fórmula genérica sobre a jurisprudência e ajustada a quantidade de emojis para respeitar o limite máximo de 2."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
