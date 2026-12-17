@@ -1584,7 +1584,8 @@
             "data": "2026-12-16T17:20:42+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "POLEMICA",

@@ -1,0 +1,59 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "INTELIGÊNCIA ARTIFICIAL",
+      "titulo": "Erro de IA em investimentos: quem paga a conta?",
+      "destaque": "IA",
+      "subtitulo": "Bancos e corretoras usam robôs para sugerir carteiras, mas a responsabilidade tem regras claras."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A responsabilidade da instituição",
+      "corpo": "Segundo a notícia, quando bancos e corretoras oferecem consultoria de investimentos feita por inteligência artificial, eles respondem pelos danos causados ao cliente em caso de falhas da ferramenta."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a empresa precisa garantir",
+      "itens": [
+        "Transparência total sobre o uso de algoritmos na consultoria",
+        "Ferramentas adequadas ao perfil de risco declarado pelo cliente",
+        "Segurança contra falhas operacionais e erros de sistema"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando a instituição não responde",
+      "corpo": "A instituição financeira não assume o prejuízo se a inteligência artificial funcionou apenas como fonte de dados brutos e o investidor tomou a decisão sozinho, sem seguir uma recomendação direta do robô."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Como agir na prática",
+      "itens": [
+        "Guarde os prints e o histórico das recomendações da IA",
+        "Verifique se a sugestão respeita o seu perfil de risco",
+        "Comunique a instituição financeira se houver prejuízo"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem investe."
+    }
+  ],
+  "legenda": "A inteligência artificial já faz parte da rotina de bancos e corretoras na hora de sugerir investimentos para pessoas físicas. Mas quando a máquina erra e a carteira do cliente despenca, quem assume o prejuízo? Segundo a notícia, a empresa que disponibiliza a ferramenta de consultoria responde pelos danos causados por falhas técnicas ou recomendações incorretas. A exceção ocorre quando a tecnologia serve apenas como consulta de dados e o investidor toma a decisão final por conta própria. Conteúdo informativo. Não substitui consulta a um advogado. #Investimentos #InteligenciaArtificial #DireitoDoConsumidor #ParagrafoUnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-16/consultoria-de-investimentos-com-ia-quem-responde-pela-recomendacao-da-maquina/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir a aplicação específica das normas da CVM sobre consultoria robotizada e a exata delimitação da responsabilidade civil das corretoras nesses casos."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: alterado de 'A regra geral do Código de Defesa do Consumidor' para 'A responsabilidade da instituição', substituindo a menção genérica ao CDC pela referência direta à notícia para evitar generalização indevida sobre a aplicação automática do código sem análise do caso.",
+    "Slide 4: ajustado o título de 'E se o cliente escolheu por conta própria?' para 'Quando a instituição não responde', descrevendo com mais precisão a exceção informada.",
+    "Slide 5: ajustado o primeiro item da lista para 'Guarde os prints e o histórico das recomendações da IA' e o terceiro para 'Comunique a instituição financeira se houver prejuízo', garantindo passos práticos e concretos dentro do limite de caracteres.",
+    "Legenda: substituída a menção direta ao Código de Defesa do Consumidor por 'Segundo a notícia' para alinhar com a exigência de prudência jurídica, e reduzido o número de hashtags para respeitar o limite máximo."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

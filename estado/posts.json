@@ -2341,5 +2341,26 @@
     "msg_id": 1164,
     "publicar_em": "2026-12-23T19:30:00-03:00",
     "aprovado_em": "2026-12-17T14:43:25.418718-03:00"
+  },
+  "P20261217-144412-f0c4": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:44:14.271452-03:00",
+    "lote": "L20261216-143047-6fc8",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Quem responde por erro de IA em investimentos?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A inteligência artificial já faz parte da rotina de bancos e corretoras na hora de sugerir investimentos para pessoas físicas. Mas quando a máquina erra e a carteira do cliente despenca, quem assume o prejuízo? Segundo a notícia, a empresa que disponibiliza a ferramenta de consultoria responde pelos danos causados por falhas técnicas ou recomendações incorretas. A exceção ocorre quando a tecnologia serve apenas como consulta de dados e o investidor toma a decisão final por conta própria. Conteúdo informativo. Não substitui consulta a um advogado. #Investimentos #InteligenciaArtificial #DireitoDoConsumidor #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261217-144412-f0c4/slide01.png",
+      "publicacoes/P20261217-144412-f0c4/slide02.png",
+      "publicacoes/P20261217-144412-f0c4/slide03.png",
+      "publicacoes/P20261217-144412-f0c4/slide04.png",
+      "publicacoes/P20261217-144412-f0c4/slide05.png"
+    ],
+    "story": "publicacoes/P20261217-144412-f0c4/story.png",
+    "msg_id": 1174
   }
 }
