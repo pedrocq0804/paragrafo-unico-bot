@@ -25,6 +25,8 @@ ia:
     - nome: gemini            # Google AI Studio: tem camada gratuita
       base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
       modelo: "gemini-flash-lite-latest"
+      # Se o modelo principal estiver sobrecarregado, tenta estes antes de passar ao próximo provedor:
+      modelos_reserva: ["gemini-flash-latest"]
       chave_env: "GEMINI_API_KEY"
     - nome: groq              # Groq: tem camada gratuita (modelos abertos)
       base_url: "https://api.groq.com/openai/v1"

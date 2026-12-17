@@ -283,7 +283,14 @@ def _gerar_artes_checadas(post: dict, pasta: Path) -> tuple[dict, list[Path]]:
     return post, imagens
 
 
+_ultima_pauta: str | None = None
+MAX_REPETICOES = 3
+INTERVALO_REPETICAO_MIN = 10
+
+
 def _gerar_post(lote_id: str, indice: int, instrucao: str | None = None, pid: str | None = None, aviso=True) -> str:
+    global _ultima_pauta
+    _ultima_pauta = f"p|{lote_id}|{indice}"
     lotes = ler_estado("pautas", {})
     pauta = lotes[lote_id]["pautas"][indice]
     if aviso and telegram.configurado():
@@ -327,6 +334,7 @@ def _tratar_botao(cb: dict) -> None:
     posts = _posts()
 
     if acao == "p":
+        _cancelar_repeticao(dados)
         telegram.responder_botao(cb["id"], "Escrevendo…")
         telegram.tirar_botoes(msg_id)
         pauta = ler_estado("pautas", {}).get(partes[1], {}).get("pautas", [])[int(partes[2])]
@@ -521,10 +529,12 @@ def cmd_ciclo(espera: int = 0) -> int:
         log("Telegram não configurado; nada a processar.")
         return 0
     offset = ler_estado("telegram", {}).get("offset", 0)
+    global _ultima_pauta
     novidades, proximo = telegram.novidades(offset, espera)
     # salva o offset antes de processar, para não repetir ações se algo falhar no meio
     salvar_estado("telegram", {"offset": proximo})
     for u in novidades:
+        _ultima_pauta = None
         try:
             if "callback_query" in u:
                 _tratar_botao(u["callback_query"])
@@ -532,27 +542,82 @@ def cmd_ciclo(espera: int = 0) -> int:
                 _tratar_texto(u["message"])
         except Exception as e:  # noqa: BLE001
             log(f"Erro processando novidade: {e}")
-            _avisar_erro(u, e)
+            _avisar_erro(u, e, _ultima_pauta)
+    try:
+        _processar_repeticoes()
+    except Exception as e:  # noqa: BLE001
+        log(f"Erro nas repetições automáticas: {e}")
     return len(novidades)
 
 
-def _avisar_erro(update: dict, e: Exception) -> None:
-    """Explica o erro em português e, quando dá, oferece um botão para tentar de novo a mesma ação."""
+def _avisar_erro(update: dict, e: Exception, pauta: str | None = None) -> None:
+    """Explica o erro em português. Se a IA estiver sobrecarregada, agenda novas tentativas sozinho;
+    nos outros casos, oferece um botão para tentar de novo a mesma pauta."""
     bruto = str(e)
-    rede = any(x in bruto for x in ("Connection", "Timeout", "timed out", "Sem conexão", "reset by peer"))
-    texto = ("❌ A conexão caiu no meio do caminho (falha de rede passageira, não é erro seu nem do conteúdo)."
-             if rede else f"❌ Deu erro: {html.escape(bruto)[:500]}")
-    botoes = None
     dados = (update.get("callback_query") or {}).get("data", "")
-    if dados.startswith("p|"):
-        texto += "\n\nNada foi perdido: é só tocar abaixo para eu escrever esta pauta de novo."
-        botoes = [[("🔁 Tentar de novo", dados)]]
-    elif "message" in update and (update["message"].get("text") or "").startswith(("/tema", "/usar", "/pautas")):
-        texto += "\n\nMande o mesmo comando de novo para tentar outra vez."
+    if not dados.startswith("p|"):
+        dados = pauta or ""
+    if getattr(e, "sobrecarga", False) and dados:
+        _agendar_repeticao(dados)
+        texto = ("⏳ A inteligência artificial está sobrecarregada agora (problema passageiro do lado do Google, "
+                 f"não do seu post). Vou tentar de novo sozinho daqui a {INTERVALO_REPETICAO_MIN} minutos, "
+                 f"até {MAX_REPETICOES} vezes. Se preferir, toque abaixo para tentar já.")
+        botoes = [[("🔁 Tentar agora", dados)]]
+    else:
+        rede = any(x in bruto for x in ("Connection", "Timeout", "timed out", "Sem conexão", "reset by peer"))
+        texto = ("❌ A conexão caiu no meio do caminho (falha de rede passageira, não é erro seu nem do conteúdo)."
+                 if rede else f"❌ Deu erro: {html.escape(bruto)[:500]}")
+        botoes = None
+        if dados:
+            texto += "\n\nNada foi perdido: é só tocar abaixo para eu escrever esta pauta de novo."
+            botoes = [[("🔁 Tentar de novo", dados)]]
+        elif "message" in update and (update["message"].get("text") or "").startswith(("/pautas",)):
+            texto += "\n\nMande o mesmo comando de novo para tentar outra vez."
     try:
         telegram.enviar_texto(texto, botoes)
     except Exception as e2:  # noqa: BLE001
         log(f"Não consegui nem avisar o erro no Telegram: {e2}")
+
+
+def _agendar_repeticao(dados: str) -> None:
+    fila = ler_estado("repeticoes", [])
+    item = next((r for r in fila if r["dados"] == dados), None)
+    if item is None:
+        item = {"dados": dados, "tentativas": 0}
+        fila.append(item)
+    item["quando"] = (agora() + timedelta(minutes=INTERVALO_REPETICAO_MIN)).isoformat()
+    salvar_estado("repeticoes", fila)
+
+
+def _processar_repeticoes() -> None:
+    """Refaz sozinho as pautas que falharam por sobrecarga da IA, quando chega a hora."""
+    fila = ler_estado("repeticoes", [])
+    if not fila:
+        return
+    devidas = [r for r in fila if datetime.fromisoformat(r["quando"]) <= agora()]
+    if not devidas:
+        return
+    restantes = [r for r in fila if r not in devidas]
+    salvar_estado("repeticoes", restantes)
+    for r in devidas:
+        _, lote, indice = r["dados"].split("|")
+        try:
+            _gerar_post(lote, int(indice))
+        except Exception as e:  # noqa: BLE001
+            r["tentativas"] += 1
+            log(f"Repetição automática falhou ({r['tentativas']}/{MAX_REPETICOES}): {e}")
+            if getattr(e, "sobrecarga", False) and r["tentativas"] < MAX_REPETICOES:
+                r["quando"] = (agora() + timedelta(minutes=INTERVALO_REPETICAO_MIN)).isoformat()
+                salvar_estado("repeticoes", ler_estado("repeticoes", []) + [r])
+            elif telegram.configurado():
+                telegram.enviar_texto("❌ A IA continua indisponível depois de várias tentativas. "
+                                      "Toque abaixo para tentar mais tarde.", [[("🔁 Tentar de novo", r["dados"])]])
+
+
+def _cancelar_repeticao(dados: str) -> None:
+    fila = ler_estado("repeticoes", [])
+    if any(r["dados"] == dados for r in fila):
+        salvar_estado("repeticoes", [r for r in fila if r["dados"] != dados])
 
 
 def _git(*args: str) -> bool:
