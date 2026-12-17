@@ -2317,5 +2317,25 @@
     ],
     "story": "publicacoes/P20261217-143556-4259/story.png",
     "msg_id": 1157
+  },
+  "P20261217-144003-7b0d": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-17T14:40:04.842230-03:00",
+    "lote": "L20261216-201610-4792",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Ofensa sem motivação racial é crime de racismo?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Uma ofensa verbal é sempre crime de racismo? O Tribunal de Justiça de São Paulo definiu que manifestações ofensivas e grosseiras só configuram esse crime específico quando são cometidas em razão de raça, cor, etnia ou origem. Xingamentos genéricos ou brigas sem motivação racial podem configurar outras infrações, mas não o crime de racismo.\n\nConteúdo informativo. ⚖️\n\n#DireitoPenal #TJSP",
+    "imagens": [
+      "publicacoes/P20261217-144003-7b0d/slide01.png",
+      "publicacoes/P20261217-144003-7b0d/slide02.png",
+      "publicacoes/P20261217-144003-7b0d/slide03.png",
+      "publicacoes/P20261217-144003-7b0d/slide04.png"
+    ],
+    "story": "publicacoes/P20261217-144003-7b0d/story.png",
+    "msg_id": 1164
   }
 }

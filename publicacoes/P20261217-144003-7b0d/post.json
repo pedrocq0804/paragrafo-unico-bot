@@ -1,0 +1,48 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TJSP",
+      "titulo": "Ofensa sem motivação racial é crime de racismo?",
+      "destaque": "racismo",
+      "subtitulo": "Tribunal de Justiça de São Paulo define limites para a aplicação da lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a Justiça",
+      "corpo": "Segundo a 16ª Câmara de Direito Criminal do TJSP, manifestações ofensivas só configuram o crime de racismo se forem motivadas por raça, cor, etnia ou origem da vítima."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Ofensas gerais",
+      "corpo": "O tribunal destacou que o delito de racismo não engloba ofensas meramente grosseiras, depreciativas ou xingamentos genéricos que não tenham relação com a questão racial."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Pontos essenciais",
+      "itens": [
+        "O crime exige motivação ligada a raça, cor, etnia ou origem",
+        "Xingamentos genéricos não configuram esse delito específico",
+        "A análise depende dos fatos concretos de cada situação"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Uma ofensa verbal é sempre crime de racismo? O Tribunal de Justiça de São Paulo definiu que manifestações ofensivas e grosseiras só configuram esse crime específico quando são cometidas em razão de raça, cor, etnia ou origem. Xingamentos genéricos ou brigas sem motivação racial podem configurar outras infrações, mas não o crime de racismo.\n\nConteúdo informativo. ⚖️\n\n#DireitoPenal #TJSP",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-16/manifestacao-ofensiva-mas-nao-cometida-em-razao-de-raca/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o número do processo do Habeas Corpus julgado pela 16ª Câmara de Direito Criminal do TJSP e o nome do relator, dados que não constavam no material fornecido."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 4 (final): substituído o item genérico sobre orientação jurídica por um item concreto sobre a exigência de fatos, conforme regra 19 e proibição de captação de clientes.",
+    "Legenda: removida a frase recomendando consulta a advogado e ajustado o número de emojis para o limite máximo de dois, conforme regras 4 e 7."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
