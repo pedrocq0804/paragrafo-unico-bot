@@ -1,60 +1,4 @@
 {
-  "L20261210-235058-d3c2": {
-    "criado_em": "2026-12-10T23:50:58.350547-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Dia Internacional dos Direitos Humanos",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 10 de dezembro de 1948."
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Perícia médica do INSS em casa",
-        "angulo": "Explica que segurados do INSS com dificuldade de locomoção podem solicitar a realização de perícia médica em domicílio ou no hospital, detalhando como funciona o direito e quem pode pedir.",
-        "por_que_agora": "Nova norma publicada recentemente no Diário Oficial da União facilita o atendimento para quem tem problemas de acessibilidade.",
-        "noticia_ids": [
-          "25d5c803d5f0bd73"
-        ],
-        "noticias": [
-          {
-            "id": "25d5c803d5f0bd73",
-            "fonte": "g1 Economia",
-            "titulo": "Perícia médica poderá ser realizada em casa ou no hospital para segurados do INSS que tiverem dificuldade de locomoção",
-            "resumo": "Fachada do edifício-sede do Instituto Nacional do Seguro Social (INSS) em Brasília (DF) Wilton Junior/Estadão Conteúdo Segurados do Instituto Nacional do Seguro Social (INSS) com dificuldades de locomoção ou que enfrentam problemas de acessibilidade nas agências poderão passar por perícia médica em casa ou no hospital. A possibilidade está prevista em norma publicada no Diário Oficial da União (DO",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/10/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-do-inss-que-tiverem-dificuldade-de-locomocao.ghtml",
-            "data": "2026-12-10T17:42:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Militar com HIV sem sintomas",
-        "angulo": "Esclarece a decisão do STF que proíbe a transferência obrigatória para a inatividade de militares diagnosticados com HIV mas que não apresentam sintomas da doença.",
-        "por_que_agora": "O Plenário do Supremo Tribunal Federal fixou tese com repercussão geral sobre o tema.",
-        "noticia_ids": [
-          "a98c85a39d03b941"
-        ],
-        "noticias": [
-          {
-            "id": "a98c85a39d03b941",
-            "fonte": "Conjur",
-            "titulo": "STF proíbe reforma automática de militar com HIV que não apresenta sintomas",
-            "resumo": "O Plenário do Supremo Tribunal Federal decidiu, nesta quinta-feira (10/12), que militares com o vírus HIV que não apresentam sintomas da Aids não podem ser transferidos obrigatoriamente para a inatividade apenas em razão do diagnóstico. A decisão tem repercussão geral (Tema 1.310). Por unanimidade, a corte acompanhou o voto do relator, ministro Alexandre de Moraes. […] O post STF proíbe reforma au",
-            "link": "https://conjur.com.br/2026-dez-10/stf-proibe-reforma-automatica-de-militar-com-hiv-que-nao-apresenta-sintomas/",
-            "data": "2026-12-10T22:45:11+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261211-051624-bf1b": {
     "criado_em": "2026-12-11T05:16:24.809156-03:00",
     "pautas": [
@@ -1958,6 +1902,80 @@
             "resumo": "As empresas que possuem créditos decorrentes do pagamento indevido de PIS e Cofins não podem utilizá-los para quitar débitos da Contribuição sobre Bens e Serviços (CBS), ainda que os valores tenham sido reconhecidos judicialmente. Este é o entendimento da Receita Federal, firmado no Parecer Cosit 23/2026, divulgado nesta quarta-feira (16/12). De acordo com a Receita, […] O post Receita veda uso de",
             "link": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/",
             "data": "2026-12-17T17:34:39+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261218-063055-cc38": {
+    "criado_em": "2026-12-18T06:30:55.218465-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Vale-cultura agora em eventos esportivos",
+        "angulo": "O Congresso derrubou veto presidencial e garantiu que o benefício mensal de R$ 50 para quem ganha até cinco salários mínimos também possa ser usado em jogos e competições.",
+        "por_que_agora": "O veto foi derrubado na última sessão do Congresso em 2026.",
+        "noticia_ids": [
+          "c340c382b311013e"
+        ],
+        "noticias": [
+          {
+            "id": "c340c382b311013e",
+            "fonte": "Agência Senado",
+            "titulo": "Vale-cultura também poderá ser utilizado em eventos esportivos",
+            "resumo": "Quem recebe o vale-cultura poderá usar o benefício também em eventos esportivos: o Congresso Nacional derrubou nesta quinta-feira (17) o veto da Presidência da República a essa possibilidade (VET 24/2024). O vale-cultura oferece um benefício mensal de R$ 50 aos trabalhadores que recebem até cinco salários mínimos. Atualmente, o valor pode ser usado somente na compra de produtos e serviços culturai",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vale-cultura-tambem-podera-ser-utilizado-em-eventos-esportivos",
+            "data": "2026-12-18T00:13:21+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Laqueadura e vasectomia aos 18 anos no STF",
+        "angulo": "O Supremo formou maioria para liberar a esterilização voluntária a partir dos 18 anos, desafiando a regra atual da Lei de Planejamento Familiar que exige idade mínima de 21 anos ou dois filhos.",
+        "por_que_agora": "O julgamento teve cinco votos registrados antes de ser suspenso.",
+        "noticia_ids": [
+          "96280942df884c1f"
+        ],
+        "noticias": [
+          {
+            "id": "96280942df884c1f",
+            "fonte": "Conjur",
+            "titulo": "STF tem cinco votos para liberar laqueadura e vasectomia aos 18 anos",
+            "resumo": "O Plenário do Supremo Tribunal Federal suspendeu, nesta quinta-feira (17/12), o julgamento de uma ação que questiona trechos da Lei de Planejamento Familiar (Lei 9.263/96) que restringem a laqueadura e a vasectomia a maiores de 21 anos ou pessoas com até dois filhos. Até o momento, cinco ministros votaram pela autorização das cirurgias a partir […] O post STF tem cinco votos para liberar laqueadur",
+            "link": "https://conjur.com.br/2026-dez-17/stf-tem-cinco-votos-para-liberar-esterilizacao-e-vasectomia-aos-18-anos/",
+            "data": "2026-12-17T22:11:27+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Contrato de primeiro emprego está de volta",
+        "angulo": "Com a derrubada de veto pelo Congresso, passa a valer a regra que reduz encargos trabalhistas para empresas que contratarem jovens de 18 a 29 anos sem carteira assinada.",
+        "por_que_agora": "A derrubada do veto ocorreu na última sessão conjunta do ano.",
+        "noticia_ids": [
+          "1be4942bedb419d9",
+          "7ff84cfbac3a4f2a"
+        ],
+        "noticias": [
+          {
+            "id": "1be4942bedb419d9",
+            "fonte": "Agência Senado",
+            "titulo": "Áudio: Derrubado veto ao Programa Contrato de Primeiro Emprego",
+            "resumo": "O Congresso Nacional analisou, nesta quinta-feira (17), uma pauta com quase 40 vetos presidenciais. Por acordo entre governo e oposição, foram derrubados seis vetos totais e vários vetos parciais do presidente Lula. Entre os projetos que vão virar lei, estão o PL 5.228/2019, que cria o Programa Contrato de Primeiro Emprego, com redução de encargos para a contratação de jovens sem experiência profi",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubado-veto-ao-programa-contrato-de-primeiro-emprego",
+            "data": "2026-12-18T02:12:07+00:00"
+          },
+          {
+            "id": "7ff84cfbac3a4f2a",
+            "fonte": "Agência Senado",
+            "titulo": "Retomada lei do primeiro emprego, com encargo menor na contratação de jovens",
+            "resumo": "Empresas pagarão menos tributos ao contratar jovens de 18 a 29 anos que nunca tiveram carteira assinada, como forma de incentivar a entrada dessa faixa etária no mercado de trabalho. É o que decidiu o Congresso Nacional nesta na quinta-feira (17), ao derrubar o veto integral da Presidência da República ao projeto de lei que institui o contrato de primeiro emprego (PL 5.228/2019). O texto vai à pro",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
+            "data": "2026-12-18T00:38:55+00:00"
           }
         ],
         "provedor": "gemini"
