@@ -1,69 +1,4 @@
 {
-  "L20261211-143049-65c3": {
-    "criado_em": "2026-12-11T14:30:49.334010-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Estabilidade após pedir demissão grávida",
-        "angulo": "Explicar que a estabilidade da gestante vale mesmo se a mulher pediu demissão sem saber que estava grávida, segundo decisão recente.",
-        "por_que_agora": "O Tribunal Superior do Trabalho garantiu recentemente esse direito a uma trabalhadora.",
-        "noticia_ids": [
-          "448ef8ea8bed28c5"
-        ],
-        "noticias": [
-          {
-            "id": "448ef8ea8bed28c5",
-            "fonte": "Conjur",
-            "titulo": "TST garante estabilidade a mulher que trabalhou dois meses grávida sem saber",
-            "resumo": "A 7ª Turma do Tribunal Superior do Trabalho reconheceu o direito de uma atendente à estabilidade no emprego de um fast food de São Carlos (SP). O motivo é que ela, sem saber da gestação, pediu demissão enquanto estava grávida. Conforme a Constituição e a CLT, é proibida a dispensa sem justa causa da empregada […] O post TST garante estabilidade a mulher que trabalhou dois meses grávida sem saber a",
-            "link": "https://conjur.com.br/2026-dez-11/atendente-que-trabalhou-dois-meses-gravida-sem-saber-da-gestacao-consegue-estabilidade/",
-            "data": "2026-12-11T14:48:25+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Cachorro pode ser indenizado por maus-tratos?",
-        "angulo": "Esclarecer a decisão judicial que reconheceu um cachorro como sujeito de direitos e fixou indenização por danos causados ao animal.",
-        "por_que_agora": "Houve recente condenação inédita na Justiça envolvendo um cão e erros em procedimento de castração.",
-        "noticia_ids": [
-          "bb929bd3b6ad0a4d"
-        ],
-        "noticias": [
-          {
-            "id": "bb929bd3b6ad0a4d",
-            "fonte": "Conjur",
-            "titulo": "Cachorro é sujeito de direitos e pode ser indenizado por maus-tratos, decide juiz",
-            "resumo": "O Juiz Leonardo Michelin Pinto, da 1ª Vara Cível da Comarca de Sapiranga (RS), reconheceu o cão Theo, da raça Shih Tzu, como sujeito de direitos e condenou sua antiga tutora ao pagamento de R$ 9,6 mil em indenizações pelos danos causados ao animal após um procedimento irregular de castração. O magistrado também determinou a […] O post Cachorro é sujeito de direitos e pode ser indenizado por maus-t",
-            "link": "https://conjur.com.br/2026-dez-11/cachorro-e-sujeito-de-direitos-e-pode-ser-indenizado-por-maus-tratos-decide-juiz/",
-            "data": "2026-12-11T15:50:12+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Novas custas para recorrer ao STJ",
-        "angulo": "Alertar sobre a mudança nas regras e nos valores para interpor recursos no Superior Tribunal de Justiça a partir de janeiro.",
-        "por_que_agora": "A nova tabela de custas processuais do tribunal entra em vigor no dia 1º de janeiro de 2027.",
-        "noticia_ids": [
-          "bb2d1589446b211c"
-        ],
-        "noticias": [
-          {
-            "id": "bb2d1589446b211c",
-            "fonte": "Conjur",
-            "titulo": "Alerta aos licitantes: novas custas restringem o acesso ao STJ",
-            "resumo": "A partir de 1º de janeiro de 2027, recorrer ao Superior Tribunal de Justiça deixará de ser uma decisão essencialmente técnica e passará a ser, antes de tudo, uma decisão de caixa. Para quem litiga em licitações e contratos administrativos, sejam empresas, consórcios, servidores ou gestores alcançados por tomadas de contas, o impacto é mais […] O post Alerta aos licitantes: novas custas restringem ",
-            "link": "https://conjur.com.br/2026-dez-11/alerta-aos-licitantes-novas-custas-restringem-o-acesso-ao-stj/",
-            "data": "2026-12-11T14:20:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261211-234707-ddd7": {
     "criado_em": "2026-12-11T23:47:07.422635-03:00",
     "pautas": [
@@ -1988,6 +1923,71 @@
             "resumo": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) segue para análise na Câmara dos Deputados. Ouça o áudio.",
             "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-facilita-reconhecimento-de-diplomas-de-mestrado-e-doutorado-do-exterior",
             "data": "2026-12-18T17:02:09+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261218-175229-178b": {
+    "criado_em": "2026-12-18T17:52:29.266888-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Salário mínimo de 2027",
+        "angulo": "Explicar a regra de reajuste do salário mínimo para o próximo ano e a partir de quando o novo valor passa a valer para trabalhadores e benefícios.",
+        "por_que_agora": "O governo anunciou que o salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027.",
+        "noticia_ids": [
+          "d20255616e5789fa"
+        ],
+        "noticias": [
+          {
+            "id": "d20255616e5789fa",
+            "fonte": "Folha Mercado",
+            "titulo": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
+            "resumo": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 será de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%, em termos nominais) na comparação com o valor de 2026. Leia mais (12/18/2026 - 16h52)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
+            "data": "2026-12-18T19:52:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Fim da escala 6x1 e os portos",
+        "angulo": "Analisar o impacto jurídico e prático do debate sobre o fim da escala 6x1 nas atividades essenciais que funcionam 24 horas, como o setor portuário.",
+        "por_que_agora": "O setor portuário estimou um déficit de 20 mil trabalhadores para se adaptar à mudança na jornada de trabalho.",
+        "noticia_ids": [
+          "21767f91827de6ef"
+        ],
+        "noticias": [
+          {
+            "id": "21767f91827de6ef",
+            "fonte": "Folha Mercado",
+            "titulo": "Portos estimam déficit de 20 mil trabalhadores com fim da escala 6x1",
+            "resumo": "O setor portuário brasileiro estima que precisará contratar cerca de 20 mil trabalhadores para se adaptar ao fim da escala 6x1 . O cálculo considera a necessidade de acrescentar um turno diário de trabalho em cada porto para manter as operações, que funcionam 24 horas por dia, sete dias por semana. Leia mais (12/18/2026 - 16h49)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/portos-estimam-deficit-de-20-mil-trabalhadores-com-fim-da-escala-6x1.shtml",
+            "data": "2026-12-18T19:49:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Pensão por morte após o divórcio",
+        "angulo": "Esclarecer em quais situações o ex-cônjuge mantém o direito à pensão por morte mesmo após a separação oficial, com base no reconhecimento de convivência familiar.",
+        "por_que_agora": "A Justiça determinou o restabelecimento de pensão vitalícia a um homem que continuou a conviver com a ex-esposa após o divórcio.",
+        "noticia_ids": [
+          "b018e3f0cfb4587e"
+        ],
+        "noticias": [
+          {
+            "id": "b018e3f0cfb4587e",
+            "fonte": "Conjur",
+            "titulo": "Convívio pós-divórcio garante pensão vitalícia por morte da ex-mulher",
+            "resumo": "A Vara Única da Comarca de Itaiópolis (SC) determinou que o Instituto de Previdência do Estado de Santa Catarina (IPREV) restabeleça, em caráter vitalício, a pensão por morte a um homem que continuou a viver com a ex-esposa mesmo depois do divórcio. A sentença considerou que houve convivência familiar até a morte da segurada. O […] O post Convívio pós-divórcio garante pensão vitalícia por morte da",
+            "link": "https://conjur.com.br/2026-dez-18/convivencia-depois-do-divorcio-garante-pensao-por-morte-vitalicia-para-ex-marido/",
+            "data": "2026-12-18T17:44:19+00:00"
           }
         ],
         "provedor": "gemini"
