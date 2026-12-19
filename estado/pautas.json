@@ -1,69 +1,4 @@
 {
-  "L20261212-143043-7db0": {
-    "criado_em": "2026-12-12T14:30:43.830355-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Plano de saúde e contrato adaptado",
-        "angulo": "Explica que a operadora de plano de saúde não pode cobrar tabela de preço antiga de um novo dependente em contrato adaptado à Lei 9.656/1998, devendo valer os valores do produto atual.",
-        "por_que_agora": "Decisão recente da 2ª Turma do Núcleo 4.0 do Tribunal de Justiça sobre a impossibilidade de aplicar preços antigos em contratos adaptados.",
-        "noticia_ids": [
-          "8c4736db623bb297"
-        ],
-        "noticias": [
-          {
-            "id": "8c4736db623bb297",
-            "fonte": "Conjur",
-            "titulo": "Plano de saúde não pode aplicar tabela de reajuste antiga a contrato adaptado",
-            "resumo": "Se um contrato de plano de saúde anterior à Lei 9.656/1998 é adaptado aos moldes da norma vigente, a operadora não pode aplicar, a um novo dependente desse contrato, a estrutura de preços do plano originário, devendo a empresa cobrar os valores do produto adaptado. Baseando-se nessa premissa, a 2ª Turma do Núcleo 4.0 do […] O post Plano de saúde não pode aplicar tabela de reajuste antiga a contrat",
-            "link": "https://conjur.com.br/2026-dez-12/plano-de-saude-nao-pode-aplicar-tabela-de-reajuste-antiga-a-contrato-adaptado/",
-            "data": "2026-12-12T14:45:38+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Reconhecimento fotográfico e anulação",
-        "angulo": "Esclarece que o reconhecimento fotográfico que descumpre as regras do artigo 226 do Código de Processo Penal não serve para fundamentar condenação criminal.",
-        "por_que_agora": "Debate jurídico constante reforçado por decisão recente sobre a nulidade de condenações baseadas em falhas no reconhecimento de suspeitos.",
-        "noticia_ids": [
-          "0c22962fc9b4cee1"
-        ],
-        "noticias": [
-          {
-            "id": "0c22962fc9b4cee1",
-            "fonte": "Conjur",
-            "titulo": "Erros procedimentais em reconhecimento fotográfico anulam condenação",
-            "resumo": "Se o reconhecimento fotográfico não observa as regras previstas no artigo 226 do Código de Processo Penal, não pode fundamentar uma eventual condenação, mesmo que seja repetido e confirmado em juízo. Ainda que feito corretamente, constitui, por si só, prova frágil e insuficiente para estabelecer com segurança a autoria delitiva. Com esse entendimento, o ministro […] O post Erros procedimentais em ",
-            "link": "https://conjur.com.br/2026-dez-12/erros-procedimentais-em-reconhecimento-fotografico-anulam-condenacao/",
-            "data": "2026-12-12T15:30:38+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Uso de termos racializados e dano moral",
-        "angulo": "Mostra que o uso de expressões racializadas em contexto depreciativo configura violação à dignidade humana e gera o dever de indenizar por danos morais.",
-        "por_que_agora": "Condenação recente aplicada pela Justiça em caso de ofensas com termos historicamente empregados para inferiorizar pessoas.",
-        "noticia_ids": [
-          "fc14c0246db96add"
-        ],
-        "noticias": [
-          {
-            "id": "fc14c0246db96add",
-            "fonte": "Conjur",
-            "titulo": "Contexto depreciativo de expressão racializada configura dano moral",
-            "resumo": "Dependendo do contexto, expressões racializadas podem assumir significado depreciativo e constituir violação à igualdade e à dignidade humana, especialmente quando associadas a formas de tratamento historicamente empregadas para inferiorizar pessoas negras. Com esse entendimento, o juiz Anderson Valente, da 3ª Vara Cível de Ribeirão Preto (SP), condenou um homem ao pagamento de R$ 10 mil […] O pos",
-            "link": "https://conjur.com.br/2026-dez-12/contexto-define-carater-depreciativo-de-expressao-racializada-e-gera-dano-moral/",
-            "data": "2026-12-12T11:54:07+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261212-222726-7b92": {
     "criado_em": "2026-12-12T22:27:26.021174-03:00",
     "pautas": [
@@ -1973,6 +1908,63 @@
             "resumo": "A entrada clandestina de droga em presídio não basta para caracterizar tráfico quando faltam provas de destinação a terceiros ou de comércio. Nesta situação, não cabe inverter o ônus da prova para exigir que o acusado comprove a finalidade de consumo pessoal. Com este entendimento, a 1ª Seção Criminal do Tribunal de Justiça de Goiás […] O post Entrada de droga em presídio não prova tráfico sem ind",
             "link": "https://conjur.com.br/2026-dez-19/tj-go-desclassifica-trafico-para-porte-pessoal-por-falta-de-provas-de-comercializacao/",
             "data": "2026-12-19T15:49:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261219-165905-8763": {
+    "criado_em": "2026-12-19T16:59:05.261055-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo da 2ª parcela do 13º salário",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "Lei 4.749/1965, art. 1º: a 2ª parcela do 13º deve ser paga até 20 de dezembro.",
+          "Na 2ª parcela incidem os descontos de INSS e IR sobre o valor total do 13º.",
+          "Neste ano, 20/12 cai num(a) domingo, então o pagamento deve ser antecipado para o dia útil anterior. [VERIFICAR a data exata antes de publicar]"
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Plano de saúde coletivo e reajuste sem provas",
+        "angulo": "Explicar que a operadora de saúde não pode aplicar reajuste em plano coletivo sem apresentar provas claras da sinistralidade, ou seja, dos gastos reais com o grupo.",
+        "por_que_agora": "Decisão recente da Justiça anulou reajuste por falta de comprovação adequada dos custos pela operadora.",
+        "noticia_ids": [
+          "c3ab2a6cb842c9bb"
+        ],
+        "noticias": [
+          {
+            "id": "c3ab2a6cb842c9bb",
+            "fonte": "Conjur",
+            "titulo": "Falta de prova de sinistralidade anula reajuste de plano de saúde coletivo",
+            "resumo": "Se uma operadora de um plano de saúde não apresenta, em juízo, documentação idônea e suficiente para validar a sinistralidade e os reajustes de um plano coletivo por adesão, consideram-se abusivas e nulas as atualizações das mensalidades. Por esses fundamentos, a juíza Dayse Lemos de Oliveira, da 3ª Vara Judicial da Comarca de Vinhedo (SP), […] O post Falta de prova de sinistralidade anula reajust",
+            "link": "https://conjur.com.br/2026-dez-19/falta-de-comprovacao-de-custos-anula-reajuste-mas-nao-atrai-indice-da-ans/",
+            "data": "2026-12-19T19:31:35+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Bloqueio de loja em aplicativo de entrega por multa",
+        "angulo": "Esclarecer se uma plataforma de delivery pode banir ou bloquear um restaurante parceiro unilateralmente quando há uma discussão sobre multa contratual.",
+        "por_que_agora": "Decisão judicial recente proibiu bloqueio de restaurante em aplicativo enquanto houver dúvida sobre o valor cobrado.",
+        "noticia_ids": [
+          "683027f050749d27"
+        ],
+        "noticias": [
+          {
+            "id": "683027f050749d27",
+            "fonte": "Conjur",
+            "titulo": "Dúvida sobre multa contratual não autoriza plataforma a bloquear loja parceira",
+            "resumo": "Diante de divergência significativa sobre valor de multa contratual, um aplicativo de entregas não pode excluir o cadastro de um restaurante de sua plataforma de forma unilateral, sob o risco de prejuízo irreparável à loja. Com este entendimento, a juíza Tathiana Yumi Arai Junkes, da 16ª Vara Cível do Foro Central de Curitiba, deferiu parcialmente […] O post Dúvida sobre multa contratual não autor",
+            "link": "https://conjur.com.br/2026-dez-19/duvida-sobre-multa-contratual-nao-autoriza-plataforma-a-loquear-loja-parceira/",
+            "data": "2026-12-19T18:55:24+00:00"
           }
         ],
         "provedor": "gemini"
