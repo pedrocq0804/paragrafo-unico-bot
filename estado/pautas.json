@@ -1,69 +1,4 @@
 {
-  "L20261212-063058-dffa": {
-    "criado_em": "2026-12-12T06:30:58.517216-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Divulgar imagem de menor como criminoso",
-        "angulo": "O Estado pode ser condenado a pagar indenização quando agentes públicos expõem indevidamente a imagem de crianças e adolescentes em redes sociais associando-os a crimes.",
-        "por_que_agora": "Condenação recente de prefeitura e estado ao pagamento de indenização por exposição de crianças.",
-        "noticia_ids": [
-          "c34a1be82395c565"
-        ],
-        "noticias": [
-          {
-            "id": "c34a1be82395c565",
-            "fonte": "g1",
-            "titulo": "Uberlândia e MG são condenados a pagar R$ 100 mil por expor crianças como 'líderes de gangue' nas redes sociais",
-            "resumo": "A investigação no processo apontou que o registro ocorreu enquanto as crianças estavam sob custódia de agentes públicos Robert Leal/TJMG A divulgação indevida da imagem de duas crianças nas redes sociais e em grupos de WhatsApp, acompanhada de um texto que as apontava como supostas líderes de uma gangue envolvida em assaltos, levou à condenação dos governos de Uberlândia e de Minas Gerais. O Tribu",
-            "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/uberlandia-e-mg-sao-condenados-a-pagar-r-100-mil-por-expor-criancas-como-lideres-de-gangue-nas-redes-sociais.ghtml",
-            "data": "2026-12-12T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Despejo de sede de empresas",
-        "angulo": "A Justiça pode determinar prazos para desocupação de imóveis e entrega da posse em casos de disputas imobiliárias corporativas.",
-        "por_que_agora": "Decisão judicial recente determinando prazo para desocupação de sede de veículo de imprensa no Distrito Federal.",
-        "noticia_ids": [
-          "e623212e0eb4f94d"
-        ],
-        "noticias": [
-          {
-            "id": "e623212e0eb4f94d",
-            "fonte": "Folha Mercado",
-            "titulo": "Juíza do DF manda Correio Braziliense desocupar edifício onde funciona sede do jornal",
-            "resumo": "A juíza Ana Letícia Martins Santini, da 23ª Vara Cível de Brasília , determinou que o jornal Correio Braziliense desocupe sua sede em 60 dias e entregue a posse do prédio à Casaforte Construções, empresa dirigida por filhos do ex-senador Luiz Estevão, dono do portal Metrópoles. Leia mais (12/11/2026 - 08h28)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/juiza-do-df-manda-correio-braziliense-desocupar-edificio-onde-funciona-sede-do-jornal.shtml",
-            "data": "2026-12-11T11:28:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Cobrança rápida de condomínio",
-        "angulo": "Condomínios possuem meios legais ágeis de cobrança judicial para taxas atrasadas, sem a necessidade de aguardar anos de inadimplência.",
-        "por_que_agora": "Discussão jurídica recente sobre a celeridade que os condomínios têm para cobrar dívidas em atraso.",
-        "noticia_ids": [
-          "9b50a05536b127c3"
-        ],
-        "noticias": [
-          {
-            "id": "9b50a05536b127c3",
-            "fonte": "Conjur",
-            "titulo": "Condomínio não precisa esperar anos para receber atrasados",
-            "resumo": "Em muitos condomínios, a inadimplência é tratada como fatalidade. A dívida cresce, a assembleia lamenta e quem paga em dia cobre a diferença com rateios extras. O curioso é que o condomínio dispõe de meios de cobrança que poucos credores têm. Na maior parte dos casos, o que falta não é lei. É disposição para […] O post Condomínio não precisa esperar anos para receber atrasados apareceu primeiro em",
-            "link": "https://conjur.com.br/2026-dez-12/condominio-nao-precisa-esperar-anos-para-receber-atrasados/",
-            "data": "2026-12-12T09:02:28+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261212-143043-7db0": {
     "criado_em": "2026-12-12T14:30:43.830355-03:00",
     "pautas": [
@@ -1981,6 +1916,63 @@
             "resumo": "A Corte Especial do Superior Tribunal de Justiça vai definir se é válida a procuração assinada eletronicamente mediante certificado digital emitido por autoridade que não é credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil). O colegiado afetou a questão de direito federal ao regime da relevância, em sessão virtual encerrada nesta quarta-feira (16/12), para fixação […] O pos",
             "link": "https://conjur.com.br/2026-dez-19/stj-vai-definir-validade-da-procuracao-sem-certificacao-da-icp-brasil/",
             "data": "2026-12-19T13:35:50+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261219-143051-bdff": {
+    "criado_em": "2026-12-19T14:30:51.413489-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo da 2ª parcela do 13º salário",
+        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
+        "por_que_agora": "Prazo do calendário",
+        "noticias": [],
+        "fatos": [
+          "Lei 4.749/1965, art. 1º: a 2ª parcela do 13º deve ser paga até 20 de dezembro.",
+          "Na 2ª parcela incidem os descontos de INSS e IR sobre o valor total do 13º.",
+          "Neste ano, 20/12 cai num(a) domingo, então o pagamento deve ser antecipado para o dia útil anterior. [VERIFICAR a data exata antes de publicar]"
+        ]
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Demissão do agressor basta?",
+        "angulo": "Explicar que a demissão de quem cometeu ofensa racista no trabalho não elimina o dever da empresa de proteger a vítima, podendo gerar direito a indenização e rescisão indireta se houver omissão.",
+        "por_que_agora": "Decisão recente da Justiça do Trabalho destacou a responsabilidade contínua do empregador após casos de racismo.",
+        "noticia_ids": [
+          "bfde415c8ffe141c"
+        ],
+        "noticias": [
+          {
+            "id": "bfde415c8ffe141c",
+            "fonte": "Conjur",
+            "titulo": "Demitir autor de ofensa racista não isenta empresa de proteger vítima",
+            "resumo": "A demissão do autor de uma ofensa racista no trabalho não encerra o dever do empregador de proteger a vítima contra retaliações. A omissão patronal diante do isolamento do denunciante configura falta grave, justifica rescisão indireta e indenização por danos morais. A partir deste entendimento, o juiz Thomaz Moreira Werneck, da 1ª Vara do Trabalho […] O post Demitir autor de ofensa racista não ise",
+            "link": "https://conjur.com.br/2026-dez-19/demitir-autor-de-ofensa-racista-nao-isenta-empresa-de-acolher-vitima/",
+            "data": "2026-12-19T16:51:51+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Droga em presídio é sempre tráfico?",
+        "angulo": "Esclarecer que entrar com droga em estabelecimento prisional não configura automaticamente o crime de tráfico de drogas se não houver provas concretas de comércio ou entrega a terceiros.",
+        "por_que_agora": "Entendimento recente reforçou que a falta de indícios de venda impede a condenação por tráfico sem a devida comprovação.",
+        "noticia_ids": [
+          "b551cb1db4d62910"
+        ],
+        "noticias": [
+          {
+            "id": "b551cb1db4d62910",
+            "fonte": "Conjur",
+            "titulo": "Entrada de droga em presídio não prova tráfico sem indício de venda",
+            "resumo": "A entrada clandestina de droga em presídio não basta para caracterizar tráfico quando faltam provas de destinação a terceiros ou de comércio. Nesta situação, não cabe inverter o ônus da prova para exigir que o acusado comprove a finalidade de consumo pessoal. Com este entendimento, a 1ª Seção Criminal do Tribunal de Justiça de Goiás […] O post Entrada de droga em presídio não prova tráfico sem ind",
+            "link": "https://conjur.com.br/2026-dez-19/tj-go-desclassifica-trafico-para-porte-pessoal-por-falta-de-provas-de-comercializacao/",
+            "data": "2026-12-19T15:49:06+00:00"
           }
         ],
         "provedor": "gemini"
