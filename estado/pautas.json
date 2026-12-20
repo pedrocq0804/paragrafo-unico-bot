@@ -1,69 +1,4 @@
 {
-  "L20261212-222726-7b92": {
-    "criado_em": "2026-12-12T22:27:26.021174-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Previdência privada no divórcio",
-        "angulo": "Explicar como o saldo de um plano de previdência privada acumulado durante o casamento é dividido em caso de divórcio, dependendo do regime de bens.",
-        "por_que_agora": "Dúvida frequente de casais em processo de separação sobre a partilha de investimentos de longo prazo.",
-        "noticia_ids": [
-          "ba8fbf2e3f721b07"
-        ],
-        "noticias": [
-          {
-            "id": "ba8fbf2e3f721b07",
-            "fonte": "Folha Mercado",
-            "titulo": "O que acontece com sua previdência privada quando você se divorcia?",
-            "resumo": "Imagine que, durante 30 anos de casamento, você tenha reservado parte de seu salário para investir em um plano de previdência privada. Seu cônjuge nunca realizou uma contribuição para esse plano, que está exclusivamente em seu nome. Hoje, o saldo é de R$ 4 milhões. Em caso de divórcio, quanto desse patrimônio ficaria com você? Leia mais (12/12/2026 - 18h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/o-que-acontece-com-sua-previdencia-privada-quando-voce-se-divorcia.shtml",
-            "data": "2026-12-12T21:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Posse de arma herdada na fazenda",
-        "angulo": "Esclarecer o que a lei exige para quem guarda uma arma antiga de família em propriedade rural e quais são os limites para evitar problemas criminais.",
-        "por_que_agora": "Decisão recente da Justiça absolveu homem por posse de arma herdada em sítio.",
-        "noticia_ids": [
-          "9f7692bef1a1fbc0"
-        ],
-        "noticias": [
-          {
-            "id": "9f7692bef1a1fbc0",
-            "fonte": "Conjur",
-            "titulo": "Homem é absolvido por manter espingarda herdada em propriedade rural",
-            "resumo": "A Vara Única de Nhandeara (SP) absolveu homem acusado de posse irregular de arma de fogo após a apreensão de uma antiga espingarda herdada da família, em seu sítio, na zona rural do município. Na decisão, o juiz Wendel Alves Branco destacou que, embora a conduta imputada ao acusado se adeque ao tipo penal previsto […] O post Homem é absolvido por manter espingarda herdada em propriedade rural apar",
-            "link": "https://conjur.com.br/2026-dez-12/homem-e-absolvido-por-manter-espingarda-herdada-em-propriedade-rural/",
-            "data": "2026-12-12T20:45:39+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Teletrabalho por motivo de saúde",
-        "angulo": "Mostrar se o empregado com diagnóstico de doença crônica tem direito de pedir adaptação na jornada ou trabalho remoto para preservar a saúde.",
-        "por_que_agora": "Decisão da Justiça do Trabalho determinou teletrabalho parcial para empregada com fibromialgia.",
-        "noticia_ids": [
-          "feb28f7b44aef608"
-        ],
-        "noticias": [
-          {
-            "id": "feb28f7b44aef608",
-            "fonte": "Conjur",
-            "titulo": "Justiça determina teletrabalho parcial a empregada com fibromialgia",
-            "resumo": "Para reduzir o desgaste físico e emocional provocado pelos deslocamentos diários em transporte público, a 6ª Vara do Trabalho da Zona Leste de São Paulo determinou que a Caixa Econômica Federal mantenha em teletrabalho parcial empregada diagnosticada com fibromialgia. Concedida em caráter temporário, a medida prevê a redução progressiva dos dias de trabalho remoto até […] O post Justiça determina ",
-            "link": "https://conjur.com.br/2026-dez-12/justica-determina-teletrabalho-parcial-a-empregada-com-fibromialgia/",
-            "data": "2026-12-12T19:30:44+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261213-034047-5ece": {
     "criado_em": "2026-12-13T03:40:47.178745-03:00",
     "pautas": [
@@ -1968,6 +1903,59 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261220-063101-35bd": {
+    "criado_em": "2026-12-20T06:31:01.587474-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim da isenção do Imposto de Renda em investimentos",
+        "angulo": "A partir de 2027, novas aplicações em LCI, LCA e outros títulos de renda fixa passam a ter cobrança de 5% de Imposto de Renda sobre os ganhos, mudando a regra que valia até então.",
+        "por_que_agora": "O governo anunciou a mudança nas regras de tributação para o ano de 2027.",
+        "noticia_ids": [
+          "d8426d306670a641"
+        ],
+        "noticias": [
+          {
+            "id": "d8426d306670a641",
+            "fonte": "g1 Economia",
+            "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+            "resumo": "LCI, LCA e outros investimentos terão imposto de 5% em 2027; veja o que muda Bruno Domingos/ Reuters A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), terá de pagar Imposto de Renda (IR) sobre os ganhos dessas aplicações, que até então eram livres dessa cobrança. A mudança está p",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+            "data": "2026-12-20T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo para cancelar opções de IBS e CBS no Simples",
+        "angulo": "Termina neste domingo o prazo para micro e pequenas empresas optantes pelo Simples Nacional escolherem o cancelamento das opções de pagamento dos novos tributos da reforma tributária.",
+        "por_que_agora": "O prazo final para a manifestação das empresas encerra-se neste fim de semana.",
+        "noticia_ids": [
+          "7ece0fdce96d235b"
+        ],
+        "noticias": [
+          {
+            "id": "7ece0fdce96d235b",
+            "fonte": "g1 Economia",
+            "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+            "resumo": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Termina neste domingo (20) o prazo para micro e pequenas empresas optantes pelo Simples Nacional cancelarem suas escolhas sobre como pagar os dois novos tributos criados pela reforma tributária, o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). Até essa data, os empreendedores p",
+            "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+            "data": "2026-12-20T03:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
