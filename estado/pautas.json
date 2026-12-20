@@ -1,69 +1,4 @@
 {
-  "L20261213-143048-88b7": {
-    "criado_em": "2026-12-13T14:30:48.177629-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Alvará para expor filhos na internet",
-        "angulo": "Explicar a exigência de autorização judicial para menores em perfis de influenciadores e quais os limites legais da exposição de crianças e adolescentes.",
-        "por_que_agora": "A Meta começou a cobrar alvará judicial de pais para exibir crianças e adolescentes em perfis nas redes sociais sob risco de bloqueio.",
-        "noticia_ids": [
-          "af8160ddf626a242"
-        ],
-        "noticias": [
-          {
-            "id": "af8160ddf626a242",
-            "fonte": "Folha Cotidiano",
-            "titulo": "Meta cobra alvará judicial de pais para exibir crianças e adolescentes em perfis; entenda",
-            "resumo": "Influenciadores que publicam imagens de crianças e adolescentes nas redes sociais receberam notificações da Meta para apresentar, em até 20 dias, um alvará judicial que autorize a exibição dos menores nos perfis. Quem não entregar o documento poderá ter a conta bloqueada no Brasil. Leia mais (12/13/2026 - 11h42)",
-            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/meta-cobra-alvara-judicial-de-pais-para-exibir-criancas-e-adolescentes-em-perfis-entenda.shtml",
-            "data": "2026-12-13T14:42:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Defeito em carro zero km",
-        "angulo": "Esclarecer a responsabilidade solidária entre fabricante e concessionária quando um veículo novo apresenta falhas graves e recorrentes.",
-        "por_que_agora": "A Justiça manteve condenação para fabricante e concessionárias devolverem dinheiro de cliente por falhas em carro zero km.",
-        "noticia_ids": [
-          "2918268c90dcc7b4"
-        ],
-        "noticias": [
-          {
-            "id": "2918268c90dcc7b4",
-            "fonte": "Conjur",
-            "titulo": "Fabricante e concessionárias devem indenizar cliente por falhas em carro 0 km",
-            "resumo": "A 10ª Câmara Cível do Tribunal de Justiça de Minas Gerais manteve a rescisão do contrato de compra de um veículo 0 km que, no período de cerca de seis meses, apresentou falhas no sistema de freios. A fabricante Hyundai e duas concessionárias que prestaram atendimento foram condenadas, de forma solidária, a restituir os R$ […] O post Fabricante e concessionárias devem indenizar cliente por falhas e",
-            "link": "https://conjur.com.br/2026-dez-13/fabricante-e-concessionarias-devem-indenizar-cliente-por-falhas-em-carro-0-km/",
-            "data": "2026-12-13T14:45:36+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Brinquedos seguros no Natal",
-        "angulo": "Detalhar as regras de certificação obrigatória do Inmetro e os direitos do consumidor na compra de presentes para crianças.",
-        "por_que_agora": "Com a proximidade do Natal, órgãos oficiais reforçam a importância de verificar selos de segurança para evitar acidentes infantis.",
-        "noticia_ids": [
-          "cd955210d2d64ebc"
-        ],
-        "noticias": [
-          {
-            "id": "cd955210d2d64ebc",
-            "fonte": "Agência Brasil",
-            "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-            "resumo": "Pais e responsáveis devem redobrar os cuidados na escolha de brinquedos para as crianças com a proximidade do Natal. Produtos sem certificação ou inadequados à idade podem causar acidentes, como intoxicação e engasgo . No Brasil, brinquedos para crianças de até 14 anos precisam ser registrados pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro). O selo do órgão indica que o pro",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-            "data": "2026-12-13T12:40:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261213-221745-0c10": {
     "criado_em": "2026-12-13T22:17:45.185568-03:00",
     "pautas": [
@@ -1965,6 +1900,71 @@
             "resumo": "Para boa parte das empresas brasileiras, a conta de anúncios em uma grande plataforma deixou de ser um canal acessório de marketing. É por ela que chegam os clientes, que se lançam produtos e que se sustenta o caixa do mês. Quando essa conta é suspensa, a campanha para no mesmo instante, o investimento já […] O post Conta de anúncios suspensa: o que a plataforma precisa explicar à empresa apareceu",
             "link": "https://conjur.com.br/2026-dez-20/conta-de-anuncios-suspensa-o-que-a-plataforma-precisa-explicar-a-empresa/",
             "data": "2026-12-20T16:23:30+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261220-172139-6598": {
+    "criado_em": "2026-12-20T17:21:39.710003-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Limpeza de banheiros em condomínio e insalubridade",
+        "angulo": "Explicar em que situações o trabalhador que limpa banheiros coletivos tem direito ao adicional de insalubridade em grau máximo, dependendo do tamanho do condomínio e do fluxo de pessoas.",
+        "por_que_agora": "Decisão recente da 4ª Turma do Tribunal Regional do Trabalho abordou o tema da limpeza em áreas comuns de grandes condomínios.",
+        "noticia_ids": [
+          "fb693f4cdb67e38b"
+        ],
+        "noticias": [
+          {
+            "id": "fb693f4cdb67e38b",
+            "fonte": "Conjur",
+            "titulo": "Limpar banheiro em área comum de condomínio de grande porte gera insalubridade",
+            "resumo": "A dimensão do condomínio e a quantidade de unidades habitacionais são circunstâncias que devem ser consideradas na análise do cabimento de adicional de insalubridade em grau máximo ao salário de colaborador encarregado da limpeza de banheiros e da coleta de lixo do edifício. A partir desta observação, a 4ª Turma do Tribunal Regional do Trabalho […] O post Limpar banheiro em área comum de condomíni",
+            "link": "https://conjur.com.br/2026-dez-20/trt-5-admite-insalubridade-na-lavagem-de-banheiros-e-coleta-de-lixo-em-predio/",
+            "data": "2026-12-20T19:02:27+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Bloqueio de contas e a proteção de até 40 salários mínimos",
+        "angulo": "Esclarecer as regras para a proteção de valores em caderneta de poupança ou contas correntes contra bloqueios judiciais em execução fiscal, conforme diretrizes do Superior Tribunal de Justiça.",
+        "por_que_agora": "Debate jurídico recente reforçou a necessidade de garantir que o bloqueio online não atinja verbas protegidas antes da análise do juiz.",
+        "noticia_ids": [
+          "b2ed3241bfff7147"
+        ],
+        "noticias": [
+          {
+            "id": "b2ed3241bfff7147",
+            "fonte": "Conjur",
+            "titulo": "Bloqueio bancário na execução fiscal e a proteção dos 40 salários mínimos",
+            "resumo": "O bloqueio bancário na execução fiscal pode deixar o contribuinte sem acesso ao salário do mês e à poupança da família antes que o juiz examine a natureza do dinheiro. O Tema 1.285 do Superior Tribunal de Justiça esclareceu quais reservas de até 40 salários mínimos estão protegidas. Para que essa proteção funcione, o juízo […] O post Bloqueio bancário na execução fiscal e a proteção dos 40 salário",
+            "link": "https://conjur.com.br/2026-dez-20/bloqueio-bancario-na-execucao-fiscal-e-a-protecao-dos-40-salarios-minimos/",
+            "data": "2026-12-20T18:24:12+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Prisão preventiva e a exoneração de cargos públicos",
+        "angulo": "Mostrar como o afastamento ou a exoneração de investigados de seus cargos reduz o risco de interferência na investigação e pode justificar a revogação da prisão preventiva.",
+        "por_que_agora": "Decisões monocráticas recentes destacaram que a simples gravidade do crime não basta para manter a prisão se o risco processual já foi eliminado.",
+        "noticia_ids": [
+          "6c35093d5e2c71be"
+        ],
+        "noticias": [
+          {
+            "id": "6c35093d5e2c71be",
+            "fonte": "Conjur",
+            "titulo": "Exoneração de cargos reduz risco à instrução e autoriza revogação de prisões",
+            "resumo": "A demonstração de indícios da prática delitiva, ainda que relevantes, não se confunde com a comprovação da imprescindibilidade da prisão preventiva, sobretudo, se os acusados foram afastados das funções nas quais poderiam causar embaraço à instrução processual e continuar exercendo algum tipo de influência. Essa observação sintetiza as decisões monocráticas da ministra Maria Marluce Caldas, […] O ",
+            "link": "https://conjur.com.br/2026-dez-20/stj-solta-secretarios-e-empresario-reus-por-fraude-em-licitacao-bilionaria/",
+            "data": "2026-12-20T19:48:59+00:00"
           }
         ],
         "provedor": "gemini"
