@@ -1,57 +1,4 @@
 {
-  "L20261213-063045-468d": {
-    "criado_em": "2026-12-13T06:30:45.827934-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Compra parcelada e a ilusão do preço menor",
-        "angulo": "Explicar como o Código de Defesa do Consumidor trata a transparência nos preços e o direito à informação clara sobre o valor total à vista versus o valor parcelado.",
-        "por_que_agora": "Estudo recente de economia comportamental sobre a percepção de preços em compras parceladas.",
-        "noticia_ids": [
-          "417f84155d094e73"
-        ],
-        "noticias": [
-          {
-            "id": "417f84155d094e73",
-            "fonte": "g1 Economia",
-            "titulo": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
-            "resumo": "Por que o brasileiro parcela tudo? Segundo a economia comportamental, dividir o pagamento reduz a percepção do gasto. Com isso, o cérebro tende a dar mais peso ao valor da parcela do que ao custo total da compra, influenciando a decisão do consumidor (saiba mais no vídeo acima). Ou seja, o parcelamento pode dar a sensação de que você está gastando menos, mesmo quando o valor total da compra é o me",
-            "link": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
-            "data": "2026-12-13T07:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Cide-Digital: novo tributo sobre serviços digitais",
-        "angulo": "Esclarecer o debate jurídico sobre a natureza jurídica da nova contribuição aprovada pelo Senado e sua diferença em relação a impostos e taxas.",
-        "por_que_agora": "Aprovação recente da PEC do ajuste fiscal e do projeto da Cide-Digital pelo Senado.",
-        "noticia_ids": [
-          "97dab14fa7727d3c"
-        ],
-        "noticias": [
-          {
-            "id": "97dab14fa7727d3c",
-            "fonte": "Conjur",
-            "titulo": "Cide-Digital entre taxa, imposto e contribuição",
-            "resumo": "O Senado aprovou a Proposta de Emenda à Constituição do ajuste fiscal e o Projeto de Lei 6.155/2026, que institui a Cide-Digital, de 5% sobre a receita bruta de serviços digitais. O projeto se apoia no § 5º que a PEC pretende acrescentar ao artigo 149 da Constituição, segundo o qual a contribuição se destina […] O post Cide-Digital entre taxa, imposto e contribuição apareceu primeiro em Consultor ",
-            "link": "https://conjur.com.br/2026-dez-13/cide-digital-entre-taxa-imposto-e-contribuicao/",
-            "data": "2026-12-13T09:03:36+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261213-143048-88b7": {
     "criado_em": "2026-12-13T14:30:48.177629-03:00",
     "pautas": [
@@ -1953,6 +1900,71 @@
             "resumo": "A presunção legal de fraude na importação, por falta de comprovação dos recursos usados pela importadora, não basta para punir quem compra o bem no mercado interno. Sem prova de vínculo do adquirente com o esquema fraudulento, não cabe aplicar a pena de perdimento. Com base neste entendimento, a 13ª Turma do Tribunal Regional Federal […] O post Comprador de bem não responde por fraude na importaçã",
             "link": "https://conjur.com.br/2026-dez-20/comprador-de-bem-nao-responde-por-fraude-na-importacao-sem-prova-de-vinculo/",
             "data": "2026-12-20T11:55:55+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261220-143051-0c20": {
+    "criado_em": "2026-12-20T14:30:51.999887-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Foto de algemado na delegacia gera indenização",
+        "angulo": "Explicar que divulgar imagem de preso algemado sem justificativa de segurança gera dever do Estado de pagar indenização por danos morais.",
+        "por_que_agora": "Decisão recente da Justiça de Santa Catarina condenou o Estado por expor imagem de ex-vereador.",
+        "noticia_ids": [
+          "7747fa370ba6674d"
+        ],
+        "noticias": [
+          {
+            "id": "7747fa370ba6674d",
+            "fonte": "Conjur",
+            "titulo": "Estado deve indenizar por divulgação de foto de algemado em delegacia",
+            "resumo": "O juiz Evandro Volmar Rizzo, da 2ª Vara da Fazenda Pública de Criciúma (SC) condenou o estado de Santa Catarina a indenizar em R$ 10 mil por danos morais um ex-vereador depois da divulgação de uma fotografia em que ele aparecia algemado dentro de uma delegacia de polícia. Segundo os autos, a fotografia foi publicada em […] O post Estado deve indenizar por divulgação de foto de algemado em delegaci",
+            "link": "https://conjur.com.br/2026-dez-20/vereador-fotografado-algemado-em-delegacia-sera-indenizado-pelo-estado/",
+            "data": "2026-12-20T15:35:40+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Feriado de Natal e Ano Novo na escala nova",
+        "angulo": "Esclarecer que os dias de feriado e festas de fim de ano não podem ser descontados das folgas semanais obrigatórias garantidas pelo novo modelo de trabalho.",
+        "por_que_agora": "Entendimento jurídico recente detalha as regras de descanso com a nova escala de folgas.",
+        "noticia_ids": [
+          "7fe8525e0542abd9"
+        ],
+        "noticias": [
+          {
+            "id": "7fe8525e0542abd9",
+            "fonte": "Conjur",
+            "titulo": "Feriados de Natal e ano novo não contam como folga remunerada na escala 5×2",
+            "resumo": "O fim da escala 6×1 assegura ao trabalhador o direito a duas folgas remuneradas por semana. Dias de descanso já programados nos feriados de Natal e ano novo, em escalas de revezamento, não podem ser computados como a folga remunerada garantida pela escala 5×2. Com base neste entendimento, o juiz Rodolfo Mário Veiga Pamplona Filho, […] O post Feriados de Natal e ano novo não contam como folga remun",
+            "link": "https://conjur.com.br/2026-dez-20/feriados-de-natal-e-ano-novo-nao-contam-como-folga-remunerada-na-escala-5x2/",
+            "data": "2026-12-20T16:52:03+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Conta de anúncios suspensa sem explicação",
+        "angulo": "Debater os direitos da empresa quando redes sociais bloqueiam contas de anúncios de forma repentina e sem dar justificativas claras.",
+        "por_que_agora": "Discussão jurídica em alta sobre a obrigação das plataformas de prestar contas aos anunciantes.",
+        "noticia_ids": [
+          "0c700a9d92cfd6e3"
+        ],
+        "noticias": [
+          {
+            "id": "0c700a9d92cfd6e3",
+            "fonte": "Conjur",
+            "titulo": "Conta de anúncios suspensa: o que a plataforma precisa explicar à empresa",
+            "resumo": "Para boa parte das empresas brasileiras, a conta de anúncios em uma grande plataforma deixou de ser um canal acessório de marketing. É por ela que chegam os clientes, que se lançam produtos e que se sustenta o caixa do mês. Quando essa conta é suspensa, a campanha para no mesmo instante, o investimento já […] O post Conta de anúncios suspensa: o que a plataforma precisa explicar à empresa apareceu",
+            "link": "https://conjur.com.br/2026-dez-20/conta-de-anuncios-suspensa-o-que-a-plataforma-precisa-explicar-a-empresa/",
+            "data": "2026-12-20T16:23:30+00:00"
           }
         ],
         "provedor": "gemini"
