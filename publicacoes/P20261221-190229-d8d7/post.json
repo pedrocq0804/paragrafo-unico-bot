@@ -1,0 +1,74 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STF",
+      "titulo": "Um ministro pode decidir sozinho no STF?",
+      "destaque": "sozinho",
+      "subtitulo": "Entenda o que é uma decisão monocrática e como ela funciona."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é decisão monocrática?",
+      "corpo": "Monocrática é a decisão tomada por um só ministro, em geral o relator do processo. A decisão colegiada, por outro lado, é tomada em conjunto por uma das Turmas ou pelo Plenário."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Monocrática é o mesmo que liminar?",
+      "corpo": "Não. Liminar é uma decisão provisória e urgente. Uma decisão monocrática também pode encerrar um processo de vez, como ao rejeitar um recurso que não cumpre os requisitos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quais são os efeitos?",
+      "corpo": "Em regra, ela produz efeitos imediatos e deve ser cumprida enquanto estiver valendo. O alcance depende do processo: pode atingir só as partes envolvidas ou todo o país."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O exemplo da reforma tributária",
+      "corpo": "Em 21/12/2026, o ministro Dias Toffoli adiou sozinho, nas ADIs 8053 e 8071, o início de uma etapa da reforma de 1º de janeiro para 1º de março de 2027, após acordo entre órgãos."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como pode ser revertida?",
+      "itens": [
+        "Referendo: o colegiado pode confirmar ou derrubar a decisão.",
+        "Agravo interno: recurso para levar o caso para os demais ministros.",
+        "Reconsideração e embargos: pedido ao próprio ministro para rever ou esclarecer pontos."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Vantagens e críticas",
+      "itens": [
+        "Vantagens: resposta rápida em casos urgentes e solução de processos repetitivos.",
+        "Críticas: concentração de poder em um só ministro e risco de insegurança jurídica.",
+        "Queda: segundo o STF, as liminares monocráticas caíram mais de 70% desde 2022."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Acompanhe os andamentos processuais nos sites oficiais.",
+        "Lembre que descumprir ordens judiciais não é uma forma de reversão."
+      ],
+      "cta": "Compartilhe este post para quem precisa entender o assunto."
+    }
+  ],
+  "legenda": "No STF, um único ministro pode tomar decisões sozinhas em casos urgentes ou que seguem regras específicas da lei. Essa é a chamada decisão monocrática, que produz efeitos imediatos mas pode ser revista pelo colegiado de ministros. No dia 21 de dezembro de 2026, por exemplo, o ministro Dias Toffoli utilizou esse formato para adiar uma etapa da reforma tributária após acordo entre os envolvidos. Informações com base no STF e no Regimento Interno do STF.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#STF #Direito #Justiça #DecisãoMonocrática #Notícias",
+  "fontes": [
+    "STF",
+    "Regimento Interno do STF"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "A revisão jurídica automática não rodou (O carrossel precisa começar por uma capa.): confira tudo com atenção redobrada.",
+    "Conferir se o Regimento Interno do STF possui alguma alteração recente sobre referendo virtual que não conste na Emenda Regimental 58/2022."
+  ],
+  "revisao": [],
+  "veredito": "sem_revisao",
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

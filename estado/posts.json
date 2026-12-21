@@ -2600,7 +2600,7 @@
     "story_id": "18136519534837779"
   },
   "P20261221-190149-c416": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T19:01:51.032075-03:00",
     "lote": "L20261221-190132-e8a6",
     "indice": 0,
@@ -2619,6 +2619,30 @@
     ],
     "story": "publicacoes/P20261221-190149-c416/story.png",
     "msg_id": 1308,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261221-190229-d8d7": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:02:31.046104-03:00",
+    "lote": "L20261221-190132-e8a6",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "o que é uma decisão monocrática stf?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "No STF, um único ministro pode tomar decisões sozinhas em casos urgentes ou que seguem regras específicas da lei. Essa é a chamada decisão monocrática, que produz efeitos imediatos mas pode ser revista pelo colegiado de ministros. No dia 21 de dezembro de 2026, por exemplo, o ministro Dias Toffoli utilizou esse formato para adiar uma etapa da reforma tributária após acordo entre os envolvidos. Informações com base no STF e no Regimento Interno do STF.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#STF #Direito #Justiça #DecisãoMonocrática #Notícias",
+    "imagens": [
+      "publicacoes/P20261221-190229-d8d7/slide01.png",
+      "publicacoes/P20261221-190229-d8d7/slide02.png",
+      "publicacoes/P20261221-190229-d8d7/slide03.png",
+      "publicacoes/P20261221-190229-d8d7/slide04.png",
+      "publicacoes/P20261221-190229-d8d7/slide05.png",
+      "publicacoes/P20261221-190229-d8d7/slide06.png",
+      "publicacoes/P20261221-190229-d8d7/slide07.png",
+      "publicacoes/P20261221-190229-d8d7/slide08.png"
+    ],
+    "story": "publicacoes/P20261221-190229-d8d7/story.png",
+    "msg_id": 1321
   }
 }
