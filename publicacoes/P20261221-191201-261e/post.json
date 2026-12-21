@@ -1,0 +1,49 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: Removido o número incorreto da lei de feriados nacionais (6.62 de 1949) citado no material original para evitar imprecisão jurídica, substituindo por menção genérica à lei de feriados nacionais conforme apontado nos pontos a verificar."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "1 de janeiro",
+      "titulo": "Dia de folga ou trabalho",
+      "destaque": "trabalho",
+      "subtitulo": "Entenda como funciona o trabalho no primeiro dia do ano."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "O dia 1 de janeiro é feriado nacional oficial, conforme a legislação trabalhista brasileira. A regra geral é o descanso remunerado para os trabalhadores."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Como fica o trabalho",
+      "itens": [
+        "Trabalho proibido em atividades gerais sem autorização em lei ou acordo.",
+        "Atividades essenciais podem funcionar com escala.",
+        "Quem trabalha no feriado tem direito a compensação ou pagamento em dobro."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Confira se sua atividade é considerada essencial.",
+        "Verifique seu contrato e acordos da sua empresa.",
+        "Converse com o RH em caso de dúvidas sobre o pagamento."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem vai trabalhar no feriado."
+    }
+  ],
+  "legenda": "O primeiro dia do ano é um feriado nacional muito conhecido, mas muitas dúvidas surgem sobre quem deve ou não trabalhar nessa data. A regra geral da legislação trabalhista brasileira garante o descanso remunerado em feriados nacionais, como o dia 1 de janeiro. No entanto, setores essenciais como saúde, segurança e comércio com autorização específica podem funcionar normalmente. Nesses casos, a lei exige que o empregado receba o pagamento do dia em dobro ou tenha uma folga compensatória em outro dia da semana. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #Feriado",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número exato da lei de feriados nacionais de 1949 (Lei 605/1949 para repouso semanal remunerado e Lei 6815 ou similares de feriados, mantendo a citação genérica por segurança jurídica)."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

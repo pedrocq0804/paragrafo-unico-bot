@@ -2845,5 +2845,25 @@
     "msg_id": 1396,
     "publicar_em": "2026-12-31T19:30:00-03:00",
     "aprovado_em": "2026-12-21T19:10:40.916031-03:00"
+  },
+  "P20261221-191201-261e": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:12:02.836179-03:00",
+    "lote": "L20261221-191150-89a1",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "1º de janeiro: dia da confraternização universal"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O primeiro dia do ano é um feriado nacional muito conhecido, mas muitas dúvidas surgem sobre quem deve ou não trabalhar nessa data. A regra geral da legislação trabalhista brasileira garante o descanso remunerado em feriados nacionais, como o dia 1 de janeiro. No entanto, setores essenciais como saúde, segurança e comércio com autorização específica podem funcionar normalmente. Nesses casos, a lei exige que o empregado receba o pagamento do dia em dobro ou tenha uma folga compensatória em outro dia da semana. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #Feriado",
+    "imagens": [
+      "publicacoes/P20261221-191201-261e/slide01.png",
+      "publicacoes/P20261221-191201-261e/slide02.png",
+      "publicacoes/P20261221-191201-261e/slide03.png",
+      "publicacoes/P20261221-191201-261e/slide04.png"
+    ],
+    "story": "publicacoes/P20261221-191201-261e/story.png",
+    "msg_id": 1405
   }
 }

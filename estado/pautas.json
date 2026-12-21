@@ -1,70 +1,4 @@
 {
-  "L20261215-143100-0585": {
-    "criado_em": "2026-12-15T14:31:00.769399-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Folga compensa trabalhar domingo?",
-        "angulo": "Explicar que dar folga em outro dia da semana não substitui a obrigatoriedade de pagar em dobro os domingos trabalhados por empregadas quando não respeitada a escala quinzenal prevista na CLT.",
-        "por_que_agora": "Decisão recente da 4ª Turma do TRT da 3ª Região publicada em 15 de dezembro de 2026.",
-        "noticia_ids": [
-          "d924925ce9c146b9"
-        ],
-        "noticias": [
-          {
-            "id": "d924925ce9c146b9",
-            "fonte": "Conjur",
-            "titulo": "Folga em outro dia não afasta garantia de descanso dominical às mulheres",
-            "resumo": "É devido às empregadas, inclusive do comércio, o pagamento em dobro dos domingos trabalhados quando não observada a escala de revezamento quinzenal estabelecida no artigo 386 da Consolidação das Leis do Trabalho, ainda que concedida outra folga semana Com esse entendimento, a 4ª Turma do Tribunal Regional do Trabalho da 3ª Região (MG) reconheceu o […] O post Folga em outro dia não afasta garantia ",
-            "link": "https://conjur.com.br/2026-dez-15/folga-em-outro-dia-nao-afasta-garantia-de-descanso-dominical-as-mulheres/",
-            "data": "2026-12-15T15:40:15+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Presença em audiência sana falta de assinatura?",
-        "angulo": "Esclarecer que a presença de um advogado em audiência supre a ausência de assinatura válida na procuração, conforme entendimento recente do Tribunal Superior do Trabalho.",
-        "por_que_agora": "Julgamento da 2ª Turma do TST divulgado no Conjur em 15 de dezembro de 2026.",
-        "noticia_ids": [
-          "c409fe42799670bd"
-        ],
-        "noticias": [
-          {
-            "id": "c409fe42799670bd",
-            "fonte": "Conjur",
-            "titulo": "Presença de advogado na audiência supre falha na assinatura da procuração",
-            "resumo": "A presença de um advogado à uma audiência é suficiente para comprovar os poderes de representação, apesar da ausência de assinatura válida na procuração. Com esse entendimento, a 2ª Turma do Tribunal Superior do Trabalho acolheu o recurso de uma empresa de fixadores de aço inoxidável de São Paulo (SP) para afastar a irregularidade de […] O post Presença de advogado na audiência supre falha na assi",
-            "link": "https://conjur.com.br/2026-dez-15/presenca-de-advogado-a-audiencia-supera-falha-na-assinatura-da-procuracao/",
-            "data": "2026-12-15T14:51:09+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prescrição de honorários contratuais",
-        "angulo": "Explicar que o prazo prescricional de cinco anos para cobrar honorários de advogado só começa a contar a partir do término do contrato ou da conclusão do serviço.",
-        "por_que_agora": "Entendimento fixado pela 4ª Turma do Superior Tribunal de Justiça em dezembro de 2026.",
-        "noticia_ids": [
-          "6f4f197e48e82c45"
-        ],
-        "noticias": [
-          {
-            "id": "6f4f197e48e82c45",
-            "fonte": "Conjur",
-            "titulo": "Prescrição de honorários contratuais só conta ao final do serviço",
-            "resumo": "O prazo prescricional de cinco anos para cobrar honorários contratuais só começa com o término do contrato ou a conclusão dos serviços. Por essa razão, a fixação de vencimentos vinculados a fases do processo não antecipa a prescrição enquanto a causa seguir em curso. Com base nesse entendimento, a 4ª Turma do Superior Tribunal de […] O post Prescrição de honorários contratuais só conta ao final do",
-            "link": "https://conjur.com.br/2026-dez-15/prescricao-de-honorarios-contratuais-so-comeca-na-conclusao-do-servico-decide-stj/",
-            "data": "2026-12-15T17:13:41+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261216-013031-b15e": {
     "criado_em": "2026-12-16T01:30:31.147776-03:00",
     "pautas": [
@@ -1841,6 +1775,19 @@
       {
         "quadro": "SEU_DIREITO",
         "titulo": "ano novo",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": [],
+        "apuracao": {}
+      }
+    ]
+  },
+  "L20261221-191150-89a1": {
+    "criado_em": "2026-12-21T19:11:50.721141-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "1º de janeiro: dia da confraternização universal",
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": [],
