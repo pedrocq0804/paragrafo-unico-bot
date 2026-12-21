@@ -2754,5 +2754,65 @@
     ],
     "story": "publicacoes/P20261221-190800-1bca/story.png",
     "msg_id": 1363
+  },
+  "P20261221-190815-9e08": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:08:16.792687-03:00",
+    "lote": "L20261218-175229-178b",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Salário mínimo de 2027"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O valor do salário mínimo no Brasil passará a ser de R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de R$ 122, ou 7,5% em termos nominais, em relação ao valor anterior. A regra vale para trabalhadores de todo o país e também serve de base para o pagamento de benefícios como aposentadorias e pensões.\n\nConteúdo informativo. Não substitui consulta a um profissional.\n\n#SalarioMinimo #DireitosTrabalhistas",
+    "imagens": [
+      "publicacoes/P20261221-190815-9e08/slide01.png",
+      "publicacoes/P20261221-190815-9e08/slide02.png",
+      "publicacoes/P20261221-190815-9e08/slide03.png",
+      "publicacoes/P20261221-190815-9e08/slide04.png"
+    ],
+    "story": "publicacoes/P20261221-190815-9e08/story.png",
+    "msg_id": 1370
+  },
+  "P20261221-190827-7f5a": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:08:28.366155-03:00",
+    "lote": "L20261218-143101-1d43",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "O que fazer se seus dados vazaram?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Vazamentos de dados em empresas preocupam muita gente e exigem atenção rápida para evitar golpes e fraudes com o seu nome. Monitore suas contas bancárias com frequência, troque senhas importantes e desconfie de contatos suspeitos pedindo informações. Se notar qualquer movimentação indevida, comunique o banco e registre um boletim de ocorrência.\n\nConteúdo informativo. Não substitui consulta a um advogado. 🔒\n\n#dados #seguranca",
+    "imagens": [
+      "publicacoes/P20261221-190827-7f5a/slide01.png",
+      "publicacoes/P20261221-190827-7f5a/slide02.png",
+      "publicacoes/P20261221-190827-7f5a/slide03.png",
+      "publicacoes/P20261221-190827-7f5a/slide04.png"
+    ],
+    "story": "publicacoes/P20261221-190827-7f5a/story.png",
+    "msg_id": 1377
+  },
+  "P20261221-190842-92cb": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:08:43.364969-03:00",
+    "lote": "L20261218-125525-1dc1",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Validade de registros de armas e as regras para CACs"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A Justiça Federal confirmou uma decisão importante sobre a validade de certificados de registro de armas para CACs. Colecionadores, atiradores e caçadores que possuem registros emitidos antes do Decreto 11.615 de 2023 não podem aplicar a regra antiga de dez anos de validade. As normas atuais de controle e prazos passam a valer para esses documentos.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Direito #Armas",
+    "imagens": [
+      "publicacoes/P20261221-190842-92cb/slide01.png",
+      "publicacoes/P20261221-190842-92cb/slide02.png",
+      "publicacoes/P20261221-190842-92cb/slide03.png",
+      "publicacoes/P20261221-190842-92cb/slide04.png"
+    ],
+    "story": "publicacoes/P20261221-190842-92cb/story.png",
+    "msg_id": 1384
   }
 }

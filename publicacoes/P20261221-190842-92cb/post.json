@@ -1,0 +1,49 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TRF-1",
+      "titulo": "Validade de registros de armas para CACs",
+      "destaque": "registros",
+      "subtitulo": "Entenda a decisão sobre prazos antigos de armas de fogo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a decisão",
+      "corpo": "A 6ª Turma do Tribunal Regional Federal da 1ª Região confirmou que registros de armas emitidos antes do Decreto 11.615 de 2023 não mantêm o prazo de validade de dez anos. A regra nova se aplica a eles."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ponto importante",
+      "itens": [
+        "As regras mudaram com o Decreto 11.615 de 2023.",
+        "O prazo anterior não cria direito adquirido permanente contra novas normas de segurança.",
+        "A validade depende agora do que determina a legislação atualizada."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Verifique a data de emissão do seu certificado de registro.",
+        "Consulte a legislação atual para saber os prazos corretos.",
+        "Mantenha a documentação da arma sempre regularizada."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber."
+    }
+  ],
+  "legenda": "A Justiça Federal confirmou uma decisão importante sobre a validade de certificados de registro de armas para CACs. Colecionadores, atiradores e caçadores que possuem registros emitidos antes do Decreto 11.615 de 2023 não podem aplicar a regra antiga de dez anos de validade. As normas atuais de controle e prazos passam a valer para esses documentos.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#Direito #Armas",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-18/cac-nao-mantem-validade-de-10-anos-para-registros-de-arma-antigos/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número do processo julgado pela 6ª Turma do TRF-1 e a data exata do acórdão para maior precisão jurídica."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

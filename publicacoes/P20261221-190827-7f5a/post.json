@@ -1,0 +1,49 @@
+{
+  "veredito": "ok",
+  "revisao": [],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Segurança digital",
+      "titulo": "O que fazer se seus dados vazaram?",
+      "destaque": "vazaram",
+      "subtitulo": "Saiba como proteger suas informações e evitar fraudes após ataques cibernéticos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Monitore suas contas",
+      "corpo": "O primeiro passo é verificar com frequência os extratos das suas contas bancárias e faturas de cartão de crédito. Fique atento a qualquer movimentação estranha ou cobrança que você não reconhece."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cuidados essenciais",
+      "itens": [
+        "Troque suas senhas de acesso aos principais serviços e use combinações fortes.",
+        "Ative a autenticação em duas etapas sempre que a plataforma oferecer.",
+        "Desconfie de ligações, e-mails ou mensagens pedindo dados pessoais."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Registre um boletim de ocorrência se houver prejuízo.",
+        "Avise o banco imediatamente em caso de fraude.",
+        "Monitore seu CPF em órgãos de proteção ao crédito."
+      ],
+      "cta": "Compartilhe este post para ajudar mais pessoas a se protegerem."
+    }
+  ],
+  "legenda": "Vazamentos de dados em empresas preocupam muita gente e exigem atenção rápida para evitar golpes e fraudes com o seu nome. Monitore suas contas bancárias com frequência, troque senhas importantes e desconfie de contatos suspeitos pedindo informações. Se notar qualquer movimentação indevida, comunique o banco e registre um boletim de ocorrência.\n\nConteúdo informativo. Não substitui consulta a um advogado. 🔒\n\n#dados #seguranca",
+  "fontes": [
+    "https://www1.folha.uol.com.br/tec/2026/12/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir orientações específicas da Autoridade Nacional de Proteção de Dados (ANPD) sobre incidentes de segurança."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

@@ -903,7 +903,8 @@
             "data": "2026-12-18T15:40:04+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "PRAZO",
@@ -968,7 +969,8 @@
             "data": "2026-12-18T17:23:00+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "SEU_DIREITO",
@@ -1033,7 +1035,8 @@
             "data": "2026-12-18T19:52:00+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "POLEMICA",

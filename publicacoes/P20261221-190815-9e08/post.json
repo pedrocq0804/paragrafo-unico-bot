@@ -1,0 +1,49 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Ajustado o título para respeitar o limite de 40 caracteres.",
+    "Slide 4: Ajustados os itens da lista final para respeitar o limite de 100 caracteres por item.",
+    "Legenda: Removido o termo vago 'fique atento' para cumprir as boas práticas de clareza e precisão jurídica."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "1º de janeiro de 2027",
+      "titulo": "O novo salário mínimo de R$ 1.743",
+      "destaque": "R$ 1.743",
+      "subtitulo": "Saiba o valor do reajuste e a partir de quando ele começa a valer para trabalhadores e benefícios."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Qual é o valor",
+      "corpo": "A partir de 1º de janeiro de 2027, o valor do salário mínimo no Brasil passa a ser de R$ 1.743. A nova quantia representa um aumento de R$ 122, o que equivale a um reajuste de 7,5% em termos nominais na comparação com o ano anterior."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quem recebe",
+      "corpo": "O novo valor é obrigatório para todos os trabalhadores que recebem o piso nacional, além de servir como base para o cálculo de aposentadorias, pensões e outros benefícios pagos pelo governo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve saber",
+      "itens": [
+        "O novo piso vale a partir de 1 de janeiro de 2027",
+        "Confira o seu contracheque do mês de janeiro",
+        "Acompanhe o pagamento dos benefícios previdenciários"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber."
+    }
+  ],
+  "legenda": "O valor do salário mínimo no Brasil passará a ser de R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de R$ 122, ou 7,5% em termos nominais, em relação ao valor anterior. A regra vale para trabalhadores de todo o país e também serve de base para o pagamento de benefícios como aposentadorias e pensões.\n\nConteúdo informativo. Não substitui consulta a um profissional.\n\n#SalarioMinimo #DireitosTrabalhistas",
+  "fontes": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir se o valor de R$ 1.743 foi oficializado por decreto presidencial ou medida provisória publicada no Diário Oficial da União."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
