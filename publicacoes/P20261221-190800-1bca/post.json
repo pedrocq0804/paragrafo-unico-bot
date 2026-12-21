@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Justiça do Trabalho",
+      "titulo": "Chefe pode ler conversa no ChatGPT?",
+      "destaque": "ChatGPT",
+      "subtitulo": "Entenda os limites da privacidade e do monitoramento no ambiente de trabalho."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O caso julgado",
+      "corpo": "A Justiça do Trabalho manteve demissão por justa causa de funcionária que usou declaração médica falsa. A empresa descobriu o plano no histórico do ChatGPT."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Ferramenta da empresa",
+      "corpo": "A regra muda conforme o equipamento. Se o computador, a conta e a ferramenta de inteligência artificial pertencem à empresa, o monitoramento é permitido."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Equipamento pessoal",
+      "corpo": "Se você usa seu próprio aparelho e sua conta particular, a invasão de conversas privadas pelo empregador pode violar a intimidade e a Constituição."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Evite usar contas da empresa para fins pessoais",
+        "Lembre que equipamentos corporativos são monitorados",
+        "Respeite as regras de uso de TI da sua empresa"
+      ],
+      "cta": "Salve este post para lembrar dos seus direitos e limites no trabalho."
+    }
+  ],
+  "legenda": "Até onde vai o monitoramento da empresa no trabalho? Uma decisão recente da Justiça do Trabalho manteve uma justa causa após a descoberta de fraude em documento usando o histórico de inteligência artificial. O uso de equipamentos e contas corporativas exige cautela, pois a privacidade tem limites quando o recurso é da empresa. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #JustaCausa",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número do processo e o tribunal exato da decisão da Justiça do Trabalho mencionada na notícia para citar na postagem, se necessário."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Legenda: removida uma hashtag para respeitar o limite máximo de 2 emojis ou hashtags extras, mantendo o padrão de 2."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

@@ -1,0 +1,52 @@
+{
+  "ajustes": [
+    "Slide 1: alterado o título de \"Procuração digital sem o selo oficial\" para \"Procuração digital sem selo oficial\" para evitar vazamento do quadro."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ vai definir",
+      "titulo": "Procuração digital sem selo oficial",
+      "destaque": "selo oficial",
+      "subtitulo": "O Superior Tribunal de Justiça vai julgar a validade desse documento."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é a ICP-Brasil?",
+      "corpo": "A Infraestrutura de Chaves Públicas Brasileira é o sistema oficial que garante a autenticidade e a segurança de assinaturas digitais no país."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Qual é a discussão?",
+      "corpo": "A Corte Especial do STJ vai definir se a procuração assinada com certificado digital fora desse padrão oficial é válida para processos."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora?",
+      "itens": [
+        "Verifique se o seu certificado segue o padrão oficial",
+        "Consulte um advogado antes de usar procurações digitais",
+        "Aguarde a decisão final do STJ sobre o tema"
+      ],
+      "cta": "Salve este post para não esquecer de conferir o seu documento."
+    }
+  ],
+  "legenda": "O Superior Tribunal de Justiça vai definir se procurações assinadas com certificado digital fora do padrão da ICP-Brasil são válidas. O tema é importante para garantir a segurança em atos jurídicos feitos à distância. Conteúdo informativo. #DireitoDigital #STJ",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-19/stj-vai-definir-validade-da-procuracao-sem-certificacao-da-icp-brasil/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número do processo e o relator no STJ após a afetação.",
+    "Verificar se há modulação de efeitos prevista pelo tribunal para casos em andamento."
+  ],
+  "revisao": [],
+  "veredito": "ok",
+  "provedor": "gemini",
+  "ajustes_formatacao": [
+    "Slide 1: alterado o título de \"Procuração digital sem o selo oficial\" para \"Procuração digital sem selo oficial\" para evitar vazamento do quadro."
+  ],
+  "formatacao_ajustada": true,
+  "formatacao": []
+}

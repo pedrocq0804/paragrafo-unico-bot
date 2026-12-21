@@ -2713,5 +2713,46 @@
     ],
     "story": "publicacoes/P20261221-190726-a275/story.png",
     "msg_id": 1348
+  },
+  "P20261221-190741-1386": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:07:44.541976-03:00",
+    "lote": "L20261219-120823-e5a7",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Procuração digital e certificado sem ICP-Brasil"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Superior Tribunal de Justiça vai definir se procurações assinadas com certificado digital fora do padrão da ICP-Brasil são válidas. O tema é importante para garantir a segurança em atos jurídicos feitos à distância. Conteúdo informativo. #DireitoDigital #STJ",
+    "imagens": [
+      "publicacoes/P20261221-190741-1386/slide01.png",
+      "publicacoes/P20261221-190741-1386/slide02.png",
+      "publicacoes/P20261221-190741-1386/slide03.png",
+      "publicacoes/P20261221-190741-1386/slide04.png"
+    ],
+    "story": "publicacoes/P20261221-190741-1386/story.png",
+    "msg_id": 1355
+  },
+  "P20261221-190800-1bca": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:08:01.986367-03:00",
+    "lote": "L20261219-063104-f9af",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Chefe pode ler conversa no ChatGPT?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Até onde vai o monitoramento da empresa no trabalho? Uma decisão recente da Justiça do Trabalho manteve uma justa causa após a descoberta de fraude em documento usando o histórico de inteligência artificial. O uso de equipamentos e contas corporativas exige cautela, pois a privacidade tem limites quando o recurso é da empresa. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoTrabalho #JustaCausa",
+    "imagens": [
+      "publicacoes/P20261221-190800-1bca/slide01.png",
+      "publicacoes/P20261221-190800-1bca/slide02.png",
+      "publicacoes/P20261221-190800-1bca/slide03.png",
+      "publicacoes/P20261221-190800-1bca/slide04.png",
+      "publicacoes/P20261221-190800-1bca/slide05.png"
+    ],
+    "story": "publicacoes/P20261221-190800-1bca/story.png",
+    "msg_id": 1363
   }
 }
