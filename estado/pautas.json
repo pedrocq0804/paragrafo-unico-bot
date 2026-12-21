@@ -1,69 +1,4 @@
 {
-  "L20261215-035829-0f32": {
-    "criado_em": "2026-12-15T03:58:29.258402-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prazo para cobrar indenização por abuso na infância",
-        "angulo": "Explica que vítimas de crimes sexuais na infância ou adolescência têm até 20 anos, contados a partir da maioridade, para pedir reparação civil na Justiça.",
-        "por_que_agora": "A sanção da Lei 15.579, de 2026, destacada pelo Senado recentemente.",
-        "noticia_ids": [
-          "cbbb1380904e9cbc"
-        ],
-        "noticias": [
-          {
-            "id": "cbbb1380904e9cbc",
-            "fonte": "Agência Senado",
-            "titulo": "Áudio: Vítimas de violência sexual na infância ou na adolescência têm 20 anos para pedir indenização",
-            "resumo": "Foi sancionada na semana passada a Lei 15.579, de 2026. De acordo com essa norma, as pessoas que sofreram crimes sexuais quando eram crianças ou adolescentes têm até 20 anos — contados a partir do momento em que completam 18 anos de idade — para pedir reparação civil. Ouça o áudio.",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/vitimas-de-violencia-sexual-na-infancia-ou-na-adolescencia-tem-20-anos-para-pedir-indenizacao",
-            "data": "2026-12-14T20:19:28+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Recusar a festa da firma prejudica o emprego?",
-        "angulo": "Esclarece se o trabalhador é obrigado a participar de confraternizações de fim de ano e o que a lei diz sobre eventuais punições por recusa.",
-        "por_que_agora": "O tema é muito buscado por trabalhadores no mês de dezembro.",
-        "noticia_ids": [
-          "795dc22dcbbc7400"
-        ],
-        "noticias": [
-          {
-            "id": "795dc22dcbbc7400",
-            "fonte": "g1 Economia",
-            "titulo": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
-            "resumo": "A confraternização da empresa é um evento social para integrar e motivar colaboradores fora do ambiente de trabalho. Reprodução/Unsplash Dezembro chegou e, com ele, as tradicionais confraternizações de fim de ano. Além dos happy hours e amigos secretos, muitas empresas organizam festas para celebrar as conquistas do ano e reunir funcionários e gestores em um ambiente mais descontraído. Mas nem tod",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
-            "data": "2026-12-15T06:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Redução da jornada de trabalho para 42 horas",
-        "angulo": "Informa sobre a mudança na jornada máxima semanal de trabalho e o início da nova escala, explicando direitos e prazos.",
-        "por_que_agora": "A nova regra começa a valer nesta quarta-feira, conforme cronograma oficial.",
-        "noticia_ids": [
-          "0a6948b7c7d1ad36"
-        ],
-        "noticias": [
-          {
-            "id": "0a6948b7c7d1ad36",
-            "fonte": "Agência Senado",
-            "titulo": "Semana de 42 horas e dois dias de folga começa a valer nesta quarta-feira",
-            "resumo": "A jornada máxima de trabalho em todo o país passará de 44 para 42 horas semanais a partir da quarta-feira (16), com direito a dois dias de descanso remunerado por semana, sem redução salarial. A mudança marca a primeira etapa da implementação da escala 5x2, de cinco dias de trabalho para dois de descanso. Em 16 de dezembro de 2027, o limite semanal será reduzido para 40 horas. As mudanças estão pr",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
-            "data": "2026-12-14T20:51:13+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261215-063050-59bd": {
     "criado_em": "2026-12-15T06:30:50.125475-03:00",
     "pautas": [
@@ -1916,6 +1851,98 @@
         "por_que_agora": "Sugestão do autor",
         "noticias": [],
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261221-190101-4063": {
+    "criado_em": "2026-12-21T19:01:01.232086-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim da obsolescência programada e direito ao reparo",
+        "angulo": "A Câmara aprovou projeto que torna prática abusiva reduzir a vida útil de eletrônicos de propósito e garante ao consumidor o direito de consertar o aparelho onde quiser, sem perder a garantia por usar assistência não autorizada.",
+        "por_que_agora": "O Congresso aprovou a proposta nesta segunda-feira e o texto segue para sanção presidencial.",
+        "noticia_ids": [
+          "11ef15c38c9aec17",
+          "86d614df940b921d"
+        ],
+        "noticias": [
+          {
+            "id": "11ef15c38c9aec17",
+            "fonte": "Folha Mercado",
+            "titulo": "Congresso aprova projeto que obriga fabricante a oferecer peças e manutenção para eletrônicos",
+            "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei para impedir que empresas reduzam propositalmente a vida útil de equipamentos eletrônicos como celulares e computadores ?a chamada obsolescência programada. Também dá autonomia para o consumidor decidir sobre o direito ao reparo dos aparelhos. Leia mais (12/21/2026 - 18h52)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/congresso-aprova-projeto-que-obriga-fabricante-a-oferecer-pecas-e-manutencao-para-eletronicos.shtml",
+            "data": "2026-12-21T21:52:00+00:00"
+          },
+          {
+            "id": "86d614df940b921d",
+            "fonte": "Agência Brasil",
+            "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+            "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) uma proposta para classificar como prática abusiva a obsolescência programada e a recusa a realizar a manutenção de produto que tenha sido previamente reparado fora das assistências técnicas autorizadas. O Projeto de Lei (PL) 805/2024 inclui a obsolescência programada no Código de Defesa do Consumidor e entrará em vigor se receber a sanção do",
+            "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+            "data": "2026-12-21T20:45:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Academias de ginástica: novas regras de segurança",
+        "angulo": "Projeto aprovado na Câmara exige a presença obrigatória de pelo menos um profissional de educação física habilitado em cada unidade durante o funcionamento, trazendo novas regras de segurança para o setor.",
+        "por_que_agora": "A Câmara dos Deputados aprovou o projeto nesta segunda-feira.",
+        "noticia_ids": [
+          "cd40c78942dc71f8"
+        ],
+        "noticias": [
+          {
+            "id": "cd40c78942dc71f8",
+            "fonte": "Agência Brasil",
+            "titulo": "Câmara aprova exigência de educador físico em academias; veja regras",
+            "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa tramitar e ser votado para poder entrar em vigor. Entre as obrigações está manter, no mínimo, um profissional de educação física devidamente habilitado em cada unidade",
+            "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+            "data": "2026-12-21T19:20:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "STF avalia adiamento da reforma tributária para março",
+        "angulo": "O plenário do STF analisa a decisão do ministro Dias Toffoli que homologou acordo para adiar o início da reforma tributária para 1º de março de 2027.",
+        "por_que_agora": "O julgamento no plenário virtual do STF começou nesta segunda-feira e vai até a terça-feira.",
+        "noticia_ids": [
+          "73f5b828f1b83286",
+          "e816bc4bd347ea6b",
+          "d6ada4b4f59aba7b"
+        ],
+        "noticias": [
+          {
+            "id": "73f5b828f1b83286",
+            "fonte": "g1 Economia",
+            "titulo": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
+            "resumo": "Reforma tributária muda regras para renda com aluguel O Supremo Tribunal Federal (STF) começou a julgar nesta segunda-feira (21) um acordo entre o governo federal e representantes de empresas sobre a entrada em vigor da reforma tributária. Mais cedo, o ministro Dias Toffoli homologou o acordo para adiar o início da reforma tributária para 1º de março de 2027 e enviou a decisão para análise do plen",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+            "data": "2026-12-21T21:15:20+00:00"
+          },
+          {
+            "id": "e816bc4bd347ea6b",
+            "fonte": "Folha Mercado",
+            "titulo": "Fux segue Toffoli e vota por adiar reforma tributária para março",
+            "resumo": "O ministro Luiz Fux, do STF (Supremo Tribunal Federal), acompanhou o relator Dias Toffoli e votou, nesta segunda-feira (21), para dar aval ao acordo fechado pelo Ministério da Fazenda para adiar o início da reforma tributária por dois meses. Leia mais (12/21/2026 - 18h29)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml",
+            "data": "2026-12-21T21:29:00+00:00"
+          },
+          {
+            "id": "d6ada4b4f59aba7b",
+            "fonte": "Agência Brasil",
+            "titulo": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
+            "resumo": "O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027. A sessão foi convocada pelo presidente do STF, ministro Edson Fachin. O término está previsto para as 18h de terça (22). Confederações e União em acordo Notícias relacionadas: STF a",
+            "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
+            "data": "2026-12-21T19:32:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
