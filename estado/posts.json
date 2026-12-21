@@ -2648,7 +2648,7 @@
     "aprovado_em": "2026-12-21T19:03:38.618003-03:00"
   },
   "P20261221-190415-765e": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-21T19:04:29.656800-03:00",
     "lote": "L20261221-190101-4063",
     "indice": 0,
@@ -2666,7 +2666,9 @@
       "publicacoes/P20261221-190415-765e/slide05.png"
     ],
     "story": "publicacoes/P20261221-190415-765e/story.png",
-    "msg_id": 1330
+    "msg_id": 1330,
+    "publicar_em": "2026-12-28T11:30:00-03:00",
+    "aprovado_em": "2026-12-21T19:04:54.576674-03:00"
   },
   "P20261221-190447-2920": {
     "status": "aguardando_aprovacao",
