@@ -2692,5 +2692,26 @@
     "msg_id": 1338,
     "publicar_em": "2026-12-28T19:30:00-03:00",
     "aprovado_em": "2026-12-21T19:05:02.343478-03:00"
+  },
+  "P20261221-190726-a275": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:07:27.734432-03:00",
+    "lote": "L20261219-143051-bdff",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Droga em presídio é sempre tráfico?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Levar droga para dentro de um presídio é uma conduta grave, mas a Justiça define que isso não significa automaticamente o crime de tráfico. Decisão da 1ª Seção Criminal do Tribunal de Justiça de Goiás, de dezembro de 2026, apontou que é preciso prova concreta de venda ou repasse a terceiros.\n\nConteúdo informativo. Consulte um profissional para orientações.\n\n#DireitoPenal #Justiça",
+    "imagens": [
+      "publicacoes/P20261221-190726-a275/slide01.png",
+      "publicacoes/P20261221-190726-a275/slide02.png",
+      "publicacoes/P20261221-190726-a275/slide03.png",
+      "publicacoes/P20261221-190726-a275/slide04.png",
+      "publicacoes/P20261221-190726-a275/slide05.png"
+    ],
+    "story": "publicacoes/P20261221-190726-a275/story.png",
+    "msg_id": 1348
   }
 }

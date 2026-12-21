@@ -1,0 +1,56 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1 (capa): Subtítulo ajustado para remover o termo 'comércio' genérico e ser mais preciso conforme o material.",
+    "Slide 2: Título e corpo ajustados para identificar corretamente o Tribunal de Justiça de Goiás (1ª Seção Criminal, dezembro de 2026), evitando generalizações indevidas.",
+    "Slide 4: O termo 'ônus da prova' foi explicado de forma simples, conforme a regra de evitar jargões sem explicação na mesma frase.",
+    "Slide 5 (final): Passos práticos ajustados para refletir orientações concretas e informativas, sem sugerir ações diretas sem advogado."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DECISÃO RECENTE",
+      "titulo": "Droga em presídio é sempre tráfico?",
+      "destaque": "tráfico",
+      "subtitulo": "Entenda quando a entrada de substâncias não basta para provar o crime."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O QUE DIZ A JUSTIÇA",
+      "corpo": "Em dezembro de 2026, a 1ª Seção Criminal do Tribunal de Justiça de Goiás definiu que entrar com droga em presídio não basta, sozinho, para caracterizar o tráfico."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "FALTA DE PROVAS",
+      "corpo": "Para condenar por tráfico, a acusação precisa apresentar provas concretas de que a droga seria vendida ou entregue a outras pessoas dentro da prisão."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "QUEM DEVE PROVAR",
+      "corpo": "A Justiça definiu que a acusação não pode transferir a culpa: não cabe exigir que a pessoa presa prove que a droga era apenas para uso próprio."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O QUE OBSERVAR",
+      "itens": [
+        "Confira se há provas concretas de venda.",
+        "Entenda o contexto da decisão do tribunal.",
+        "Consulte um advogado para analisar o caso."
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas."
+    }
+  ],
+  "legenda": "Levar droga para dentro de um presídio é uma conduta grave, mas a Justiça define que isso não significa automaticamente o crime de tráfico. Decisão da 1ª Seção Criminal do Tribunal de Justiça de Goiás, de dezembro de 2026, apontou que é preciso prova concreta de venda ou repasse a terceiros.\n\nConteúdo informativo. Consulte um profissional para orientações.\n\n#DireitoPenal #Justiça",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-19/tj-go-desclassifica-trafico-para-porte-pessoal-por-falta-de-provas-de-comercializacao/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o número exato do processo julgado pela 1ª Seção Criminal do Tribunal de Justiça de Goiás em dezembro de 2026.",
+    "Confirmar o nome do relator do acórdão citado na notícia."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
