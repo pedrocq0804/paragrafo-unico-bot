@@ -1,70 +1,4 @@
 {
-  "L20261216-013031-b15e": {
-    "criado_em": "2026-12-16T01:30:31.147776-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Empresa de ônibus é condenada por acionar polícia",
-        "angulo": "Explicar que chamar a polícia para constranger passageiro sob suspeita infundada de calote gera dever de indenizar por danos morais.",
-        "por_que_agora": "Decisão recente da 2ª Turma Recursal dos Juizados Especiais do Distrito Federal.",
-        "noticia_ids": [
-          "804ff1ff7226d4eb"
-        ],
-        "noticias": [
-          {
-            "id": "804ff1ff7226d4eb",
-            "fonte": "Conjur",
-            "titulo": "Empresa de ônibus é condenada por acionar polícia contra passageiro",
-            "resumo": "A 2ª Turma Recursal dos Juizados Especiais do Distrito Federal condenou uma empresa de ônibus a indenizar um passageiro que teve a viagem interrompida e foi abordado pela polícia sob suspeita de falta de pagamento da passagem. A decisão fixou em R$ 2 mil o valor da reparação por danos morais e manteve a devolução […] O post Empresa de ônibus é condenada por acionar polícia contra passageiro aparec",
-            "link": "https://conjur.com.br/2026-dez-15/empresa-de-onibus-responde-por-acionar-policia-contra-passageiro-pagante/",
-            "data": "2026-12-16T00:21:28+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Cobrança indevida após prescrição exige devolução",
-        "angulo": "Esclarecer que, se a dívida prescreve e ocorre penhora indevida após o prazo, o credor é obrigado a devolver o dinheiro ao devedor.",
-        "por_que_agora": "Entendimento recente fixado pela 3ª Turma da 11ª Câmara Cível do Tribunal de Justiça de Goiás.",
-        "noticia_ids": [
-          "3f807f9e270ef46d"
-        ],
-        "noticias": [
-          {
-            "id": "3f807f9e270ef46d",
-            "fonte": "Conjur",
-            "titulo": "Credor deve restituir valor penhorado após prescrição da execução, decide TJ-GO",
-            "resumo": "Reconhecida a prescrição de uma dívida, qualquer valor levantado pelo credor por meio de atos de constrição judicial praticados quando o prazo legal de cobrança já estava esgotado deve ser devolvido ao devedor. Com esse entendimento, a 3ª Turma da 11ª Câmara Cível do Tribunal de Justiça de Goiás, por unanimidade, determinou que o dinheiro […] O post Credor deve restituir valor penhorado após presc",
-            "link": "https://conjur.com.br/2026-dez-15/credor-deve-restituir-valores-penhorados-apos-prescricao-da-execucao/",
-            "data": "2026-12-15T22:51:57+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "União não precisa estar nas ações de cirurgia pelo SUS",
-        "angulo": "Detalhar que o Supremo definiu que o paciente pode processar apenas o Estado para obter procedimentos médicos, sem obrigação de incluir a União.",
-        "por_que_agora": "Decisão unânime da 1ª Turma do STF em julgamento recente.",
-        "noticia_ids": [
-          "c64668e3d12a1b93"
-        ],
-        "noticias": [
-          {
-            "id": "c64668e3d12a1b93",
-            "fonte": "Conjur",
-            "titulo": "União não precisa ser incluída em ações judiciais que pedem cirurgias pelo SUS",
-            "resumo": "Por unanimidade, a 1ª Turma do Supremo Tribunal Federal decidiu que não é obrigatório incluir a União como ré em ações judiciais que pedem cirurgias e procedimentos médicos pelo Sistema Único de Saúde (SUS). Na sessão desta terça-feira (15/12), o colegiado analisou três reclamações apresentadas pelo estado do Rio Grande do Sul, condenado a custear […] O post União não precisa ser incluída em ações",
-            "link": "https://conjur.com.br/2026-dez-15/uniao-nao-precisa-ser-incluida-em-acoes-judiciais-que-pedem-cirurgias-pelo-sus/",
-            "data": "2026-12-15T23:52:02+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261216-044904-7706": {
     "criado_em": "2026-12-16T04:49:04.280726-03:00",
     "pautas": [
@@ -1792,6 +1726,71 @@
         "por_que_agora": "Sugestão do autor",
         "noticias": [],
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261221-201916-a09d": {
+    "criado_em": "2026-12-21T20:19:16.869431-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Demissão perto da estabilidade pré-aposentadoria",
+        "angulo": "Explica que demitir o funcionário sem justa causa a pouco tempo de alcançar a estabilidade prevista em acordo ou convenção coletiva pode ser considerado abusivo e ferir a boa-fé.",
+        "por_que_agora": "Decisão recente da Subseção 1 Especializada em Dissídios Individuais do Tribunal Superior do Trabalho.",
+        "noticia_ids": [
+          "12decc842c6b53f1"
+        ],
+        "noticias": [
+          {
+            "id": "12decc842c6b53f1",
+            "fonte": "Conjur",
+            "titulo": "Demissão próxima da estabilidade pré-aposentadoria é abusiva",
+            "resumo": "Demitir sem justa causa a menos de 12 meses da estabilidade pré-aposentadoria prevista em norma coletiva é considerado um ato abusivo. A prática presume tentativa de barrar o direito do trabalhador e fere a boa-fé, sem anular a regra coletiva. Com base nesse entendimento, a Subseção 1 Especializada em Dissídios Individuais do Tribunal Superior do […] O post Demissão próxima da estabilidade pré-apo",
+            "link": "https://conjur.com.br/2026-dez-21/demissao-perto-de-estabilidade-pre-aposentadoria-e-abusiva/",
+            "data": "2026-12-21T22:49:39+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Súmula do STF para barrar pautas-bomba",
+        "angulo": "Mostra como o Supremo Tribunal Federal aprovou súmula vinculante para conter propostas que aumentam gastos públicos sem apontar impacto ou compensação nas contas.",
+        "por_que_agora": "O julgamento pelo plenário virtual do STF foi concluído nesta semana.",
+        "noticia_ids": [
+          "9ea6f63bd268f0d2"
+        ],
+        "noticias": [
+          {
+            "id": "9ea6f63bd268f0d2",
+            "fonte": "Agência Brasil",
+            "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+            "resumo": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações. A proposta foi apresentada pelo ministro Gilmar Mendes e teve relatoria do presidente da Corte, Edson Fachin. O julgamento foi concluído na sexta-feira (18) em plenário virtua",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+            "data": "2026-12-21T22:34:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Função pedagógica conta como magistério",
+        "angulo": "Esclarece que professores em atividades predominantemente pedagógicas em secretarias de Educação podem contar esse tempo para a aposentadoria, assim como o afastamento para pós-graduação.",
+        "por_que_agora": "O Senado aprovou a medida em projeto de lei recente.",
+        "noticia_ids": [
+          "ca9bd674ea5588a5"
+        ],
+        "noticias": [
+          {
+            "id": "ca9bd674ea5588a5",
+            "fonte": "Agência Senado",
+            "titulo": "Função pedagógica em secretaria de Educação poderá contar como magistério",
+            "resumo": "Professores que exercem atividades de caráter predominantemente pedagógico em secretarias de Educação poderão contar esse tempo para fins de aposentadoria, decidiu o Senado nesta segunda-feira (21). Também será considerado como continuidade do exercício do magistério o período de afastamento de professores para programas de treinamento ou pós-graduação stricto sensu. As medidas são determinadas pe",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio",
+            "data": "2026-12-21T21:38:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
