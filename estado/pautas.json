@@ -1,69 +1,4 @@
 {
-  "L20261214-035025-1cf1": {
-    "criado_em": "2026-12-14T03:50:25.189102-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Amigo secreto na firma: sou obrigado a participar?",
-        "angulo": "Explicar que a participação em brincadeiras de fim de ano é voluntária e a recusa não pode gerar punição trabalhista ou prejuízo profissional.",
-        "por_que_agora": "O tema é recorrente no final do ano e gera dúvidas sobre limites do poder diretivo da empresa.",
-        "noticia_ids": [
-          "2935d1c5b2a14cc0"
-        ],
-        "noticias": [
-          {
-            "id": "2935d1c5b2a14cc0",
-            "fonte": "g1 Economia",
-            "titulo": "Amigo secreto na firma: sou obrigado a participar? Veja como recusar sem prejudicar sua carreira",
-            "resumo": "Presente de Natal amigo secreto Porapak Apichodilok/Pexels O fim de ano chegou e, com ele, as tradicionais confraternizações entre colegas de trabalho. Entre as brincadeiras mais comuns desse período está o amigo secreto da firma. Embora seja encarada por muitos como uma oportunidade de integração, a atividade pode gerar desconforto para quem não deseja participar, seja pelo gasto com o presente o",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/amigo-secreto-na-firma-veja-como-recusar.ghtml",
-            "data": "2026-12-14T05:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Como dividir as despesas do casal quando os ganhos são diferentes?",
-        "angulo": "Esclarecer que a legislação não obriga uma divisão matemática igualitária e que o regime de bens do casamento ou união estável define as regras patrimoniais.",
-        "por_que_agora": "Discussões sobre equidade financeira nos relacionamentos ganham espaço nos debates de planejamento familiar.",
-        "noticia_ids": [
-          "cb422e711569ae42"
-        ],
-        "noticias": [
-          {
-            "id": "cb422e711569ae42",
-            "fonte": "g1",
-            "titulo": "Quem ganha mais deve pagar mais? Veja como dividir as contas em casal",
-            "resumo": "Como dividir as despesas do casal quando os salários são diferentes? Dividir as contas da casa igualmente é a melhor opção para um casal? Embora pareça a solução mais simples, repartir as despesas meio a meio pode comprometer uma parcela maior do orçamento de quem ganha menos. Uma alternativa é dividir os gastos proporcionalmente à renda de cada um. Assim, quem recebe um salário maior contribui co",
-            "link": "https://g1.globo.com/g1-explica/noticia/2026/12/14/quem-ganha-mais-deve-pagar-mais-veja-como-dividir-as-contas-em-casal.ghtml",
-            "data": "2026-12-14T05:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Títulos isentos de Imposto de Renda: o que muda em 2027",
-        "angulo": "Mostrar as novas regras de tributação de 5% sobre os rendimentos de LCIs e LCAs adquiridas por pessoas físicas a partir do próximo ano.",
-        "por_que_agora": "A proximidade de 2027 altera o planejamento de investimentos em renda fixa para o consumidor.",
-        "noticia_ids": [
-          "56bd055322c7e0ca"
-        ],
-        "noticias": [
-          {
-            "id": "56bd055322c7e0ca",
-            "fonte": "Folha Mercado",
-            "titulo": "Nova tributação reduz vantagem de títulos incentivados, mas investimentos seguem competitivos",
-            "resumo": "Novas emissões de títulos de renda fixa atualmente isentos, como LCIs (Letras de Crédito Imobiliário) e LCAs (Letras de Crédito do Agronegócio ), adquiridos por pessoas físicas, passarão a sofrer a incidência de 5% de Imposto de Renda sobre os rendimentos em 2027, uma medida que demandará taxas maiores ofertadas pelos papéis para compensar a redução do retorno líquido. Leia mais (12/13/2026 - 23h0",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nova-tributacao-reduz-vantagem-de-titulos-incentivados-mas-investimentos-seguem-competitivos.shtml",
-            "data": "2026-12-14T02:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261214-063048-b500": {
     "criado_em": "2026-12-14T06:30:48.153381-03:00",
     "pautas": [
@@ -1965,6 +1900,71 @@
             "resumo": "A cobrança da tarifa Terminal Handling Charge 2 (THC2) pelos operadores portuários não tem previsão em lei e é anticoncorrencial, ilicitude que a regulação Agência Nacional de Transportes Aquaviários (Antaq) não pode superar. Este foi o entendimento da ministra Maria Thereza de Assis Moura ao abrir divergência no julgamento da 2ª Turma do Superior Tribunal […] O post STJ diverge sobre legalidade d",
             "link": "https://conjur.com.br/2026-dez-20/stj-diverge-sobre-legalidade-de-taxa-de-separacao-de-conteineres/",
             "data": "2026-12-20T20:56:47+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261221-143052-45ba": {
+    "criado_em": "2026-12-21T14:30:52.878889-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Férias escolares divididas igualmente",
+        "angulo": "Explicar que pais separados têm direito ao convívio igualitário nas férias dos filhos, e como funciona a divisão do período de recesso.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça do Rio Grande do Sul manteve a divisão igualitária das férias escolares entre os pais.",
+        "noticia_ids": [
+          "fe700b5a3d8c7000"
+        ],
+        "noticias": [
+          {
+            "id": "fe700b5a3d8c7000",
+            "fonte": "Conjur",
+            "titulo": "Convívio com pais separados deve ter a mesma duração nas férias escolares",
+            "resumo": "A 8ª Câmara Cível do Tribunal de Justiça do Rio Grande do Sul manteve, por unanimidade, a sentença que determinou a divisão igualitária das férias escolares de duas crianças entre os pais, que vivem separados. O colegiado rejeitou o recurso do pai, que pretendia reduzir o período de convivência com as filhas durante os recessos […] O post Convívio com pais separados deve ter a mesma duração nas fé",
+            "link": "https://conjur.com.br/2026-dez-21/tj-rs-mantem-divisao-das-ferias-escolares-considerando-responsabilidade-de-ambos-os-pais/",
+            "data": "2026-12-21T15:28:43+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Crítica a dirigente de clube ou empresa",
+        "angulo": "Esclarecer quando a crítica pública a dirigentes nas redes sociais é protegida pela liberdade de expressão e quando pode virar dever de indenizar.",
+        "por_que_agora": "Juiz de São Paulo rejeitou pedido de indenização de dirigente que se sentiu ofendido por publicação em rede social.",
+        "noticia_ids": [
+          "275e94c1088dfe00"
+        ],
+        "noticias": [
+          {
+            "id": "275e94c1088dfe00",
+            "fonte": "Conjur",
+            "titulo": "Crítica a dirigente em rede social não gera, por si só, dever de indenizar",
+            "resumo": "O juiz André Augusto Salvador Bezerra, da 42ª Vara Cível Central de São Paulo, rejeitou os pedidos de indenização de R$ 20 mil e de remoção de conteúdo de rede social formulados por um dirigente do Corinthians que se considerou ofendido por uma publicação. O magistrado salientou que o autor integra a diretoria de um […] O post Crítica a dirigente em rede social não gera, por si só, dever de indeni",
+            "link": "https://conjur.com.br/2026-dez-21/juiz-nega-pedido-de-dirigente-de-clube-de-futebol-de-indenizacao-por-post/",
+            "data": "2026-12-21T13:32:57+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Marca com nome genérico dá exclusividade?",
+        "angulo": "Explicar que marcas evocativas, que remetem diretamente ao serviço prestado, não garantem exclusividade total de uso.",
+        "por_que_agora": "Entendimento recente do Tribunal de Justiça de São Paulo destacou regras sobre marcas evocativas e nomes comerciais.",
+        "noticia_ids": [
+          "f241a01e2f8caf67"
+        ],
+        "noticias": [
+          {
+            "id": "f241a01e2f8caf67",
+            "fonte": "Conjur",
+            "titulo": "Marca que remete ao serviço não garante exclusividade, afirma TJ-SP",
+            "resumo": "A marca evocativa, com expressões que remetem diretamente ao serviço prestado, não garante exclusividade e deve conviver com sinais que contenham elementos suficientes para diferenciá-la. Já no ambiente digital, a disputa entre endereços eletrônicos semelhantes obedece ao princípio “first come, first served”, que prioriza quem registrou o domínio primeiro, exceto se comprovada a má-fé. Com […] O p",
+            "link": "https://conjur.com.br/2026-dez-21/marca-evocativa-nao-garante-monopolio-e-registro-de-site-segue-ordem-de-chegada/",
+            "data": "2026-12-21T14:27:10+00:00"
           }
         ],
         "provedor": "gemini"
