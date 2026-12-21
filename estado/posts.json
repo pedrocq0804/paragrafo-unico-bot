@@ -2572,7 +2572,7 @@
     "aguardando_instrucao": false
   },
   "P20261221-185454-d7cf": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-21T18:55:28.175460-03:00",
     "lote": "L20261221-185018-746f",
     "indice": 0,
@@ -2592,6 +2592,7 @@
       "publicacoes/P20261221-185454-d7cf/slide07.png"
     ],
     "story": "publicacoes/P20261221-185454-d7cf/story.png",
-    "msg_id": 1293
+    "msg_id": 1293,
+    "publicar_em": "2026-12-21T18:56:41.107473-03:00"
   }
 }
