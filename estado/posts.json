@@ -2667,5 +2667,26 @@
     ],
     "story": "publicacoes/P20261221-190415-765e/story.png",
     "msg_id": 1330
+  },
+  "P20261221-190447-2920": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:04:48.929823-03:00",
+    "lote": "L20261221-143052-45ba",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Crítica a dirigente de clube ou empresa"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Críticas públicas a dirigentes de clubes ou empresas nas redes sociais geram dúvidas sobre os limites da liberdade de expressão. Segundo decisão da 42ª Vara Cível Central de São Paulo, manifestar insatisfação com a gestão de uma entidade privada não gera, por si só, o dever de pagar indenização.\n\nA regra geral protege a manifestação de opiniões e a cobrança por transparência de quem ocupa cargos de relevo. No entanto, o limite é ultrapassado quando a postagem deixa de lado a crítica profissional e se transforma em ofensa pessoal ou acusação sem provas.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoCivil #LiberdadeDeExpressao",
+    "imagens": [
+      "publicacoes/P20261221-190447-2920/slide01.png",
+      "publicacoes/P20261221-190447-2920/slide02.png",
+      "publicacoes/P20261221-190447-2920/slide03.png",
+      "publicacoes/P20261221-190447-2920/slide04.png",
+      "publicacoes/P20261221-190447-2920/slide05.png"
+    ],
+    "story": "publicacoes/P20261221-190447-2920/story.png",
+    "msg_id": 1338
   }
 }

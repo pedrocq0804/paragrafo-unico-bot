@@ -1,0 +1,61 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1 (capa): Corrigido o título, que afirmava categoricamente que a crítica gera dever de indenizar (o oposto da notícia e da regra geral), para refletir que a questão envolve os limites da cobrança.",
+    "Legenda: Ajustado o texto para refletir com exatidão a decisão da 42ª Vara Cível Central de São Paulo e evitar generalizações indevidas sobre o tema."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Liberdade de expressão",
+      "titulo": "Crítica a dirigente e os limites da lei",
+      "destaque": "limites",
+      "subtitulo": "Entenda quando a manifestação na internet é protegida e quando pode dar problema."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "A Constituição garante a liberdade de expressão, o que inclui o direito de criticar a gestão de clubes de futebol, empresas e entidades privadas, especialmente quando quem comanda lida com o interesse público."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quando a crítica é lícita",
+      "itens": [
+        "Manifestar opinião sobre a condução de entidades privadas.",
+        "Cobrar melhorias e transparência na gestão.",
+        "Discutir escolhas administrativas de dirigentes."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quando vira indenização",
+      "itens": [
+        "Ataques pessoais que ofendem a honra fora do contexto profissional.",
+        "Acusações de crimes sem provas ou com intuito exclusivo de ofender.",
+        "Excesso que ultrapassa o debate sobre a gestão."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Avalie se a postagem foca nos atos de gestão.",
+        "Evite xingamentos pessoais e ataques à vida privada.",
+        "Busque orientação jurídica se for processado."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem gosta de futebol."
+    }
+  ],
+  "legenda": "Críticas públicas a dirigentes de clubes ou empresas nas redes sociais geram dúvidas sobre os limites da liberdade de expressão. Segundo decisão da 42ª Vara Cível Central de São Paulo, manifestar insatisfação com a gestão de uma entidade privada não gera, por si só, o dever de pagar indenização.\n\nA regra geral protege a manifestação de opiniões e a cobrança por transparência de quem ocupa cargos de relevo. No entanto, o limite é ultrapassado quando a postagem deixa de lado a crítica profissional e se transforma em ofensa pessoal ou acusação sem provas.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoCivil #LiberdadeDeExpressao",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-21/juiz-nega-pedido-de-dirigente-de-clube-de-futebol-de-indenizacao-por-post/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir os detalhes da decisão do juiz André Augusto Salvador Bezerra, da 42ª Vara Cível Central de São Paulo, para garantir que a interpretação sobre o caso concreto está precisa."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
