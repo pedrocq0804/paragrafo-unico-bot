@@ -1,78 +1,4 @@
 {
-  "L20261213-221745-0c10": {
-    "criado_em": "2026-12-13T22:17:45.185568-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Bagagem de mão despachada à força",
-        "angulo": "Explicar os direitos do passageiro quando a companhia aérea obriga a despachar a bagagem de mão e ela é extraviada.",
-        "por_que_agora": "Decisão recente da Justiça condenou companhia aérea após extravio de mala de mão obrigada a ir no porão.",
-        "noticia_ids": [
-          "ac317203f460aec7"
-        ],
-        "noticias": [
-          {
-            "id": "ac317203f460aec7",
-            "fonte": "Conjur",
-            "titulo": "Passageira será indenizada por extravio de bagagem de mão após despacho obrigatório",
-            "resumo": "A 1ª Vara de Itapoá (SC) condenou uma companhia aérea a indenizar uma passageira pelo extravio definitivo de sua bagagem de mão durante uma viagem internacional. O volume foi entregue por orientação de um funcionário durante uma conexão em Guarulhos e não foi recuperado. A passageira embarcou em Madri com destino a Guarulhos e, depois, […] O post Passageira será indenizada por extravio de bagagem ",
-            "link": "https://conjur.com.br/2026-dez-13/passageira-sera-indenizada-por-extravio-de-bagagem-de-mao-apos-despacho-obrigatorio/",
-            "data": "2026-12-13T19:30:16+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Golpe das falsas promessas de investimento",
-        "angulo": "Mostrar os cuidados jurídicos essenciais antes de investir dinheiro em promessas de lucros fáceis e fora do mercado regulado.",
-        "por_que_agora": "Investigação policial recente revelou esquema milionário de golpe com promessas de retornos absurdos.",
-        "noticia_ids": [
-          "65b26c3983beab16"
-        ],
-        "noticias": [
-          {
-            "id": "65b26c3983beab16",
-            "fonte": "g1",
-            "titulo": "Golpe das bolsas de luxo: casal é investigado por captar até R$ 50 milhões com promessa de lucros de 300%",
-            "resumo": "Vítimas amargam perdas milionárias em golpe com bolsas de luxo Bolsas raras, feitas à mão com couro de crocodilo, detalhes em ouro e até diamantes. No mercado de luxo, alguns desses modelos podem custar mais de R$ 2 milhões. A fabricação limitada e a dificuldade de conseguir determinadas peças fazem com que os preços disparem no mercado de segunda mão. Foi a promessa de ganhar dinheiro com a reven",
-            "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/golpe-das-bolsas-de-luxo.ghtml",
-            "data": "2026-12-14T01:05:56+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "O que muda na jornada de trabalho",
-        "angulo": "Esclarecer o cronograma e as regras práticas do início da transição na jornada de trabalho e o impacto para os trabalhadores.",
-        "por_que_agora": "Ministro do STF manteve o cronograma de transição da escala com início previsto para esta semana.",
-        "noticia_ids": [
-          "552c184b230a8d46",
-          "48f0edd0a03a48a6"
-        ],
-        "noticias": [
-          {
-            "id": "552c184b230a8d46",
-            "fonte": "Folha Mercado",
-            "titulo": "Flávio Dino antecipa voto e defende manter início da escala 5x2 na quarta (16)",
-            "resumo": "O ministro Flávio Dino , do STF (Supremo Tribunal Federal), antecipou neste domingo (13) o seu voto no julgamento sobre a transição da escala 6x1 e defendeu manter o início da redução da jornada para a quarta-feira (16). Leia mais (12/13/2026 - 17h56)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
-            "data": "2026-12-13T20:56:00+00:00"
-          },
-          {
-            "id": "48f0edd0a03a48a6",
-            "fonte": "Conjur",
-            "titulo": "Dino rejeita adiar transição e mantém cronograma que reduz jornada 6×1",
-            "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, antecipou, neste domingo (13/12), seu voto como relator das ações que questionam a constitucionalidade da emenda que estabeleceu o fim da escala 6×1 de trabalho. Assim como na liminar proferida em novembro, ele votou para manter o início da transição no próximo dia 16, com jornada de […] O post Dino rejeita adiar transição e mantém cronograma qu",
-            "link": "https://conjur.com.br/2026-dez-13/dino-rejeita-adiar-transicao-e-mantem-cronograma-que-reduz-jornada-6x1/",
-            "data": "2026-12-13T22:13:58+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261214-035025-1cf1": {
     "criado_em": "2026-12-14T03:50:25.189102-03:00",
     "pautas": [
@@ -1965,6 +1891,80 @@
             "resumo": "A demonstração de indícios da prática delitiva, ainda que relevantes, não se confunde com a comprovação da imprescindibilidade da prisão preventiva, sobretudo, se os acusados foram afastados das funções nas quais poderiam causar embaraço à instrução processual e continuar exercendo algum tipo de influência. Essa observação sintetiza as decisões monocráticas da ministra Maria Marluce Caldas, […] O ",
             "link": "https://conjur.com.br/2026-dez-20/stj-solta-secretarios-e-empresario-reus-por-fraude-em-licitacao-bilionaria/",
             "data": "2026-12-20T19:48:59+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261221-063101-d47a": {
+    "criado_em": "2026-12-21T06:31:01.518884-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim da escala 6x1 e os vales",
+        "angulo": "Explicar se a mudança para a escala 5x2 pode reduzir o valor pago em vale-alimentação, vale-refeição e vale-transporte do trabalhador.",
+        "por_que_agora": "O debate sobre o fim da escala 6x1 e seus reflexos nos benefícios ganhou novos desdobramentos com declarações do presidente do TST.",
+        "noticia_ids": [
+          "ae77e444662328c4",
+          "5b8833704fe58948"
+        ],
+        "noticias": [
+          {
+            "id": "ae77e444662328c4",
+            "fonte": "Folha Mercado",
+            "titulo": "Presidente do TST diz que escala 5x2 dispensa nova lei",
+            "resumo": "O presidente do TST (Tribunal Superior do Trabalho), Luiz Philippe Vieira de Mello Filho, não vê necessidade de uma nova lei para regulamentar a adoção da escala 5x2 e evitar disputas na Justiça. Para o ministro, as normas editadas até agora dão condições para a implementação da mudança e questões específicas podem ser resolvidas por meio da negociação sindical. Leia mais (12/21/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-tst-diz-que-escala-5x2-dispensa-nova-lei.shtml",
+            "data": "2026-12-21T07:00:00+00:00"
+          },
+          {
+            "id": "5b8833704fe58948",
+            "fonte": "Folha Mercado",
+            "titulo": "Entenda como fica o pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
+            "resumo": "O pagamento de benefícios aos trabalhadores pode sofrer o reflexo do fim da escala 6x1 . Com a adoção da 5x2, na qual se trabalham cinco dias com dois de folga, os profissionais terão menos dias úteis nas empresas, e poderá haver redução no valor de vales alimentação , refeição e transporte . Leia mais (12/21/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-de-vr-va-e-vale-transporte-com-o-fim-da-escala-6x1.shtml",
+            "data": "2026-12-21T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Problemas com o 13º salário",
+        "angulo": "Esclarecer quais são os passos e direitos do trabalhador caso o pagamento da segunda parcela do décimo terceiro não tenha caído na conta ou venha com valor incorreto.",
+        "por_que_agora": "O prazo final para as empresas pagarem a segunda parcela do benefício encerrou recentemente.",
+        "noticia_ids": [
+          "9afd6c3e758d5422"
+        ],
+        "noticias": [
+          {
+            "id": "9afd6c3e758d5422",
+            "fonte": "g1 Economia",
+            "titulo": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
+            "resumo": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? O prazo para as empresas pagarem a segunda parcela do 13º salário terminou nesta sexta-feira (18), mas muitos trabalhadores ainda têm dúvidas sobre o benefício. O que fazer se o dinheiro não caiu na conta? E se o valor recebido for menor do que o esperado? ➡️ O 13º salário é um direito dos trabalhadores contratados pelo regime da Consolid",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
+            "data": "2026-12-21T06:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Taxa THC2 em portos",
+        "angulo": "Explicar o debate jurídico no Superior Tribunal de Justiça sobre a legalidade da cobrança da taxa de separação de contêineres por operadores portuários.",
+        "por_que_agora": "A divergência de entendimentos na 2ª Turma do STJ sobre a tarifa foi destaque nos portais jurídicos.",
+        "noticia_ids": [
+          "dce93055ed15f6af"
+        ],
+        "noticias": [
+          {
+            "id": "dce93055ed15f6af",
+            "fonte": "Conjur",
+            "titulo": "STJ diverge sobre legalidade de taxa de separação de contêineres",
+            "resumo": "A cobrança da tarifa Terminal Handling Charge 2 (THC2) pelos operadores portuários não tem previsão em lei e é anticoncorrencial, ilicitude que a regulação Agência Nacional de Transportes Aquaviários (Antaq) não pode superar. Este foi o entendimento da ministra Maria Thereza de Assis Moura ao abrir divergência no julgamento da 2ª Turma do Superior Tribunal […] O post STJ diverge sobre legalidade d",
+            "link": "https://conjur.com.br/2026-dez-20/stj-diverge-sobre-legalidade-de-taxa-de-separacao-de-conteineres/",
+            "data": "2026-12-20T20:56:47+00:00"
           }
         ],
         "provedor": "gemini"
