@@ -2824,5 +2824,24 @@
     "msg_id": 1384,
     "publicar_em": "2026-12-31T11:30:00-03:00",
     "aprovado_em": "2026-12-21T19:09:38.151619-03:00"
+  },
+  "P20261221-191024-cc7d": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:10:25.828132-03:00",
+    "lote": "L20261221-191008-ab1d",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "ano novo"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A virada de ano traz mudanças práticas nas obrigações do dia a dia, como reajustes de contratos previstos em lei e prazos de tributos que se renovam. É o momento de organizar a vida jurídica e verificar o que vence nos primeiros meses para manter tudo em dia.\n\nConteúdo informativo.\n\n#ParagrafoUnico #DireitoCivil #Planejamento",
+    "imagens": [
+      "publicacoes/P20261221-191024-cc7d/slide01.png",
+      "publicacoes/P20261221-191024-cc7d/slide02.png",
+      "publicacoes/P20261221-191024-cc7d/slide03.png"
+    ],
+    "story": "publicacoes/P20261221-191024-cc7d/story.png",
+    "msg_id": 1396
   }
 }

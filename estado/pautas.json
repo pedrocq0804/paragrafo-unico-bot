@@ -1,70 +1,4 @@
 {
-  "L20261215-100506-c14a": {
-    "criado_em": "2026-12-15T10:05:06.660258-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prisão por pensão e WhatsApp",
-        "angulo": "Explicar que a intimação para cobrança de pensão alimentícia não pode ser feita apenas por WhatsApp para fins de prisão civil.",
-        "por_que_agora": "Decisão recente da 4ª Turma do Superior Tribunal de Justiça (STJ).",
-        "noticia_ids": [
-          "3223b88e858afed7"
-        ],
-        "noticias": [
-          {
-            "id": "3223b88e858afed7",
-            "fonte": "Conjur",
-            "titulo": "Intimação apenas por WhatsApp não autoriza prisão por dívida de pensão",
-            "resumo": "​A 4ª Turma do Superior Tribunal de Justiça decidiu, por unanimidade, que a intimação do devedor de pensão alimentícia feita exclusivamente por aplicativo de mensagens, como o WhatsApp, é inválida para fins de decretação de prisão civil. A turma acolheu um Habeas Corpus de um devedor de alimentos e, confirmando liminar concedida pelo relator, ministro Raul […] O post Intimação apenas por WhatsApp ",
-            "link": "https://conjur.com.br/2026-dez-15/intimacao-por-whatsapp-nao-autoriza-prisao-por-divida-de-pensao/",
-            "data": "2026-12-15T10:31:08+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Dono de terra e incêndio",
-        "angulo": "Esclarecer que ser dono de uma fazenda onde surge um incêndio não basta para gerar condenação criminal sem prova de autoria.",
-        "por_que_agora": "Entendimento recente do Tribunal Regional Federal da 3ª Região (TRF-3).",
-        "noticia_ids": [
-          "022fa54570b6fe1c"
-        ],
-        "noticias": [
-          {
-            "id": "022fa54570b6fe1c",
-            "fonte": "Conjur",
-            "titulo": "Propriedade da terra onde surgiu fogo não prova autoria do incêndio",
-            "resumo": "A mera titularidade de imóvel rural onde surgiu um incêndio não autoriza condenação penal sem prova concreta do vínculo do dono com a origem do fogo. Com esse entendimento, a 11ª Turma do Tribunal Regional Federal da 3ª Região decidiu, por unanimidade, absolver o proprietário de uma fazenda em Corumbá (MS) das acusações de provocar […] O post Propriedade da terra onde surgiu fogo não prova autoria",
-            "link": "https://conjur.com.br/2026-dez-15/propriedade-da-terra-onde-surgiu-fogo-nao-prova-autoria-do-incendio/",
-            "data": "2026-12-15T10:52:36+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Escola pública e racismo",
-        "angulo": "Mostrar que o Estado tem o dever legal de fornecer apoio psicológico especializado a estudantes da rede pública vítimas de racismo.",
-        "por_que_agora": "Decisão da Justiça de São Paulo publicada recentemente.",
-        "noticia_ids": [
-          "431f658c64be302c"
-        ],
-        "noticias": [
-          {
-            "id": "431f658c64be302c",
-            "fonte": "Conjur",
-            "titulo": "Estado deve garantir apoio psicológico a estudante vítima de racismo na escola",
-            "resumo": "É dever do Estado cuidar de estudantes da rede pública que forem vítimas de racismo no ambiente escolar, providenciando apoio profissional especializado. Com esse fundamento, o juiz Frederico Augusto Monteiro de Barros, da Vara da Infância e Juventude e do Idoso de Ribeirão Preto (SP), condenou o estado de São Paulo a garantir avaliação psicológica […] O post Estado deve garantir apoio psicológico",
-            "link": "https://conjur.com.br/2026-dez-15/estado-deve-garantir-apoio-psicologico-a-estudante-vitima-de-racismo-na-escola/",
-            "data": "2026-12-15T11:23:58+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261215-143100-0585": {
     "criado_em": "2026-12-15T14:31:00.769399-03:00",
     "pautas": [
@@ -1894,6 +1828,19 @@
       {
         "quadro": "SEU_DIREITO",
         "titulo": "o que é uma decisão monocrática stf?",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Sugestão do autor",
+        "noticias": [],
+        "apuracao": {}
+      }
+    ]
+  },
+  "L20261221-191008-ab1d": {
+    "criado_em": "2026-12-21T19:10:08.384066-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "ano novo",
         "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
         "por_que_agora": "Sugestão do autor",
         "noticias": [],

@@ -1,0 +1,45 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1 (capa): Corrigido o título e o subtítulo para remover generalizações vagas sobre o Ano Novo, substituindo por uma chamada concreta sobre prazos e contratos com base na pauta fornecida.",
+    "Slide 2 (lista): Removidas frases vagas e genéricas, substituindo por orientações objetivas sobre reajustes contratuais previstos em lei e obrigações recorrentes.",
+    "Slide 3 (final): Ajustados os passos práticos para manter a conformidade com as regras de publicidade e evitar generalizações, focando na organização documental sem promessas ou termos vagos.",
+    "Legenda: Removidas generalizações sobre expectativas de Ano Novo, ajustando o texto para focar estritamente na organização jurídica e fiscal periódica."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "DIREITOS",
+      "titulo": "Organização jurídica e fiscal no início do ano",
+      "destaque": "",
+      "subtitulo": "Saiba como funcionam os reajustes de contratos e prazos que se renovam neste período."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que exige atenção",
+      "itens": [
+        "Contratos de aluguel e prestação de serviços podem ter reajuste anual previsto em índice oficial.",
+        "Obrigações fiscais e tributárias recorrentes vencem nos primeiros meses do ano."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Como se organizar",
+      "itens": [
+        "Confira os índices e as datas de reajuste previstos nos seus contratos vigentes.",
+        "Organize os documentos e comprovantes de pagamento em local seguro."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "A virada de ano traz mudanças práticas nas obrigações do dia a dia, como reajustes de contratos previstos em lei e prazos de tributos que se renovam. É o momento de organizar a vida jurídica e verificar o que vence nos primeiros meses para manter tudo em dia.\n\nConteúdo informativo.\n\n#ParagrafoUnico #DireitoCivil #Planejamento",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Como a pauta era genérica sobre Ano Novo, o advogado deve complementar com a legislação específica aplicável ao caso ou setor pretendido antes de publicar."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
