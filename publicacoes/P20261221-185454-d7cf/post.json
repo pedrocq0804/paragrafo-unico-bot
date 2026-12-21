@@ -1,0 +1,64 @@
+{
+  "veredito": "ok",
+  "revisao": [],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STF ADIOU",
+      "titulo": "Reforma tributaria adiada: o que mudou em janeiro",
+      "destaque": "adiada",
+      "subtitulo": "Entenda a decisao de ultima hora sobre os novos impostos"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A nova data",
+      "corpo": "No dia 21 de dezembro de 2026, o ministro Dias Toffoli homologou um acordo entre o governo e empresas. Com isso, o inicio da nova fase da reforma tributaria passou de 1 de janeiro para 1 de março de 2027."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que foi adiado",
+      "itens": [
+        "CBS: o imposto federal que substitui PIS e Cofins.",
+        "IBS: o imposto estadual e municipal que substitui ICMS e ISS.",
+        "Imposto Seletivo: que taxa produtos nocivos a saude e ao meio ambiente."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que vale em janeiro",
+      "corpo": "Em janeiro e fevereiro de 2027, continuam valendo as regras antigas. Voce segue pagando PIS, Cofins, IPI, IOF sobre seguros, ICMS e ISS exatamente como em dezembro de 2026."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A reviravolta no STF",
+      "corpo": "Dias antes, o STF havia negado o pedido de adiamento. Mas, apos o governo reconhecer riscos operacionais e empresas mostrarem que muitos sistemas nao estavam prontos, um acordo foi fechado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisao e definitiva?",
+      "corpo": "Foi uma decisao monocratica, dada por um so ministro. Ela ainda depende de referendo do Plenario virtual do STF. Alem disso, a reforma nao foi cancelada, apenas teve o inicio adiado."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos praticos",
+      "itens": [
+        "Mantenha os sistemas fiscais atualizados com as regras antigas para janeiro.",
+        "Acompanhe a confirmacao do STF sobre a nova data de março.",
+        "Converse com seu contador para esclarecer duvidas da sua empresa."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "A nova fase da reforma tributaria foi adiada para 1 de março de 2027. A decisao foi tomada em 21 de dezembro de 2026 pelo ministro Dias Toffoli, do STF, apos acordo entre o governo e setores produtivos. Em janeiro e fevereiro, continuam valendo os impostos antigos. Conteudo informativo. Nao substitui consulta a um advogado. #ReformaTributaria #STF\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+  "fontes": [
+    "STF (ADIs 8053 e 8071)"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o resultado exato da votacao no referendo do Plenario virtual do STF ocorrido em 22/12/2026."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

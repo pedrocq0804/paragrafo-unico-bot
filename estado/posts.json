@@ -2551,7 +2551,7 @@
     "msg_id": 1226
   },
   "P20261221-185057-2ef8": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-21T18:51:37.365045-03:00",
     "lote": "L20261221-185018-746f",
     "indice": 0,
@@ -2569,6 +2569,29 @@
     ],
     "story": "publicacoes/P20261221-185057-2ef8/story.png",
     "msg_id": 1281,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261221-185454-d7cf": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T18:55:28.175460-03:00",
+    "lote": "L20261221-185018-746f",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "adiamento da reforma tributária (decisão monocrática do Toffoli)"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A nova fase da reforma tributaria foi adiada para 1 de março de 2027. A decisao foi tomada em 21 de dezembro de 2026 pelo ministro Dias Toffoli, do STF, apos acordo entre o governo e setores produtivos. Em janeiro e fevereiro, continuam valendo os impostos antigos. Conteudo informativo. Nao substitui consulta a um advogado. #ReformaTributaria #STF\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+    "imagens": [
+      "publicacoes/P20261221-185454-d7cf/slide01.png",
+      "publicacoes/P20261221-185454-d7cf/slide02.png",
+      "publicacoes/P20261221-185454-d7cf/slide03.png",
+      "publicacoes/P20261221-185454-d7cf/slide04.png",
+      "publicacoes/P20261221-185454-d7cf/slide05.png",
+      "publicacoes/P20261221-185454-d7cf/slide06.png",
+      "publicacoes/P20261221-185454-d7cf/slide07.png"
+    ],
+    "story": "publicacoes/P20261221-185454-d7cf/story.png",
+    "msg_id": 1293
   }
 }
