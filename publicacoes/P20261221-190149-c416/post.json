@@ -1,0 +1,48 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Direito",
+      "titulo": "O que é uma decisão monocrática no STF?",
+      "destaque": "monocrática",
+      "subtitulo": "Entenda o que significa quando um único ministro decide sozinho."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que significa a palavra",
+      "corpo": "Monocrática vem de mono, que significa um. É a decisão tomada por apenas um ministro do Supremo Tribunal Federal, sem passar pelo voto de todos os onze ministros da Corte."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando ela acontece",
+      "corpo": "O relator do processo pode decidir sozinho em casos urgentes, para evitar danos imediatos, ou quando o tema já tem uma resposta muito clara e repetida em outras decisões do próprio tribunal."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Ela é definitiva?",
+      "corpo": "Geralmente não. A regra geral é que a decisão monocrática pode ser levada para votação no colegiado, que é a turma ou o plenário com vários ministros, para ser confirmada ou modificada."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Acompanhar o processo pelo site oficial do STF",
+        "Verificar com um advogado se cabe recurso contra a decisão"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem gosta do tema."
+    }
+  ],
+  "legenda": "Você já leu na notícia que um ministro do STF tomou uma decisão sozinha e ficou em dúvida sobre o que isso significa?\n\nDecisão monocrática é aquela dada por um único ministro, sem passar pelo plenário inteiro. Ela costuma acontecer em casos urgentes ou quando o assunto já é pacificado.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#STF #Direito #Justiça",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "A revisão jurídica automática não rodou (O carrossel precisa começar por uma capa.): confira tudo com atenção redobrada.",
+    "Conferir se a explicação sobre a possibilidade de recurso ao colegiado está adequada ao Regimento Interno do STF."
+  ],
+  "revisao": [],
+  "veredito": "sem_revisao",
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
