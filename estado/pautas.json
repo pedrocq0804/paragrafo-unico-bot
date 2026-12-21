@@ -1,69 +1,4 @@
 {
-  "L20261214-063048-b500": {
-    "criado_em": "2026-12-14T06:30:48.153381-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da segunda parcela do 13º salário",
-        "angulo": "Como o dia 20 de dezembro cai em um domingo, o pagamento da segunda parcela deve ser feito até sexta-feira. Vamos explicar as regras de desconto e o que fazer se o patrão atrasar.",
-        "por_que_agora": "A antecipação do pagamento para esta sexta-feira (18) altera a rotina de milhões de trabalhadores e empregadores.",
-        "noticia_ids": [
-          "3729a70b3ac33c25"
-        ],
-        "noticias": [
-          {
-            "id": "3729a70b3ac33c25",
-            "fonte": "Folha Mercado",
-            "titulo": "Segunda parcela do 13º é antecipada para sexta (18), e tem descontos; veja valor e quem recebe",
-            "resumo": "Trabalhadores com carteira assinada e servidores públicos recebem nesta sexta-feira (18) a segunda parcela do 13º salário . O pagamento da gratificação natalina será antecipado neste ano porque o prazo final previsto em lei, 20 de dezembro, cai no domingo. Leia mais (12/14/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/segunda-parcela-do-13o-e-antecipada-para-sexta-18-e-tem-descontos-veja-valor-e-quem-recebe.shtml",
-            "data": "2026-12-14T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Dinheiro depositado em juízo e a inflação",
-        "angulo": "Explicar como funciona a correção do dinheiro que fica guardado em processos judiciais e o que muda com a decisão do STF sobre a inflação e o poder de compra.",
-        "por_que_agora": "A discussão sobre o Tema 1.016 do STF voltou a evidenciar a perda de valor do dinheiro em contas judiciais.",
-        "noticia_ids": [
-          "6cc51d6a62e00196"
-        ],
-        "noticias": [
-          {
-            "id": "6cc51d6a62e00196",
-            "fonte": "Conjur",
-            "titulo": "Com Tema 1.016, a inflação ganhou a causa no STF",
-            "resumo": "Quem vence na Justiça também pode perder para um adversário improvável: a inflação. Isso acontece quando o dinheiro depositado em juízo é devolvido com uma atualização insuficiente para preservar seu poder de compra, fazendo com que a vitória no processo conviva com a perda de parte do patrimônio confiado à custódia judicial. É justamente essa […] O post Com Tema 1.016, a inflação ganhou a causa n",
-            "link": "https://conjur.com.br/2026-dez-14/com-tema-1-016-a-inflacao-ganhou-a-causa-no-stf/",
-            "data": "2026-12-14T09:02:23+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Instabilidade em redes sociais e prejuízos",
-        "angulo": "Analisar se empresas ou usuários que dependem de plataformas como Instagram e WhatsApp para trabalhar têm direito a indenização quando o serviço cai.",
-        "por_que_agora": "A queda global que afetou os serviços da Meta nesta segunda-feira gerou prejuízos para muitos negócios.",
-        "noticia_ids": [
-          "75a13864638fe9e4"
-        ],
-        "noticias": [
-          {
-            "id": "75a13864638fe9e4",
-            "fonte": "Folha Mercado",
-            "titulo": "Meta enfrenta instabilidade global que afeta Instagram e WhatsApp",
-            "resumo": "Usuários do Instagram , WhatsApp e de outras plataformas operadas pela Meta relataram interrupções nos serviços nesta segunda-feira (14) em várias partes do mundo. Leia mais (12/14/2026 - 03h48)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/meta-enfrenta-instabilidade-global-que-afeta-instagram-e-whatsapp.shtml",
-            "data": "2026-12-14T06:48:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261214-143053-6deb": {
     "criado_em": "2026-12-14T14:30:53.116494-03:00",
     "pautas": [
@@ -1965,6 +1900,80 @@
             "resumo": "A marca evocativa, com expressões que remetem diretamente ao serviço prestado, não garante exclusividade e deve conviver com sinais que contenham elementos suficientes para diferenciá-la. Já no ambiente digital, a disputa entre endereços eletrônicos semelhantes obedece ao princípio “first come, first served”, que prioriza quem registrou o domínio primeiro, exceto se comprovada a má-fé. Com […] O p",
             "link": "https://conjur.com.br/2026-dez-21/marca-evocativa-nao-garante-monopolio-e-registro-de-site-segue-ordem-de-chegada/",
             "data": "2026-12-21T14:27:10+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261221-162233-6e1f": {
+    "criado_em": "2026-12-21T16:22:33.359636-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Empresa pode ler WhatsApp no computador da firma?",
+        "angulo": "Explicar que o uso de aplicativo corporativo ou Web em equipamento da empresa afasta a proteção de privacidade, permitindo fiscalização e uso de mensagens em demissão por justa causa.",
+        "por_que_agora": "Decisão recente da Justiça do Trabalho validou a prova obtida dessa forma.",
+        "noticia_ids": [
+          "799d82c98d87eeff"
+        ],
+        "noticias": [
+          {
+            "id": "799d82c98d87eeff",
+            "fonte": "Conjur",
+            "titulo": "Empresa não viola privacidade ao checar WhatsApp em seu notebook",
+            "resumo": "Não há invasão de privacidade quando o empregador acessa mensagens em computador corporativo. Ao manter o WhatsApp conectado no equipamento de trabalho, o empregado torna o conteúdo acessível, permitindo o uso das provas para a justa causa. Com base nesse entendimento, o juiz Robert de Assunção Aguiar, da 60ª Vara do Trabalho do Rio de […] O post Empresa não viola privacidade ao checar WhatsApp em",
+            "link": "https://conjur.com.br/2026-dez-21/empresa-nao-viola-privacidade-ao-checar-whatsapp-em-seu-notebook-diz-juiz/",
+            "data": "2026-12-21T18:27:53+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Reforma tributária: Toffoli adia início dos novos impostos",
+        "angulo": "Informar a nova data para o começo da cobrança dos tributos sobre o consumo após acordo homologado no STF, detalhando o impacto do adiamento para o setor produtivo.",
+        "por_que_agora": "Acordo homologado pelo ministro Dias Toffoli nesta segunda-feira (21).",
+        "noticia_ids": [
+          "7207e5b7c8c5f8a2",
+          "a1d5e62ff2c6384b"
+        ],
+        "noticias": [
+          {
+            "id": "7207e5b7c8c5f8a2",
+            "fonte": "Agência Brasil",
+            "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+            "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. O acordo foi firmado entre o governo federal e confederações do setor ",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+            "data": "2026-12-21T17:46:00+00:00"
+          },
+          {
+            "id": "a1d5e62ff2c6384b",
+            "fonte": "Conjur",
+            "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+            "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou nesta segunda-feira (21/12) um acordo firmado entre a União, o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e entidades representativas do setor produtivo para adiar por dois meses a implementação da reforma tributária sobre o consumo. A decisão será submetida a referendo do Plenário […] O post Toffoli homologa acordo que ad",
+            "link": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+            "data": "2026-12-21T18:47:53+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Congresso derruba veto e FGTS no primeiro emprego pode ser menor",
+        "angulo": "Explicar as regras da nova modalidade de contratação voltada para jovens sem experiência, abordando a redução dos depósitos do FGTS e os limites da medida.",
+        "por_que_agora": "O Congresso Nacional derrubou o veto presidencial ao projeto na última semana.",
+        "noticia_ids": [
+          "4c97bc8a5bab1407"
+        ],
+        "noticias": [
+          {
+            "id": "4c97bc8a5bab1407",
+            "fonte": "Folha Mercado",
+            "titulo": "Congresso derruba veto e jovem poderá ter FGTS menor no primeiro emprego; entenda",
+            "resumo": "Jovens de 18 a 29 anos que nunca tiveram carteira assinada poderão ter um depósito menor do FGTS (Fundo de Garantia do Tempo de Serviço) no primeiro emprego. O Congresso Nacional derrubou, na quinta-feira (17), o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto que cria uma modalidade de contratação com encargos reduzidos para estimular a entrada de trabalhadores sem experiência no mer",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-veto-e-jovem-podera-ter-fgts-menor-no-primeiro-emprego-entenda.shtml",
+            "data": "2026-12-21T19:07:00+00:00"
           }
         ],
         "provedor": "gemini"
