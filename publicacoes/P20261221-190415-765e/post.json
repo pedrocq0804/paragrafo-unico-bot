@@ -1,0 +1,54 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "PL 805/2024",
+      "titulo": "Fim da obsolescência programada e o direito ao reparo",
+      "destaque": "direito ao reparo",
+      "subtitulo": "Congresso aprova projeto que proíbe encurtar a vida útil de eletrônicos de propósito."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda na lei",
+      "corpo": "O Congresso aprovou projeto que inclui a obsolescência programada no Código de Defesa do Consumidor. A prática de reduzir de propósito a vida útil de eletrônicos vira prática abusiva."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Escolha da assistência",
+      "corpo": "O texto garante o direito ao reparo. O consumidor poderá consertar celulares e computadores onde quiser, sem perder a garantia só por usar um técnico que não seja da marca."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Peças e manutenção",
+      "corpo": "Fabricantes passam a ter a obrigação de fornecer peças de reposição e manutenção adequada para os equipamentos, facilitando o conserto em vez de empurrar a compra de um novo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Próximos passos",
+      "itens": [
+        "O projeto aprovado pelo Congresso aguarda agora a sanção presidencial.",
+        "Guarde notas fiscais e ordens de serviço de qualquer conserto feito.",
+        "Compartilhe este post para informar mais consumidores."
+      ],
+      "cta": "Salve este post para lembrar dos seus direitos."
+    }
+  ],
+  "legenda": "O Congresso aprovou um projeto de lei que muda as regras para eletrônicos como celulares e computadores. A proposta classifica como prática abusiva a obsolescência programada, que é a redução proposital da vida útil dos aparelhos. Além disso, o texto garante a autonomia do consumidor para escolher onde consertar seus equipamentos, sem perder a garantia por usar uma assistência não autorizada, e obriga os fabricantes a fornecer peças de reposição. O texto segue agora para a sanção do presidente da República.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoConsumidor #Eletrônicos",
+  "fontes": [
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/congresso-aprova-projeto-que-obriga-fabricante-a-oferecer-pecas-e-manutencao-para-eletronicos.shtml",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o texto exato aprovado no PL 805/2024 quanto a prazos de vigência após eventual sanção presidencial e regras específicas sobre a obrigatoriedade de disponibilidade de peças para modelos antigos."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: substituído 'A Câmara' por 'O Congresso' para refletir com precisão a aprovação no Poder Legislativo, conforme o material.",
+    "Legenda: removida uma das hashtags para respeitar o limite máximo de 2 emojis ou elementos de marca, mantendo a regra do perfil."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

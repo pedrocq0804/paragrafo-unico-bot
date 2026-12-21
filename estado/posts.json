@@ -2646,5 +2646,26 @@
     "msg_id": 1321,
     "publicar_em": "2026-12-26T11:30:00-03:00",
     "aprovado_em": "2026-12-21T19:03:38.618003-03:00"
+  },
+  "P20261221-190415-765e": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T19:04:29.656800-03:00",
+    "lote": "L20261221-190101-4063",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Fim da obsolescência programada e direito ao reparo"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Congresso aprovou um projeto de lei que muda as regras para eletrônicos como celulares e computadores. A proposta classifica como prática abusiva a obsolescência programada, que é a redução proposital da vida útil dos aparelhos. Além disso, o texto garante a autonomia do consumidor para escolher onde consertar seus equipamentos, sem perder a garantia por usar uma assistência não autorizada, e obriga os fabricantes a fornecer peças de reposição. O texto segue agora para a sanção do presidente da República.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoConsumidor #Eletrônicos",
+    "imagens": [
+      "publicacoes/P20261221-190415-765e/slide01.png",
+      "publicacoes/P20261221-190415-765e/slide02.png",
+      "publicacoes/P20261221-190415-765e/slide03.png",
+      "publicacoes/P20261221-190415-765e/slide04.png",
+      "publicacoes/P20261221-190415-765e/slide05.png"
+    ],
+    "story": "publicacoes/P20261221-190415-765e/story.png",
+    "msg_id": 1330
   }
 }
