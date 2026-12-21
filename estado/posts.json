@@ -2549,5 +2549,25 @@
     ],
     "story": "publicacoes/P20261217-144750-75f7/story.png",
     "msg_id": 1226
+  },
+  "P20261221-185057-2ef8": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-21T18:51:37.365045-03:00",
+    "lote": "L20261221-185018-746f",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "adiamento da reforma tributária (decisão monocrática do Toffoli)"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A reforma tributária mexe com a rotina de muita gente, mas é preciso calma para entender as regras que estão valendo. Conteúdo informativo e educativo. ⚖️📚 #DireitoTributario #ReformaTributaria",
+    "imagens": [
+      "publicacoes/P20261221-185057-2ef8/slide01.png",
+      "publicacoes/P20261221-185057-2ef8/slide02.png",
+      "publicacoes/P20261221-185057-2ef8/slide03.png",
+      "publicacoes/P20261221-185057-2ef8/slide04.png"
+    ],
+    "story": "publicacoes/P20261221-185057-2ef8/story.png",
+    "msg_id": 1281
   }
 }

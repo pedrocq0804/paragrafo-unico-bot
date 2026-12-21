@@ -1,0 +1,54 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1: alterado o subtítulo para remover generalidades vagas e adequar aos limites de caracteres.",
+    "Slide 2: substituído texto genérico por alerta claro sobre a ausência de dados concretos no material recebido, conforme a regra 3.",
+    "Slide 3: substituído por orientações baseadas exclusivamente no material para evitar termos vagos.",
+    "Slide 4: ajustado o passo final para manter apenas orientações genéricas e informativas, sem promessas ou apelos comerciais.",
+    "Legenda: mantido o tom informativo com os emojis permitidos.",
+    "Pontos a verificar: mantido o alerta sobre a necessidade de checar a decisão monocrática citada na pauta, já que não veio detalhada no material."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Atualização",
+      "titulo": "Reforma tributária: prazos em foco",
+      "destaque": "prazos",
+      "subtitulo": "O que diz a legislação sobre a transição do sistema de impostos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Regra geral",
+      "corpo": "A reforma tributária altera o sistema de impostos no país. Como os detalhes específicos de eventuais adiamentos por decisão judicial não vieram no material, consulte sempre os canais oficiais."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que observar",
+      "itens": [
+        "Acompanhe as publicações oficiais do governo federal.",
+        "Verifique as normas específicas da sua atividade profissional.",
+        "Observe o cronograma divulgado pelos órgãos competentes."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Acompanhe fontes oficiais de notícias jurídicas.",
+        "Organize os documentos e obrigações fiscais da sua empresa.",
+        "Compartilhe este post com quem precisa saber."
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "A reforma tributária mexe com a rotina de muita gente, mas é preciso calma para entender as regras que estão valendo. Conteúdo informativo e educativo. ⚖️📚 #DireitoTributario #ReformaTributaria",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Como o material não trouxe os dados da decisão monocrática do ministro Dias Toffoli mencionada na pauta, é preciso verificar o número do processo, a data e o teor exato da decisão antes de publicar qualquer detalhe sobre adiamento da reforma tributária."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
