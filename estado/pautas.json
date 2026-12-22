@@ -1,79 +1,4 @@
 {
-  "L20261216-044904-7706": {
-    "criado_em": "2026-12-16T04:49:04.280726-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Atualização do contrato doméstico",
-        "angulo": "Explica a obrigação do empregador doméstico de atualizar os dados contratuais e a jornada no eSocial devido às novas regras trabalhistas.",
-        "por_que_agora": "O prazo e a exigência de atualização no eSocial para empregadores domésticos acompanham a entrada em vigor da nova jornada de trabalho.",
-        "noticia_ids": [
-          "89887f8225fae1a6"
-        ],
-        "noticias": [
-          {
-            "id": "89887f8225fae1a6",
-            "fonte": "Folha Mercado",
-            "titulo": "Empregador doméstico terá que atualizar contrato com a nova jornada 5x2; entenda",
-            "resumo": "Os empregadores domésticos precisam atualizar o cadastro de seus funcionários no eSocial até 15 de janeiro de 2027 para se adequar ao fim da escala 6x1 , que entra em vigor nesta quarta-feira (16) . Leia mais (12/16/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/empregador-domestico-tera-que-atualizar-contrato-com-a-nova-jornada-5x2-entenda.shtml",
-            "data": "2026-12-16T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Regras nas praias de verão",
-        "angulo": "Esclarece o que prefeituras municipais podem proibir legalmente na faixa de areia, como churrascos, animais e som alto, com base na legislação local.",
-        "por_que_agora": "Com a chegada da temporada de verão, prefeituras litorâneas passam a fiscalizar e aplicar multas pesadas para quem descumpre as normas das praias.",
-        "noticia_ids": [
-          "b871988fb7a4f425",
-          "9e323013cb638a94"
-        ],
-        "noticias": [
-          {
-            "id": "b871988fb7a4f425",
-            "fonte": "g1",
-            "titulo": "Tendas, música alta e cães: saiba o que é proibido nas praias de Ubatuba durante o verão",
-            "resumo": "Praia Grande, em Ubatuba (SP) Reprodução/EPTV Com a chegada da temporada de verão, a Prefeitura de Ubatuba divulgou as principais regras para moradores e turistas que frequentam as praias e os espaços públicos da cidade. Entre as restrições estão a proibição de tendas e gazebos, churrascos e camping na faixa de areia, além da presença de cães nas praias. Também há regras para o uso de equipamentos",
-            "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/tendas-musica-alta-e-caes-saiba-o-que-e-proibido-nas-praias-de-ubatuba-durante-o-verao.ghtml",
-            "data": "2026-12-16T07:30:00+00:00"
-          },
-          {
-            "id": "9e323013cb638a94",
-            "fonte": "g1",
-            "titulo": "Caixa de som, animais e churrasco: veja o que é proibido nas praias de Caraguatatuba; multas chegam a R$ 3,6 mil",
-            "resumo": "Praia Martim de Sá, em Caraguatatuba Bruna Capasciutti/TV Vanguarda Quem vai aproveitar as praias de Caraguatatuba, no Litoral Norte de SP, durante a temporada de verão precisa ficar atento às regras para o uso da faixa de areia. Isso porque a legislação municipal proíbe algumas práticas comuns entre os banhistas, como levar animais, usar caixas de som, fazer churrasco e montar barracas para acamp",
-            "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/caixa-de-som-animais-e-churrasco-veja-o-que-e-proibido-nas-praias-de-caraguatatuba-multas-chegam-a-r-36-mil.ghtml",
-            "data": "2026-12-16T07:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "FUNDAMENTAIS",
-        "titulo": "Regras mais rígidas para criptomoedas",
-        "angulo": "Explica como o projeto aprovado no Senado altera a regulação das corretoras e plataformas que negociam moedas digitais no Brasil.",
-        "por_que_agora": "O Senado aprovou novas regras de controle para o mercado de criptomoedas, que seguem agora para sanção presidencial.",
-        "noticia_ids": [
-          "55957a032ee39673"
-        ],
-        "noticias": [
-          {
-            "id": "55957a032ee39673",
-            "fonte": "g1 Economia",
-            "titulo": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
-            "resumo": "Fachada do Congresso Nacional Saulo Cruz/Agência Senado O Senado aprovou nesta terça-feira (15) um projeto com regras mais rígidas para corretoras e plataformas que negociam criptomoedas, como o bitcoin, no Brasil. O texto seguirá para sanção do presidente Luiz Inácio Lula da Silva (PT) antes de virar lei. A proposta inclui novas regras na lei que regulamenta a atividade das empresas de criptomoed",
-            "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
-            "data": "2026-12-16T04:36:56+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261216-063109-e41c": {
     "criado_em": "2026-12-16T06:31:09.622154-03:00",
     "pautas": [
@@ -1788,6 +1713,71 @@
             "resumo": "Professores que exercem atividades de caráter predominantemente pedagógico em secretarias de Educação poderão contar esse tempo para fins de aposentadoria, decidiu o Senado nesta segunda-feira (21). Também será considerado como continuidade do exercício do magistério o período de afastamento de professores para programas de treinamento ou pós-graduação stricto sensu. As medidas são determinadas pe",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio",
             "data": "2026-12-21T21:38:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261222-063107-6a4a": {
+    "criado_em": "2026-12-22T06:31:07.523096-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim da escala 6 por 1 e a fiscalização do trabalho",
+        "angulo": "O Ministério do Trabalho vai fiscalizar a adaptação das empresas ao fim da escala 6 por 1, adotando dupla visita e prazo de orientação nos primeiros 90 dias.",
+        "por_que_agora": "O Ministério do Trabalho e Emprego anunciou as regras de orientação e fiscalização para os primeiros 90 dias da nova fase.",
+        "noticia_ids": [
+          "99d9f2ddb43213c5"
+        ],
+        "noticias": [
+          {
+            "id": "99d9f2ddb43213c5",
+            "fonte": "Folha Mercado",
+            "titulo": "Governo fiscaliza fim da escala 6x1 e orienta empresas nos primeiros 90 dias; entenda",
+            "resumo": "O MTE ( Ministério do Trabalho e Emprego) vai fiscalizar o fim da escala 6x1 nas empresas. Nos primeiros 90 dias, os auditores-fiscais deverão adotar o critério da dupla visita. A primeira delas é de orientação, com prazo para que a companhia se ajuste. Leia mais (12/22/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
+            "data": "2026-12-22T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Trabalhar no Natal e no Ano Novo",
+        "angulo": "Quais são os direitos de quem precisa dar expediente nos feriados de Natal e Ano Novo, incluindo folga compensatória ou pagamento em dobro.",
+        "por_que_agora": "As festas de fim de ano chegam com dúvidas sobre o regime de trabalho nos dias de feriado nacional.",
+        "noticia_ids": [
+          "b8a86714acac473f"
+        ],
+        "noticias": [
+          {
+            "id": "b8a86714acac473f",
+            "fonte": "g1 Economia",
+            "titulo": "Escalado para trabalhar no Natal ou Réveillon? Veja quais são seus direitos",
+            "resumo": "Decoração de Natal no Barra Shopping. Reprodução O Natal, último feriado nacional do ano, será celebrado na próxima sexta-feira (25). Uma semana depois, 2027 começa com outro feriado: o Dia da Confraternização Universal, em 1º de janeiro. Como as duas datas caem em uma sexta-feira, quem não trabalha aos sábados e domingos poderá aproveitar um fim de semana prolongado, com três dias consecutivos de",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml",
+            "data": "2026-12-22T06:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Bancos no fim de ano e boletos",
+        "angulo": "Como ficam os prazos de vencimento de boletos e transferências durante o funcionamento reduzido dos bancos no Natal e no Ano Novo.",
+        "por_que_agora": "O calendário de atendimento bancário é alterado nas vésperas e dias de feriado em dezembro e janeiro.",
+        "noticia_ids": [
+          "96d28ad57e315d08"
+        ],
+        "noticias": [
+          {
+            "id": "96d28ad57e315d08",
+            "fonte": "g1 Economia",
+            "titulo": "Bancos terão horários reduzidos no Natal e no Ano Novo; veja como ficam boletos e transferências",
+            "resumo": "Milhões de brasileiros ainda não resgataram dinheiro esquecido em bancos Jornal Nacional/ Reprodução Os bancos terão horários de funcionamento diferentes durante as festas de fim de ano. As agências funcionarão por apenas duas horas na véspera de Natal (24) e ficarão fechadas nos dias 25 e 31 de dezembro e 1º de janeiro. ➡️ O PIX continuará funcionando normalmente, inclusive nos feriados. Já as tr",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
+            "data": "2026-12-22T08:00:01+00:00"
           }
         ],
         "provedor": "gemini"
