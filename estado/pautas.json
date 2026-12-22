@@ -1,70 +1,4 @@
 {
-  "L20261216-143047-6fc8": {
-    "criado_em": "2026-12-16T14:30:47.020229-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Acumulação de animais não é crime sem dolo",
-        "angulo": "O post vai explicar que a condenação por maus-tratos a animais exige prova de que o tutor conhecia e quis manter o bicho em más condições, configurando negligência administrativa caso falte essa intenção.",
-        "por_que_agora": "O STJ definiu recentemente que o acúmulo de animais sem prova de dolo não configura o crime de maus-tratos.",
-        "noticia_ids": [
-          "cbfb764db881514e"
-        ],
-        "noticias": [
-          {
-            "id": "cbfb764db881514e",
-            "fonte": "Conjur",
-            "titulo": "Sem prova de dolo, acumulação de animais não configura crime de maus-tratos",
-            "resumo": "A condenação por maus-tratos a animais, crime que não admite a forma culposa, exige prova de que o tutor conhecia as más condições dos bichos e as manteve. Sem demonstração de quanto tempo durou o quadro de abandono, o descuido configura apenas negligência, que deve ser tratada na esfera administrativa. Foi com base nesta premissa […] O post Sem prova de dolo, acumulação de animais não configura c",
-            "link": "https://conjur.com.br/2026-dez-16/sem-registro-de-duracao-do-quadro-descuido-com-animais-nao-e-maus-tratos/",
-            "data": "2026-12-16T16:48:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Quem responde por erro de IA em investimentos?",
-        "angulo": "O post vai esclarecer as regras de responsabilidade quando robôs de inteligência artificial falham na consultoria e recomendação de carteiras para clientes pessoa física.",
-        "por_que_agora": "Bancos e corretoras estão adotando inteligência artificial em larga escala para consultoria financeira, gerando dúvidas sobre quem assume o prejuízo.",
-        "noticia_ids": [
-          "55e8646063e3784f"
-        ],
-        "noticias": [
-          {
-            "id": "55e8646063e3784f",
-            "fonte": "Conjur",
-            "titulo": "Consultoria de investimentos com IA: quem responde pela recomendação da máquina?",
-            "resumo": "Bancos, corretoras e plataformas de investimento no Brasil têm utilizado a inteligência artificial (IA) no atendimento a clientes pessoa física e, mais recentemente, na consultoria de investimentos. O Nubank lançou uma ferramenta de análise de carteiras e sugestão de alocações conforme o perfil e os objetivos declarados pelo cliente. Este mês, a XP anunciou um […] O post Consultoria de investiment",
-            "link": "https://conjur.com.br/2026-dez-16/consultoria-de-investimentos-com-ia-quem-responde-pela-recomendacao-da-maquina/",
-            "data": "2026-12-16T17:20:42+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Vítimas de Brumadinho e a cobrança individual",
-        "angulo": "O post vai explicar a decisão do STJ sobre a impossibilidade de vítimas cobrarem indenizações de forma individual fora do termo de ajustamento de conduta firmado coletivamente.",
-        "por_que_agora": "A 2ª Seção do Superior Tribunal de Justiça definiu por maioria que os atingidos não têm legitimidade para cobranças individuais paralelas ao TAC da Vale.",
-        "noticia_ids": [
-          "230bcb5b468dbb1e"
-        ],
-        "noticias": [
-          {
-            "id": "230bcb5b468dbb1e",
-            "fonte": "Conjur",
-            "titulo": "Vítimas de Brumadinho não podem cobrar indenização de forma individual",
-            "resumo": "As vítimas do rompimento da barragem de Brumadinho (MG) não têm legitimidade para cobrar individualmente a indenização prevista no termo de ajustamento de conduta (TAC) firmado pela Vale com a Defensoria Pública de Minas Gerais. A conclusão é da 2ª Seção do Superior Tribunal de Justiça e foi resolvida por maioria de votos em julgamento […] O post Vítimas de Brumadinho não podem cobrar indenização ",
-            "link": "https://conjur.com.br/2026-dez-16/vitimas-de-brumadinho-nao-podem-cobrar-indenizacao-de-forma-individual/",
-            "data": "2026-12-16T17:01:10+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261216-163631-2c42": {
     "criado_em": "2026-12-16T16:36:31.838552-03:00",
     "pautas": [
@@ -1780,6 +1714,39 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261222-143051-4f47": {
+    "criado_em": "2026-12-22T14:30:51.701102-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Plano de saúde e alta médica",
+        "angulo": "Explicar se o plano de saúde é obrigado a cobrir o tratamento continuado ou consultas com o mesmo médico mesmo após a alta hospitalar.",
+        "por_que_agora": "Decisão judicial recente tratou da obrigação do plano de manter o atendimento temporário para evitar riscos à saúde do paciente.",
+        "noticia_ids": [
+          "63412d897423a040"
+        ],
+        "noticias": [
+          {
+            "id": "63412d897423a040",
+            "fonte": "Conjur",
+            "titulo": "Risco à saúde obriga plano a manter tratamento após a alta, diz juíza",
+            "resumo": "Mesmo após a alta hospitalar, o plano de saúde deve manter as consultas e os exames se a troca imediata de médicos trouxer risco à saúde. Essa garantia é temporária e não obriga a operadora a manter o hospital na rede por tempo indeterminado. Com base nesse entendimento, a juíza substituta Fabiana Calil Canfour de […] O post Risco à saúde obriga plano a manter tratamento após a alta, diz juíza apa",
+            "link": "https://conjur.com.br/2026-dez-22/plano-de-saude-nao-pode-cortar-tratamento-apos-alta-se-houver-risco-diz-juiza/",
+            "data": "2026-12-22T16:53:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
