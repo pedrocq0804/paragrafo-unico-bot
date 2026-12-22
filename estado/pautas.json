@@ -1,70 +1,4 @@
 {
-  "L20261216-063109-e41c": {
-    "criado_em": "2026-12-16T06:31:09.622154-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Calendário do IPVA 2027 no RJ",
-        "angulo": "O governo do Estado do Rio de Janeiro divulgou as datas de vencimento para o pagamento em cota única e o parcelamento do IPVA, com prazos que começam em janeiro.",
-        "por_que_agora": "O calendário oficial do IPVA 2027 foi publicado no Diário Oficial do Estado.",
-        "noticia_ids": [
-          "6b9ad1f7289dd5b8"
-        ],
-        "noticias": [
-          {
-            "id": "6b9ad1f7289dd5b8",
-            "fonte": "Folha Mercado",
-            "titulo": "Governo do RJ divulga calendário de desconto e parcelamento do IPVA 2027; veja por placa",
-            "resumo": "O governo do Rio de Janeiro publicou, no Diário Oficial desta terça-feira (15), o calendário do IPVA (Imposto sobre a Propriedade de Veículos Automotores) de 2027. Na cota única, os vencimentos começam no dia 19 de janeiro e vão até o dia 3 de fevereiro. Já para quem vai parcelar, os pagamentos seguem até 7 de abril. Leia mais (12/15/2026 - 10h35)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-do-rio-divulga-calendario-de-desconto-e-parcelamento-do-ipva-2027-veja-por-placa.shtml",
-            "data": "2026-12-15T13:35:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Doenças do trabalho e indenização milionária",
-        "angulo": "A Justiça reconheceu o direito de funcionária à indenização e pensão após desenvolver transtornos psiquiátricos relacionados às atividades profissionais.",
-        "por_que_agora": "Uma decisão recente da Justiça condenou um banco a pagar indenização milionária e pensão mensal por adoecimento ligado ao trabalho.",
-        "noticia_ids": [
-          "64aa0d0a86684642"
-        ],
-        "noticias": [
-          {
-            "id": "64aa0d0a86684642",
-            "fonte": "g1",
-            "titulo": "Bradesco é condenado a pagar R$ 1,5 milhão a bancária que desenvolveu quatro transtornos psiquiátricos",
-            "resumo": "O caso ocorreu em uma agência do Bradesco em Cubatão (SP) (IMAGEM ILUSTRATIVA) Reprodução A Justiça condenou o Bradesco a pagar R$ 1,5 milhão a uma bancária que desenvolveu quatro transtornos psiquiátricos relacionados ao trabalho. A decisão também reconheceu o direito da funcionária a uma pensão mensal equivalente a 50% da média de sua remuneração. Procurado pelo g1, o banco informou que não come",
-            "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/bradesco-e-condenado-a-pagar-r-15-milhao-a-bancaria-que-desenvolveu-quatro-transtornos-psiquiatricos.ghtml",
-            "data": "2026-12-16T09:02:54+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Reforma tributária e serviços por pessoa física",
-        "angulo": "Especialistas discutem a constitucionalidade da incidência dos novos tributos IBS e CBS sobre a prestação de serviços realizada por pessoas físicas.",
-        "por_que_agora": "Debates jurídicos apontam complexidades e possíveis ilegalidades trazidas pelas novas regras da reforma tributária na cobrança sobre profissionais autônomos.",
-        "noticia_ids": [
-          "a3f89655f248762e"
-        ],
-        "noticias": [
-          {
-            "id": "a3f89655f248762e",
-            "fonte": "Conjur",
-            "titulo": "Inconstitucionalidade na incidência de IBS e CBS sobre prestação de serviços por pessoas físicas",
-            "resumo": "A Emenda Constitucional 132/2023, embora tenha sido aprovada sob a promessa de simplificação do sistema tributário nacional, tornou-o certamente mais complexo. No plano infraconstitucional, a Lei Complementar 214/2025, ao menos em certos aspectos tratados no presente estudo, tornou o sistema tributário nacional mais injusto. Com a reforma tributária, foram instituídos: o imposto sobre bens e […] O",
-            "link": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/",
-            "data": "2026-12-16T09:02:30+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261216-143047-6fc8": {
     "criado_em": "2026-12-16T14:30:47.020229-03:00",
     "pautas": [
@@ -1778,6 +1712,71 @@
             "resumo": "Milhões de brasileiros ainda não resgataram dinheiro esquecido em bancos Jornal Nacional/ Reprodução Os bancos terão horários de funcionamento diferentes durante as festas de fim de ano. As agências funcionarão por apenas duas horas na véspera de Natal (24) e ficarão fechadas nos dias 25 e 31 de dezembro e 1º de janeiro. ➡️ O PIX continuará funcionando normalmente, inclusive nos feriados. Já as tr",
             "link": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
             "data": "2026-12-22T08:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261222-140745-7fe9": {
+    "criado_em": "2026-12-22T14:07:45.703660-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "LGPD e plano de saúde",
+        "angulo": "A operadora de saúde não pode usar a Lei Geral de Proteção de Dados para esconder os relatórios contábeis e os cálculos usados para definir o reajuste da mensalidade.",
+        "por_que_agora": "Decisão recente do STJ definiu que o sigilo não afasta o dever de apresentar a base de cálculo do aumento.",
+        "noticia_ids": [
+          "642bc9cb1e8bdf6d"
+        ],
+        "noticias": [
+          {
+            "id": "642bc9cb1e8bdf6d",
+            "fonte": "Conjur",
+            "titulo": "LGPD não afasta dever de operadora de apresentar cálculo de reajuste",
+            "resumo": "A invocação genérica do sigilo médico e das diretrizes da Lei Geral de Proteção de Dados Pessoais (LGPD) não exime uma operadora de plano de saúde de exibir os seus relatórios contábeis utilizados para fixar a taxa de reajuste do plano. Para apurar os cálculos, é necessário que os dados financeiros e os custos assistenciais […] O post LGPD não afasta dever de operadora de apresentar cálculo de rea",
+            "link": "https://conjur.com.br/2026-dez-22/lgpd-nao-afasta-dever-de-operadora-de-plano-de-saude-de-apresentar-calculos-dos-reajustes/",
+            "data": "2026-12-22T13:57:33+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Indulto dado por erro judicial",
+        "angulo": "Se a Justiça comete um erro e concede um indulto que extingue a punibilidade, o benefício não pode ser retirado se a única apelação veio da defesa.",
+        "por_que_agora": "O Conjur destacou entendimento de que anular o perdão nesses casos agrava a situação do réu indevidamente.",
+        "noticia_ids": [
+          "ae19f3a93ed2f18b"
+        ],
+        "noticias": [
+          {
+            "id": "ae19f3a93ed2f18b",
+            "fonte": "Conjur",
+            "titulo": "Indulto concedido por erro não pode ser revogado em recurso exclusivo da defesa",
+            "resumo": "A concessão do indulto extingue a punibilidade e não pode ser revogada em prejuízo do condenado sem recurso oportuno do Ministério Público. Ainda que o benefício tenha sido concedido por erro judicial, sua retirada em recurso exclusivo da defesa configura reformatio in pejus — agravamento da situação do réu em recurso apresentado apenas pela defesa […] O post Indulto concedido por erro não pode se",
+            "link": "https://conjur.com.br/2026-dez-22/equivoco-na-concessao-nao-permite-revogar-indulto-em-recurso-exclusivo-da-defesa/",
+            "data": "2026-12-22T15:23:55+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Contratos e reforma tributária",
+        "angulo": "A primeira nota fiscal emitida em determinados contratos comerciais antigos pode fixar o regime tributário de forma irretratável até o fim do prazo original.",
+        "por_que_agora": "O Ato Conjunto RFB/CGIBS número 12 de 2026 detalhou os procedimentos para locações e contratos comerciais.",
+        "noticia_ids": [
+          "892c124f716b551a"
+        ],
+        "noticias": [
+          {
+            "id": "892c124f716b551a",
+            "fonte": "Conjur",
+            "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+            "resumo": "Em determinados contratos comerciais preexistentes, a primeira nota fiscal pode formalizar uma opção tributária irretratável até o término do prazo original. Por isso, locadores e administradoras devem avaliar o regime aplicável e seus efeitos sobre o contrato antes dessa emissão. Publicado em 14 de dezembro, o Ato Conjunto RFB/CGIBS nº 12/2026 detalhou os procedimentos de […] O post Reforma tribu",
+            "link": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+            "data": "2026-12-22T16:17:11+00:00"
           }
         ],
         "provedor": "gemini"
