@@ -1,70 +1,4 @@
 {
-  "L20261216-163631-2c42": {
-    "criado_em": "2026-12-16T16:36:31.838552-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Certidão criminal da Justiça Federal vai separar condenações definitivas",
-        "angulo": "Explica como a nova regra da Justiça Federal muda a emissão de certidões criminais, separando processos com e sem condenação definitiva.",
-        "por_que_agora": "O Conselho da Justiça Federal aprovou por unanimidade a atualização da norma nesta semana.",
-        "noticia_ids": [
-          "6082c3974fbc2c3a"
-        ],
-        "noticias": [
-          {
-            "id": "6082c3974fbc2c3a",
-            "fonte": "Conjur",
-            "titulo": "Certidão criminal da Justiça Federal vai separar condenações definitivas",
-            "resumo": "O colegiado do Conselho da Justiça Federal aprovou, por unanimidade, uma proposta de atualização da Resolução CJF 680/2020 que disciplina a expedição de certidões judiciais no âmbito da Justiça Federal de primeiro e segundo graus. A mudança aperfeiçoa o modelo de certidão judicial criminal positiva, com a separação dos processos sem condenação transitada em julgado […] O post Certidão criminal da ",
-            "link": "https://conjur.com.br/2026-dez-16/certidao-judicial-criminal-passa-a-distinguir-condenacoes-definitivas/",
-            "data": "2026-12-16T18:50:15+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Dono de oficina atira em oficial de Justiça durante cumprimento de ordem",
-        "angulo": "Esclarece que resistir a ordens judiciais com violência é crime grave e que cumprir decisões é dever legal, nunca cabendo reação armada.",
-        "por_que_agora": "O caso ocorreu em São Paulo durante o cumprimento de uma decisão judicial nesta quarta-feira.",
-        "noticia_ids": [
-          "d000c94099ffebea"
-        ],
-        "noticias": [
-          {
-            "id": "d000c94099ffebea",
-            "fonte": "Folha Cotidiano",
-            "titulo": "Dono de oficina atira e fere dois para fugir de oficial de Justiça em SP",
-            "resumo": "O dono de uma oficina disparou contra uma oficial de Justiça e dois homens que a acompanhavam durante o cumprimento de decisão judicial na zona oeste de São Paulo no final da manhã desta quarta-feira (16), de acordo com a Polícia Militar . Leia mais (12/16/2026 - 14h42)",
-            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/dono-de-oficina-atira-e-fere-dois-para-fugir-de-oficial-de-justica-em-sp.shtml",
-            "data": "2026-12-16T17:42:00+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Auxílio por incapacidade temporária e a regra dos 15 dias de afastamento",
-        "angulo": "Mostra que o benefício exige afastamento superior a 15 dias consecutivos, detalhando a regra geral para os segurados.",
-        "por_que_agora": "O tema foi destaque em decisão recente divulgada nesta semana.",
-        "noticia_ids": [
-          "1b1b29c83427a226"
-        ],
-        "noticias": [
-          {
-            "id": "1b1b29c83427a226",
-            "fonte": "Conjur",
-            "titulo": "Auxílio por incapacidade temporária exige afastamento mínimo de 15 dias",
-            "resumo": "A concessão do benefício de auxílio por incapacidade temporária exige afastamento mínimo superior a 15 dias consecutivos para todos os segurados. Lapsos de incapacidade iguais ou inferiores a esse patamar não geram direito ao benefício, independentemente da categoria do segurado, à exceção das situações previstas nos parágrafos 3º, 4º e 5º do artigo 75 do […] O post Auxílio por incapacidade tempor",
-            "link": "https://conjur.com.br/2026-dez-16/auxilio-por-incapacidade-temporaria-exige-afastamento-minimo-de-15-dias/",
-            "data": "2026-12-16T17:44:30+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261216-201610-4792": {
     "criado_em": "2026-12-16T20:16:10.867529-03:00",
     "pautas": [
@@ -1747,6 +1681,71 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261222-184351-ec3b": {
+    "criado_em": "2026-12-22T18:43:51.446612-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Salário-maternidade com apenas uma contribuição",
+        "angulo": "O Supremo Tribunal Federal vai decidir se mulheres que pagaram apenas uma contribuição ao INSS antes do parto têm direito ao benefício, explicando quem entra nessa discussão.",
+        "por_que_agora": "O STF reconheceu a repercussão geral sobre o tema no julgamento do Tema 1502.",
+        "noticia_ids": [
+          "1271befa7041d634"
+        ],
+        "noticias": [
+          {
+            "id": "1271befa7041d634",
+            "fonte": "Conjur",
+            "titulo": "STF julga se gestante tem direito a salário-maternidade só com uma contribuição",
+            "resumo": "O Plenário do Supremo Tribunal Federal vai decidir se mulheres contribuintes individuais, especiais ou facultativas que tenham recolhido apenas uma contribuição ao Instituto Nacional do Seguro Social (INSS) pouco antes de dar à luz têm direito ao salário-maternidade. A questão, objeto de recurso extraordinário, teve a repercussão geral reconhecida (Tema 1502). O julgamento de mérito […] O post STF",
+            "link": "https://conjur.com.br/2026-dez-22/stf-julga-se-gestante-tem-direito-a-salario-maternidade-so-com-uma-contribuicao/",
+            "data": "2026-12-22T17:33:37+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Ar-condicionado desligado em solo na aviação",
+        "angulo": "O Tribunal Superior do Trabalho definiu que comissária não tem direito a indenização por falta de refrigeração em aeronave parada, mostrando os limites da responsabilidade da empresa.",
+        "por_que_agora": "A decisão foi proferida recentemente pela 2ª Turma do TST.",
+        "noticia_ids": [
+          "d5687a61b0aedd3f"
+        ],
+        "noticias": [
+          {
+            "id": "d5687a61b0aedd3f",
+            "fonte": "Conjur",
+            "titulo": "Comissária não tem direito a indenização por ar-condicionado desligado em aeronave",
+            "resumo": "A 2ª Turma do Tribunal Superior do Trabalho negou provimento ao recurso de uma comissária de bordo de uma companhia aérea que pedia indenização por danos morais pela falta de ar-condicionado dentro das aeronaves durante a permanência em solo. Segundo a profissional, a empresa desligava o sistema de refrigeração enquanto os aviões aguardavam em terra […] O post Comissária não tem direito a indeniza",
+            "link": "https://conjur.com.br/2026-dez-22/comissaria-nao-tem-direito-a-indenizacao-por-ar-condicionado-desligado-em-aeronave/",
+            "data": "2026-12-22T20:52:40+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "CNPJ técnico para prestadores de serviços",
+        "angulo": "A exigência do CNPJ técnico para determinadas pessoas físicas altera custos e obrigações para quem trabalha de forma autônoma a partir de 2027.",
+        "por_que_agora": "O tema ganha urgência com a proximidade da nova etapa da reforma tributária.",
+        "noticia_ids": [
+          "2f1832b1069a2297"
+        ],
+        "noticias": [
+          {
+            "id": "2f1832b1069a2297",
+            "fonte": "Conjur",
+            "titulo": "CNPJ técnico pode alterar custos e competitividade das pequenas e médias empresas em 2027",
+            "resumo": "A menos de duas semanas do início de uma nova etapa da reforma tributária, pequenas e médias empresas brasileiras precisam avaliar uma mudança que poderá influenciar diretamente seus custos operacionais, suas relações comerciais e suas margens de lucro em 2027: a obrigatoriedade do chamado CNPJ técnico para determinadas pessoas físicas que exercem atividades econômicas. No […] O post CNPJ técnico ",
+            "link": "https://conjur.com.br/2026-dez-22/cnpj-tecnico-pode-alterar-custos-e-competitividade-das-pequenas-e-medias-empresas-em-2027/",
+            "data": "2026-12-22T20:30:55+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
