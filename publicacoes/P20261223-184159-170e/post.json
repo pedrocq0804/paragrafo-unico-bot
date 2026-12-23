@@ -1,0 +1,54 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Fim de ano",
+      "titulo": "Trabalho no Natal e Ano Novo",
+      "destaque": "Natal",
+      "subtitulo": "Descubra o que a lei garante para quem vai trabalhar nos feriados."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral do feriado",
+      "corpo": "Trabalhar em feriados nacionais como Natal e 1º de janeiro exige autorização em lei ou em convenção coletiva da categoria, que é o acordo feito pelo sindicato."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quais são os direitos",
+      "itens": [
+        "Receber o dia de trabalho em dobro, conforme a regra geral da legislação trabalhista.",
+        "Ganhar uma folga compensatória em outro dia da semana, desde que previsto em acordo."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Comércio e serviços",
+      "corpo": "Setores essenciais e o comércio em geral podem funcionar em feriados, mas a escala de trabalho precisa respeitar estritamente as regras dos acordos sindicais."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Consulte a convenção coletiva da sua categoria.",
+        "Converse com o RH para confirmar a forma de compensação."
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem vai trabalhar no feriado."
+    }
+  ],
+  "legenda": "Trabalhar no Natal e no Ano Novo gera dúvidas sobre o pagamento e as folgas. A regra geral é que o trabalho em feriado nacional precisa de autorização e deve ser pago em dobro, a menos que a empresa conceda uma folga compensatória em outro dia, conforme regras de acordo ou convenção coletiva. Verifique as normas da sua categoria.\n\nConteúdo educativo.\n\n#direitodotrabalho #natal\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+  "fontes": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir se há normas específicas de feriados em convenções coletivas de setores essenciais mencionados no caso concreto."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Ajustado o texto do item 2 para adequação estrita ao limite de caracteres e clareza da condição."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

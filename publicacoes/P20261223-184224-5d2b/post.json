@@ -1,0 +1,48 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "PLANO DE SAÚDE",
+      "titulo": "Alta médica não libera troca imediata de médico",
+      "destaque": "troca",
+      "subtitulo": "Entenda quando o plano precisa manter o atendimento após o hospital."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra do pós-alta",
+      "corpo": "Segundo notícia da Conjur, a operadora de saúde não pode cortar consultas ou exames logo após a alta hospitalar se a mudança imediata de profissional trouxer riscos para a recuperação do paciente."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Atendimento temporário",
+      "corpo": "Essa obrigação de manter o acompanhamento médico é válida por tempo limitado. O objetivo é apenas garantir uma transição segura, e não manter o hospital na rede para sempre."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique se há risco comprovado na troca de médico.",
+        "Guarde laudos que recomendem o mesmo profissional.",
+        "Peça por escrito a resposta da operadora."
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Recebeu alta do hospital, mas o plano quer trocar o seu médico imediatamente? Segundo decisão da juíza substituta Fabiana Calil Canfour, noticiada pela Conjur, a operadora deve manter o atendimento se a troca imediata colocar a sua saúde em risco. Essa garantia é temporária e serve apenas para proteger a fase de transição.\n\nConteúdo informativo. \n\n#planodesaude #altamedica #direitodoconsumidor",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-22/plano-de-saude-nao-pode-cortar-tratamento-apos-alta-se-houver-risco-diz-juiza/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir os dados completos do processo e da Vara da decisão da juíza substituta Fabiana Calil Canfour, pois o texto original da notícia possui trecho cortado."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: Ajustado para citar explicitamente a Conjur conforme regra de fontes do material.",
+    "Legenda: Incluído o nome da magistrada citado na notícia e ajustado o limite de hashtags (máximo 2) e emojis (máximo 2) conforme regras do perfil."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

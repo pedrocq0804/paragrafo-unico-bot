@@ -1,0 +1,49 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TST",
+      "titulo": "Ar-condicionado desligado em solo dá indenização?",
+      "destaque": "indenização",
+      "subtitulo": "Entenda a decisão da 2ª Turma do Tribunal Superior do Trabalho sobre o caso de uma comissária de bordo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O pedido da comissária",
+      "corpo": "Uma comissária de bordo pediu indenização por danos morais porque a companhia aérea desligava o sistema de refrigeração enquanto o avião aguardava em solo. Ela alegou que o calor excessivo prejudicava suas condições de trabalho."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A decisão do tribunal",
+      "corpo": "A 2ª Turma do Tribunal Superior do Trabalho negou o pedido da profissional. O colegiado entendeu que a situação, por si só, não gera direito automático a indenização, pois exige prova de prejuízo concreto à saúde ou à dignidade."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que observar",
+      "itens": [
+        "Pedidos de danos morais exigem provas de prejuízo real.",
+        "Cada situação no trabalho é analisada com base em provas.",
+        "Desconforto isolado nem sempre gera indenização na Justiça."
+      ],
+      "cta": "Salve este post para lembrar que dano moral exige prova de prejuízo."
+    }
+  ],
+  "legenda": "Uma decisão recente da 2ª Turma do Tribunal Superior do Trabalho analisou as regras de trabalho a bordo. O colegiado julgou o pedido de uma comissária que buscava reparação por calor em solo, mas entendeu que o desconforto, isoladamente, não gera direito automático a indenização por danos morais sem prova de dano real. Conteúdo informativo. #DireitoTrabalhista #TST",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-22/comissaria-nao-tem-direito-a-indenizacao-por-ar-condicionado-desligado-em-aeronave/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número exato do processo no TST para citação completa.",
+    "Confirmar a fundamentação do relator da 2ª Turma sobre o ônus da prova da trabalhadora."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1 (capa): alterado o título de afirmação incorreta ('gera indenização') para pergunta ('dá indenização?'), pois a decisão negou o pedido e para evitar generalização indevida (regras 9, 10 e 18).",
+    "Legenda: corrigido o trecho 'Os ministérios' para 'O colegiado' e removida expressão genérica sobre consulta, mantendo o aviso informativo simples."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

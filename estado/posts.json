@@ -2902,5 +2902,87 @@
     ],
     "story": "publicacoes/P20261223-184114-b6f6/story.png",
     "msg_id": 1430
+  },
+  "P20261223-184159-170e": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:42:00.215609-03:00",
+    "lote": "L20261222-063107-6a4a",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Trabalhar no Natal e no Ano Novo"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Trabalhar no Natal e no Ano Novo gera dúvidas sobre o pagamento e as folgas. A regra geral é que o trabalho em feriado nacional precisa de autorização e deve ser pago em dobro, a menos que a empresa conceda uma folga compensatória em outro dia, conforme regras de acordo ou convenção coletiva. Verifique as normas da sua categoria.\n\nConteúdo educativo.\n\n#direitodotrabalho #natal\n\nConteúdo informativo. Não substitui consulta a um advogado.",
+    "imagens": [
+      "publicacoes/P20261223-184159-170e/slide01.png",
+      "publicacoes/P20261223-184159-170e/slide02.png",
+      "publicacoes/P20261223-184159-170e/slide03.png",
+      "publicacoes/P20261223-184159-170e/slide04.png",
+      "publicacoes/P20261223-184159-170e/slide05.png"
+    ],
+    "story": "publicacoes/P20261223-184159-170e/story.png",
+    "msg_id": 1438
+  },
+  "P20261223-184214-e2d8": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:42:15.433940-03:00",
+    "lote": "L20261222-140745-7fe9",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "LGPD e plano de saúde"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A operadora de plano de saúde não pode usar a Lei Geral de Proteção de Dados como desculpa para esconder os cálculos que definem o reajuste da mensalidade. Segundo notícia publicada no Conjur em dezembro de 2026, a invocação genérica de sigilo não livra a empresa do dever de apresentar relatórios contábeis e custos assistenciais quando cobrada. Conteúdo informativo. Não substitui consulta a um advogado. #planoDeSaude #direitosDoConsumidor #lgpd #juridico",
+    "imagens": [
+      "publicacoes/P20261223-184214-e2d8/slide01.png",
+      "publicacoes/P20261223-184214-e2d8/slide02.png",
+      "publicacoes/P20261223-184214-e2d8/slide03.png",
+      "publicacoes/P20261223-184214-e2d8/slide04.png",
+      "publicacoes/P20261223-184214-e2d8/slide05.png"
+    ],
+    "story": "publicacoes/P20261223-184214-e2d8/story.png",
+    "msg_id": 1446
+  },
+  "P20261223-184224-5d2b": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:42:25.284393-03:00",
+    "lote": "L20261222-143051-4f47",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Plano de saúde e alta médica"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Recebeu alta do hospital, mas o plano quer trocar o seu médico imediatamente? Segundo decisão da juíza substituta Fabiana Calil Canfour, noticiada pela Conjur, a operadora deve manter o atendimento se a troca imediata colocar a sua saúde em risco. Essa garantia é temporária e serve apenas para proteger a fase de transição.\n\nConteúdo informativo. \n\n#planodesaude #altamedica #direitodoconsumidor",
+    "imagens": [
+      "publicacoes/P20261223-184224-5d2b/slide01.png",
+      "publicacoes/P20261223-184224-5d2b/slide02.png",
+      "publicacoes/P20261223-184224-5d2b/slide03.png",
+      "publicacoes/P20261223-184224-5d2b/slide04.png"
+    ],
+    "story": "publicacoes/P20261223-184224-5d2b/story.png",
+    "msg_id": 1453
+  },
+  "P20261223-184239-938c": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:42:40.196420-03:00",
+    "lote": "L20261222-184351-ec3b",
+    "indice": 1,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Ar-condicionado desligado em solo na aviação"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Uma decisão recente da 2ª Turma do Tribunal Superior do Trabalho analisou as regras de trabalho a bordo. O colegiado julgou o pedido de uma comissária que buscava reparação por calor em solo, mas entendeu que o desconforto, isoladamente, não gera direito automático a indenização por danos morais sem prova de dano real. Conteúdo informativo. #DireitoTrabalhista #TST",
+    "imagens": [
+      "publicacoes/P20261223-184239-938c/slide01.png",
+      "publicacoes/P20261223-184239-938c/slide02.png",
+      "publicacoes/P20261223-184239-938c/slide03.png",
+      "publicacoes/P20261223-184239-938c/slide04.png"
+    ],
+    "story": "publicacoes/P20261223-184239-938c/story.png",
+    "msg_id": 1460
   }
 }

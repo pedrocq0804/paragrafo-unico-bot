@@ -1290,7 +1290,8 @@
             "data": "2026-12-22T06:00:01+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "SEU_DIREITO",
@@ -1335,7 +1336,8 @@
             "data": "2026-12-22T13:57:33+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "POLEMICA",
@@ -1400,7 +1402,8 @@
             "data": "2026-12-22T16:53:01+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "PRAZO",
@@ -1453,7 +1456,8 @@
             "data": "2026-12-22T20:52:40+00:00"
           }
         ],
-        "provedor": "gemini"
+        "provedor": "gemini",
+        "apuracao": {}
       },
       {
         "quadro": "SEU_DIREITO",

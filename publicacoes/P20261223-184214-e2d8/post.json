@@ -1,0 +1,51 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "PLANO DE SAÚDE",
+      "titulo": "LGPD não esconde cálculo de reajuste",
+      "destaque": "reajuste",
+      "subtitulo": "Operadora deve mostrar relatórios financeiros quando cobrada"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que dizia a operadora",
+      "corpo": "Muitas empresas tentam usar o sigilo médico e as regras da Lei Geral de Proteção de Dados para esconder os documentos que justificam o aumento da mensalidade."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que decidiu a Justiça",
+      "corpo": "Segundo a notícia, a invocação genérica do sigilo e da lei não exime a operadora de exibir os relatórios contábeis usados para fixar a taxa de reajuste."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que é preciso mostrar",
+      "corpo": "Para apurar os cálculos de forma correta, a operadora precisa apresentar os dados financeiros e os custos assistenciais que fundamentam o valor cobrado."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Exija a base de cálculo do reajuste",
+        "Guarde todos os comunicados da empresa",
+        "Procure orientação jurídica se houver recusa"
+      ],
+      "cta": "Salve este post para consultar depois."
+    }
+  ],
+  "legenda": "A operadora de plano de saúde não pode usar a Lei Geral de Proteção de Dados como desculpa para esconder os cálculos que definem o reajuste da mensalidade. Segundo notícia publicada no Conjur em dezembro de 2026, a invocação genérica de sigilo não livra a empresa do dever de apresentar relatórios contábeis e custos assistenciais quando cobrada. Conteúdo informativo. Não substitui consulta a um advogado. #planoDeSaude #direitosDoConsumidor #lgpd #juridico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-22/lgpd-nao-afasta-dever-de-operadora-de-plano-de-saude-de-apresentar-calculos-dos-reajustes/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "A revisão jurídica automática não rodou (O carrossel precisa começar por uma capa.): confira tudo com atenção redobrada.",
+    "Conferir o número exato do processo, turma, relator e data da decisão do STJ citada na notícia original para garantir a precisão total da citação judicial."
+  ],
+  "revisao": [],
+  "veredito": "sem_revisao",
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
