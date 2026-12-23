@@ -1,79 +1,4 @@
 {
-  "L20261217-125919-5ad6": {
-    "criado_em": "2026-12-17T12:59:19.254998-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Plano de saúde e sensor de glicose",
-        "angulo": "O Superior Tribunal de Justiça vai definir se os planos de saúde são obrigados a pagar por sensores de glicose e insumos para diabéticos tipo 1.",
-        "por_que_agora": "A Segunda Seção do STJ afetou a questão ao regime da relevância em decisão desta semana.",
-        "noticia_ids": [
-          "1d778ea4d98b15cc"
-        ],
-        "noticias": [
-          {
-            "id": "1d778ea4d98b15cc",
-            "fonte": "Conjur",
-            "titulo": "STJ julga se plano de saúde deve pagar sensor de glicose a diabéticos",
-            "resumo": "A 2ª Seção do Superior Tribunal de Justiça vai definir se os planos de saúde devem pagar por sensor de glicose e demais insumos destinados ao controle do diabetes melittus tipo 1, quando prescritos pelo médico. O colegiado afetou a questão de direito federal ao regime da relevância, em sessão virtual encerrada na quarta-feira (16/12). […] O post STJ julga se plano de saúde deve pagar sensor de gli",
-            "link": "https://conjur.com.br/2026-dez-17/stj-julga-se-plano-de-saude-deve-pagar-sensor-de-glicose-a-diabeticos/",
-            "data": "2026-12-17T15:45:53+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Fim do prazo para cancelar Simples e IBS/CBS",
-        "angulo": "Micro e pequenas empresas têm até o próximo domingo para desistir de opções feitas para o regime tributário de 2027.",
-        "por_que_agora": "O prazo limite encerra-se no domingo, dia 20 de dezembro de 2026.",
-        "noticia_ids": [
-          "db059fc4417b0e44"
-        ],
-        "noticias": [
-          {
-            "id": "db059fc4417b0e44",
-            "fonte": "Folha Mercado",
-            "titulo": "Empresas têm até domingo para cancelar opções pelo Simples e por regime de IBS/CBS",
-            "resumo": "Microempresas e empresas de pequeno porte têm até domingo (20) para cancelar solicitações de opção pelo Simples Nacional em 2027 ou pela apuração do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços) pelo regime regular no primeiro semestre do próximo ano. O prazo vale para contribuintes que fizeram essas escolhas e desejam revê-las antes do início da vigência, em ja",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/empresas-tem-ate-domingo-para-cancelar-opcoes-pelo-simples-e-por-regime-de-ibscbs.shtml",
-            "data": "2026-12-17T15:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Proibição de redes sociais para menores",
-        "angulo": "Novas leis e debates internacionais reacendem a discussão sobre a proibição do acesso de crianças e adolescentes às redes sociais.",
-        "por_que_agora": "Itália e França aprovaram ou preparam restrições severas de idade para uso dessas plataformas esta semana.",
-        "noticia_ids": [
-          "3fd2eb7e68e13827",
-          "de9cb8032f524076"
-        ],
-        "noticias": [
-          {
-            "id": "3fd2eb7e68e13827",
-            "fonte": "g1 Economia",
-            "titulo": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-            "resumo": "Imagem ilustrativa jovens usando o celular Reprodução/ RBS TV A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restrições ao uso dessas plataformas diante das preocupações com os impactos na saúde mental de crianças e adolescentes. A legislação também estabelece restrições para adolescentes de 13 e 14 ",
-            "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
-            "data": "2026-12-17T13:28:16+00:00"
-          },
-          {
-            "id": "de9cb8032f524076",
-            "fonte": "Folha Mercado",
-            "titulo": "França prepara proibição de redes sociais para menores de 15 anos; Itália veta para menores de 13",
-            "resumo": "O presidente da França , Emmanuel Macron, afirmou nesta quinta-feira (17) que seu governo apresentará ao parlamento um projeto de lei revisado para proibir o acesso de menores de 15 anos às redes sociais. Leia mais (12/17/2026 - 12h31)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/franca-prepara-proibicao-de-redes-sociais-para-menores-de-15-anos-italia-veta-para-menores-de-13.shtml",
-            "data": "2026-12-17T15:31:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261217-143044-f1fe": {
     "criado_em": "2026-12-17T14:30:44.880409-03:00",
     "pautas": [
@@ -1768,6 +1693,71 @@
             "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões. Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil",
             "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
             "data": "2026-12-23T14:40:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261223-143139-86b3": {
+    "criado_em": "2026-12-23T14:31:39.707683-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Novas regras da Lei do Primeiro Emprego",
+        "angulo": "Explicar como ficam as contratações de jovens de 18 a 29 anos após a derrubada de veto presidencial, detalhando a redução prevista no recolhimento do FGTS.",
+        "por_que_agora": "O Congresso Nacional derrubou o veto do presidente da República na última semana, fazendo a lei avançar para promulgação.",
+        "noticia_ids": [
+          "e2fa97077fcec4c6"
+        ],
+        "noticias": [
+          {
+            "id": "e2fa97077fcec4c6",
+            "fonte": "g1 Economia",
+            "titulo": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
+            "resumo": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com derrubada do veto, aprovado na Câmara dos Deputados e no Senado Federal, a lei passará a valer depois da promulgação e publicação no \"Diário Oficial da União\". O PL prevê a reduçã",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+            "data": "2026-12-23T03:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Vazamento de dados em chaves Pix",
+        "angulo": "Esclarecer quais são os direitos do consumidor quando dados cadastrais vinculados a chaves Pix sofrem exposição por falhas nos sistemas de instituições financeiras.",
+        "por_que_agora": "O Banco Central divulgou recentemente um incidente de segurança que expôs dados cadastrais de centenas de milhares de chaves Pix em uma instituição.",
+        "noticia_ids": [
+          "1241ea5fc3bc840e"
+        ],
+        "noticias": [
+          {
+            "id": "1241ea5fc3bc840e",
+            "fonte": "Folha Mercado",
+            "titulo": "Neon tem dados cadastrais de 471 mil chaves Pix expostos em incidente",
+            "resumo": "Clientes da Neon tiveram dados cadastrais vinculados a 471.843 chaves Pix expostos após falhas nos sistemas da instituição do dia 1º de agosto a 27 de novembro deste ano, informou o Banco Central nesta terça-feira (22). Leia mais (12/22/2026 - 21h31)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/neon-tem-dados-cadastrais-de-471-mil-chaves-pix-expostos-em-incidente.shtml",
+            "data": "2026-12-23T00:31:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Empresa em recuperação judicial e bens em garantia",
+        "angulo": "Explicar a decisão do Superior Tribunal de Justiça sobre a possibilidade de o devedor perder um bem dado em alienação fiduciária mesmo durante o período de blindagem da recuperação judicial.",
+        "por_que_agora": "A 4ª Turma do STJ definiu recentemente que, embora a empresa permaneça na posse, ela não detém mais a propriedade do bem dado em garantia.",
+        "noticia_ids": [
+          "7a0accb019be8c09"
+        ],
+        "noticias": [
+          {
+            "id": "7a0accb019be8c09",
+            "fonte": "Conjur",
+            "titulo": "Devedor pode perder bem dado como garantia no período de blindagem da RJ",
+            "resumo": "A empresa que entra em recuperação judicial pode perder um bem dado como garantia em alienação fiduciária, ainda que esteja no período de blindagem (stay period). Ela permanece na posse, mas já não detém a propriedade. A conclusão é da 4ª Turma do Superior Tribunal de Justiça, que deu provimento a uma distribuidora de combustível, […] O post Devedor pode perder bem dado como garantia no período de",
+            "link": "https://conjur.com.br/2026-dez-23/devedor-pode-perder-bem-dado-como-garantia-no-periodo-de-blindagem-da-rj/",
+            "data": "2026-12-23T16:47:15+00:00"
           }
         ],
         "provedor": "gemini"
