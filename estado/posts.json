@@ -2952,7 +2952,7 @@
     "aprovado_em": "2026-12-23T18:43:48.825107-03:00"
   },
   "P20261223-184224-5d2b": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-23T18:42:25.284393-03:00",
     "lote": "L20261222-143051-4f47",
     "indice": 0,
@@ -2969,10 +2969,12 @@
       "publicacoes/P20261223-184224-5d2b/slide04.png"
     ],
     "story": "publicacoes/P20261223-184224-5d2b/story.png",
-    "msg_id": 1453
+    "msg_id": 1453,
+    "publicar_em": "2027-01-03T11:30:00-03:00",
+    "aprovado_em": "2026-12-23T18:43:56.024623-03:00"
   },
   "P20261223-184239-938c": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-23T18:42:40.196420-03:00",
     "lote": "L20261222-184351-ec3b",
     "indice": 1,
@@ -2989,7 +2991,9 @@
       "publicacoes/P20261223-184239-938c/slide04.png"
     ],
     "story": "publicacoes/P20261223-184239-938c/story.png",
-    "msg_id": 1460
+    "msg_id": 1460,
+    "publicar_em": "2027-01-02T19:30:00-03:00",
+    "aprovado_em": "2026-12-23T18:43:54.080842-03:00"
   },
   "P20261223-184254-8fd9": {
     "status": "aguardando_aprovacao",
