@@ -1,70 +1,4 @@
 {
-  "L20261217-143044-f1fe": {
-    "criado_em": "2026-12-17T14:30:44.880409-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prazo para revisar empréstimo previdenciário",
-        "angulo": "Explica que a contagem do prazo para pedir a revisão de cláusulas abusivas em contratos de previdência complementar começa na assinatura do contrato e não é renovada em renegociações.",
-        "por_que_agora": "O Superior Tribunal de Justiça fixou tese vinculante sobre o tema no julgamento do Tema 1.471.",
-        "noticia_ids": [
-          "386f3fc7e662b2af"
-        ],
-        "noticias": [
-          {
-            "id": "386f3fc7e662b2af",
-            "fonte": "Conjur",
-            "titulo": "Prazo para revisar empréstimo previdenciário começa com a assinatura do contrato",
-            "resumo": "A prescrição do direito de revisar cláusulas contratuais abusivas em empréstimos celebrados com entidade fechada de previdência complementar começa na data de assinatura do contrato e não é renovada a cada renegociação. A conclusão é da 2ª Seção do Superior Tribunal de Justiça, que fixou tese vinculante no julgamento do Tema 1.471 dos recursos repetitivos, […] O post Prazo para revisar empréstimo ",
-            "link": "https://conjur.com.br/2026-dez-17/prazo-para-revisar-emprestimo-previdenciario-comeca-com-o-contrato/",
-            "data": "2026-12-17T17:13:36+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Atendimento presencial obrigatório para idosos",
-        "angulo": "Esclarece a nova regra aprovada pelo Congresso que garante aos idosos o direito a atendimento presencial e suporte humano em serviços essenciais como bancos, saúde e energia, mesmo em canais digitais.",
-        "por_que_agora": "A Comissão de Direitos Humanos aprovou o projeto de lei que altera o Estatuto da Pessoa Idosa.",
-        "noticia_ids": [
-          "4b6dc19a61e19aa6"
-        ],
-        "noticias": [
-          {
-            "id": "4b6dc19a61e19aa6",
-            "fonte": "Agência Senado",
-            "titulo": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
-            "resumo": "A Comissão de Direitos Humanos (CDH) aprovou, nesta quinta-feira (17), um projeto de lei que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial e suporte humano no acesso a serviços essenciais, como bancos, saúde, previdência social, água e energia elétrica, mesmo quando oferecidos por canais digitais ou automatizados. O PL 1.159/2026, do senador Jader Barbalho (MDB-PA), determ",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
-            "data": "2026-12-17T16:35:15+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Bancos proibidos de negar contas a políticos",
-        "angulo": "Mostra os limites e as regras da nova proposta aprovada que proíbe instituições financeiras de recusarem abertura de contas e crédito a pessoas politicamente expostas.",
-        "por_que_agora": "A Câmara dos Deputados aprovou o projeto de lei que estabelece punições para essa recusa por parte dos bancos.",
-        "noticia_ids": [
-          "3d57df3cbd6cef79"
-        ],
-        "noticias": [
-          {
-            "id": "3d57df3cbd6cef79",
-            "fonte": "Conjur",
-            "titulo": "Câmara aprova projeto de lei que proíbe bancos de negarem conta a políticos",
-            "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei 2730/2023 que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. Na prática, a medida proíbe que essas instituições recusem a abertura de contas e liberação de crédito a políticos e integrantes do Judiciário, Ministério Público, dirigentes políticos, entre outros. […] O post ",
-            "link": "https://conjur.com.br/2026-dez-17/camara-aprova-projeto-que-proibe-bancos-de-nao-abrirem-conta-a-politicos/",
-            "data": "2026-12-17T16:35:16+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261217-175121-4761": {
     "criado_em": "2026-12-17T17:51:21.914264-03:00",
     "pautas": [
@@ -1758,6 +1692,71 @@
             "resumo": "A empresa que entra em recuperação judicial pode perder um bem dado como garantia em alienação fiduciária, ainda que esteja no período de blindagem (stay period). Ela permanece na posse, mas já não detém a propriedade. A conclusão é da 4ª Turma do Superior Tribunal de Justiça, que deu provimento a uma distribuidora de combustível, […] O post Devedor pode perder bem dado como garantia no período de",
             "link": "https://conjur.com.br/2026-dez-23/devedor-pode-perder-bem-dado-como-garantia-no-periodo-de-blindagem-da-rj/",
             "data": "2026-12-23T16:47:15+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261223-184046-ab83": {
+    "criado_em": "2026-12-23T18:40:46.405719-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Trafegar em área perigosa autoriza revista?",
+        "angulo": "O Superior Tribunal de Justiça definiu que andar perto de locais com atuação policial não basta para justificar abordagem e busca pessoal sem fundada suspeita.",
+        "por_que_agora": "Decisão recente da 5ª Turma do STJ reforçou os limites para revistas policiais na rua.",
+        "noticia_ids": [
+          "c2deb5b74d8f17b4"
+        ],
+        "noticias": [
+          {
+            "id": "c2deb5b74d8f17b4",
+            "fonte": "Conjur",
+            "titulo": "Trafegar em área de ocorrência policial não é motivo para abordagem e revista",
+            "resumo": "O fato de alguém trafegar nas proximidades de local de atuação policial voltada à recuperação de veículo furtado não é suficiente para autorizar busca pessoal e veicular. A conclusão é da 5ª Turma do Superior Tribunal de Justiça, que absolveu um homem condenado por posse irregular e porte ilegal de arma de fogo de uso […] O post Trafegar em área de ocorrência policial não é motivo para abordagem e",
+            "link": "https://conjur.com.br/2026-dez-23/trafegar-em-area-de-ocorrencia-policial-nao-autoriza-abordagem-e-revista/",
+            "data": "2026-12-23T18:52:22+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Pensão de filho com deficiência e o Imposto de Renda",
+        "angulo": "Decisão judicial garantiu que o valor pago de pensão a filho maior com deficiência pode ser deduzido do Imposto de Renda, desde que o salário dele não ultrapasse os limites da lei.",
+        "por_que_agora": "Entendimento de vara federal traz clareza sobre deduções no IRPF para dependentes com deficiência.",
+        "noticia_ids": [
+          "02d41046c22a660d"
+        ],
+        "noticias": [
+          {
+            "id": "02d41046c22a660d",
+            "fonte": "Conjur",
+            "titulo": "Pensão a filho com deficiência que trabalha pode ser deduzida do IR, decide juíza",
+            "resumo": "A pensão alimentícia paga a filho com deficiência maior de 21 anos e capacitado para o trabalho é dedutível do Imposto de Renda da Pessoa Física (IRPF) quando a remuneração do dependente não excede as deduções autorizadas por lei. Com base nesse entendimento, a juíza federal Julia Cavalcante Silva Barbosa, da 7ª Vara Cível Federal […] O post Pensão a filho com deficiência que trabalha pode ser ded",
+            "link": "https://conjur.com.br/2026-dez-23/e-dedutivel-do-ir-pensao-a-filho-pcd-maior-de-21-anos-capacitado-ao-trabalho/",
+            "data": "2026-12-23T19:35:02+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Banco deve pagar indenização se validar golpe?",
+        "angulo": "A Justiça entende que o banco falha na segurança ao aprovar transações financeiras totalmente fora do perfil do cliente, tendo que indenizar pelos prejuízos do golpe.",
+        "por_que_agora": "Nova decisão da 3ª Turma do STJ definiu a responsabilidade das instituições financeiras em fraudes.",
+        "noticia_ids": [
+          "c10bcf49bd3829e4"
+        ],
+        "noticias": [
+          {
+            "id": "c10bcf49bd3829e4",
+            "fonte": "Conjur",
+            "titulo": "Banco que valida transações atípicas deve indenizar consumidor por golpe",
+            "resumo": "O banco que valida operações financeiras suspeitas e atípicas para o perfil do consumidor falha no dever de segurança. A falta de mecanismos eficazes de detecção e bloqueio da ação dos golpistas leva ao dever de indenizar pelos prejuízos sofridos pelo correntista. A conclusão é da 3ª Turma do Superior Tribunal de Justiça, que deu […] O post Banco que valida transações atípicas deve indenizar consu",
+            "link": "https://conjur.com.br/2026-dez-23/banco-que-valida-transacoes-atipicas-deve-indenizar-consumidor-por-golpe/",
+            "data": "2026-12-23T17:33:24+00:00"
           }
         ],
         "provedor": "gemini"
