@@ -1,0 +1,52 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Nova lei no Rio",
+      "titulo": "Aprovada a taxa para turistas no Rio de Janeiro",
+      "destaque": "taxa para turistas",
+      "subtitulo": "Saiba quem precisa pagar, os valores e quem tem direito à isenção."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Quem paga e quanto custa",
+      "itens": [
+        "Turistas estrangeiros pagam R$ 20 por pessoa e por diária.",
+        "Turistas de outros estados pagam R$ 10 por pessoa e por diária.",
+        "Moradores do estado do Rio de Janeiro não pagam a taxa."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando a regra começa a valer",
+      "corpo": "A lei foi publicada no Diário Oficial em 23 de dezembro de 2026. Pela regra geral, ela tem prazo mínimo de 90 dias para começar a ser cobrada dos visitantes."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve fazer",
+      "itens": [
+        "Acompanhe a regulamentação da Prefeitura do Rio.",
+        "Consulte as regras de cobrança ao planejar sua viagem.",
+        "Guarde este post para lembrar dos valores atualizados."
+      ],
+      "cta": "Compartilhe com quem vai viajar para o Rio."
+    }
+  ],
+  "legenda": "O Rio de Janeiro agora conta com a Taxa de Promoção e Fomento ao Turismo. A cobrança varia conforme o local de residência do visitante, com valores diferentes para estrangeiros e brasileiros de outros estados, enquanto quem mora no estado do Rio é isento. A regra passa a valer após o prazo de noventa dias da publicação oficial.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#TurismoRJ #RioDeJaneiro #DireitoDoTurista #Viagem",
+  "fontes": [
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-sanciona-lei-que-cria-taxa-para-turistas.ghtml",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "A revisão jurídica automática não rodou (O carrossel precisa começar por uma capa.): confira tudo com atenção redobrada.",
+    "Verificar o número exato da lei municipal publicada em 23/12/2026.",
+    "Conferir detalhes específicos sobre as hipóteses completas de isenção previstas no texto integral da lei."
+  ],
+  "revisao": [],
+  "veredito": "sem_revisao",
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

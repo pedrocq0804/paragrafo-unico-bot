@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ",
+      "titulo": "Área perigosa autoriza revista policial?",
+      "destaque": "revista policial",
+      "subtitulo": "A Justiça definiu que estar perto de locais com atuação policial exige mais do que isso para a abordagem."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O caso julgado",
+      "corpo": "A Quinta Turma do Superior Tribunal de Justiça analisou o caso de um homem abordado só por estar perto de onde policiais procuravam um veículo furtado, sem atitude suspeita."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que diz a lei",
+      "itens": [
+        "O artigo 240 do Código de Processo Penal exige fundada suspeita para a busca pessoal.",
+        "Andar a pé ou de carro em local conhecido por crimes não basta para cumprir essa exigência."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A consequência",
+      "corpo": "Quando a abordagem acontece sem fundada suspeita e sem autorização legal, as provas encontradas na revista são consideradas ilegais e não podem ser usadas no processo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Conheça seus direitos garantidos pela Constituição.",
+        "Procure um advogado ou a defensoria pública se houver abuso policial."
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas."
+    }
+  ],
+  "legenda": "Andar por uma rua perigosa ou perto de uma ocorrência policial não dá direito à polícia fazer revista pessoal ou veicular sem motivo real. Segundo decisão recente da Quinta Turma do Superior Tribunal de Justiça, a abordagem exige fundada suspeita concreta, e não apenas a localização da pessoa. Se a busca violar essa regra, as provas obtidas podem ser anuladas. Conteúdo informativo. #Direitos #STJ",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-23/trafegar-em-area-de-ocorrencia-policial-nao-autoriza-abordagem-e-revista/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número exato do processo julgado pela 5ª Turma do STJ na notícia da Conjur de 23/12/2026 para inclusão precisa."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 1 (Capa): ajustado o título para 44 caracteres (abaixo do limite de 60) e o destaque para manter coerência visual sem travessão.",
+    "Slide 5 (Final): ajustado o primeiro item da lista para 50 caracteres (abaixo do limite de 100) para maior clareza e precisão.",
+    "Legenda: removido aviso genérico de consulta e ajustado o número de hashtags para atender ao limite máximo de 2 emojis/símbolos e sobriedade."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

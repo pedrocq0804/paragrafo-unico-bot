@@ -2883,7 +2883,7 @@
     "msg_id": 1405
   },
   "P20261223-184114-b6f6": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-23T18:41:45.336384-03:00",
     "lote": "L20261221-201916-a09d",
     "indice": 0,
@@ -2901,10 +2901,12 @@
       "publicacoes/P20261223-184114-b6f6/slide05.png"
     ],
     "story": "publicacoes/P20261223-184114-b6f6/story.png",
-    "msg_id": 1430
+    "msg_id": 1430,
+    "publicar_em": "2027-01-01T11:30:00-03:00",
+    "aprovado_em": "2026-12-23T18:43:44.780384-03:00"
   },
   "P20261223-184159-170e": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-23T18:42:00.215609-03:00",
     "lote": "L20261222-063107-6a4a",
     "indice": 1,
@@ -2922,10 +2924,12 @@
       "publicacoes/P20261223-184159-170e/slide05.png"
     ],
     "story": "publicacoes/P20261223-184159-170e/story.png",
-    "msg_id": 1438
+    "msg_id": 1438,
+    "publicar_em": "2027-01-01T19:30:00-03:00",
+    "aprovado_em": "2026-12-23T18:43:46.704306-03:00"
   },
   "P20261223-184214-e2d8": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-23T18:42:15.433940-03:00",
     "lote": "L20261222-140745-7fe9",
     "indice": 0,
@@ -2943,7 +2947,9 @@
       "publicacoes/P20261223-184214-e2d8/slide05.png"
     ],
     "story": "publicacoes/P20261223-184214-e2d8/story.png",
-    "msg_id": 1446
+    "msg_id": 1446,
+    "publicar_em": "2027-01-02T11:30:00-03:00",
+    "aprovado_em": "2026-12-23T18:43:48.825107-03:00"
   },
   "P20261223-184224-5d2b": {
     "status": "aguardando_aprovacao",
@@ -2984,5 +2990,88 @@
     ],
     "story": "publicacoes/P20261223-184239-938c/story.png",
     "msg_id": 1460
+  },
+  "P20261223-184254-8fd9": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:42:55.299014-03:00",
+    "lote": "L20261223-063125-37fa",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Responsabilidade de sócio por dívida com consumidor"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Nas compras do dia a dia, a relação entre empresa e cliente segue regras específicas de proteção. Quando uma empresa não consegue pagar o prejuízo causado a um consumidor e encerra as atividades de forma irregular, o entendimento aplicado por tribunais é o de que os sócios podem responder pessoalmente pela dívida, sem a exigência de comprovar fraude anterior. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoConsumidor #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261223-184254-8fd9/slide01.png",
+      "publicacoes/P20261223-184254-8fd9/slide02.png",
+      "publicacoes/P20261223-184254-8fd9/slide03.png",
+      "publicacoes/P20261223-184254-8fd9/slide04.png",
+      "publicacoes/P20261223-184254-8fd9/slide05.png"
+    ],
+    "story": "publicacoes/P20261223-184254-8fd9/story.png",
+    "msg_id": 1468
+  },
+  "P20261223-184317-e644": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:43:18.268085-03:00",
+    "lote": "L20261223-134947-8a37",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Taxa para turistas no Rio de Janeiro"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Rio de Janeiro agora conta com a Taxa de Promoção e Fomento ao Turismo. A cobrança varia conforme o local de residência do visitante, com valores diferentes para estrangeiros e brasileiros de outros estados, enquanto quem mora no estado do Rio é isento. A regra passa a valer após o prazo de noventa dias da publicação oficial.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#TurismoRJ #RioDeJaneiro #DireitoDoTurista #Viagem",
+    "imagens": [
+      "publicacoes/P20261223-184317-e644/slide01.png",
+      "publicacoes/P20261223-184317-e644/slide02.png",
+      "publicacoes/P20261223-184317-e644/slide03.png",
+      "publicacoes/P20261223-184317-e644/slide04.png"
+    ],
+    "story": "publicacoes/P20261223-184317-e644/story.png",
+    "msg_id": 1475
+  },
+  "P20261223-184331-acd6": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:43:32.295456-03:00",
+    "lote": "L20261223-143139-86b3",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Empresa em recuperação judicial e bens em garantia"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "A 4ª Turma do Superior Tribunal de Justiça definiu que uma empresa em recuperação judicial pode perder um bem dado em garantia por alienação fiduciária, mesmo durante o período de blindagem. A decisão se baseia no fato de que, embora a empresa mantenha a posse do bem, a propriedade pertence ao credor. Conteúdo informativo. Não substitui consulta a um advogado. \n\n#DireitoEmpresarial #RecuperaçãoJudicial",
+    "imagens": [
+      "publicacoes/P20261223-184331-acd6/slide01.png",
+      "publicacoes/P20261223-184331-acd6/slide02.png",
+      "publicacoes/P20261223-184331-acd6/slide03.png",
+      "publicacoes/P20261223-184331-acd6/slide04.png",
+      "publicacoes/P20261223-184331-acd6/slide05.png"
+    ],
+    "story": "publicacoes/P20261223-184331-acd6/story.png",
+    "msg_id": 1483
+  },
+  "P20261223-184340-6c92": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:43:42.098241-03:00",
+    "lote": "L20261223-184046-ab83",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Trafegar em área perigosa autoriza revista?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Andar por uma rua perigosa ou perto de uma ocorrência policial não dá direito à polícia fazer revista pessoal ou veicular sem motivo real. Segundo decisão recente da Quinta Turma do Superior Tribunal de Justiça, a abordagem exige fundada suspeita concreta, e não apenas a localização da pessoa. Se a busca violar essa regra, as provas obtidas podem ser anuladas. Conteúdo informativo. #Direitos #STJ",
+    "imagens": [
+      "publicacoes/P20261223-184340-6c92/slide01.png",
+      "publicacoes/P20261223-184340-6c92/slide02.png",
+      "publicacoes/P20261223-184340-6c92/slide03.png",
+      "publicacoes/P20261223-184340-6c92/slide04.png",
+      "publicacoes/P20261223-184340-6c92/slide05.png"
+    ],
+    "story": "publicacoes/P20261223-184340-6c92/story.png",
+    "msg_id": 1491
   }
 }

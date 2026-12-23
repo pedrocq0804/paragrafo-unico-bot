@@ -1,0 +1,53 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "STJ decidiu",
+      "titulo": "Recuperação judicial e garantia",
+      "destaque": "garantia",
+      "subtitulo": "Empresa pode perder bem alienado mesmo no período de blindagem."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O período de blindagem",
+      "corpo": "Quando a empresa pede recuperação judicial, existe um prazo inicial de suspensão das cobranças e execuções, conhecido como stay period ou período de blindagem."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Alienação fiduciária",
+      "corpo": "Na alienação fiduciária, a empresa devedora fica com a posse do bem, mas a propriedade pertence ao credor até o pagamento total da dívida."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O entendimento da 4ª Turma",
+      "corpo": "Segundo a 4ª Turma do Superior Tribunal de Justiça, como a propriedade do bem não pertence à empresa devedora, ele não fica protegido pela recuperação judicial, permitindo a retomada."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Analise os contratos com garantia fiduciária",
+        "Verifique o impacto nos bens essenciais da atividade",
+        "Consulte um advogado especializado para orientações"
+      ],
+      "cta": "Compartilhe este post com quem precisa saber disso."
+    }
+  ],
+  "legenda": "A 4ª Turma do Superior Tribunal de Justiça definiu que uma empresa em recuperação judicial pode perder um bem dado em garantia por alienação fiduciária, mesmo durante o período de blindagem. A decisão se baseia no fato de que, embora a empresa mantenha a posse do bem, a propriedade pertence ao credor. Conteúdo informativo. Não substitui consulta a um advogado. \n\n#DireitoEmpresarial #RecuperaçãoJudicial",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-23/devedor-pode-perder-bem-dado-como-garantia-no-periodo-de-blindagem-da-rj/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número exato do processo julgado pela 4ª Turma do STJ e o nome do relator para confirmar os dados da decisão citada na notícia."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Removido o termo técnico 'propriedade resolúvel' para garantir linguagem simples e direta ao leigo.",
+    "Legenda: Removido o excesso de hashtags para respeitar o limite máximo de duas na legenda."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

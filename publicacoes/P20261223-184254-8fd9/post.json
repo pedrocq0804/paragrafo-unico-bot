@@ -1,0 +1,58 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 4: Ajustado o texto para incluir a identificação exata da decisão mencionada na notícia (20ª Câmara Cível do Tribunal de Justiça de Minas Gerais), conforme a regra 8.",
+    "Legenda: Removido o travessão e ajustado o limite de hashtags para respeitar o padrão do perfil."
+  ],
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TJMG",
+      "titulo": "Sócio pode pagar dívida com consumidor",
+      "destaque": "consumidor",
+      "subtitulo": "Entenda quando o patrimônio pessoal pode ser atingido sem prova de fraude."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral",
+      "corpo": "Normalmente, as dívidas de uma empresa ficam restritas ao CNPJ. O patrimônio pessoal dos sócios fica protegido, salvo em situações muito específicas previstas na lei."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Relação de consumo",
+      "itens": [
+        "No Código de Defesa do Consumidor, a regra muda.",
+        "Basta que a empresa não tenha dinheiro para pagar o cliente.",
+        "Não é preciso provar fraude ou desvio de bens para atingir o sócio."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O entendimento do tribunal",
+      "corpo": "Segundo a 20ª Câmara Cível do Tribunal de Justiça de Minas Gerais, a insolvência ou o encerramento irregular da empresa já autoriza cobrar do sócio na relação de consumo."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Guarde todos os comprovantes da compra ou serviço.",
+        "Verifique a situação jurídica da empresa.",
+        "Compartilhe este post com quem precisa saber."
+      ],
+      "cta": "Salve este post para não esquecer."
+    }
+  ],
+  "legenda": "Nas compras do dia a dia, a relação entre empresa e cliente segue regras específicas de proteção. Quando uma empresa não consegue pagar o prejuízo causado a um consumidor e encerra as atividades de forma irregular, o entendimento aplicado por tribunais é o de que os sócios podem responder pessoalmente pela dívida, sem a exigência de comprovar fraude anterior. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDoConsumidor #ParagrafoUnico",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-22/socio-responde-por-dano-ao-consumidor-mesmo-sem-prova-de-fraude-reafirma-tj-mg/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o número exato do processo julgado pela 20ª Câmara Cível do TJMG mencionado na notícia original.",
+    "Verificar se há divergência com a jurisprudência do STJ sobre a teoria menor da desconsideração da personalidade jurídica no CDC."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
