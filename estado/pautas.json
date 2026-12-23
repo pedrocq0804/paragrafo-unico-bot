@@ -1,70 +1,4 @@
 {
-  "L20261216-201610-4792": {
-    "criado_em": "2026-12-16T20:16:10.867529-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Tentativa extrajudicial obrigatória antes de processar?",
-        "angulo": "O Superior Tribunal de Justiça começou a discutir se o consumidor deve comprovar que tentou resolver o problema diretamente com a empresa antes de entrar com uma ação judicial.",
-        "por_que_agora": "O relator propôs a exigência no julgamento do Tema 1.396 dos recursos repetitivos na Corte Especial do STJ.",
-        "noticia_ids": [
-          "6513eb81907365aa"
-        ],
-        "noticias": [
-          {
-            "id": "6513eb81907365aa",
-            "fonte": "Conjur",
-            "titulo": "Relator no STJ propõe exigir tentativa extrajudicial antes de ação de consumo",
-            "resumo": "Em regra, o consumidor precisa comprovar que tentou resolver seu problema extrajudicialmente antes de ajuizar uma ação contra o fornecedor do produto ou do serviço. Essa posição foi sugerida pelo ministro Ricardo Villas Bôas Cueva, relator do Tema 1.396 dos recursos repetitivos, que teve julgamento iniciado pela Corte Especial do Superior Tribunal de Justiça nesta […] O post Relator no STJ propõe ",
-            "link": "https://conjur.com.br/2026-dez-16/relator-no-stj-propoe-tese-que-restringe-processo-do-consumidor/",
-            "data": "2026-12-16T19:45:14+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Bancos criticam lei que pune restrição a políticos",
-        "angulo": "A Câmara aprovou projeto que pune instituições financeiras por restringirem serviços a políticos e parentes, gerando forte reação dos bancos.",
-        "por_que_agora": "O texto foi aprovado pela Câmara dos Deputados após passar pelo Senado, gerando debate sobre o combate ao crime organizado versus garantias.",
-        "noticia_ids": [
-          "abbc6851620198c6"
-        ],
-        "noticias": [
-          {
-            "id": "abbc6851620198c6",
-            "fonte": "Folha Mercado",
-            "titulo": "Bancos criticam projeto de lei que pune restrição de serviços a políticos e parentes",
-            "resumo": "Istituições financeiras criticam o projeto de lei que prevê punir bancos que restringirem serviços a políticos e parentes, aprovado pela Câmara dos Deputados nesta quarta-feira (16) , após passar no Senado na véspera. Em nota, entidades do setor dizem que o projeto de lei pode enfraquecer instrumentos de combate ao crime organizado . Em nota, a Febraban (Federação Brasileira de Bancos) disse ver \"",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bancos-criticam-projeto-de-lei-que-pune-restricao-de-servicos-a-politicos-e-parentes.shtml",
-            "data": "2026-12-16T22:28:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Ofensa sem motivação racial é crime de racismo?",
-        "angulo": "O Tribunal de Justiça de São Paulo decidiu que manifestações ofensivas e grosseiras só configuram crime de racismo se forem cometidas em razão de raça, cor, etnia ou origem.",
-        "por_que_agora": "A decisão foi proferida pela 16ª Câmara de Direito Criminal do TJ-SP em um caso de Habeas Corpus.",
-        "noticia_ids": [
-          "a48f5c1d5aeca516"
-        ],
-        "noticias": [
-          {
-            "id": "a48f5c1d5aeca516",
-            "fonte": "Conjur",
-            "titulo": "Se não for proferida por causa da raça, manifestação ofensiva não é racismo, diz TJ-SP",
-            "resumo": "Para que fique configurado o crime de racismo, a ofensa deve ser cometida em razão de raça, cor, etnia ou origem. O delito não engloba manifestações meramente grosseiras, depreciativas ou potencialmente ofensivas. Com esse entendimento, a 16ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo concedeu ordem em Habeas Corpus impetrada pela […] O post Se não for proferida por causa da ra",
-            "link": "https://conjur.com.br/2026-dez-16/manifestacao-ofensiva-mas-nao-cometida-em-razao-de-raca/",
-            "data": "2026-12-16T21:39:33+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261217-063057-5eb0": {
     "criado_em": "2026-12-17T06:30:57.658533-03:00",
     "pautas": [
@@ -1743,6 +1677,89 @@
             "resumo": "A menos de duas semanas do início de uma nova etapa da reforma tributária, pequenas e médias empresas brasileiras precisam avaliar uma mudança que poderá influenciar diretamente seus custos operacionais, suas relações comerciais e suas margens de lucro em 2027: a obrigatoriedade do chamado CNPJ técnico para determinadas pessoas físicas que exercem atividades econômicas. No […] O post CNPJ técnico ",
             "link": "https://conjur.com.br/2026-dez-22/cnpj-tecnico-pode-alterar-custos-e-competitividade-das-pequenas-e-medias-empresas-em-2027/",
             "data": "2026-12-22T20:30:55+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261223-063125-37fa": {
+    "criado_em": "2026-12-23T06:31:25.018403-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Dados do Pix vazados: quais são os seus direitos?",
+        "angulo": "Explica que a instituição financeira responde por falhas de segurança e que o vazamento de dados cadastrais pode gerar indenização se houver prejuízo, detalhando o que fazer nesses casos.",
+        "por_que_agora": "O Banco Central comunicou um novo incidente de segurança envolvendo centenas de milhares de chaves Pix.",
+        "noticia_ids": [
+          "bde58b5dcc6dd829",
+          "dfa3efbdf127454c"
+        ],
+        "noticias": [
+          {
+            "id": "bde58b5dcc6dd829",
+            "fonte": "g1 Economia",
+            "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
+            "resumo": "O Banco Central (BC) informou nesta terça-feira (22) que ocorreu um incidente de segurança com dados pessoais vinculados a 471.843 chaves Pix sob a responsabilidade da Neon Pagamentos S.A. - Instituição de Pagamento em razão de \"falhas pontuais em sistemas dessa instituição\". Segundo informações do BC, os dados expostos são referentes a nome do usuário, CPF, instituição de relacionamento, número d",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
+            "data": "2026-12-22T21:56:41+00:00"
+          },
+          {
+            "id": "dfa3efbdf127454c",
+            "fonte": "Agência Brasil",
+            "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+            "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CP",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+            "data": "2026-12-22T22:49:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Trabalhar no Natal e no Ano-Novo: quais são as regras?",
+        "angulo": "Esclarece a regra geral de descanso nos feriados e as exceções para atividades essenciais que permitem o trabalho, detalhando o direito à folga compensatória ou pagamento em dobro.",
+        "por_que_agora": "As dúvidas sobre o funcionamento do comércio e serviços aumentam na semana das festas de fim de ano.",
+        "noticia_ids": [
+          "62365b77b2e2a7c8",
+          "3c649547ad83602e"
+        ],
+        "noticias": [
+          {
+            "id": "62365b77b2e2a7c8",
+            "fonte": "Folha Mercado",
+            "titulo": "Veja quais são os direitos dos trabalhadores no Natal e no Ano-novo",
+            "resumo": "O Natal e o Ano-Novo estão chegando, mas nem todo trabalhador terá folga. Isso porque categorias consideradas essenciais são autorizadas por lei a trabalhar em feriados, como é o caso dos profissionais de comércio e serviços, saúde, limpeza, transporte e comunicação, entre outros.7 Leia mais (12/23/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-quais-sao-os-direitos-dos-trabalhadores-no-natal-e-no-ano-novo.shtml",
+            "data": "2026-12-23T07:00:00+00:00"
+          },
+          {
+            "id": "3c649547ad83602e",
+            "fonte": "Folha Mercado",
+            "titulo": "INSS fecha agências no Natal e no Ano-novo e reduz atendimento na véspera; veja como pedir a aposentadoria",
+            "resumo": "O INSS (Instituto Nacional do Seguro Social) vai fechar as agências nos feriados de Natal e Ano-novo , celebrados nos dias 25 de dezembro e 1º de janeiro de 2027. Nas vésperas, dias 24 e 31, o atendimento terá horário reduzido, até 13h. Leia mais (12/23/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inss-fecha-agencias-no-natal-e-no-ano-novo-e-reduz-atendimento-na-vespera-veja-como-pedir-a-aposentadoria.shtml",
+            "data": "2026-12-23T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Responsabilidade de sócio por dívida com consumidor",
+        "angulo": "Explica o entendimento recente de tribunal sobre a desconsideração da personalidade jurídica nas relações de consumo, detalhando que a insolvência da empresa pode atingir o patrimônio do sócio sem exigência de fraude.",
+        "por_que_agora": "Uma decisão recente do Tribunal de Justiça de Minas Gerais reafirmou as regras para a responsabilização de sócios em casos de prejuízos a consumidores.",
+        "noticia_ids": [
+          "5cdc346258401355"
+        ],
+        "noticias": [
+          {
+            "id": "5cdc346258401355",
+            "fonte": "Conjur",
+            "titulo": "Sócio responde por dano ao consumidor mesmo sem prova de fraude, reafirma TJ-MG",
+            "resumo": "Nas relações de consumo, para que os sócios respondam pessoalmente pelos prejuízos causados aos consumidores, não é preciso comprovar fraude ou confusão patrimonial. Basta demonstrar que a insolvência ou o encerramento irregular da empresa impede o ressarcimento. Com esse entendimento, a 20ª Câmara Cível do Tribunal de Justiça de Minas Gerais manteve a sentença da […] O post Sócio responde por dan",
+            "link": "https://conjur.com.br/2026-dez-22/socio-responde-por-dano-ao-consumidor-mesmo-sem-prova-de-fraude-reafirma-tj-mg/",
+            "data": "2026-12-22T23:32:01+00:00"
           }
         ],
         "provedor": "gemini"
