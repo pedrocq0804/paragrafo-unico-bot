@@ -2881,5 +2881,26 @@
     ],
     "story": "publicacoes/P20261221-191201-261e/story.png",
     "msg_id": 1405
+  },
+  "P20261223-184114-b6f6": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-23T18:41:45.336384-03:00",
+    "lote": "L20261221-201916-a09d",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Demissão perto da estabilidade pré-aposentadoria"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Demitir um funcionário sem justa causa a pouco tempo de alcançar a estabilidade pré-aposentadoria pode ser considerado um ato abusivo pela Justiça do Trabalho.\n\nA Subseção 1 Especializada em Dissídios Individuais do Tribunal Superior do Trabalho entendeu que dispensar o trabalhador a menos de 12 meses de atingir o direito previsto em norma coletiva presume a tentativa de barrar o benefício e fere a boa-fé nas relações de emprego.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoTrabalho #Trabalhador",
+    "imagens": [
+      "publicacoes/P20261223-184114-b6f6/slide01.png",
+      "publicacoes/P20261223-184114-b6f6/slide02.png",
+      "publicacoes/P20261223-184114-b6f6/slide03.png",
+      "publicacoes/P20261223-184114-b6f6/slide04.png",
+      "publicacoes/P20261223-184114-b6f6/slide05.png"
+    ],
+    "story": "publicacoes/P20261223-184114-b6f6/story.png",
+    "msg_id": 1430
   }
 }

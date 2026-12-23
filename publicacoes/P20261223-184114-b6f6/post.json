@@ -1,0 +1,50 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "TST decidiu",
+      "titulo": "Demissão perto da estabilidade",
+      "destaque": "estabilidade",
+      "subtitulo": "Dispensa sem justa causa a pouco tempo da pré-aposentadoria pode ser abusiva."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra e a proteção",
+      "corpo": "Acordos e convenções coletivas de trabalho podem prever estabilidade pré-aposentadoria para trabalhadores que estão próximos de cumprir os requisitos para se aposentar."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando a demissão é abusiva",
+      "corpo": "Segundo decisão da Subseção 1 Especializada em Dissídios Individuais do Tribunal Superior do Trabalho, demitir o funcionário sem justa causa a menos de 12 meses de alcançar esse direito é considerado ato abusivo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Boa-fé violada",
+      "corpo": "A prática presume uma tentativa da empresa de barrar o acesso do trabalhador ao direito garantido e fere o princípio da boa-fé, embora não anule a regra da norma coletiva."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Verifique o que diz a convenção coletiva da sua categoria",
+        "Guarde documentos e anotações sobre o seu tempo de serviço",
+        "Consulte um advogado trabalhista para avaliar o seu caso"
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Demitir um funcionário sem justa causa a pouco tempo de alcançar a estabilidade pré-aposentadoria pode ser considerado um ato abusivo pela Justiça do Trabalho.\n\nA Subseção 1 Especializada em Dissídios Individuais do Tribunal Superior do Trabalho entendeu que dispensar o trabalhador a menos de 12 meses de atingir o direito previsto em norma coletiva presume a tentativa de barrar o benefício e fere a boa-fé nas relações de emprego.\n\nConteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitoDoTrabalho #Trabalhador",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-21/demissao-perto-de-estabilidade-pre-aposentadoria-e-abusiva/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número exato do processo julgado pela SBDI-1 do TST, a data do acórdão e o nome do relator para maior precisão jurídica."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
