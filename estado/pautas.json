@@ -1,69 +1,4 @@
 {
-  "L20261217-175121-4761": {
-    "criado_em": "2026-12-17T17:51:21.914264-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prêmios de loteria entram na partilha do divórcio?",
-        "angulo": "Explicar como o regime de bens do casal define se um prêmio de loteria ganho durante o casamento deve ser dividido com o ex-cônjuge.",
-        "por_que_agora": "Análise jurídica recente sobre a comunicabilidade de prêmios no Direito das Famílias.",
-        "noticia_ids": [
-          "92d5dbec9497e1ea"
-        ],
-        "noticias": [
-          {
-            "id": "92d5dbec9497e1ea",
-            "fonte": "Conjur",
-            "titulo": "A comunicabilidade dos prêmios lotéricos no Direito das Famílias",
-            "resumo": "A disciplina dos regimes de bens no Direito brasileiro se encontra assentada em diferentes critérios de atribuição de direitos patrimoniais aos cônjuges. No regime da comunhão parcial de bens, por exemplo, a aquisição onerosa de um bem na constância do casamento, ainda que levada a efeito por apenas um dos cônjuges, dá azo, em regra, […] O post A comunicabilidade dos prêmios lotéricos no Direito d",
-            "link": "https://conjur.com.br/2026-dez-17/a-comunicabilidade-dos-premios-lotericos-no-direito-das-familias/",
-            "data": "2026-12-17T20:19:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Morte do autor no meio do processo trabalhista muda a pensão?",
-        "angulo": "Esclarecer que, se o autor de uma ação morre antes do fim do processo e a empresa descobre depois, os pagamentos mensais de pensão devem ser limitados apenas até a data do óbito.",
-        "por_que_agora": "Decisão recente do Conjur sobre limites de pensão e prova nova de óbito.",
-        "noticia_ids": [
-          "451f3d6833d9c9d3"
-        ],
-        "noticias": [
-          {
-            "id": "451f3d6833d9c9d3",
-            "fonte": "Conjur",
-            "titulo": "Morte ignorada pela empresa durante o processo justifica limitação da pensão",
-            "resumo": "Se na fase de execução da sentença uma empresa descobre que o trabalhador havia morrido antes da decisão do juízo, é possível que a sentença seja parcialmente rescindida e os lucros cessantes (pensão) devidos ao autor sejam limitados à data de sua morte. A certidão de óbito constitui uma prova nova, já existente antes do […] O post Morte ignorada pela empresa durante o processo justifica limitação",
-            "link": "https://conjur.com.br/2026-dez-17/desconhecer-morte-de-funcionario-em-processo-gera-limitacao-da-pensao/",
-            "data": "2026-12-17T19:02:52+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Usar créditos antigos de PIS e Cofins para pagar a nova CBS",
-        "angulo": "Mostrar a proibição impuesta pela Receita Federal para empresas que querem usar créditos judiciais antigos de PIS e Cofins para quitar o novo tributo CBS.",
-        "por_que_agora": "Publicação recente do Parecer Cosit 23/2026 da Receita Federal.",
-        "noticia_ids": [
-          "cc6ee637855d8afe"
-        ],
-        "noticias": [
-          {
-            "id": "cc6ee637855d8afe",
-            "fonte": "Conjur",
-            "titulo": "Receita veda uso de créditos judiciais de PIS e Cofins para quitar CBS",
-            "resumo": "As empresas que possuem créditos decorrentes do pagamento indevido de PIS e Cofins não podem utilizá-los para quitar débitos da Contribuição sobre Bens e Serviços (CBS), ainda que os valores tenham sido reconhecidos judicialmente. Este é o entendimento da Receita Federal, firmado no Parecer Cosit 23/2026, divulgado nesta quarta-feira (16/12). De acordo com a Receita, […] O post Receita veda uso de",
-            "link": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/",
-            "data": "2026-12-17T17:34:39+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261218-063055-cc38": {
     "criado_em": "2026-12-18T06:30:55.218465-03:00",
     "pautas": [
@@ -1766,6 +1701,80 @@
             "resumo": "O banco que valida operações financeiras suspeitas e atípicas para o perfil do consumidor falha no dever de segurança. A falta de mecanismos eficazes de detecção e bloqueio da ação dos golpistas leva ao dever de indenizar pelos prejuízos sofridos pelo correntista. A conclusão é da 3ª Turma do Superior Tribunal de Justiça, que deu […] O post Banco que valida transações atípicas deve indenizar consu",
             "link": "https://conjur.com.br/2026-dez-23/banco-que-valida-transacoes-atipicas-deve-indenizar-consumidor-por-golpe/",
             "data": "2026-12-23T17:33:24+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261224-063054-6a47": {
+    "criado_em": "2026-12-24T06:30:54.865763-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Abono do PIS/Pasep termina em dezembro",
+        "angulo": "Explicar quem tem direito ao saque do abono salarial e qual é o prazo limite para retirar os valores antes de perder o benefício.",
+        "por_que_agora": "O Ministério do Trabalho e Emprego alertou que ainda há milhões em recursos não sacados com prazo final se aproximando.",
+        "noticia_ids": [
+          "9aaa3dd2db489a26",
+          "2f5895d904a226a8"
+        ],
+        "noticias": [
+          {
+            "id": "9aaa3dd2db489a26",
+            "fonte": "g1 Economia",
+            "titulo": "Abono PIS/Pasep 2026: R$ 263 milhões ainda estão disponíveis para saque; veja como retirar",
+            "resumo": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber Mais de 239 mil trabalhadores ainda não tinham sacado o abono salarial PIS/Pasep de 2026 até 22 de dezembro, segundo os dados mais recentes disponíveis. Ao todo, R$ 263,3 milhões ainda estão disponíveis para saque, segundo levantamento do Ministério do Trabalho e Emprego (MTE). 🗒️ Tem alguma sugestão de reportagem?",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/abono-pispasep-2026-veja-como-retirar.ghtml",
+            "data": "2026-12-24T06:00:01+00:00"
+          },
+          {
+            "id": "2f5895d904a226a8",
+            "fonte": "Folha Mercado",
+            "titulo": "Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito",
+            "resumo": "Quase 240 mil abonos salariais do PIS/Pasep ainda não foram sacados, segundo o MTE (Ministério do Trabalho e Emprego). O valor disponível soma cerca de R$ 263,3 milhões, e o prazo para retirar o dinheiro termina na quarta-feira (30). Leia mais (12/24/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
+            "data": "2026-12-24T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Licença-paternidade estendida em 2027",
+        "angulo": "Detalhar as regras para solicitar a licença-paternidade estendida e o salário-paternidade do INSS a partir de janeiro.",
+        "por_que_agora": "O governo federal regulamentou o benefício por decreto com início das regras e pedidos marcados para 1º de janeiro de 2027.",
+        "noticia_ids": [
+          "f075631215b2a571"
+        ],
+        "noticias": [
+          {
+            "id": "f075631215b2a571",
+            "fonte": "Folha Mercado",
+            "titulo": "Lula regulamenta licença-paternidade estendida e INSS libera benefício em 2027; veja como pedir",
+            "resumo": "O presidente Luiz Inácio Lula da Silva (PT) publicou decreto no qual regulamenta a licença-paternidade estendida e o salário-paternidade do INSS (Instituto Nacional do Seguro Social). Com isso, a partir de 1º de janeiro de 2027, segurados poderão pedir o benefício pelo telefone 135 ou pelo Meu INSS. Leia mais (12/23/2026 - 19h18)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-regulamenta-licenca-paternidade-estendida-e-inss-libera-beneficio-em-2027-veja-como-pedir.shtml",
+            "data": "2026-12-23T22:18:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Adiantamento da reforma tributária",
+        "angulo": "Explicar a mudança no cronograma de cobrança dos novos tributos da reforma tributária do consumo e como isso afeta empresas e consumidores.",
+        "por_que_agora": "A Receita Federal e o Comitê Gestor confirmaram oficialmente o adiamento do início da cobrança para março de 2027.",
+        "noticia_ids": [
+          "509b515b89c60d7c"
+        ],
+        "noticias": [
+          {
+            "id": "509b515b89c60d7c",
+            "fonte": "Folha Mercado",
+            "titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+            "resumo": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
+            "data": "2026-12-24T02:00:00+00:00"
           }
         ],
         "provedor": "gemini"
