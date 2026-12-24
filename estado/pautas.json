@@ -1,70 +1,4 @@
 {
-  "L20261218-143101-1d43": {
-    "criado_em": "2026-12-18T14:31:01.026973-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "O que fazer se seus dados vazaram?",
-        "angulo": "Explica os passos práticos que o cidadão deve tomar para se proteger após o vazamento de dados pessoais por empresas, com foco em segurança e prevenção de fraudes.",
-        "por_que_agora": "Notícia recente sobre ataques hackers e vazamento de dados de empresas online no Brasil.",
-        "noticia_ids": [
-          "badb6ffaacebc1ef"
-        ],
-        "noticias": [
-          {
-            "id": "badb6ffaacebc1ef",
-            "fonte": "Folha Mercado",
-            "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-            "resumo": "Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil, uma série de casos também chamou a atenção. Leia mais (12/18/2026 - 14h23)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.shtml",
-            "data": "2026-12-18T17:23:00+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Fim da escala 6x1 e obras: o que muda?",
-        "angulo": "Esclarece como o fim da escala de seis dias de trabalho por um de descanso afeta a rotina de setores como a construção civil e o cumprimento de prazos contratuais.",
-        "por_que_agora": "Reportagem sobre incorporadoras extinguindo o expediente aos sábados e os impactos nos cronogramas de obras.",
-        "noticia_ids": [
-          "e91747ec29c9093c"
-        ],
-        "noticias": [
-          {
-            "id": "e91747ec29c9093c",
-            "fonte": "Folha Mercado",
-            "titulo": "Incorporadoras extinguem rotina aos sábados com fim da 6x1, mas estimam atraso no cronograma de obras",
-            "resumo": "Diante do fim da escala 6x1, o setor da construção civil resolveu ajustar o cronograma das obras no Brasil. A orientação de entidades como o Secovi-SP (sindicato da Habitação) é de que o trabalho aos sábados seja extinto pelo setor. A decisão leva em consideração a escassez de mão de obra disponível, mas pode comprometer o calendário de execução das obras e aumentar custos. Leia mais (12/18/2026 -",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-extinguem-rotina-aos-sabados-com-fim-da-6x1-mas-estimam-atraso-no-cronograma-de-obras.shtml",
-            "data": "2026-12-18T10:17:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Reconhecimento de diploma do exterior",
-        "angulo": "Mostra como funciona a regra atual e o projeto para simplificar a validação no Brasil de diplomas de mestrado e doutorado obtidos em instituições estrangeiras.",
-        "por_que_agora": "Aprovação pela Comissão de Educação do Senado de projeto que facilita o reconhecimento de diplomas.",
-        "noticia_ids": [
-          "2e17f713d7a449f0"
-        ],
-        "noticias": [
-          {
-            "id": "2e17f713d7a449f0",
-            "fonte": "Agência Senado",
-            "titulo": "Áudio: Projeto facilita reconhecimento de diplomas de mestrado e doutorado do exterior",
-            "resumo": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) segue para análise na Câmara dos Deputados. Ouça o áudio.",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-facilita-reconhecimento-de-diplomas-de-mestrado-e-doutorado-do-exterior",
-            "data": "2026-12-18T17:02:09+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261218-175229-178b": {
     "criado_em": "2026-12-18T17:52:29.266888-03:00",
     "pautas": [
@@ -1774,6 +1708,71 @@
             "resumo": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Os pacientes afirma",
             "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
             "data": "2026-12-24T16:45:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261224-184238-dfe1": {
+    "criado_em": "2026-12-24T18:42:38.249587-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Sentença que ignora argumentos da defesa é nula",
+        "angulo": "Explicar que o juiz tem o dever legal de analisar os argumentos principais apresentados no processo e que uma sentença vazia de respostas pode ser anulada pela Justiça.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça de São Paulo destacou a nulidade de sentenças que ignoram pedidos essenciais.",
+        "noticia_ids": [
+          "d56024761914005f"
+        ],
+        "noticias": [
+          {
+            "id": "d56024761914005f",
+            "fonte": "Conjur",
+            "titulo": "Sentença que ignora argumentos centrais da defesa é nula, decide TJ-SP",
+            "resumo": "O juiz não precisa rebater cada argumento do processo, mas ignorar completamente pedidos prévios relevantes da defesa viola o direito de contestação, a ampla defesa e o dever de explicar as decisões. Com isso, a sentença se torna totalmente nula. Com base nesse entendimento, a 3ª Câmara de Direito Criminal do Tribunal de Justiça de […] O post Sentença que ignora argumentos centrais da defesa é nul",
+            "link": "https://conjur.com.br/2026-dez-24/sentenca-que-ignora-argumentos-centrais-da-defesa-e-nula-decide-tj-sp/",
+            "data": "2026-12-24T20:56:29+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Cremação exige documento assinado em vida?",
+        "angulo": "Mostrar o debate jurídico sobre a necessidade de manifestação expressa e por escrito da pessoa falecida para que a cremação seja autorizada, tema que dividiu a Quarta Turma do Superior Tribunal de Justiça.",
+        "por_que_agora": "O Superior Tribunal de Justiça registrou um empate técnico no julgamento sobre o tema, aguardando voto de desempate.",
+        "noticia_ids": [
+          "bd6b1c5d203e4c7d"
+        ],
+        "noticias": [
+          {
+            "id": "bd6b1c5d203e4c7d",
+            "fonte": "Conjur",
+            "titulo": "STJ julga se cremação exige prova de manifestação em vida",
+            "resumo": "A 4ª Turma do Superior Tribunal de Justiça registrou empate por dois votos a dois no julgamento que vai definir se a cremação de uma pessoa falecida exige prova de que ela manifestou expressamente essa vontade em vida. O recurso especial será resolvido com voto de desempate do ministro Antonio Carlos Ferreira, em 2027. O […] O post STJ julga se cremação exige prova de manifestação em vida apareceu",
+            "link": "https://conjur.com.br/2026-dez-24/stj-julga-se-cremacao-exige-prova-de-manifestacao-em-vida/",
+            "data": "2026-12-24T19:27:15+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Usar o processo judicial para tentar lucro indevido é crime?",
+        "angulo": "Esclarecer a diferença entre agir de má-fé na Justiça e cometer crime de estelionato, detalhando por que a tentativa de induzir o juiz ao erro em uma ação não configura o delito penal.",
+        "por_que_agora": "Decisão individual recente proferida no âmbito do Superior Tribunal de Justiça pacificou entendimento sobre essa absolvição.",
+        "noticia_ids": [
+          "0eb2de6dd3ed304b"
+        ],
+        "noticias": [
+          {
+            "id": "0eb2de6dd3ed304b",
+            "fonte": "Conjur",
+            "titulo": "Usar processo para tentar lucro indevido não é estelionato, diz ministro",
+            "resumo": "Entrar com processos para tentar obter ganho indevido não é crime de estelionato. Como a disputa judicial permite que a outra parte conteste os argumentos e recorra, não há como enganar o juiz para configurar o delito. Com base nesse entendimento, o ministro Reynaldo Soares da Fonseca, do Superior Tribunal de Justiça, absolveu três condenados […] O post Usar processo para tentar lucro indevido não",
+            "link": "https://conjur.com.br/2026-dez-24/usar-processo-para-tentar-lucro-indevido-nao-e-estelionato-diz-ministro/",
+            "data": "2026-12-24T18:48:05+00:00"
           }
         ],
         "provedor": "gemini"
