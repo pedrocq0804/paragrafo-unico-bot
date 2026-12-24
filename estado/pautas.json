@@ -1,78 +1,4 @@
 {
-  "L20261218-063055-cc38": {
-    "criado_em": "2026-12-18T06:30:55.218465-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Vale-cultura agora em eventos esportivos",
-        "angulo": "O Congresso derrubou veto presidencial e garantiu que o benefício mensal de R$ 50 para quem ganha até cinco salários mínimos também possa ser usado em jogos e competições.",
-        "por_que_agora": "O veto foi derrubado na última sessão do Congresso em 2026.",
-        "noticia_ids": [
-          "c340c382b311013e"
-        ],
-        "noticias": [
-          {
-            "id": "c340c382b311013e",
-            "fonte": "Agência Senado",
-            "titulo": "Vale-cultura também poderá ser utilizado em eventos esportivos",
-            "resumo": "Quem recebe o vale-cultura poderá usar o benefício também em eventos esportivos: o Congresso Nacional derrubou nesta quinta-feira (17) o veto da Presidência da República a essa possibilidade (VET 24/2024). O vale-cultura oferece um benefício mensal de R$ 50 aos trabalhadores que recebem até cinco salários mínimos. Atualmente, o valor pode ser usado somente na compra de produtos e serviços culturai",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vale-cultura-tambem-podera-ser-utilizado-em-eventos-esportivos",
-            "data": "2026-12-18T00:13:21+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Laqueadura e vasectomia aos 18 anos no STF",
-        "angulo": "O Supremo formou maioria para liberar a esterilização voluntária a partir dos 18 anos, desafiando a regra atual da Lei de Planejamento Familiar que exige idade mínima de 21 anos ou dois filhos.",
-        "por_que_agora": "O julgamento teve cinco votos registrados antes de ser suspenso.",
-        "noticia_ids": [
-          "96280942df884c1f"
-        ],
-        "noticias": [
-          {
-            "id": "96280942df884c1f",
-            "fonte": "Conjur",
-            "titulo": "STF tem cinco votos para liberar laqueadura e vasectomia aos 18 anos",
-            "resumo": "O Plenário do Supremo Tribunal Federal suspendeu, nesta quinta-feira (17/12), o julgamento de uma ação que questiona trechos da Lei de Planejamento Familiar (Lei 9.263/96) que restringem a laqueadura e a vasectomia a maiores de 21 anos ou pessoas com até dois filhos. Até o momento, cinco ministros votaram pela autorização das cirurgias a partir […] O post STF tem cinco votos para liberar laqueadur",
-            "link": "https://conjur.com.br/2026-dez-17/stf-tem-cinco-votos-para-liberar-esterilizacao-e-vasectomia-aos-18-anos/",
-            "data": "2026-12-17T22:11:27+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Contrato de primeiro emprego está de volta",
-        "angulo": "Com a derrubada de veto pelo Congresso, passa a valer a regra que reduz encargos trabalhistas para empresas que contratarem jovens de 18 a 29 anos sem carteira assinada.",
-        "por_que_agora": "A derrubada do veto ocorreu na última sessão conjunta do ano.",
-        "noticia_ids": [
-          "1be4942bedb419d9",
-          "7ff84cfbac3a4f2a"
-        ],
-        "noticias": [
-          {
-            "id": "1be4942bedb419d9",
-            "fonte": "Agência Senado",
-            "titulo": "Áudio: Derrubado veto ao Programa Contrato de Primeiro Emprego",
-            "resumo": "O Congresso Nacional analisou, nesta quinta-feira (17), uma pauta com quase 40 vetos presidenciais. Por acordo entre governo e oposição, foram derrubados seis vetos totais e vários vetos parciais do presidente Lula. Entre os projetos que vão virar lei, estão o PL 5.228/2019, que cria o Programa Contrato de Primeiro Emprego, com redução de encargos para a contratação de jovens sem experiência profi",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubado-veto-ao-programa-contrato-de-primeiro-emprego",
-            "data": "2026-12-18T02:12:07+00:00"
-          },
-          {
-            "id": "7ff84cfbac3a4f2a",
-            "fonte": "Agência Senado",
-            "titulo": "Retomada lei do primeiro emprego, com encargo menor na contratação de jovens",
-            "resumo": "Empresas pagarão menos tributos ao contratar jovens de 18 a 29 anos que nunca tiveram carteira assinada, como forma de incentivar a entrada dessa faixa etária no mercado de trabalho. É o que decidiu o Congresso Nacional nesta na quinta-feira (17), ao derrubar o veto integral da Presidência da República ao projeto de lei que institui o contrato de primeiro emprego (PL 5.228/2019). O texto vai à pro",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
-            "data": "2026-12-18T00:38:55+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261218-125525-1dc1": {
     "criado_em": "2026-12-18T12:55:25.178824-03:00",
     "pautas": [
@@ -1775,6 +1701,80 @@
             "resumo": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
             "data": "2026-12-24T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261224-134542-e045": {
+    "criado_em": "2026-12-24T13:45:42.361097-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Salário mínimo de 2027",
+        "angulo": "O post vai explicar que o novo valor do salário mínimo definido para o próximo ano altera diretamente o piso das aposentadorias do INSS e o pagamento do BPC.",
+        "por_que_agora": "O governo publicou o decreto que fixa o novo salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027.",
+        "noticia_ids": [
+          "138c5b76b5edb350",
+          "694dbc9e04c9fe3d"
+        ],
+        "noticias": [
+          {
+            "id": "138c5b76b5edb350",
+            "fonte": "Folha Mercado",
+            "titulo": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
+            "resumo": "O novo salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027, conforme decreto do presidente Luiz Inácio Lula da Silva (PT) publicado nesta quinta-feira (24). O valor altera não apenas o pagamento de salários no mercado formal , mas muda também o piso das aposentadorias do INSS (Instituto Nacional do Seguro Social) e o BPC (Benefício de Prestação Continuada). Leia mais (12/24/2026 - 08",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
+            "data": "2026-12-24T11:56:00+00:00"
+          },
+          {
+            "id": "694dbc9e04c9fe3d",
+            "fonte": "Agência Brasil",
+            "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+            "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Notícias relacionadas: Salário mínimo deve chegar a R$ 1.743 em 2027. Segundo o decreto, o valor diário do sa",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+            "data": "2026-12-24T15:06:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Hospital responde por erro de médico autônomo?",
+        "angulo": "O post vai esclarecer a decisão do STJ que afastou a responsabilidade de um hospital quando a falha técnica é exclusiva de médico sem vínculo com a instituição.",
+        "por_que_agora": "A 3ª Turma do Superior Tribunal de Justiça firmou entendimento unânime sobre o tema recentemente.",
+        "noticia_ids": [
+          "c33cb3b4a5415164"
+        ],
+        "noticias": [
+          {
+            "id": "c33cb3b4a5415164",
+            "fonte": "Conjur",
+            "titulo": "Hospital não responde por falha imputada a médico autônomo",
+            "resumo": "Quando a falha técnica é atribuída exclusivamente ao médico que não tem vínculo nenhum com o hospital, não há como responsabilizá-lo apenas por ter sediado o procedimento de saúde em questão. A conclusão unânime é da 3ª Turma do Superior Tribunal de Justiça, que afastou a condenação de um hospital, em um caso de cirurgia […] O post Hospital não responde por falha imputada a médico autônomo aparece",
+            "link": "https://conjur.com.br/2026-dez-24/hospital-nao-responde-por-falha-imputada-a-medico-autonomo/",
+            "data": "2026-12-24T15:27:11+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Nova licença-paternidade",
+        "angulo": "O post vai detalhar a regulamentação do salário-paternidade e a ampliação gradual dos dias de afastamento para os pais trabalhadores.",
+        "por_que_agora": "O governo publicou o decreto que regulamenta a lei e define o início das novas regras para o dia 1º de janeiro.",
+        "noticia_ids": [
+          "774e9dae8e69fc14"
+        ],
+        "noticias": [
+          {
+            "id": "774e9dae8e69fc14",
+            "fonte": "Agência Brasil",
+            "titulo": "Governo publica decreto que regulamenta salário-paternidade",
+            "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. Atualmente, a licença tem duração de apenas cinco dias. Em 2028, a duração da licença passará a ",
+            "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
+            "data": "2026-12-24T15:43:00+00:00"
           }
         ],
         "provedor": "gemini"
