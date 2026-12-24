@@ -1,70 +1,4 @@
 {
-  "L20261218-125525-1dc1": {
-    "criado_em": "2026-12-18T12:55:25.178824-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Validade de registros de armas e as regras para CACs",
-        "angulo": "Explicar a decisão do TRF-1 sobre a impossibilidade de manter a validade de dez anos em certificados de registro de armas emitidos antes do Decreto 11.615/2023.",
-        "por_que_agora": "Decisão recente da 6ª Turma do Tribunal Regional Federal da 1ª Região confirmou a regra sobre os registros antigos.",
-        "noticia_ids": [
-          "3915e3068e5bcd3c"
-        ],
-        "noticias": [
-          {
-            "id": "3915e3068e5bcd3c",
-            "fonte": "Conjur",
-            "titulo": "CAC não mantém validade de 10 anos para registros antigos de arma",
-            "resumo": "A 6ª Turma do Tribunal Regional Federal da 1ª Região manteve, por unanimidade, a sentença que negou a um colecionador, atirador desportivo e caçador (CAC), o direito de manter o prazo de validade de dez anos de seus certificados de registro expedidos antes de a entrada em vigor do Decreto 11.615/2023, que estabeleceu novas regras […] O post CAC não mantém validade de 10 anos para registros antigos",
-            "link": "https://conjur.com.br/2026-dez-18/cac-nao-mantem-validade-de-10-anos-para-registros-de-arma-antigos/",
-            "data": "2026-12-18T15:40:04+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo e regras para apostas da Mega da Virada 2026",
-        "angulo": "Esclarecer o limite exato de horário e data para realizar jogos para o concurso especial da Mega da Virada.",
-        "por_que_agora": "O g1 Economia destacou o cronograma e a estimativa recorde do prêmio para o final de dezembro.",
-        "noticia_ids": [
-          "3fdc1bdad1cab0fb"
-        ],
-        "noticias": [
-          {
-            "id": "3fdc1bdad1cab0fb",
-            "fonte": "g1 Economia",
-            "titulo": "Mega da Virada 2026: até que dia e horário é possível apostar?",
-            "resumo": "Seis apostas vão dividiram o maior prêmio da história da Mega da Virada no ano passado Jornal Nacional/ Reprodução O prazo para as apostas da Mega da Virada 2026 termina às 22h do dia 31 de dezembro. O sorteio será realizado às 11h do dia 1º de janeiro de 2027, com prêmio estimado em mais de R$ 1 bilhão. Desde quarta-feira (16) todos os jogos da Mega-Sena concorrem exclusivamente ao concurso 3.100",
-            "link": "https://g1.globo.com/loterias/noticia/2026/12/18/mega-da-virada-2026-ate-que-dia-e-horario-e-possivel-apostar.ghtml",
-            "data": "2026-12-18T14:42:09+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Cadastro obrigatório para torcedores em grandes estádios",
-        "angulo": "Detalhar a exigência do Cadastro Nacional de Torcedores para frequentar arenas de futebol com capacidade superior a 20 mil pessoas após derrubada de veto.",
-        "por_que_agora": "O Congresso derrubou vetos presidenciais à Lei Geral do Esporte, oficializando a obrigatoriedade da medida.",
-        "noticia_ids": [
-          "21f123fca234bfb8"
-        ],
-        "noticias": [
-          {
-            "id": "21f123fca234bfb8",
-            "fonte": "Conjur",
-            "titulo": "Torcedores precisarão de cadastro em estádios para mais de 20 mil pessoas",
-            "resumo": "Os torcedores de futebol profissional terão de se inscrever no Cadastro Nacional de Torcedores para frequentar estádios com capacidade superior a 20 mil pessoas. A medida é uma das mudanças na Lei Geral do Esporte (Lei 14.597/2023) decorrentes da derrubada, nesta quinta-feira (17/12), de vetos do presidente Luiz Inácio Lula da Silva a dez dispositivos […] O post Torcedores precisarão de cadastro e",
-            "link": "https://conjur.com.br/2026-dez-18/torcedores-precisarao-de-cadastro-em-estadios-para-mais-de-20-mil-pessoas/",
-            "data": "2026-12-18T13:00:47+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261218-143101-1d43": {
     "criado_em": "2026-12-18T14:31:01.026973-03:00",
     "pautas": [
@@ -1775,6 +1709,71 @@
             "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. Atualmente, a licença tem duração de apenas cinco dias. Em 2028, a duração da licença passará a ",
             "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
             "data": "2026-12-24T15:43:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261224-143049-e4ba": {
+    "criado_em": "2026-12-24T14:30:49.957143-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo para acompanhamento do Bolsa Família",
+        "angulo": "Explicar a importância de cumprir prazos de saúde do programa social e quais são as consequências legais e administrativas da perda do prazo.",
+        "por_que_agora": "O prazo para acompanhamento obrigatório de saúde em Feira de Santana termina em 31 de dezembro de 2026.",
+        "noticia_ids": [
+          "88763e3486e3da07"
+        ],
+        "noticias": [
+          {
+            "id": "88763e3486e3da07",
+            "fonte": "g1",
+            "titulo": "Mais de 138 mil beneficiários do Bolsa Família podem ter Bolsa Família suspenso em Feira de Santana; saiba mais",
+            "resumo": "Mais de 138 mil beneficiários do Bolsa Família podem ter Bolsa Família suspenso em Feira de Santana; saiba mais Jefferson Peixoto/PMS Mais de 138 mil beneficiários do Bolsa Família precisam realizar o acompanhamento obrigatório de saúde referente à segunda vigência de 2026, em Feira de Santana, segunda maior cidade da Bahia. O prazo para realizar o procedimento termina em 31 de dezembro. O não cum",
+            "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/24/bolsa-familia-feira-de-santana-saiba-mais.ghtml",
+            "data": "2026-12-24T17:19:37+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prisão domiciliar por atraso do presídio em pena curta",
+        "angulo": "Esclarecer em que situações a demora burocrática do sistema prisional autoriza o cumprimento temporário de pena em prisão domiciliar.",
+        "por_que_agora": "Decisão recente do plantão judicial criminal tratou do tema para evitar prejuízo a presos com pena curta.",
+        "noticia_ids": [
+          "30bf74f3e719629d"
+        ],
+        "noticias": [
+          {
+            "id": "30bf74f3e719629d",
+            "fonte": "Conjur",
+            "titulo": "Atraso de presídio em pena curta autoriza prisão domiciliar, diz desembargador",
+            "resumo": "Se o atraso do presídio para entregar documentos puder impedir o preso de cumprir uma pena curta em regime mais brando, ele pode ir para a prisão domiciliar temporária. A medida evita prejuízo ao condenado sem antecipar a mudança de regime. Com base nesse entendimento, o desembargador Otávio de Almeida Toledo, do plantão judicial criminal […] O post Atraso de presídio em pena curta autoriza prisão",
+            "link": "https://conjur.com.br/2026-dez-24/atraso-de-presidio-em-pena-curta-autoriza-prisao-domiciliar-diz-desembargador/",
+            "data": "2026-12-24T16:49:46+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Contestação de acordos judiciais por vítimas",
+        "angulo": "Explicar o direito de partes envolvidas em litígios de contestar acordos coletivos bilionários na Justiça.",
+        "por_que_agora": "Pacientes com câncer recorreram à Justiça nos EUA contra acordo bilionário relacionado a agrotóxico.",
+        "noticia_ids": [
+          "21cd4833108cfbc7"
+        ],
+        "noticias": [
+          {
+            "id": "21cd4833108cfbc7",
+            "fonte": "g1 Economia",
+            "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+            "resumo": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Os pacientes afirma",
+            "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+            "data": "2026-12-24T16:45:19+00:00"
           }
         ],
         "provedor": "gemini"
