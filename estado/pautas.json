@@ -1,62 +1,4 @@
 {
-  "L20261219-143051-bdff": {
-    "criado_em": "2026-12-19T14:30:51.413489-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da 2ª parcela do 13º salário",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "Lei 4.749/1965, art. 1º: a 2ª parcela do 13º deve ser paga até 20 de dezembro.",
-          "Na 2ª parcela incidem os descontos de INSS e IR sobre o valor total do 13º.",
-          "Neste ano, 20/12 cai num(a) domingo, então o pagamento deve ser antecipado para o dia útil anterior. [VERIFICAR a data exata antes de publicar]"
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Demissão do agressor basta?",
-        "angulo": "Explicar que a demissão de quem cometeu ofensa racista no trabalho não elimina o dever da empresa de proteger a vítima, podendo gerar direito a indenização e rescisão indireta se houver omissão.",
-        "por_que_agora": "Decisão recente da Justiça do Trabalho destacou a responsabilidade contínua do empregador após casos de racismo.",
-        "noticia_ids": [
-          "bfde415c8ffe141c"
-        ],
-        "noticias": [
-          {
-            "id": "bfde415c8ffe141c",
-            "fonte": "Conjur",
-            "titulo": "Demitir autor de ofensa racista não isenta empresa de proteger vítima",
-            "resumo": "A demissão do autor de uma ofensa racista no trabalho não encerra o dever do empregador de proteger a vítima contra retaliações. A omissão patronal diante do isolamento do denunciante configura falta grave, justifica rescisão indireta e indenização por danos morais. A partir deste entendimento, o juiz Thomaz Moreira Werneck, da 1ª Vara do Trabalho […] O post Demitir autor de ofensa racista não ise",
-            "link": "https://conjur.com.br/2026-dez-19/demitir-autor-de-ofensa-racista-nao-isenta-empresa-de-acolher-vitima/",
-            "data": "2026-12-19T16:51:51+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Droga em presídio é sempre tráfico?",
-        "angulo": "Esclarecer que entrar com droga em estabelecimento prisional não configura automaticamente o crime de tráfico de drogas se não houver provas concretas de comércio ou entrega a terceiros.",
-        "por_que_agora": "Entendimento recente reforçou que a falta de indícios de venda impede a condenação por tráfico sem a devida comprovação.",
-        "noticia_ids": [
-          "b551cb1db4d62910"
-        ],
-        "noticias": [
-          {
-            "id": "b551cb1db4d62910",
-            "fonte": "Conjur",
-            "titulo": "Entrada de droga em presídio não prova tráfico sem indício de venda",
-            "resumo": "A entrada clandestina de droga em presídio não basta para caracterizar tráfico quando faltam provas de destinação a terceiros ou de comércio. Nesta situação, não cabe inverter o ônus da prova para exigir que o acusado comprove a finalidade de consumo pessoal. Com este entendimento, a 1ª Seção Criminal do Tribunal de Justiça de Goiás […] O post Entrada de droga em presídio não prova tráfico sem ind",
-            "link": "https://conjur.com.br/2026-dez-19/tj-go-desclassifica-trafico-para-porte-pessoal-por-falta-de-provas-de-comercializacao/",
-            "data": "2026-12-19T15:49:06+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261219-165905-8763": {
     "criado_em": "2026-12-19T16:59:05.261055-03:00",
     "pautas": [
@@ -1748,6 +1690,71 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261225-184312-be40": {
+    "criado_em": "2026-12-25T18:43:12.638366-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Perdão de dívidas do MEI",
+        "angulo": "O cancelamento automático de débitos previdenciários para microempreendedores individuais começa em 1º de janeiro de 2027, sem necessidade de pedido formal.",
+        "por_que_agora": "A Procuradoria-Geral da Fazenda Nacional divulgou as regras do perdão que entra em vigor no início do próximo ano.",
+        "noticia_ids": [
+          "b8d822fd75f07fc6"
+        ],
+        "noticias": [
+          {
+            "id": "b8d822fd75f07fc6",
+            "fonte": "Agência Brasil",
+            "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+            "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes , segundo a Procuradoria-Geral da Fazenda Nacional (PGFN). Notícias relacionadas: Microempreendedoras vítimas de violência terão crédito especia",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+            "data": "2026-12-25T20:05:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Locação por curta temporada em condomínio",
+        "angulo": "Explicar se a convenção do condomínio com destinação estritamente residencial pode proibir o aluguel por plataformas como Airbnb, conforme discussões recentes no STJ.",
+        "por_que_agora": "O tema ganhou destaque com o avanço de precedentes da Segunda Seção e a fixação do Tema 1.443 do Superior Tribunal de Justiça.",
+        "noticia_ids": [
+          "a4813eede85692d9"
+        ],
+        "noticias": [
+          {
+            "id": "a4813eede85692d9",
+            "fonte": "Conjur",
+            "titulo": "Locação por curta temporada em condomínio residencial: precedente da 2ª Seção e o Tema 1.443 do STJ",
+            "resumo": "A disseminação de plataformas digitais de hospedagem, como Airbnb e Booking, levou a 2ª Seção do Superior Tribunal de Justiça a enfrentar, em 2026, uma questão recorrente nos condomínios edilícios: a cláusula de destinação residencial prevista na convenção basta, por si só, para impedir a locação de unidades por curtos períodos, ou é necessária vedação […] O post Locação por curta temporada em con",
+            "link": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
+            "data": "2026-12-25T18:33:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Isenção de Imposto de Renda após cura da tuberculose",
+        "angulo": "Esclarecer se a exigência legal de doença ativa significa que o contribuiente curado perde o direito à isenção na aposentadoria ou pensão, debatendo os limites da Súmula 627 do STJ.",
+        "por_que_agora": "O debate sobre o sentido do termo ativa na legislação tributária segue gerando controvérsias jurídicas para aposentados e pensionistas.",
+        "noticia_ids": [
+          "620818d4aeda5b56"
+        ],
+        "noticias": [
+          {
+            "id": "620818d4aeda5b56",
+            "fonte": "Conjur",
+            "titulo": "Curado da tuberculose, tributado de novo? O que a lei quer dizer com ‘ativa’",
+            "resumo": "O contribuinte que teve tuberculose ativa e obteve a cura deve voltar a pagar Imposto de Renda sobre sua aposentadoria ou pensão? A controvérsia subsiste mesmo após a Súmula 627 do Superior Tribunal de Justiça (STJ): o adjetivo “ativa” identifica a enfermidade que habilita à isenção ou estabelece uma condição de permanência da doença para […] O post Curado da tuberculose, tributado de novo? O que ",
+            "link": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
+            "data": "2026-12-25T20:35:23+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
