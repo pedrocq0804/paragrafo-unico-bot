@@ -1,70 +1,4 @@
 {
-  "L20261218-175229-178b": {
-    "criado_em": "2026-12-18T17:52:29.266888-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Salário mínimo de 2027",
-        "angulo": "Explicar a regra de reajuste do salário mínimo para o próximo ano e a partir de quando o novo valor passa a valer para trabalhadores e benefícios.",
-        "por_que_agora": "O governo anunciou que o salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027.",
-        "noticia_ids": [
-          "d20255616e5789fa"
-        ],
-        "noticias": [
-          {
-            "id": "d20255616e5789fa",
-            "fonte": "Folha Mercado",
-            "titulo": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
-            "resumo": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 será de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%, em termos nominais) na comparação com o valor de 2026. Leia mais (12/18/2026 - 16h52)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
-            "data": "2026-12-18T19:52:00+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Fim da escala 6x1 e os portos",
-        "angulo": "Analisar o impacto jurídico e prático do debate sobre o fim da escala 6x1 nas atividades essenciais que funcionam 24 horas, como o setor portuário.",
-        "por_que_agora": "O setor portuário estimou um déficit de 20 mil trabalhadores para se adaptar à mudança na jornada de trabalho.",
-        "noticia_ids": [
-          "21767f91827de6ef"
-        ],
-        "noticias": [
-          {
-            "id": "21767f91827de6ef",
-            "fonte": "Folha Mercado",
-            "titulo": "Portos estimam déficit de 20 mil trabalhadores com fim da escala 6x1",
-            "resumo": "O setor portuário brasileiro estima que precisará contratar cerca de 20 mil trabalhadores para se adaptar ao fim da escala 6x1 . O cálculo considera a necessidade de acrescentar um turno diário de trabalho em cada porto para manter as operações, que funcionam 24 horas por dia, sete dias por semana. Leia mais (12/18/2026 - 16h49)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/portos-estimam-deficit-de-20-mil-trabalhadores-com-fim-da-escala-6x1.shtml",
-            "data": "2026-12-18T19:49:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Pensão por morte após o divórcio",
-        "angulo": "Esclarecer em quais situações o ex-cônjuge mantém o direito à pensão por morte mesmo após a separação oficial, com base no reconhecimento de convivência familiar.",
-        "por_que_agora": "A Justiça determinou o restabelecimento de pensão vitalícia a um homem que continuou a conviver com a ex-esposa após o divórcio.",
-        "noticia_ids": [
-          "b018e3f0cfb4587e"
-        ],
-        "noticias": [
-          {
-            "id": "b018e3f0cfb4587e",
-            "fonte": "Conjur",
-            "titulo": "Convívio pós-divórcio garante pensão vitalícia por morte da ex-mulher",
-            "resumo": "A Vara Única da Comarca de Itaiópolis (SC) determinou que o Instituto de Previdência do Estado de Santa Catarina (IPREV) restabeleça, em caráter vitalício, a pensão por morte a um homem que continuou a viver com a ex-esposa mesmo depois do divórcio. A sentença considerou que houve convivência familiar até a morte da segurada. O […] O post Convívio pós-divórcio garante pensão vitalícia por morte da",
-            "link": "https://conjur.com.br/2026-dez-18/convivencia-depois-do-divorcio-garante-pensao-por-morte-vitalicia-para-ex-marido/",
-            "data": "2026-12-18T17:44:19+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261219-063104-f9af": {
     "criado_em": "2026-12-19T06:31:04.727151-03:00",
     "pautas": [
@@ -1773,6 +1707,71 @@
             "resumo": "Entrar com processos para tentar obter ganho indevido não é crime de estelionato. Como a disputa judicial permite que a outra parte conteste os argumentos e recorra, não há como enganar o juiz para configurar o delito. Com base nesse entendimento, o ministro Reynaldo Soares da Fonseca, do Superior Tribunal de Justiça, absolveu três condenados […] O post Usar processo para tentar lucro indevido não",
             "link": "https://conjur.com.br/2026-dez-24/usar-processo-para-tentar-lucro-indevido-nao-e-estelionato-diz-ministro/",
             "data": "2026-12-24T18:48:05+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261225-063058-7883": {
+    "criado_em": "2026-12-25T06:30:58.327647-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prisão preventiva longa e tratamento desigual",
+        "angulo": "O que a lei diz sobre a duração máxima da prisão preventiva e quais são os critérios para manter alguém preso sem julgamento.",
+        "por_que_agora": "Notícia sobre o tempo de prisão preventiva de alvos do caso INSS sem julgamento definitivo.",
+        "noticia_ids": [
+          "696dad421698efd0"
+        ],
+        "noticias": [
+          {
+            "id": "696dad421698efd0",
+            "fonte": "Folha Mercado",
+            "titulo": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
+            "resumo": "Apesar de ter determinado a soltura de duas pessoas presas há mais de um ano no caso dos desvios em benefícios do INSS (Instituto Nacional do Seguro Social), o ministro André Mendonça , do STF (Supremo Tribunal Federal), mantém outros alvos detidos preventivamente (sem tempo determinado) há mais de 400 dias. Leia mais (12/25/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/careca-do-inss-e-ex-chefe-do-orgao-passam-de-400-dias-presos-e-defesas-alegam-tratamento-desigual.shtml",
+            "data": "2026-12-25T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Habeas corpus para proteger empresa e sócios",
+        "angulo": "Como funciona o habeas corpus para anular buscas e apreensões ilegais em empresas que possam ameaçar a liberdade dos sócios.",
+        "por_que_agora": "Decisão recente da 5ª Turma do Superior Tribunal de Justiça sobre busca e apreensão.",
+        "noticia_ids": [
+          "e3620b1d332a6994"
+        ],
+        "noticias": [
+          {
+            "id": "e3620b1d332a6994",
+            "fonte": "Conjur",
+            "titulo": "Cabe HC de ofício contra busca e apreensão em empresa investigada",
+            "resumo": "Se a medida de busca e apreensão contra a empresa investigada tem o poder real de refletir na liberdade de locomoção de um de seus sócios, é possível analisá-la e anulá-la em caso de ilicitude flagrante, pela concessão de Habeas Corpus de ofício. A conclusão é da 5ª Turma do Superior Tribunal de Justiça, que […] O post Cabe HC de ofício contra busca e apreensão em empresa investigada apareceu prim",
+            "link": "https://conjur.com.br/2026-dez-24/cabe-hc-de-oficio-contra-busca-e-apreensao-em-empresa-investigada/",
+            "data": "2026-12-24T23:21:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Cultivo medicinal de cannabis por associações",
+        "angulo": "Quais são as regras e os limites legais para o cultivo de cannabis por associações, exigindo autorização sanitária.",
+        "por_que_agora": "Entendimento judicial recente sobre a necessidade de aval da Anvisa para cultivo medicinal.",
+        "noticia_ids": [
+          "935e80d83776e53d"
+        ],
+        "noticias": [
+          {
+            "id": "935e80d83776e53d",
+            "fonte": "Conjur",
+            "titulo": "Associações precisam de aval da Anvisa para cultivar cannabis",
+            "resumo": "A existência de regulamentação para o cultivo medicinal de cannabis não autoriza o Judiciário a conceder permissão ampla a associações fora do chamamento público oficial. A proteção à saúde exige o cumprimento dos controles sanitários e da isonomia entre as entidades. Com base nesse entendimento, a relatora, desembargadora federal Monica Autran Machado Nobre, da 4ª […] O post Associações precisam ",
+            "link": "https://conjur.com.br/2026-dez-24/plantio-de-cannabis-por-associacao-exige-aval-da-anvisa-diz-relatora/",
+            "data": "2026-12-24T22:23:50+00:00"
           }
         ],
         "provedor": "gemini"
