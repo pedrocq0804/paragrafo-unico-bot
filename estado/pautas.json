@@ -1,62 +1,4 @@
 {
-  "L20261219-120823-e5a7": {
-    "criado_em": "2026-12-19T12:08:23.181533-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da 2ª parcela do 13º salário",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "Lei 4.749/1965, art. 1º: a 2ª parcela do 13º deve ser paga até 20 de dezembro.",
-          "Na 2ª parcela incidem os descontos de INSS e IR sobre o valor total do 13º.",
-          "Neste ano, 20/12 cai num(a) domingo, então o pagamento deve ser antecipado para o dia útil anterior. [VERIFICAR a data exata antes de publicar]"
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Câmeras de segurança e exposição de clientes",
-        "angulo": "Explicar que a loja pode usar câmeras para segurança do estabelecimento, mas não pode divulgar imagens de clientes nas redes sociais ou expor pessoas publicamente.",
-        "por_que_agora": "Decisão judicial recente destacou que captação de imagens para segurança não autoriza uso comercial ou exposição.",
-        "noticia_ids": [
-          "af4b4a26c970d1ce"
-        ],
-        "noticias": [
-          {
-            "id": "af4b4a26c970d1ce",
-            "fonte": "Conjur",
-            "titulo": "Captação de imagens de segurança não autoriza loja a expor cliente nas redes",
-            "resumo": "O estabelecimento tem direito de captar imagens dos clientes como medida de segurança patrimonial. Isso não autoriza, contudo, a divulgação pública dessas mídias para fins econômicos ou comerciais. Com esse entendimento, a juíza Amanda Charbel Salim, da 2ª Vara Cível de Paracatu (MG), ordenou, em tutela de urgência, que uma rede atacadista exclua de seu […] O post Captação de imagens de segurança ",
-            "link": "https://conjur.com.br/2026-dez-19/captacao-de-imagens-de-seguranca-nao-autoriza-loja-a-expor-cliente-nas-redes/",
-            "data": "2026-12-19T11:54:56+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Procuração digital e certificado sem ICP-Brasil",
-        "angulo": "Esclarecer o que é o certificado digital da ICP-Brasil e o impacto de usar assinaturas eletrônicas emitidas por autoridades que não possuem esse selo oficial.",
-        "por_que_agora": "O Superior Tribunal de Justiça vai definir a validade jurídica de procurações assinadas sem o padrão ICP-Brasil.",
-        "noticia_ids": [
-          "5fe34c2d8d58261c"
-        ],
-        "noticias": [
-          {
-            "id": "5fe34c2d8d58261c",
-            "fonte": "Conjur",
-            "titulo": "STJ vai definir validade da procuração sem certificação da ICP-Brasil",
-            "resumo": "A Corte Especial do Superior Tribunal de Justiça vai definir se é válida a procuração assinada eletronicamente mediante certificado digital emitido por autoridade que não é credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil). O colegiado afetou a questão de direito federal ao regime da relevância, em sessão virtual encerrada nesta quarta-feira (16/12), para fixação […] O pos",
-            "link": "https://conjur.com.br/2026-dez-19/stj-vai-definir-validade-da-procuracao-sem-certificacao-da-icp-brasil/",
-            "data": "2026-12-19T13:35:50+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261219-143051-bdff": {
     "criado_em": "2026-12-19T14:30:51.413489-03:00",
     "pautas": [
@@ -1773,6 +1715,39 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261225-143115-739c": {
+    "criado_em": "2026-12-25T14:31:15.841271-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "O que a Fazenda pode revisar e o que deve preservar",
+        "angulo": "Explicar os limites da revisão de tributos pela Fazenda Pública conforme a Súmula 468 do STJ, detalhando o que pode ser reavaliado e o que é protegido.",
+        "por_que_agora": "Análise jurídica recente sobre a aplicação da Súmula 468 do Superior Tribunal de Justiça publicada na ConJur.",
+        "noticia_ids": [
+          "8e9a4a4dd4f1ddf9"
+        ],
+        "noticias": [
+          {
+            "id": "8e9a4a4dd4f1ddf9",
+            "fonte": "Conjur",
+            "titulo": "Súmula 468 do STJ: o que a Fazenda pode revisar e o que deve preservar",
+            "resumo": "Os dois pareceres anteriores desta série, “PIS semestral: a Súmula 468 do STJ e o fato gerador sem base de cálculo” (Hirose, 2026a) e “Súmula 468 do STJ: erro de premissa que três décadas não corrigiram” (Hirose, 2026b), chegaram, por caminhos distintos, à mesma conclusão. O primeiro examinou, pela regra-matriz de incidência de Paulo de […] O post Súmula 468 do STJ: o que a Fazenda pode revisar e ",
+            "link": "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/",
+            "data": "2026-12-25T16:33:35+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
