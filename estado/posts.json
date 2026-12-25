@@ -2472,8 +2472,10 @@
     ],
     "story": "publicacoes/P20261217-144557-c35f/story.png",
     "msg_id": 1190,
-    "publicar_em": "2026-12-25T19:30:00-03:00",
-    "aprovado_em": "2026-12-17T14:47:59.669071-03:00"
+    "publicar_em": "2026-12-25T19:41:08.513096-03:00",
+    "aprovado_em": "2026-12-17T14:47:59.669071-03:00",
+    "erro": "Instagram 17841457367676130/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos determinadas atividades para proteger nossa comunidade. Diga-nos se você acha que cometemos um equívoco.', 'error_user_title': 'a ação foi bloqueada', 'fbtrace_id': 'Ai__8kPspHZpfsFq4Ey1xS4'}",
+    "tentativas": 1
   },
   "P20261217-144625-012e": {
     "status": "agendado",
