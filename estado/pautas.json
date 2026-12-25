@@ -1,71 +1,4 @@
 {
-  "L20261219-063104-f9af": {
-    "criado_em": "2026-12-19T06:31:04.727151-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da 2ª parcela do 13º salário",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "Lei 4.749/1965, art. 1º: a 2ª parcela do 13º deve ser paga até 20 de dezembro.",
-          "Na 2ª parcela incidem os descontos de INSS e IR sobre o valor total do 13º.",
-          "Neste ano, 20/12 cai num(a) domingo, então o pagamento deve ser antecipado para o dia útil anterior. [VERIFICAR a data exata antes de publicar]"
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Chefe pode ler conversa no ChatGPT?",
-        "angulo": "Explica os limites legais do monitoramento de ferramentas de IA no trabalho e quando o uso de dados pessoais pelo empregador pode configurar violação de privacidade.",
-        "por_que_agora": "A Justiça do Trabalho manteve justa causa após empresa achar pedido de alteração de atestado no histórico do ChatGPT.",
-        "noticia_ids": [
-          "afcee68a63ee45ae"
-        ],
-        "noticias": [
-          {
-            "id": "afcee68a63ee45ae",
-            "fonte": "g1 Economia",
-            "titulo": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-            "resumo": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, no histórico pessoal da trabalhadora no ChatGPT, um pedido para que a ferramenta alterasse a data e o horário do documento. 🗒️ Tem alguma su",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
-            "data": "2026-12-19T06:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Fim de semana e o Pix noturno",
-        "angulo": "Esclarece as novas regras e limites para movimentação de dinheiro recebido à noite, em finais de semana e feriados estabelecidos pelo Banco Central.",
-        "por_que_agora": "O Banco Central anunciou novas normas de restrição para transações noturnas e de fim de semana para prevenir fraudes.",
-        "noticia_ids": [
-          "9501c4bf0b1f4f49",
-          "533a029228b2f592"
-        ],
-        "noticias": [
-          {
-            "id": "9501c4bf0b1f4f49",
-            "fonte": "Folha Mercado",
-            "titulo": "BC limita transferência de dinheiro recebido à noite em finais de semana e feriados",
-            "resumo": "O Banco Central anunciou, nesta sexta-feira (18), uma norma que estabelece limites para a movimentação de recursos recebidos no turno da noite em finais de semana e feriados. Leia mais (12/18/2026 - 22h47)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-limita-transferencias-de-dinheiro-recebido-a-noite-em-fins-de-semana-e-feriados.shtml",
-            "data": "2026-12-19T01:47:00+00:00"
-          },
-          {
-            "id": "533a029228b2f592",
-            "fonte": "Agência Brasil",
-            "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
-            "resumo": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para a transferência de recursos recebidos nesses horários. Pelas novas regras, as transações realizadas com dinheiro nesses períodos terão limite acumulado de R$ 7 m",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-            "data": "2026-12-18T22:46:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261219-120823-e5a7": {
     "criado_em": "2026-12-19T12:08:23.181533-03:00",
     "pautas": [
@@ -1772,6 +1705,71 @@
             "resumo": "A existência de regulamentação para o cultivo medicinal de cannabis não autoriza o Judiciário a conceder permissão ampla a associações fora do chamamento público oficial. A proteção à saúde exige o cumprimento dos controles sanitários e da isonomia entre as entidades. Com base nesse entendimento, a relatora, desembargadora federal Monica Autran Machado Nobre, da 4ª […] O post Associações precisam ",
             "link": "https://conjur.com.br/2026-dez-24/plantio-de-cannabis-por-associacao-exige-aval-da-anvisa-diz-relatora/",
             "data": "2026-12-24T22:23:50+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261225-134647-a2b1": {
+    "criado_em": "2026-12-25T13:46:47.677528-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Troca de presentes de Natal",
+        "angulo": "O post vai explicar que o Código de Defesa do Consumidor não obriga lojas físicas a trocarem produtos por motivo de cor, tamanho ou gosto, mas garante a troca em caso de defeito e o direito de arrependimento para compras feitas pela internet.",
+        "por_que_agora": "O dia 26 de dezembro é tradicionalmente marcado pelo retorno de consumidores às lojas para a troca de presentes de Natal.",
+        "noticia_ids": [
+          "e744c427602db2f5"
+        ],
+        "noticias": [
+          {
+            "id": "e744c427602db2f5",
+            "fonte": "Agência Brasil",
+            "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+            "resumo": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra. O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto int",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+            "data": "2026-12-25T13:19:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Cobrança de dívida com ameaça",
+        "angulo": "O post vai explicar a diferença jurídica entre cobrar uma dívida usando meios ilegais e o crime de extorsão, destacando que a jurisprudência entende que tentar reaver um valor que se acredita devido não configura extorsão por falta de dolo específico.",
+        "por_que_agora": "A divulgação recente de uma decisão do Superior Tribunal de Justiça sobre os limites penais na cobrança de valores.",
+        "noticia_ids": [
+          "49beb15e6c4820d3"
+        ],
+        "noticias": [
+          {
+            "id": "49beb15e6c4820d3",
+            "fonte": "Conjur",
+            "titulo": "Ameaçar para cobrar quantia que acredita ser devida não é extorsão",
+            "resumo": "Quem tenta recuperar um valor a que acredita ter direito, mesmo usando meio ilegal, não comete crime de extorsão, pois não sabe estar cobrando algo indevido. Além disso, cabe à acusação provar que a dívida não existe, sem transferir esse dever ao réu. Com base nesse entendimento, a ministra Maria Marluce Caldas, do Superior Tribunal […] O post Ameaçar para cobrar quantia que acredita ser devida nã",
+            "link": "https://conjur.com.br/2026-dez-25/ameacar-para-cobrar-quantia-que-acredita-ser-devida-nao-e-extorsao-diz-ministra/",
+            "data": "2026-12-25T10:44:39+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Restituição de ISS para empresas do Simples",
+        "angulo": "O post vai explicar que empresas optantes pelo Simples Nacional podem pedir a restituição de valores pagos indevidamente a título de ISS sem precisar comprovar que suportaram o encargo financeiro.",
+        "por_que_agora": "O Superior Tribunal de Justiça firmou entendimento recente sobre a dispensa dessa comprovação para empresas do regime simplificado.",
+        "noticia_ids": [
+          "c9c3848f7a56eea7"
+        ],
+        "noticias": [
+          {
+            "id": "c9c3848f7a56eea7",
+            "fonte": "Conjur",
+            "titulo": "Empresa do Simples pode restituir ISS sem provar que assumiu encargo",
+            "resumo": "Para as empresas que operam no regime do Simples Nacional, o Imposto Sobre Serviços (ISS) tem feição de tributo direto. Isso significa que elas podem restituir o que foi pago indevidamente sem comprovar que assumiram o encargo financeiro. A conclusão é da 2ª Turma do Superior Tribunal de Justiça, que negou provimento ao recurso especial […] O post Empresa do Simples pode restituir ISS sem provar q",
+            "link": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
+            "data": "2026-12-25T11:23:13+00:00"
           }
         ],
         "provedor": "gemini"
