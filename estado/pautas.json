@@ -1,69 +1,4 @@
 {
-  "L20261220-143051-0c20": {
-    "criado_em": "2026-12-20T14:30:51.999887-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Foto de algemado na delegacia gera indenização",
-        "angulo": "Explicar que divulgar imagem de preso algemado sem justificativa de segurança gera dever do Estado de pagar indenização por danos morais.",
-        "por_que_agora": "Decisão recente da Justiça de Santa Catarina condenou o Estado por expor imagem de ex-vereador.",
-        "noticia_ids": [
-          "7747fa370ba6674d"
-        ],
-        "noticias": [
-          {
-            "id": "7747fa370ba6674d",
-            "fonte": "Conjur",
-            "titulo": "Estado deve indenizar por divulgação de foto de algemado em delegacia",
-            "resumo": "O juiz Evandro Volmar Rizzo, da 2ª Vara da Fazenda Pública de Criciúma (SC) condenou o estado de Santa Catarina a indenizar em R$ 10 mil por danos morais um ex-vereador depois da divulgação de uma fotografia em que ele aparecia algemado dentro de uma delegacia de polícia. Segundo os autos, a fotografia foi publicada em […] O post Estado deve indenizar por divulgação de foto de algemado em delegaci",
-            "link": "https://conjur.com.br/2026-dez-20/vereador-fotografado-algemado-em-delegacia-sera-indenizado-pelo-estado/",
-            "data": "2026-12-20T15:35:40+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Feriado de Natal e Ano Novo na escala nova",
-        "angulo": "Esclarecer que os dias de feriado e festas de fim de ano não podem ser descontados das folgas semanais obrigatórias garantidas pelo novo modelo de trabalho.",
-        "por_que_agora": "Entendimento jurídico recente detalha as regras de descanso com a nova escala de folgas.",
-        "noticia_ids": [
-          "7fe8525e0542abd9"
-        ],
-        "noticias": [
-          {
-            "id": "7fe8525e0542abd9",
-            "fonte": "Conjur",
-            "titulo": "Feriados de Natal e ano novo não contam como folga remunerada na escala 5×2",
-            "resumo": "O fim da escala 6×1 assegura ao trabalhador o direito a duas folgas remuneradas por semana. Dias de descanso já programados nos feriados de Natal e ano novo, em escalas de revezamento, não podem ser computados como a folga remunerada garantida pela escala 5×2. Com base neste entendimento, o juiz Rodolfo Mário Veiga Pamplona Filho, […] O post Feriados de Natal e ano novo não contam como folga remun",
-            "link": "https://conjur.com.br/2026-dez-20/feriados-de-natal-e-ano-novo-nao-contam-como-folga-remunerada-na-escala-5x2/",
-            "data": "2026-12-20T16:52:03+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Conta de anúncios suspensa sem explicação",
-        "angulo": "Debater os direitos da empresa quando redes sociais bloqueiam contas de anúncios de forma repentina e sem dar justificativas claras.",
-        "por_que_agora": "Discussão jurídica em alta sobre a obrigação das plataformas de prestar contas aos anunciantes.",
-        "noticia_ids": [
-          "0c700a9d92cfd6e3"
-        ],
-        "noticias": [
-          {
-            "id": "0c700a9d92cfd6e3",
-            "fonte": "Conjur",
-            "titulo": "Conta de anúncios suspensa: o que a plataforma precisa explicar à empresa",
-            "resumo": "Para boa parte das empresas brasileiras, a conta de anúncios em uma grande plataforma deixou de ser um canal acessório de marketing. É por ela que chegam os clientes, que se lançam produtos e que se sustenta o caixa do mês. Quando essa conta é suspensa, a campanha para no mesmo instante, o investimento já […] O post Conta de anúncios suspensa: o que a plataforma precisa explicar à empresa apareceu",
-            "link": "https://conjur.com.br/2026-dez-20/conta-de-anuncios-suspensa-o-que-a-plataforma-precisa-explicar-a-empresa/",
-            "data": "2026-12-20T16:23:30+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261220-172139-6598": {
     "criado_em": "2026-12-20T17:21:39.710003-03:00",
     "pautas": [
@@ -1760,6 +1695,71 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261226-173228-9a0c": {
+    "criado_em": "2026-12-26T17:32:28.077066-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Discriminação no atendimento médico gera indenização",
+        "angulo": "Explicar que pacientes vítimas de discriminação ou constrangimento em hospitais e unidades de saúde têm direito a buscar reparação por danos morais na Justiça.",
+        "por_que_agora": "A Justiça determinou que um hospital pague indenização a um homem trans discriminado durante o parto em Goiânia.",
+        "noticia_ids": [
+          "7f5d0a3c99e9d9c1"
+        ],
+        "noticias": [
+          {
+            "id": "7f5d0a3c99e9d9c1",
+            "fonte": "g1",
+            "titulo": "Homem trans deve ser indenizado por discriminação durante parto em hospital de Goiânia, determina Justiça",
+            "resumo": "Hospital Estadual da Mulher Dr. Jurandir do Nascimento (Hemu), em Goiânia Wesley Costa/O Popular Raemisciler da Silva Cruz, de 25 anos, um homem trans, deve ser indenizado em R$ 15 mil por danos morais em razão de discriminação sofrida durante o parto no Hospital Estadual da Mulher, em Goiânia, determinou a Justiça. Segundo a Defensoria Pública de Goiás (DPE-GO), Raemisciler e o companheiro contam",
+            "link": "https://g1.globo.com/go/goias/noticia/2026/12/26/homem-trans-deve-ser-indenizado-por-danos-morais-durante-parto-em-hospital-de-goiania-determina-justica.ghtml",
+            "data": "2026-12-26T20:15:32+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Fraude contra credores e a execução trabalhista",
+        "angulo": "Esclarecer que a Justiça do Trabalho não pode anular, dentro de uma cobrança trabalhista, a venda de um imóvel feita antes do processo, sendo necessária uma ação própria na Justiça Comum.",
+        "por_que_agora": "Decisão recente da 8ª Turma do Tribunal Superior do Trabalho definiu limites para a atuação da Justiça do Trabalho nesses casos.",
+        "noticia_ids": [
+          "f6cbbfa6afbb3408"
+        ],
+        "noticias": [
+          {
+            "id": "f6cbbfa6afbb3408",
+            "fonte": "Conjur",
+            "titulo": "Fraude contra credores não pode ser julgada em execução trabalhista",
+            "resumo": "Se um imóvel foi vendido antes de um processo trabalhista, a Justiça do Trabalho não pode anular o negócio dentro da cobrança. Quando há suspeita de fraude contra credores, o interessado deve abrir uma ação específica na Justiça Comum para garantir o devido processo legal. Com base nesse entendimento, a 8ª Turma do Tribunal Superior […] O post Fraude contra credores não pode ser julgada em execuçã",
+            "link": "https://conjur.com.br/2026-dez-26/fraude-em-venda-antes-de-acao-trabalhista-exige-processo-proprio/",
+            "data": "2026-12-26T19:28:20+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Seguro garantia em execução fiscal e o trânsito em julgado",
+        "angulo": "Mostrar que o seguro garantia oferecido para suspender cobranças do governo não pode ser transformado em dinheiro definitivo antes que a discussão judicial termine por completo.",
+        "por_que_agora": "O Tribunal Regional Federal da 1ª Região decidiu unanimemente que a liquidação da garantia exige o trânsito em julgado.",
+        "noticia_ids": [
+          "cc583b678fe71090"
+        ],
+        "noticias": [
+          {
+            "id": "cc583b678fe71090",
+            "fonte": "Conjur",
+            "titulo": "Liquidação de seguro garantia em execução exige trânsito em julgado",
+            "resumo": "O seguro garantia ofertado em execução fiscal não pode ser liquidado antes do trânsito em julgado das ações que contestam a dívida, nem mesmo quando as apelações da devedora não têm efeito suspensivo. Com base nesse entendimento, a 8ª Turma do Tribunal Regional Federal da 1ª Região decidiu, de forma unânime, negar provimento a um […] O post Liquidação de seguro garantia em execução exige trânsito ",
+            "link": "https://conjur.com.br/2026-dez-26/liquidacao-de-seguro-garantia-exige-transito-em-julgado-decide-trf-1/",
+            "data": "2026-12-26T17:26:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
