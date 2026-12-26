@@ -1,57 +1,4 @@
 {
-  "L20261220-063101-35bd": {
-    "criado_em": "2026-12-20T06:31:01.587474-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Fim da isenção do Imposto de Renda em investimentos",
-        "angulo": "A partir de 2027, novas aplicações em LCI, LCA e outros títulos de renda fixa passam a ter cobrança de 5% de Imposto de Renda sobre os ganhos, mudando a regra que valia até então.",
-        "por_que_agora": "O governo anunciou a mudança nas regras de tributação para o ano de 2027.",
-        "noticia_ids": [
-          "d8426d306670a641"
-        ],
-        "noticias": [
-          {
-            "id": "d8426d306670a641",
-            "fonte": "g1 Economia",
-            "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
-            "resumo": "LCI, LCA e outros investimentos terão imposto de 5% em 2027; veja o que muda Bruno Domingos/ Reuters A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), terá de pagar Imposto de Renda (IR) sobre os ganhos dessas aplicações, que até então eram livres dessa cobrança. A mudança está p",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
-            "data": "2026-12-20T08:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo para cancelar opções de IBS e CBS no Simples",
-        "angulo": "Termina neste domingo o prazo para micro e pequenas empresas optantes pelo Simples Nacional escolherem o cancelamento das opções de pagamento dos novos tributos da reforma tributária.",
-        "por_que_agora": "O prazo final para a manifestação das empresas encerra-se neste fim de semana.",
-        "noticia_ids": [
-          "7ece0fdce96d235b"
-        ],
-        "noticias": [
-          {
-            "id": "7ece0fdce96d235b",
-            "fonte": "g1 Economia",
-            "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-            "resumo": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Termina neste domingo (20) o prazo para micro e pequenas empresas optantes pelo Simples Nacional cancelarem suas escolhas sobre como pagar os dois novos tributos criados pela reforma tributária, o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). Até essa data, os empreendedores p",
-            "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
-            "data": "2026-12-20T03:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261220-122447-db0c": {
     "criado_em": "2026-12-20T12:24:47.028311-03:00",
     "pautas": [
@@ -1763,6 +1710,68 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261226-125015-7c80": {
+    "criado_em": "2026-12-26T12:50:15.839397-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Troca de presentes de Natal",
+        "angulo": "Quais são os direitos do consumidor na hora de trocar presentes que não serviram ou não agradaram, e quando a troca é obrigatória por lei.",
+        "por_que_agora": "O período pós-Natal movimenta o comércio com consumidores buscando a troca de presentes.",
+        "noticia_ids": [
+          "fd0bcff3448a99c2"
+        ],
+        "noticias": [
+          {
+            "id": "fd0bcff3448a99c2",
+            "fonte": "Folha Mercado",
+            "titulo": "Ganhou presente e não deu certo? Veja os direitos na troca após o Natal",
+            "resumo": "É comum que, após o Natal , consumidores voltem às lojas para trocar presentes que não serviram, não agradaram, vieram repetidos ou apresentaram algum defeito. Porém, cada situação tem uma regra, e nem toda troca é obrigatória. Leia mais (12/26/2026 - 08h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ganhou-presente-e-nao-deu-certo-veja-os-direitos-na-troca-apos-o-natal.shtml",
+            "data": "2026-12-26T11:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Falta de luz no calor extremo",
+        "angulo": "O que diz a lei sobre a responsabilidade das concessionárias de energia quando o fornecimento falha durante ondas de calor intenso.",
+        "por_que_agora": "O registro de recordes de temperatura e decisões recentes da Justiça sobre o restabelecimento de energia.",
+        "noticia_ids": [
+          "5bf19dcd50ca9327",
+          "d565a75df31bc157"
+        ],
+        "noticias": [
+          {
+            "id": "5bf19dcd50ca9327",
+            "fonte": "Agência Brasil",
+            "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
+            "resumo": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A decisão é resultado de uma ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, no Plantão Judiciário do",
+            "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+            "data": "2026-12-26T13:02:00+00:00"
+          },
+          {
+            "id": "d565a75df31bc157",
+            "fonte": "Agência Brasil",
+            "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+            "resumo": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por",
+            "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+            "data": "2026-12-26T14:55:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
