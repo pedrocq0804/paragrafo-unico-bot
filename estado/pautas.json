@@ -1,69 +1,4 @@
 {
-  "L20261220-122447-db0c": {
-    "criado_em": "2026-12-20T12:24:47.028311-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Coagir empregado a pedir demissão",
-        "angulo": "Explica o que é a rescisão indireta e como a Justiça do Trabalho trata a tentativa da empresa de forçar o pedido de demissão.",
-        "por_que_agora": "Decisão recente da Justiça do Trabalho reconheceu rescisão indireta em caso de coerção por carta de pedido de demissão.",
-        "noticia_ids": [
-          "15d2b9f043c8cb88"
-        ],
-        "noticias": [
-          {
-            "id": "15d2b9f043c8cb88",
-            "fonte": "Conjur",
-            "titulo": "Coagir empregado a pedir demissão por carta gera rescisão indireta",
-            "resumo": "A tentativa de forçar um empregado a formular a própria carta de demissão, a fim de eximir a empresa das verbas rescisórias decorrentes da dispensa sem justa causa, extrapola o poder diretivo da empresa. Com este entendimento, o juiz Manoel Joaquim Neto, da Vara do Trabalho de Caxias (MA), declarou a rescisão indireta do contrato […] O post Coagir empregado a pedir demissão por carta gera rescisão",
-            "link": "https://conjur.com.br/2026-dez-20/tentar-induzir-empregado-a-fazer-carta-de-demissao-gera-rescisao-indireta/",
-            "data": "2026-12-20T14:48:23+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Bloqueio de bens por dívida na Justiça",
-        "angulo": "Mostra quando o juiz pode usar a Central Nacional de Indisponibilidade de Bens para cobrar dívidas particulares.",
-        "por_que_agora": "A 2ª Seção do Superior Tribunal de Justiça fixou tese permitindo a inscrição de devedores na CNIB como medida de coerção.",
-        "noticia_ids": [
-          "133a6b88ca3e4858"
-        ],
-        "noticias": [
-          {
-            "id": "133a6b88ca3e4858",
-            "fonte": "Conjur",
-            "titulo": "Juiz pode inscrever devedor na CNIB para compelir o pagamento",
-            "resumo": "Na execução civil entre particulares, o juízo pode incluir restrição ao devedor na Central Nacional de Indisponibilidade de Bens (CNIB) como medida atípica para levá-lo a quitar a dívida. A providência pode ser adotada se for complementar a outras formas de cobrança. A conclusão é da 2ª Seção do Superior Tribunal de Justiça, que fixou […] O post Juiz pode inscrever devedor na CNIB para compelir o ",
-            "link": "https://conjur.com.br/2026-dez-20/juiz-pode-inscrever-devedor-na-cnib-para-compelir-o-pagamento/",
-            "data": "2026-12-20T12:50:07+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Compra de produto importado e fraude",
-        "angulo": "Esclarece se quem compra um produto no mercado interno responde por irregularidades na importação feita pelo vendedor.",
-        "por_que_agora": "Tribunal Regional Federal afastou punição a comprador sem vínculo com esquema fraudulento de importação.",
-        "noticia_ids": [
-          "10ad8061309eadac"
-        ],
-        "noticias": [
-          {
-            "id": "10ad8061309eadac",
-            "fonte": "Conjur",
-            "titulo": "Comprador de bem não responde por fraude na importação sem prova de vínculo",
-            "resumo": "A presunção legal de fraude na importação, por falta de comprovação dos recursos usados pela importadora, não basta para punir quem compra o bem no mercado interno. Sem prova de vínculo do adquirente com o esquema fraudulento, não cabe aplicar a pena de perdimento. Com base neste entendimento, a 13ª Turma do Tribunal Regional Federal […] O post Comprador de bem não responde por fraude na importaçã",
-            "link": "https://conjur.com.br/2026-dez-20/comprador-de-bem-nao-responde-por-fraude-na-importacao-sem-prova-de-vinculo/",
-            "data": "2026-12-20T11:55:55+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261220-143051-0c20": {
     "criado_em": "2026-12-20T14:30:51.999887-03:00",
     "pautas": [
@@ -1761,6 +1696,59 @@
             "resumo": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por",
             "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
             "data": "2026-12-26T14:55:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261226-143058-24c5": {
+    "criado_em": "2026-12-26T14:30:58.620377-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Cinto de segurança no banco de trás",
+        "angulo": "Explicar a responsabilidade jurídica e as consequências legais de não usar o cinto de segurança no banco traseiro de veículos.",
+        "por_que_agora": "Notícia sobre morte de idoso sem cinto no banco traseiro em capotamento na BR-163.",
+        "noticia_ids": [
+          "da970c900d36f956"
+        ],
+        "noticias": [
+          {
+            "id": "da970c900d36f956",
+            "fonte": "g1",
+            "titulo": "Idoso de 82 anos que estava sem cinto de segurança morre após caminhonete sair da pista e capotar na BR-163, no Paraná",
+            "resumo": "Acidente aconteceu no oeste do Paraná PRF Um idoso de 82 anos morreu e outras duas pessoas ficaram feridas após uma caminhonete sair da pista e capotar na BR-163, em Cascavel, no oeste do Paraná. O acidente aconteceu por volta das 17h20 de sexta-feira (25), dia de Natal. Segundo a Polícia Rodoviária Federal (PRF), o idoso estava no banco traseiro da caminhonete, sem cinto de segurança, e foi arrem",
+            "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/26/idoso-de-82-anos-morre-apos-caminhonete-sair-da-pista.ghtml",
+            "data": "2026-12-26T16:43:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Terceiros afetados por acordo penal",
+        "angulo": "Explicar como terceiros que não participaram do acordo de não persecução penal podem recorrer quando seus bens são atingidos.",
+        "por_que_agora": "Artigo jurídico recente sobre a legitimidade do uso do artigo 996 do CPC no âmbito criminal.",
+        "noticia_ids": [
+          "83022275bbc65ad0"
+        ],
+        "noticias": [
+          {
+            "id": "83022275bbc65ad0",
+            "fonte": "Conjur",
+            "titulo": "Legitimidade de terceiros no ANPP: o filtro do artigo 996 do CPC",
+            "resumo": "O acordo de não persecução penal é firmado pelo Ministério Público, pelo investigado e por seu defensor (artigo 28-A, § 3º, do CPP), mas seus efeitos nem sempre ficam entre eles. A cláusula de reparação dispõe do crédito da vítima, e a renúncia a bens pode recair sobre patrimônio de quem não participou da negociação. […] O post Legitimidade de terceiros no ANPP: o filtro do artigo 996 do CPC apare",
+            "link": "https://conjur.com.br/2026-dez-26/legitimidade-de-terceiros-no-anpp-o-filtro-do-artigo-996-do-cpc/",
+            "data": "2026-12-26T16:22:19+00:00"
           }
         ],
         "provedor": "gemini"
