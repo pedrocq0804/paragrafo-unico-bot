@@ -465,6 +465,10 @@ def _tratar_texto(msg: dict) -> None:
             telegram.enviar_texto("Fila vazia.")
             return
         linhas = []
+        pausa = _pausa_ativa()
+        if pausa:
+            linhas += [f"⏸ <b>Publicações pausadas até {pausa:%d/%m às %H:%M}</b> (proteção anti-spam do Instagram). "
+                       "Os horários abaixo já consideram a pausa.", ""]
         if agendados:
             linhas += ["📅 <b>Agendados</b>"]
             linhas += [f"{n}. {datetime.fromisoformat(p['publicar_em']):%d/%m às %H:%M}: "
@@ -689,7 +693,39 @@ def _pausa_ativa() -> datetime | None:
 def _pausar_publicacoes(horas: int, motivo: str) -> datetime:
     ate = agora() + timedelta(hours=horas)
     salvar_estado("pausa_publicacao", {"ate": ate.isoformat(), "motivo": motivo})
+    posts = _posts()
+    if _empurrar_fila(posts, ate):
+        _salvar_posts(posts)
     return ate
+
+
+def _empurrar_fila(posts: dict, a_partir_de: datetime) -> list[str]:
+    """Empurra a fila para depois de `a_partir_de`, mantendo a ordem: cada post vai para o primeiro
+    horário livre que não seja antes do seu horário original. Nenhum post é antecipado."""
+    fila = sorted(((pid, p) for pid, p in posts.items() if p.get("status") == "agendado" and p.get("publicar_em")),
+                  key=lambda x: x[1]["publicar_em"])
+    horarios = config()["rotina"]["horarios_publicacao"]
+    cursor = a_partir_de
+    movidos = []
+    for pid, p in fila:
+        original = datetime.fromisoformat(p["publicar_em"])
+        minimo = max(original, cursor)
+        novo = None
+        for dia in range(0, 400):
+            base = (minimo + timedelta(days=dia)).date()
+            for h in horarios:
+                hh, mm = (int(x) for x in h.split(":"))
+                t = datetime(base.year, base.month, base.day, hh, mm, tzinfo=fuso())
+                if t >= minimo:
+                    novo = t
+                    break
+            if novo:
+                break
+        if novo != original:
+            p["publicar_em"] = novo.isoformat()
+            movidos.append(pid)
+        cursor = novo + timedelta(minutes=1)
+    return movidos
 
 
 def _reencaixar_atrasados(posts: dict) -> list[str]:
