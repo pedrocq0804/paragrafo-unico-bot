@@ -1,61 +1,4 @@
 {
-  "L20261219-165905-8763": {
-    "criado_em": "2026-12-19T16:59:05.261055-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo da 2ª parcela do 13º salário",
-        "angulo": "Explicar o prazo e o que fazer se não for cumprido.",
-        "por_que_agora": "Prazo do calendário",
-        "noticias": [],
-        "fatos": [
-          "Lei 4.749/1965, art. 1º: a 2ª parcela do 13º deve ser paga até 20 de dezembro.",
-          "Na 2ª parcela incidem os descontos de INSS e IR sobre o valor total do 13º.",
-          "Neste ano, 20/12 cai num(a) domingo, então o pagamento deve ser antecipado para o dia útil anterior. [VERIFICAR a data exata antes de publicar]"
-        ]
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Plano de saúde coletivo e reajuste sem provas",
-        "angulo": "Explicar que a operadora de saúde não pode aplicar reajuste em plano coletivo sem apresentar provas claras da sinistralidade, ou seja, dos gastos reais com o grupo.",
-        "por_que_agora": "Decisão recente da Justiça anulou reajuste por falta de comprovação adequada dos custos pela operadora.",
-        "noticia_ids": [
-          "c3ab2a6cb842c9bb"
-        ],
-        "noticias": [
-          {
-            "id": "c3ab2a6cb842c9bb",
-            "fonte": "Conjur",
-            "titulo": "Falta de prova de sinistralidade anula reajuste de plano de saúde coletivo",
-            "resumo": "Se uma operadora de um plano de saúde não apresenta, em juízo, documentação idônea e suficiente para validar a sinistralidade e os reajustes de um plano coletivo por adesão, consideram-se abusivas e nulas as atualizações das mensalidades. Por esses fundamentos, a juíza Dayse Lemos de Oliveira, da 3ª Vara Judicial da Comarca de Vinhedo (SP), […] O post Falta de prova de sinistralidade anula reajust",
-            "link": "https://conjur.com.br/2026-dez-19/falta-de-comprovacao-de-custos-anula-reajuste-mas-nao-atrai-indice-da-ans/",
-            "data": "2026-12-19T19:31:35+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Bloqueio de loja em aplicativo de entrega por multa",
-        "angulo": "Esclarecer se uma plataforma de delivery pode banir ou bloquear um restaurante parceiro unilateralmente quando há uma discussão sobre multa contratual.",
-        "por_que_agora": "Decisão judicial recente proibiu bloqueio de restaurante em aplicativo enquanto houver dúvida sobre o valor cobrado.",
-        "noticia_ids": [
-          "683027f050749d27"
-        ],
-        "noticias": [
-          {
-            "id": "683027f050749d27",
-            "fonte": "Conjur",
-            "titulo": "Dúvida sobre multa contratual não autoriza plataforma a bloquear loja parceira",
-            "resumo": "Diante de divergência significativa sobre valor de multa contratual, um aplicativo de entregas não pode excluir o cadastro de um restaurante de sua plataforma de forma unilateral, sob o risco de prejuízo irreparável à loja. Com este entendimento, a juíza Tathiana Yumi Arai Junkes, da 16ª Vara Cível do Foro Central de Curitiba, deferiu parcialmente […] O post Dúvida sobre multa contratual não autor",
-            "link": "https://conjur.com.br/2026-dez-19/duvida-sobre-multa-contratual-nao-autoriza-plataforma-a-loquear-loja-parceira/",
-            "data": "2026-12-19T18:55:24+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261220-063101-35bd": {
     "criado_em": "2026-12-20T06:31:01.587474-03:00",
     "pautas": [
@@ -1752,6 +1695,71 @@
             "resumo": "O contribuinte que teve tuberculose ativa e obteve a cura deve voltar a pagar Imposto de Renda sobre sua aposentadoria ou pensão? A controvérsia subsiste mesmo após a Súmula 627 do Superior Tribunal de Justiça (STJ): o adjetivo “ativa” identifica a enfermidade que habilita à isenção ou estabelece uma condição de permanência da doença para […] O post Curado da tuberculose, tributado de novo? O que ",
             "link": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
             "data": "2026-12-25T20:35:23+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261226-063057-4b9a": {
+    "criado_em": "2026-12-26T06:30:57.853471-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Troca de presentes de Natal",
+        "angulo": "Explicar o que diz o Código de Defesa do Consumidor sobre a troca de presentes em lojas físicas quando o produto não tem defeito, esclarecendo que a troca por cor, tamanho ou gosto não é obrigatória por lei, mas depende da política de cada estabelecimento.",
+        "por_que_agora": "Muitas pessoas ganharam presentes nas festas de fim de ano e buscam as lojas para realizar trocas nesta época.",
+        "noticia_ids": [
+          "0ae150484cc5b392"
+        ],
+        "noticias": [
+          {
+            "id": "0ae150484cc5b392",
+            "fonte": "g1 Economia",
+            "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
+            "resumo": "Cartão-presente ou cesta? Entenda por que o presente físico vence na memória afetiva Crédito: Divulgação Quem ganhou um presente de Natal e não gostou da cor, do modelo ou do tamanho nem sempre tem direito de trocar o produto. 🎁 Pelo Código de Defesa do Consumidor (CDC), as lojas físicas não são obrigadas a aceitar trocas por preferência pessoal, quando o item não apresenta defeito. Nesses casos, ",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+            "data": "2026-12-26T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Adiantamento da reforma tributária",
+        "angulo": "Explicar a decisão do governo de conceder um prazo adicional de 60 dias para as empresas se adaptarem às novas regras, detalhando como funcionam prazos de transição em normas fiscais.",
+        "por_que_agora": "O Ministério da Fazenda comentou recentemente sobre o adiamento e a preparação das empresas para a mudança.",
+        "noticia_ids": [
+          "9d3aef6cfb50fea1"
+        ],
+        "noticias": [
+          {
+            "id": "9d3aef6cfb50fea1",
+            "fonte": "Folha Mercado",
+            "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+            "resumo": "O secretário-executivo do Ministério da Fazenda , Rogério Ceron, disse que a Receita Federal estava pronta para iniciar a implementação da reforma tributária em janeiro, mas o governo Lula decidiu conceder mais 60 dias de prazo para as empresas concluírem sua adaptação como um \"gesto\" aos setores econômicos e para evitar ruídos operacionais na transição. Leia mais (12/25/2026 - 23h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
+            "data": "2026-12-26T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Falta de água e serviços essenciais",
+        "angulo": "Esclarecer quais são os direitos do consumidor quando há interrupção no fornecimento de serviços essenciais como água e luz, incluindo o direito a descontos na fatura e pedidos urgentes de regularização na Justiça.",
+        "por_que_agora": "Decisão judicial recente determinou prazo para normalização do abastecimento de água em cidade do interior paulista após falhas na prestação do serviço.",
+        "noticia_ids": [
+          "a7e08614b5fe50bf"
+        ],
+        "noticias": [
+          {
+            "id": "a7e08614b5fe50bf",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP)",
+            "resumo": "O juiz Fábio Fernandes Lima atendeu a um pedido do município de Botucatu , no interior de São Paulo , e determinou nesta sexta-feira (25), em regime de plantão, que a Sabesp (Companhia de Saneamento Básico do Estado de São Paulo ) normalize o abastecimento de água na cidade em até 12 horas. Leia mais (12/25/2026 - 20h38)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
+            "data": "2026-12-25T23:38:00+00:00"
           }
         ],
         "provedor": "gemini"
