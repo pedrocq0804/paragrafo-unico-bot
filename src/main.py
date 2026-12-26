@@ -679,10 +679,50 @@ def cmd_escutar() -> None:
         _sincronizar_git()
 
 
+def _pausa_ativa() -> datetime | None:
+    ate = ler_estado("pausa_publicacao", {}).get("ate")
+    if ate and datetime.fromisoformat(ate) > agora():
+        return datetime.fromisoformat(ate)
+    return None
+
+
+def _pausar_publicacoes(horas: int, motivo: str) -> datetime:
+    ate = agora() + timedelta(hours=horas)
+    salvar_estado("pausa_publicacao", {"ate": ate.isoformat(), "motivo": motivo})
+    return ate
+
+
+def _reencaixar_atrasados(posts: dict) -> list[str]:
+    """Posts que ficaram para trás (pausa, robô parado) vão para os próximos horários livres,
+    em vez de saírem todos de uma vez, o que o Instagram trata como spam."""
+    limite = agora() - timedelta(hours=1)
+    atrasados = sorted((pid for pid, p in posts.items() if p.get("status") == "agendado" and p.get("publicar_em")
+                        and datetime.fromisoformat(p["publicar_em"]) < limite),
+                       key=lambda k: posts[k]["publicar_em"])
+    if not atrasados:
+        return []
+    ocupados = {datetime.fromisoformat(p["publicar_em"]) for k, p in posts.items()
+                if p.get("status") == "agendado" and p.get("publicar_em") and k not in atrasados}
+    for pid in atrasados:
+        novo = _proximo_horario(ocupados)
+        ocupados.add(novo)
+        posts[pid]["publicar_em"] = novo.isoformat()
+    return atrasados
+
+
 def cmd_publicar() -> None:
     posts = _posts()
-    devidos = [(pid, p) for pid, p in posts.items()
-               if p["status"] == "agendado" and datetime.fromisoformat(p["publicar_em"]) <= agora()]
+    pausa = _pausa_ativa()
+    if pausa:
+        log(f"Publicações pausadas até {pausa:%d/%m %H:%M}.")
+        return
+    mudados = _reencaixar_atrasados(posts)
+    if mudados and telegram.configurado():
+        telegram.enviar_texto(f"🗓 {len(mudados)} post(s) atrasado(s) foram para os próximos horários livres, "
+                              "para não saírem todos de uma vez. Veja na /fila.")
+    devidos = sorted(((pid, p) for pid, p in posts.items()
+                      if p["status"] == "agendado" and datetime.fromisoformat(p["publicar_em"]) <= agora()),
+                     key=lambda x: x[1]["publicar_em"])[:1]  # no máximo um post por rodada
     for pid, p in devidos:
         try:
             if not instagram.configurado():
@@ -691,9 +731,20 @@ def cmd_publicar() -> None:
                     telegram.enviar_texto("📌 Instagram ainda não conectado: o post está pronto para você publicar "
                                           "manualmente (as imagens estão na prévia acima).")
                 continue
+            if p.get("tentativas") or p.get("erro") or p.get("conferir_antes"):
+                ja = instagram.procurar_publicado(p["legenda"])
+                if ja:
+                    p.update(status="publicado", ig_id=ja["id"], link=ja.get("permalink"),
+                             publicado_em=agora().isoformat(), tentativas=0)
+                    p.pop("erro", None)
+                    p.pop("conferir_antes", None)
+                    if telegram.configurado():
+                        telegram.enviar_texto(f"✅ Este post já estava no ar, não publiquei de novo: {ja.get('permalink', '')}")
+                    continue
             urls = [_url_publica(RAIZ / caminho) for caminho in p["imagens"]]
             res = instagram.publicar_carrossel(urls, p["legenda"])
             p.update(status="publicado", ig_id=res["id"], link=res.get("permalink"), publicado_em=agora().isoformat())
+            p.pop("conferir_antes", None)
             if telegram.configurado():
                 telegram.enviar_texto(f"🚀 Publicado! {res.get('permalink', '')}")
             if p.get("story") and config()["rotina"].get("story_apos_post", False):
@@ -727,6 +778,23 @@ def _registrar_falha(pid: str, p: dict, e: Exception) -> None:
     p["erro"] = str(e)[:500]
     p["tentativas"] = p.get("tentativas", 0) + 1
     titulo = html.escape(p.get("pauta", {}).get("titulo", ""))
+    # O Instagram às vezes publica e mesmo assim responde com erro: confere antes de qualquer coisa.
+    if getattr(e, "apos_publicar", False):
+        time.sleep(15)
+        ja = instagram.procurar_publicado(p.get("legenda", ""))
+        if ja:
+            p.update(status="publicado", ig_id=ja["id"], link=ja.get("permalink"), publicado_em=agora().isoformat())
+            p.pop("erro", None)
+            if getattr(e, "bloqueio_antispam", False):
+                ate = _pausar_publicacoes(24, "bloqueio anti-spam do Instagram")
+                extra = f"\n\n⏸ O Instagram reclamou de excesso de atividade: pausei as publicações até {ate:%d/%m às %H:%M}."
+            else:
+                extra = ""
+            if telegram.configurado():
+                telegram.enviar_texto(f"✅ Publicado: <b>{titulo}</b> {ja.get('permalink', '')}{extra}")
+            return
+    if getattr(e, "bloqueio_antispam", False):
+        _pausar_publicacoes(24, "bloqueio anti-spam do Instagram")
     if getattr(e, "passageiro", False) and p["tentativas"] < MAX_TENTATIVAS_AUTOMATICAS:
         p["publicar_em"] = (agora() + timedelta(minutes=10 * p["tentativas"])).isoformat()
         log(f"Erro passageiro; nova tentativa automática às {datetime.fromisoformat(p['publicar_em']):%H:%M}.")
@@ -748,9 +816,15 @@ def _com_erro() -> list[tuple[str, dict]]:
 
 def _retomar(pid: str, post: dict, agora_mesmo: bool) -> str:
     quando = agora() if agora_mesmo else _proximo_horario()
-    post.update(status="agendado", publicar_em=quando.isoformat(), tentativas=0)
+    pausa = _pausa_ativa()
+    if pausa and quando < pausa:
+        quando = max(quando, pausa)
+    post.update(status="agendado", publicar_em=quando.isoformat(), tentativas=0, conferir_antes=True)
     post.pop("erro", None)
     titulo = html.escape(post.get("pauta", {}).get("titulo", ""))
+    if pausa:
+        return (f"⏸ As publicações estão pausadas até {pausa:%d/%m às %H:%M} (bloqueio anti-spam do Instagram). "
+                f"<b>{titulo}</b> vai ao ar no primeiro horário depois disso.")
     if agora_mesmo:
         return f"🔁 Tentando publicar de novo: <b>{titulo}</b>. Em alguns minutos te aviso."
     return f"⏰ Reagendado: <b>{titulo}</b> vai ao ar em {quando:%d/%m às %H:%M}."
@@ -766,7 +840,7 @@ def cmd_metricas() -> None:
     linhas = []
     falhas = 0
     for pid, p in posts.items():
-        if p["status"] != "publicado" or datetime.fromisoformat(p["publicado_em"]) < limite:
+        if p["status"] != "publicado" or not p.get("ig_id") or datetime.fromisoformat(p["publicado_em"]) < limite:
             continue
         m = instagram.metricas(p["ig_id"])
         if not m:

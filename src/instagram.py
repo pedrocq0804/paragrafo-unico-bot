@@ -38,7 +38,9 @@ class ErroInstagram(RuntimeError):
         self.erro = erro if isinstance(erro, dict) else {"message": str(erro)}
         self.codigo = self.erro.get("code")
         self.subcodigo = self.erro.get("error_subcode")
-        self.passageiro = bool(self.erro.get("is_transient")) or self.codigo in (1, 2, 4, 17, 32, 341, 613) \
+        self.bloqueio_antispam = self.subcodigo in (2207051, 2207050) or "Restringimos" in str(self.erro.get("error_user_msg", ""))
+        self.apos_publicar = False  # True quando o erro veio depois de pedir a publicação (resultado incerto)
+        self.passageiro = (not self.bloqueio_antispam) and (bool(self.erro.get("is_transient")) or self.codigo in (1, 2, 17, 32, 341, 613)) \
             or self.subcodigo in (2207001, 2207003, 2207020, 2207032)
         super().__init__(f"Instagram {caminho}: {self.erro}")
 
@@ -50,7 +52,11 @@ _DICAS = [
      "testadora (ou convite não aceito), app ou portfólio empresarial com restrição, ou conta nova demais. "
      "Veja os alertas no painel do app em developers.facebook.com."),
     (lambda e: e.codigo == 190, "O token de acesso expirou ou foi invalidado. Gere um novo e atualize o Secret IG_ACCESS_TOKEN."),
-    (lambda e: e.codigo in (10, 200) or e.subcodigo == 2207051,
+    (lambda e: e.bloqueio_antispam,
+     "O Instagram bloqueou temporariamente as publicações automáticas desta conta (proteção anti-spam, "
+     "comum em contas novas com muita atividade). Pausei as publicações por 24 horas. Não tente publicar "
+     "de novo antes disso, senão o bloqueio pode aumentar."),
+    (lambda e: e.codigo in (10, 200),
      "Falta permissão no token (instagram_business_content_publish ou equivalente). Gere o token de novo marcando as permissões."),
     (lambda e: e.subcodigo == 2207052 or e.codigo == 9004,
      "O Instagram não conseguiu baixar as imagens. Confira se o repositório do GitHub continua público."),
@@ -106,10 +112,41 @@ def publicar_carrossel(urls: list[str], legenda: str) -> dict:
         _esperar_pronto(f)
     carrossel = _req("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda)
     _esperar_pronto(carrossel["id"])
-    pub = _req("POST", f"{uid}/media_publish", creation_id=carrossel["id"])
-    info = _req("GET", pub["id"], fields="permalink,timestamp")
+    # A partir daqui o Instagram pode publicar mesmo respondendo com erro: nunca repetir automaticamente.
+    try:
+        pub = _req("POST", f"{uid}/media_publish", creation_id=carrossel["id"])
+    except ErroInstagram as e:
+        e.apos_publicar = True
+        e.passageiro = False
+        raise
+    try:
+        info = _req("GET", pub["id"], fields="permalink,timestamp")
+    except Exception:  # noqa: BLE001  publicou; só não conseguiu ler o link
+        info = {}
     log(f"Instagram: publicado {info.get('permalink')}")
     return {"id": pub["id"], "permalink": info.get("permalink")}
+
+
+def _normalizar(texto: str) -> str:
+    return " ".join((texto or "").split())[:120].lower()
+
+
+def procurar_publicado(legenda: str, desde_iso: str | None = None) -> dict | None:
+    """Procura no perfil um post com a mesma legenda (para não publicar duas vezes).
+    Devolve {"id", "permalink"} do mais antigo encontrado, ou None. Erros viram None."""
+    alvo = _normalizar(legenda)
+    if not alvo:
+        return None
+    try:
+        dados = _req("GET", f"{env('IG_USER_ID')}/media", fields="id,caption,permalink,timestamp", limit=25)
+    except Exception as e:  # noqa: BLE001
+        log(f"Instagram: não consegui conferir os posts publicados ({e})")
+        return None
+    achados = [m for m in dados.get("data", []) if _normalizar(m.get("caption", "")) == alvo]
+    if not achados:
+        return None
+    m = sorted(achados, key=lambda x: x.get("timestamp", ""))[0]
+    return {"id": m["id"], "permalink": m.get("permalink"), "copias": len(achados)}
 
 
 def publicar_story(url: str) -> dict:
