@@ -3109,7 +3109,7 @@
     "aprovado_em": "2026-12-26T13:24:50.556129-03:00"
   },
   "P20261227-162052-7ad0": {
-    "status": "aguardando_aprovacao",
+    "status": "agendado",
     "criado_em": "2026-12-27T16:21:15.687380-03:00",
     "lote": "L20261227-143102-aa41",
     "indice": 2,
@@ -3127,6 +3127,7 @@
       "publicacoes/P20261227-162052-7ad0/slide05.png"
     ],
     "story": "publicacoes/P20261227-162052-7ad0/story.png",
-    "msg_id": 1540
+    "msg_id": 1540,
+    "publicar_em": "2026-12-27T16:22:02.986289-03:00"
   }
 }
