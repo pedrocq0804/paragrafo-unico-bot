@@ -1,0 +1,62 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Removidos os números de processos (Tema 656 e HC 625.274) por falta de confirmação na apuração, mantendo a menção genérica aos tribunais conforme a regra 8.",
+    "Slide 7: Adicionados os itens faltantes do roteiro original (perguntar o motivo, anotar identificação do agente, possibilidade de filmar sem atrapalhar e os órgãos de controle) para garantir passos práticos completos.",
+    "Legenda: Incluída a pergunta final exigida no roteiro ('Segurança ou exagero? O que você acha?')."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "",
+      "titulo": "Podem te revistar para entrar na praia?",
+      "destaque": "revistar",
+      "subtitulo": "A resposta não é um simples sim ou não."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que está acontecendo",
+      "corpo": "Desde 13 de dezembro de 2026, a Operação Tolerância Zero instala grades e faz revistas nos acessos às praias do Rio nos fins de semana, das 7h às 21h. A fiscalização também ocorre em ônibus e deve durar 60 dias."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O argumento a favor",
+      "corpo": "A Prefeitura afirma que a medida reduz roubos e furtos e trata a praia como grande evento. O Supremo Tribunal Federal reconheceu que guardas municipais podem fazer policiamento ostensivo, e o Superior Tribunal de Justiça já admitiu inspeção de segurança em bagagens de ônibus."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite da lei",
+      "corpo": "Inspeção geral de segurança é uma coisa. Busca pessoal é outra: sem mandado judicial, a lei exige fundada suspeita baseada em fatos concretos, conforme o artigo 244 do Código de Processo Penal. Critérios subjetivos não bastam."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O ponto polêmico",
+      "corpo": "Em inspeção de segurança, quem recusa pode ter o acesso negado. Contudo, a Lei 7.661 de 1988 garante acesso livre e franco às praias. A discussão gira em torno de saber se a praia pode ser tratada como um show ou aeroporto."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E os adolescentes?",
+      "corpo": "Acordo firmado no Supremo Tribunal Federal em 2024 impede que adolescentes sejam apreendidos ou levados à delegacia sem flagrante ou ordem judicial. O Ministério Público cobra critérios objetivos da Prefeitura."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Mantenha a calma e não resista fisicamente",
+        "Pergunte o motivo, anote local, horário e dados do agente",
+        "Você pode filmar sem atrapalhar e procurar a Defensoria Pública em caso de abuso"
+      ],
+      "cta": "Segurança ou exagero? O que você acha?"
+    }
+  ],
+  "legenda": "A discussão sobre a Operação Tolerância Zero nas praias do Rio mexe com os limites entre segurança pública e o direito de ir e vir. De um lado, a Prefeitura aposta em inspeções e barreiras para coibir crimes. Do outro, juristas e órgãos de controle questionam se a abordagem atinge a legalidade da busca pessoal e a garantia de acesso livre à praia. É preciso distinguir a inspeção geral de segurança da revista pessoal, que exige fundada suspeita conforme o Código de Processo Penal. Segurança ou exagero? O que você acha? Informações atualizadas até 27/12/2026. Conteúdo informativo, não substitui a orientação de um advogado.\n\n#DireitosConstitucionais #SegurançaPública",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o número exato do Tema 656 do STF e do HC 625.274 do STJ citados na pauta original para uso futuro."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

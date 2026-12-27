@@ -3157,7 +3157,7 @@
     "aprovado_em": "2026-12-27T16:50:37.103620-03:00"
   },
   "P20261227-165115-bdd3": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-27T16:51:45.324797-03:00",
     "lote": "L20261227-165107-cb02",
     "indice": 0,
@@ -3176,6 +3176,29 @@
     ],
     "story": "publicacoes/P20261227-165115-bdd3/story.png",
     "msg_id": 1564,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261227-165208-6213": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T16:52:10.074072-03:00",
+    "lote": "L20261227-165107-cb02",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Revista para entrar na praia: a Prefeitura do Rio pode fazer isso? Entenda os limites da Operação Tolerância Zero"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A discussão sobre a Operação Tolerância Zero nas praias do Rio mexe com os limites entre segurança pública e o direito de ir e vir. De um lado, a Prefeitura aposta em inspeções e barreiras para coibir crimes. Do outro, juristas e órgãos de controle questionam se a abordagem atinge a legalidade da busca pessoal e a garantia de acesso livre à praia. É preciso distinguir a inspeção geral de segurança da revista pessoal, que exige fundada suspeita conforme o Código de Processo Penal. Segurança ou exagero? O que você acha? Informações atualizadas até 27/12/2026. Conteúdo informativo, não substitui a orientação de um advogado.\n\n#DireitosConstitucionais #SegurançaPública",
+    "imagens": [
+      "publicacoes/P20261227-165208-6213/slide01.png",
+      "publicacoes/P20261227-165208-6213/slide02.png",
+      "publicacoes/P20261227-165208-6213/slide03.png",
+      "publicacoes/P20261227-165208-6213/slide04.png",
+      "publicacoes/P20261227-165208-6213/slide05.png",
+      "publicacoes/P20261227-165208-6213/slide06.png",
+      "publicacoes/P20261227-165208-6213/slide07.png"
+    ],
+    "story": "publicacoes/P20261227-165208-6213/story.png",
+    "msg_id": 1576
   }
 }
