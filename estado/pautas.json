@@ -1,78 +1,4 @@
 {
-  "L20261221-063101-d47a": {
-    "criado_em": "2026-12-21T06:31:01.518884-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Fim da escala 6x1 e os vales",
-        "angulo": "Explicar se a mudança para a escala 5x2 pode reduzir o valor pago em vale-alimentação, vale-refeição e vale-transporte do trabalhador.",
-        "por_que_agora": "O debate sobre o fim da escala 6x1 e seus reflexos nos benefícios ganhou novos desdobramentos com declarações do presidente do TST.",
-        "noticia_ids": [
-          "ae77e444662328c4",
-          "5b8833704fe58948"
-        ],
-        "noticias": [
-          {
-            "id": "ae77e444662328c4",
-            "fonte": "Folha Mercado",
-            "titulo": "Presidente do TST diz que escala 5x2 dispensa nova lei",
-            "resumo": "O presidente do TST (Tribunal Superior do Trabalho), Luiz Philippe Vieira de Mello Filho, não vê necessidade de uma nova lei para regulamentar a adoção da escala 5x2 e evitar disputas na Justiça. Para o ministro, as normas editadas até agora dão condições para a implementação da mudança e questões específicas podem ser resolvidas por meio da negociação sindical. Leia mais (12/21/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-tst-diz-que-escala-5x2-dispensa-nova-lei.shtml",
-            "data": "2026-12-21T07:00:00+00:00"
-          },
-          {
-            "id": "5b8833704fe58948",
-            "fonte": "Folha Mercado",
-            "titulo": "Entenda como fica o pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
-            "resumo": "O pagamento de benefícios aos trabalhadores pode sofrer o reflexo do fim da escala 6x1 . Com a adoção da 5x2, na qual se trabalham cinco dias com dois de folga, os profissionais terão menos dias úteis nas empresas, e poderá haver redução no valor de vales alimentação , refeição e transporte . Leia mais (12/21/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-de-vr-va-e-vale-transporte-com-o-fim-da-escala-6x1.shtml",
-            "data": "2026-12-21T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Problemas com o 13º salário",
-        "angulo": "Esclarecer quais são os passos e direitos do trabalhador caso o pagamento da segunda parcela do décimo terceiro não tenha caído na conta ou venha com valor incorreto.",
-        "por_que_agora": "O prazo final para as empresas pagarem a segunda parcela do benefício encerrou recentemente.",
-        "noticia_ids": [
-          "9afd6c3e758d5422"
-        ],
-        "noticias": [
-          {
-            "id": "9afd6c3e758d5422",
-            "fonte": "g1 Economia",
-            "titulo": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
-            "resumo": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? O prazo para as empresas pagarem a segunda parcela do 13º salário terminou nesta sexta-feira (18), mas muitos trabalhadores ainda têm dúvidas sobre o benefício. O que fazer se o dinheiro não caiu na conta? E se o valor recebido for menor do que o esperado? ➡️ O 13º salário é um direito dos trabalhadores contratados pelo regime da Consolid",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
-            "data": "2026-12-21T06:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Taxa THC2 em portos",
-        "angulo": "Explicar o debate jurídico no Superior Tribunal de Justiça sobre a legalidade da cobrança da taxa de separação de contêineres por operadores portuários.",
-        "por_que_agora": "A divergência de entendimentos na 2ª Turma do STJ sobre a tarifa foi destaque nos portais jurídicos.",
-        "noticia_ids": [
-          "dce93055ed15f6af"
-        ],
-        "noticias": [
-          {
-            "id": "dce93055ed15f6af",
-            "fonte": "Conjur",
-            "titulo": "STJ diverge sobre legalidade de taxa de separação de contêineres",
-            "resumo": "A cobrança da tarifa Terminal Handling Charge 2 (THC2) pelos operadores portuários não tem previsão em lei e é anticoncorrencial, ilicitude que a regulação Agência Nacional de Transportes Aquaviários (Antaq) não pode superar. Este foi o entendimento da ministra Maria Thereza de Assis Moura ao abrir divergência no julgamento da 2ª Turma do Superior Tribunal […] O post STJ diverge sobre legalidade d",
-            "link": "https://conjur.com.br/2026-dez-20/stj-diverge-sobre-legalidade-de-taxa-de-separacao-de-conteineres/",
-            "data": "2026-12-20T20:56:47+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261221-143052-45ba": {
     "criado_em": "2026-12-21T14:30:52.878889-03:00",
     "pautas": [
@@ -1757,6 +1683,71 @@
             "resumo": "Conheça as praias de Balneário Camboriú A proibição de caixas de som, churrasqueiras, animais domésticos e até bicicletas na faixa de areia está entre as regras que moradores e turistas devem respeitar ao frequentar as praias de Balneário Camboriú (SC) nesta temporada de verão. 🏖️🌿🏄 Conhecida por arranha-céus imponentes e por ser um dos principais destinos do litoral de Santa Catarina, a cidade ta",
             "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/vai-praia-balneario-camboriu-conheca-sete-destinos.ghtml",
             "data": "2026-12-27T07:00:01+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261227-133016-3b7a": {
+    "criado_em": "2026-12-27T13:30:16.875833-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Aviso sobre blitz policial é crime?",
+        "angulo": "Explicar que avisar motoristas sobre a localização de fiscalizações de trânsito não é considerado crime, pois a conduta não se enquadra em nenhuma previsão legal específica de crime contra o serviço de utilidade pública.",
+        "por_que_agora": "Decisão recente da Justiça absolveu um motorista acusado de divulgar blitz em grupo de WhatsApp.",
+        "noticia_ids": [
+          "d2b0d2eb7b4ff92e"
+        ],
+        "noticias": [
+          {
+            "id": "d2b0d2eb7b4ff92e",
+            "fonte": "Conjur",
+            "titulo": "Aviso sobre blitz não configura crime contra serviço de utilidade pública, diz juiz",
+            "resumo": "O ato de alertar terceiros sobre a ocorrência de blitz policial, embora prejudicial à fiscalização estatal, é penalmente atípico, não havendo previsão legal específica que o criminalize. Com base nesse entendimento, o juiz Stefano Renato Raymundo, da 3ª Vara Criminal de Uberaba (MG), absolveu um acusado de divulgar, em grupo de WhatsApp, a localização de […] O post Aviso sobre blitz não configura ",
+            "link": "https://conjur.com.br/2026-dez-27/avisar-sobre-blitz-nao-configura-atentar-contra-servico-de-utilidade-publica/",
+            "data": "2026-12-27T11:23:23+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Direito a acompanhante em exames médicos",
+        "angulo": "Explicar como funciona a garantia legal do direito de ter um acompanhante durante atendimentos, procedimentos e exames de saúde para pessoas com deficiência.",
+        "por_que_agora": "O Plenário do Senado pautou em regime de urgência projeto que altera o Estatuto da Pessoa com Deficiência para reforçar esse direito.",
+        "noticia_ids": [
+          "f3f50e55db1f5021"
+        ],
+        "noticias": [
+          {
+            "id": "f3f50e55db1f5021",
+            "fonte": "Agência Senado",
+            "titulo": "Áudio: Direito a acompanhante para pessoas com deficiência em exames vai ao Plenário",
+            "resumo": "O Plenário do Senado deve votar em regime de urgência o projeto que muda o Estatuto da Pessoa com Deficiência para garantir o direito a acompanhante à pessoa com deficiência em atendimentos, procedimentos e exames médicos. A relatora do PL 2.383/2023 na Comissão de Assuntos Sociais (CAS), senadora Mara Gabrilli (PSD-SP), citou pesquisas que apontam dificuldades de comunicação entre profissionais d",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/direito-a-acompanhante-para-pessoas-com-deficiencia-em-exames-vai-ao-plenario",
+            "data": "2026-12-27T10:44:47+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Reagrupamento familiar de solicitantes de refúgio",
+        "angulo": "Esclarecer que o direito à reunião familiar garante o processamento de autorização de residência no Brasil para familiares de solicitantes de refúgio, mesmo sem a apresentação de certidão de antecedentes criminais.",
+        "por_que_agora": "O Superior Tribunal de Justiça firmou entendimento sobre a dispensabilidade desse documento específico para o reagrupamento familiar.",
+        "noticia_ids": [
+          "737cbcad48b89fcc"
+        ],
+        "noticias": [
+          {
+            "id": "737cbcad48b89fcc",
+            "fonte": "Conjur",
+            "titulo": "Reagrupamento familiar dispensa antecedentes de solicitante de refúgio",
+            "resumo": "O direito à reunião familiar garante ao solicitante de refúgio o processamento do pedido de autorização de residência no Brasil, mesmo sem a apresentação de certidão de antecedentes criminais. A conclusão é da 1ª Turma do Superior Tribunal de Justiça, no julgamento do caso de um casal de estrangeiros que vive no Brasil e busca […] O post Reagrupamento familiar dispensa antecedentes de solicitante ",
+            "link": "https://conjur.com.br/2026-dez-27/reuniao-familiar-permite-dispensa-da-certidao-de-antecedentes-por-refugio/",
+            "data": "2026-12-27T12:49:16+00:00"
           }
         ],
         "provedor": "gemini"
