@@ -1,0 +1,47 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Provas no processo",
+      "titulo": "Print de WhatsApp serve como prova?",
+      "destaque": "prova",
+      "subtitulo": "A Justiça exige cuidados com conversas de aplicativo para evitar riscos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O perigo do print simples",
+      "corpo": "Uma simples imagem de tela pode ser contestada pela outra parte. Sem os devidos registros de autenticidade, o print pode perder o valor probatório e não comprovar o fato no processo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A visão da jurisprudência",
+      "corpo": "Segundo análises recentes sobre o tema, guardar apenas o print não garante a preservação da prova digital, pois a integridade do conteúdo pode ser facilmente questionada judicialmente."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer na prática",
+      "itens": [
+        "Busque orientar-se sobre registros autênticos de conversas.",
+        "Considere métodos que garantam a integridade digital.",
+        "Salve este post para consultar depois."
+      ],
+      "cta": "Compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Muita gente confia apenas em um print de conversa para comprovar um acordo ou uma situação na Justiça. Mas a realidade é que imagens de tela podem ser contestadas pela parte contrária se não houver registros adequados de autenticidade. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #Provas",
+  "fontes": [
+    "https://conjur.com.br/2026-dez-27/guardar-o-print-nao-e-guardar-a-prova-o-que-o-stj-passou-a-exigir-das-conversas-de-whatsapp/"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número do processo, a turma julgadora e a data exata do acórdão do STJ mencionado na reportagem da Conjur para citação precisa da decisão."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Legenda: removido um emoji para respeitar o limite máximo de 2 emojis na legenda (regra 7)."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

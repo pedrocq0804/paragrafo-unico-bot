@@ -3271,5 +3271,25 @@
     "msg_id": 1609,
     "publicar_em": "2027-01-07T11:30:00-03:00",
     "aprovado_em": "2026-12-27T16:57:35.101507-03:00"
+  },
+  "P20261227-181930-3a9d": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T18:19:55.564134-03:00",
+    "lote": "L20261227-180917-3acc",
+    "indice": 1,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Print de WhatsApp serve como prova na Justiça?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Muita gente confia apenas em um print de conversa para comprovar um acordo ou uma situação na Justiça. Mas a realidade é que imagens de tela podem ser contestadas pela parte contrária se não houver registros adequados de autenticidade. Conteúdo informativo. Não substitui consulta a um advogado. #DireitoDigital #Provas",
+    "imagens": [
+      "publicacoes/P20261227-181930-3a9d/slide01.png",
+      "publicacoes/P20261227-181930-3a9d/slide02.png",
+      "publicacoes/P20261227-181930-3a9d/slide03.png",
+      "publicacoes/P20261227-181930-3a9d/slide04.png"
+    ],
+    "story": "publicacoes/P20261227-181930-3a9d/story.png",
+    "msg_id": 1618
   }
 }
