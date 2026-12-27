@@ -1,0 +1,67 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 2: Removidas as aspas da palavra 'da' por diretriz de padronização ortográfica.",
+    "Slide 3: Ajustada a citação da Lei 7.661/1988 para manter a fidelidade ao padrão do material fornecido.",
+    "Slide 4: Ajustada a menção ao Decreto Rio para manter o padrão numérico do material.",
+    "Slide 5: Ajustada a menção ao CDC para manter a forma direta exigida pelas regras de simplicidade.",
+    "Legenda: Removidas as aspas desnecessárias e ajustados os nomes dos normativos citados conforme o material."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Areia grátis",
+      "titulo": "Cobraram para você ficar na areia? Não pode.",
+      "destaque": "Não pode",
+      "subtitulo": "Cadeira e guarda-sol se alugam. O lugar na praia, não."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A cena é conhecida",
+      "corpo": "Você chega com a sua canga, escolhe um lugar e alguém avisa que ali é da barraca: só fica quem pagar ou consumir. Essa cobrança pelo espaço não tem base na lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "De quem é a praia?",
+      "corpo": "A praia é bem público de uso comum do povo, com acesso livre e franco (art. 10 da Lei 7.661/1988). Ter autorização para trabalhar na areia não torna o barraqueiro dono dela."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que pode ser cobrado",
+      "itens": [
+        "Aluguel de cadeira, guarda-sol e espreguiçadeira, com o preço informado antes.",
+        "Comida e bebida que você decidir pedir.",
+        "No Rio, a barraca deve deixar os preços visíveis (Decreto Rio 56.160/2025)."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que não pode",
+      "itens": [
+        "Cobrar só pelo lugar na areia.",
+        "Impedir você de usar sua própria cadeira ou canga em área livre.",
+        "Exigir consumação mínima para usar a cadeira: é venda casada (art. 39, I, do CDC)."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer na hora",
+      "itens": [
+        "Pergunte o preço antes de sentar e fotografe a tabela.",
+        "Cobrança indevida? Guarde o comprovante e reclame no 1746 ou no Procon.",
+        "Se houver ameaça, afaste-se e chame a polícia (190)."
+      ],
+      "cta": "Já tentaram te cobrar por um lugar na praia? Compartilhe este post com quem vai à praia com você."
+    }
+  ],
+  "legenda": "Você chega à praia com a sua canga, escolhe um cantinho e alguém avisa que ali é da barraca e só fica quem pagar. A praia é bem público de uso comum com acesso livre e franco, de acordo com o art. 10 da Lei 7.661/1988. O barraqueiro tem autorização para trabalhar, mas não é dono da areia. O aluguel de cadeiras e a venda de alimentos são permitidos, mas exigir consumação mínima é venda casada proibida pelo Código de Defesa do Consumidor. No Rio, as regras incluem a exigência de preços visíveis conforme o Decreto Rio 56.160/2025. Conteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitosDoConsumidor #Praia #O_Paragrafo_Unico #RioDeJaneiro",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar se o Decreto Rio 56.160/2025 está em vigor e se traz exatamente a exigência de preços visíveis mencionada."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

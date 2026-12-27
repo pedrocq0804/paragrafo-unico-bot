@@ -3227,7 +3227,7 @@
     "publicar_em": "2026-12-27T16:55:23.212665-03:00"
   },
   "P20261227-165656-ff57": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-27T16:56:58.208654-03:00",
     "lote": "L20261227-165644-9bad",
     "indice": 0,
@@ -3246,6 +3246,28 @@
     ],
     "story": "publicacoes/P20261227-165656-ff57/story.png",
     "msg_id": 1598,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261227-165725-1295": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T16:57:26.566147-03:00",
+    "lote": "L20261227-165644-9bad",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Barraqueiro pode cobrar para você ficar num pedaço da areia? O que pode e o que não pode ser cobrado na praia"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Você chega à praia com a sua canga, escolhe um cantinho e alguém avisa que ali é da barraca e só fica quem pagar. A praia é bem público de uso comum com acesso livre e franco, de acordo com o art. 10 da Lei 7.661/1988. O barraqueiro tem autorização para trabalhar, mas não é dono da areia. O aluguel de cadeiras e a venda de alimentos são permitidos, mas exigir consumação mínima é venda casada proibida pelo Código de Defesa do Consumidor. No Rio, as regras incluem a exigência de preços visíveis conforme o Decreto Rio 56.160/2025. Conteúdo informativo. Não substitui consulta a um advogado.\n\n#DireitosDoConsumidor #Praia #O_Paragrafo_Unico #RioDeJaneiro",
+    "imagens": [
+      "publicacoes/P20261227-165725-1295/slide01.png",
+      "publicacoes/P20261227-165725-1295/slide02.png",
+      "publicacoes/P20261227-165725-1295/slide03.png",
+      "publicacoes/P20261227-165725-1295/slide04.png",
+      "publicacoes/P20261227-165725-1295/slide05.png",
+      "publicacoes/P20261227-165725-1295/slide06.png"
+    ],
+    "story": "publicacoes/P20261227-165725-1295/story.png",
+    "msg_id": 1609
   }
 }
