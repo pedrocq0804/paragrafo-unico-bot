@@ -1,17 +1,4 @@
 {
-  "L20261221-190132-e8a6": {
-    "criado_em": "2026-12-21T19:01:32.275817-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "o que é uma decisão monocrática stf?",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": [],
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261221-191008-ab1d": {
     "criado_em": "2026-12-21T19:10:08.384066-03:00",
     "pautas": [
@@ -1610,6 +1597,71 @@
         "por_que_agora": "Sugestão do autor",
         "noticias": [],
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261227-180917-3acc": {
+    "criado_em": "2026-12-27T18:09:17.688788-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo para autônomos emitirem CNPJ técnico",
+        "angulo": "O adiamento da Reforma Tributária mudou para 1º de março de 2027 a obrigatoriedade de inscrição no CNPJ técnico para profissionais autônomos de alta renda.",
+        "por_que_agora": "A notícia traz a prorrogação do prazo que antes vencia no final de dezembro.",
+        "noticia_ids": [
+          "1a2457cbeb1669d9"
+        ],
+        "noticias": [
+          {
+            "id": "1a2457cbeb1669d9",
+            "fonte": "Agência Brasil",
+            "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+            "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro . O adiamento foi anunciado na",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+            "data": "2026-12-27T18:24:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Print de WhatsApp serve como prova na Justiça?",
+        "angulo": "O Superior Tribunal de Justiça exige cuidados com conversas de aplicativo, pois simples imagens de tela podem ser contestadas e perder o valor probatório sem os devidos registros de autenticidade.",
+        "por_que_agora": "O tema foi destaque em análise jurídica recente sobre a validade de provas digitais.",
+        "noticia_ids": [
+          "d45a15273cd3d997"
+        ],
+        "noticias": [
+          {
+            "id": "d45a15273cd3d997",
+            "fonte": "Conjur",
+            "titulo": "Guardar print não guarda prova: o que o STJ passou a exigir das conversas",
+            "resumo": "Guardar o print de uma conversa de WhatsApp não é o mesmo que guardar uma prova. A imagem que parece documentar um acordo pode ruir diante de uma simples contestação da parte contrária, e muitas vezes isso só se descobre tarde, quando a conversa em que se confiava já não prova nada. Hoje, negócios e […] O post Guardar print não guarda prova: o que o STJ passou a exigir das conversas apareceu prime",
+            "link": "https://conjur.com.br/2026-dez-27/guardar-o-print-nao-e-guardar-a-prova-o-que-o-stj-passou-a-exigir-das-conversas-de-whatsapp/",
+            "data": "2026-12-27T18:34:52+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Como funciona o regime de sobreaviso trabalhista",
+        "angulo": "Para caracterizar o sobreaviso, basta que o trabalhador esteja de plantão e sujeito a chamados no descanso, sem a exigência legal de permanecer confinado em casa.",
+        "por_que_agora": "A 4ª Turma do Tribunal Superior do Trabalho reforçou esse entendimento em julgamento recente.",
+        "noticia_ids": [
+          "7fdfcb27a6452ab4"
+        ],
+        "noticias": [
+          {
+            "id": "7fdfcb27a6452ab4",
+            "fonte": "Conjur",
+            "titulo": "Sobreaviso não exige que empregado fique em casa aguardando chamado",
+            "resumo": "Para que fique configurado o regime de sobreaviso, basta que o empregado esteja submetido a escala de plantão, sob controle do empregador e sujeito a ser chamado a qualquer momento durante o período de descanso. Não é necessário que ele permaneça em casa aguardando o chamado. Com esse entendimento, a 4ª Turma do Tribunal Superior […] O post Sobreaviso não exige que empregado fique em casa aguardan",
+            "link": "https://conjur.com.br/2026-dez-27/sobreaviso-nao-exige-que-empregado-fique-em-casa-aguardando-chamado/",
+            "data": "2026-12-27T19:32:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
