@@ -1,0 +1,55 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Regras na areia",
+      "titulo": "Caixa de som na praia do Rio é proibida?",
+      "destaque": "proibida",
+      "subtitulo": "Saiba o que diz a lei municipal sobre som alto na areia e quais são as exceções."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral da lei",
+      "corpo": "Segundo a lei municipal do Rio, é proibido usar caixas de som e aparelhos de som portáteis nas praias da cidade. A regra vale para qualquer horário e para qualquer volume de som."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Exceções permitidas",
+      "itens": [
+        "Eventos oficiais devidamente autorizados pela Prefeitura do Rio.",
+        "Música ao vivo em quiosques licenciados, desde que respeitados os limites de decibéis."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer na prática",
+      "itens": [
+        "Evite levar caixas de som para a areia para não cometer infração.",
+        "Em caso de perturbação do sossego, acione os órgãos de fiscalização municipal."
+      ],
+      "cta": "Salve este post para lembrar das regras e compartilhe com quem vai à praia."
+    }
+  ],
+  "legenda": "Vai curtir a praia no Rio e quer saber se pode levar caixa de som? A regra geral proíbe o uso de equipamentos de som portáteis na faixa de areia, a qualquer hora e independentemente do volume.\n\nA proibição tem exceções para eventos autorizados pela Prefeitura e música ao vivo em quiosques licenciados que seguem os limites de barulho.\n\nConteúdo informativo. ⚖️\n\n#PraiaDoRio #OParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar o número exato e o ano da lei municipal ou decreto do Rio de Janeiro que proíbe o uso de caixas de som nas praias."
+  ],
+  "ajustes": [
+    "Slide 4: removido o emoji do CTA para atender à regra de sem emojis nos slides."
+  ],
+  "revisao": [
+    "Slide de texto: Ajustado o corpo do texto para encaixar no limite máximo de 280 caracteres e garantir precisão jurídica conforme a pauta.",
+    "Legenda: Reduzida a quantidade de hashtags para cumprir o limite máximo de 2 emojis no total da legenda.",
+    "Pontos a verificar: Mantida a necessidade de checar o número exato da lei municipal do Rio de Janeiro."
+  ],
+  "veredito": "corrigido",
+  "provedor": "gemini",
+  "ajustes_formatacao": [
+    "Slide 4: removido o emoji do CTA para atender à regra de sem emojis nos slides."
+  ],
+  "formatacao_ajustada": true,
+  "formatacao": []
+}
