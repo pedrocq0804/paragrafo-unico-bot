@@ -1,0 +1,59 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide de capa: ajustado o subtítulo para respeitar o limite de 90 caracteres.",
+    "Legenda: removido o travessão e ajustado para cumprir a regra de no máximo 2 emojis."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Praia é pública",
+      "titulo": "Barraqueiro pode cobrar pela areia?",
+      "destaque": "cobrar",
+      "subtitulo": "Entenda o que a lei permite na faixa de areia."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A praia é de todos",
+      "corpo": "Segundo a legislação brasileira, as praias são bens públicos de uso comum do povo. Isso significa que o acesso ao mar e a circulação na areia são livres para qualquer pessoa, sem restrições."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que é proibido",
+      "itens": [
+        "Exigir pagamento para você colocar sua canga ou guarda-sol na areia.",
+        "Impedir a circulação de pessoas perto do mar ou ao redor de barracas.",
+        "Reservar grandes trechos de areia antes dos clientes chegarem."
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que pode ser cobrado",
+      "itens": [
+        "O aluguel de cadeiras e guarda-sol que pertencem ao comerciante.",
+        "O consumo de alimentos e bebidas vendidos na barraca.",
+        "Serviços adicionais oferecidos e contratados de forma voluntária."
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você pode fazer",
+      "itens": [
+        "Monte sua própria barraca ou canga livremente na areia.",
+        "Denuncie cobranças abusivas à prefeitura ou órgãos de defesa do consumidor.",
+        "Chame a polícia se houver constrangimento ou ameaça."
+      ],
+      "cta": "Salve este post para a sua próxima ida à praia e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "A faixa de areia da praia é um bem público e o acesso a ela é livre para todo mundo. O barraqueiro pode cobrar pelo aluguel da cadeira ou da sombrinha que ele fornece, mas nunca pelo simples direito de você pisar ou sentar na areia com as suas próprias coisas. Conteúdo informativo e educativo. #Praia #ParagrafoUnico",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar a legislação municipal específica da cidade onde a praia está localizada, pois posturas municipais podem ter regras locais detalhadas sobre o uso da areia."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

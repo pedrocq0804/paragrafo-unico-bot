@@ -3225,5 +3225,26 @@
     "story": "publicacoes/P20261227-165451-6dfd/story.png",
     "msg_id": 1588,
     "publicar_em": "2026-12-27T16:55:23.212665-03:00"
+  },
+  "P20261227-165656-ff57": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T16:56:58.208654-03:00",
+    "lote": "L20261227-165644-9bad",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Barraqueiro pode cobrar para você ficar num pedaço da areia? O que pode e o que não pode ser cobrado na praia"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A faixa de areia da praia é um bem público e o acesso a ela é livre para todo mundo. O barraqueiro pode cobrar pelo aluguel da cadeira ou da sombrinha que ele fornece, mas nunca pelo simples direito de você pisar ou sentar na areia com as suas próprias coisas. Conteúdo informativo e educativo. #Praia #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261227-165656-ff57/slide01.png",
+      "publicacoes/P20261227-165656-ff57/slide02.png",
+      "publicacoes/P20261227-165656-ff57/slide03.png",
+      "publicacoes/P20261227-165656-ff57/slide04.png",
+      "publicacoes/P20261227-165656-ff57/slide05.png"
+    ],
+    "story": "publicacoes/P20261227-165656-ff57/story.png",
+    "msg_id": 1598
   }
 }
