@@ -1,0 +1,66 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 3: Atualizados os dados dos julgados para incluir relatores e datas exatas fornecidos no material.",
+    "Slide 6: Corrigido o erro gramatical no texto original ('impede que serem apreendidos' para 'impede que sejam apreendidos')."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Tolerância Zero",
+      "titulo": "Podem te revistar para entrar na praia?",
+      "destaque": "revistar",
+      "subtitulo": "Entenda o que a Prefeitura do Rio pode fazer e quais são os limites da lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que está acontecendo",
+      "corpo": "Desde 13/12/2026, a Operação Tolerância Zero instala grades e faz revistas nos acessos às praias do Rio nos fins de semana, das 7h às 21h. Também há fiscalização de ônibus. A previsão é durar 60 dias."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O argumento a favor",
+      "itens": [
+        "A Prefeitura diz que busca reduzir roubos e furtos e trata a praia como um grande evento.",
+        "O STF admite policiamento ostensivo por guardas municipais (Plenário, RE 608.588/SP, Tema 656, Rel. Min. Luiz Fux, 20/02/2025).",
+        "O STJ já validou inspeção de bagagens em ônibus sem suspeita prévia (Sexta Turma, HC 625.274/SP, Rel. Min. Laurita Vaz, 17/10/2023)."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite da lei",
+      "corpo": "Inspeção geral de segurança é uma coisa. Busca pessoal é outra: sem mandado, exige fundada suspeita, baseada em algo concreto (art. 244 do Código de Processo Penal). Cor da pele, roupa, bairro ou linha de ônibus não bastam."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O ponto polêmico",
+      "corpo": "Na inspeção de segurança, quem recusa pode ficar sem entrar no local. Mas a lei garante acesso livre e franco à praia (art. 10 da Lei 7.661/1988). Dá para tratá-la como um show ou aeroporto? Essa é a discussão."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "E os adolescentes?",
+      "corpo": "Um acordo firmado no STF em 2024 impede que sejam apreendidos ou levados à delegacia sem flagrante ou ordem judicial. O MPF pediu explicações à Prefeitura, e o MPRJ foi à Justiça cobrar critérios objetivos."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Se você for abordado",
+      "itens": [
+        "Mantenha a calma, não resista e pergunte o motivo da abordagem.",
+        "Anote local, horário e identificação do agente. Você pode filmar sem atrapalhar.",
+        "Houve abuso? Procure a Defensoria Pública, o Ministério Público ou a ouvidoria."
+      ],
+      "cta": "Segurança ou exagero? Conte o que você acha e compartilhe."
+    }
+  ],
+  "legenda": "A Operação Tolerância Zero gerou debate sobre os limites entre inspeção de segurança e busca pessoal nos acessos às praias do Rio. De um lado, defende-se a medida para prevenção de crimes com base em entendimentos de tribunais superiores sobre fiscalização e policiamento. De outro, questiona-se a restrição ao acesso livre às praias garantido por lei e a exigência de critérios claros para abordagens, sem generalizações baseadas em características pessoais. Informações atualizadas até 27/12/2026. Conteúdo informativo. Não substitui consulta a um advogado.\n\n#Direitos #Praia #SegurançaPública #Leis #RioDeJaneiro",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Conferir o teor exato da petição do MPRJ e do pedido do MPF mencionados no slide 6",
+    "Verificar se houve novas decisões judiciais suspendendo ou alterando a Operação Tolerância Zero após 27/12/2026"
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

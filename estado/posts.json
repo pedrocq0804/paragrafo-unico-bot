@@ -3179,7 +3179,7 @@
     "aguardando_instrucao": false
   },
   "P20261227-165208-6213": {
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "criado_em": "2026-12-27T16:52:10.074072-03:00",
     "lote": "L20261227-165107-cb02",
     "indice": 0,
@@ -3200,6 +3200,29 @@
     ],
     "story": "publicacoes/P20261227-165208-6213/story.png",
     "msg_id": 1576,
-    "aguardando_instrucao": true
+    "aguardando_instrucao": false
+  },
+  "P20261227-165451-6dfd": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T16:54:53.274892-03:00",
+    "lote": "L20261227-165107-cb02",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Revista para entrar na praia: a Prefeitura do Rio pode fazer isso? Entenda os limites da Operação Tolerância Zero"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A Operação Tolerância Zero gerou debate sobre os limites entre inspeção de segurança e busca pessoal nos acessos às praias do Rio. De um lado, defende-se a medida para prevenção de crimes com base em entendimentos de tribunais superiores sobre fiscalização e policiamento. De outro, questiona-se a restrição ao acesso livre às praias garantido por lei e a exigência de critérios claros para abordagens, sem generalizações baseadas em características pessoais. Informações atualizadas até 27/12/2026. Conteúdo informativo. Não substitui consulta a um advogado.\n\n#Direitos #Praia #SegurançaPública #Leis #RioDeJaneiro",
+    "imagens": [
+      "publicacoes/P20261227-165451-6dfd/slide01.png",
+      "publicacoes/P20261227-165451-6dfd/slide02.png",
+      "publicacoes/P20261227-165451-6dfd/slide03.png",
+      "publicacoes/P20261227-165451-6dfd/slide04.png",
+      "publicacoes/P20261227-165451-6dfd/slide05.png",
+      "publicacoes/P20261227-165451-6dfd/slide06.png",
+      "publicacoes/P20261227-165451-6dfd/slide07.png"
+    ],
+    "story": "publicacoes/P20261227-165451-6dfd/story.png",
+    "msg_id": 1588
   }
 }
