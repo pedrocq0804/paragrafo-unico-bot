@@ -1,70 +1,4 @@
 {
-  "L20261221-143052-45ba": {
-    "criado_em": "2026-12-21T14:30:52.878889-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Férias escolares divididas igualmente",
-        "angulo": "Explicar que pais separados têm direito ao convívio igualitário nas férias dos filhos, e como funciona a divisão do período de recesso.",
-        "por_que_agora": "Decisão recente do Tribunal de Justiça do Rio Grande do Sul manteve a divisão igualitária das férias escolares entre os pais.",
-        "noticia_ids": [
-          "fe700b5a3d8c7000"
-        ],
-        "noticias": [
-          {
-            "id": "fe700b5a3d8c7000",
-            "fonte": "Conjur",
-            "titulo": "Convívio com pais separados deve ter a mesma duração nas férias escolares",
-            "resumo": "A 8ª Câmara Cível do Tribunal de Justiça do Rio Grande do Sul manteve, por unanimidade, a sentença que determinou a divisão igualitária das férias escolares de duas crianças entre os pais, que vivem separados. O colegiado rejeitou o recurso do pai, que pretendia reduzir o período de convivência com as filhas durante os recessos […] O post Convívio com pais separados deve ter a mesma duração nas fé",
-            "link": "https://conjur.com.br/2026-dez-21/tj-rs-mantem-divisao-das-ferias-escolares-considerando-responsabilidade-de-ambos-os-pais/",
-            "data": "2026-12-21T15:28:43+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Crítica a dirigente de clube ou empresa",
-        "angulo": "Esclarecer quando a crítica pública a dirigentes nas redes sociais é protegida pela liberdade de expressão e quando pode virar dever de indenizar.",
-        "por_que_agora": "Juiz de São Paulo rejeitou pedido de indenização de dirigente que se sentiu ofendido por publicação em rede social.",
-        "noticia_ids": [
-          "275e94c1088dfe00"
-        ],
-        "noticias": [
-          {
-            "id": "275e94c1088dfe00",
-            "fonte": "Conjur",
-            "titulo": "Crítica a dirigente em rede social não gera, por si só, dever de indenizar",
-            "resumo": "O juiz André Augusto Salvador Bezerra, da 42ª Vara Cível Central de São Paulo, rejeitou os pedidos de indenização de R$ 20 mil e de remoção de conteúdo de rede social formulados por um dirigente do Corinthians que se considerou ofendido por uma publicação. O magistrado salientou que o autor integra a diretoria de um […] O post Crítica a dirigente em rede social não gera, por si só, dever de indeni",
-            "link": "https://conjur.com.br/2026-dez-21/juiz-nega-pedido-de-dirigente-de-clube-de-futebol-de-indenizacao-por-post/",
-            "data": "2026-12-21T13:32:57+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Marca com nome genérico dá exclusividade?",
-        "angulo": "Explicar que marcas evocativas, que remetem diretamente ao serviço prestado, não garantem exclusividade total de uso.",
-        "por_que_agora": "Entendimento recente do Tribunal de Justiça de São Paulo destacou regras sobre marcas evocativas e nomes comerciais.",
-        "noticia_ids": [
-          "f241a01e2f8caf67"
-        ],
-        "noticias": [
-          {
-            "id": "f241a01e2f8caf67",
-            "fonte": "Conjur",
-            "titulo": "Marca que remete ao serviço não garante exclusividade, afirma TJ-SP",
-            "resumo": "A marca evocativa, com expressões que remetem diretamente ao serviço prestado, não garante exclusividade e deve conviver com sinais que contenham elementos suficientes para diferenciá-la. Já no ambiente digital, a disputa entre endereços eletrônicos semelhantes obedece ao princípio “first come, first served”, que prioriza quem registrou o domínio primeiro, exceto se comprovada a má-fé. Com […] O p",
-            "link": "https://conjur.com.br/2026-dez-21/marca-evocativa-nao-garante-monopolio-e-registro-de-site-segue-ordem-de-chegada/",
-            "data": "2026-12-21T14:27:10+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261221-162233-6e1f": {
     "criado_em": "2026-12-21T16:22:33.359636-03:00",
     "pautas": [
@@ -1748,6 +1682,71 @@
             "resumo": "O direito à reunião familiar garante ao solicitante de refúgio o processamento do pedido de autorização de residência no Brasil, mesmo sem a apresentação de certidão de antecedentes criminais. A conclusão é da 1ª Turma do Superior Tribunal de Justiça, no julgamento do caso de um casal de estrangeiros que vive no Brasil e busca […] O post Reagrupamento familiar dispensa antecedentes de solicitante ",
             "link": "https://conjur.com.br/2026-dez-27/reuniao-familiar-permite-dispensa-da-certidao-de-antecedentes-por-refugio/",
             "data": "2026-12-27T12:49:16+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261227-143102-aa41": {
+    "criado_em": "2026-12-27T14:31:02.713610-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Usar boneco realista em fila preferencial dá multa?",
+        "angulo": "Explicar a nova lei estadual que proíbe o uso de bebês reborn para obter vantagens e prioridades, detalhando as penalidades aplicáveis.",
+        "por_que_agora": "Entrou em vigor recentemente uma lei em Pernambuco que multa em até R$ 20 mil o uso desses bonecos para simular crianças reais em filas e assentos preferenciais.",
+        "noticia_ids": [
+          "cae90c79b619958b"
+        ],
+        "noticias": [
+          {
+            "id": "cae90c79b619958b",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Nova lei em Pernambuco multa em até R$ 20 mil quem usar bebê reborn para pegar fila ou assento preferencial",
+            "resumo": "Entrou em vigor em Pernambuco na última segunda-feira (21) uma lei que proíbe o uso de bonecos hiper-realistas , conhecidos como bebês reborn , para simular a presença de crianças reais com o objetivo de obter direitos, benefícios, prioridades ou vantagens. Leia mais (12/27/2026 - 14h15)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nova-lei-em-pernambuco-multa-em-ate-r-20-mil-quem-usar-bebe-reborn-para-pegar-fila-ou-assento-preferencial.shtml",
+            "data": "2026-12-27T17:15:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Filmar ação da polícia na rua é crime?",
+        "angulo": "Esclarecer o direito do cidadão de registrar abordagens policiais em locais públicos e os limites legais dessa conduta.",
+        "por_que_agora": "Repercutiu na mídia um caso em Fortaleza em que um homem foi atingido por disparo de borracha ao filmar policiais da janela de casa.",
+        "noticia_ids": [
+          "cc253ad2b938dac2"
+        ],
+        "noticias": [
+          {
+            "id": "cc253ad2b938dac2",
+            "fonte": "g1",
+            "titulo": "Policial atira contra homem que filmava ação da PM da janela de casa em Fortaleza; vídeo",
+            "resumo": "PM atira contra homem que filmava policiais após ele se recusar a dizer o próprio nome. Um vídeo mostrou (veja acima) um policial militar atirando com projétil de borracha contra um homem no bairro Pici, em Fortaleza. O homem filmava policiais militares em uma rua do bairro quando um deles percebeu a gravação. O policial questionou o nome do homem, que se recusou a falar. “Como é teu nome, hein, c",
+            "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/policial-atira-contra-homem-que-filmava-acao-da-pm-da-janela-de-casa-em-fortaleza-video.ghtml",
+            "data": "2026-12-27T17:18:48+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Cobrança de dívida com ameaça a familiares é crime?",
+        "angulo": "Explicar as consequências jurídicas e os crimes configurados quando a cobrança de valores utiliza ameaças ou intimidação a parentes do devedor.",
+        "por_que_agora": "Foi preso na fronteira um homem apontado como pistoleiro que ameaçava empresários e filhos usando fotos de familiares por causa de uma dívida.",
+        "noticia_ids": [
+          "3c52ee56e932de41"
+        ],
+        "noticias": [
+          {
+            "id": "3c52ee56e932de41",
+            "fonte": "g1",
+            "titulo": "Apontado como pistoleiro de facção, homem é preso após ameaçar empresários com fotos de familiares",
+            "resumo": "Suspeito de ameaçar empresários e filhos por dívida de R$ 43 milhões é preso na fronteira Um homem de 46 anos, investigado por ameaçar dois empresários durante a cobrança de uma suposta dívida de mais de R$ 43 milhões, foi preso neste sábado (26) em um hotel na fronteira entre Brasil e Paraguai, em Ponta Porã (MS). A prisão foi realizada pelo Garras (Delegacia Especializada de Repressão a Roubo a ",
+            "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/27/apontado-como-pistoleiro-de-faccao-homem-e-preso-apos-ameacar-empresarios-com-fotos-de-familiares.ghtml",
+            "data": "2026-12-27T17:13:51+00:00"
           }
         ],
         "provedor": "gemini"
