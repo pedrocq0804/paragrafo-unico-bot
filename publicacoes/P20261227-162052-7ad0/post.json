@@ -1,0 +1,56 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "COBRANÇA",
+      "titulo": "Cobrança de dívida com ameaça a familiares é crime?",
+      "destaque": "crime?",
+      "subtitulo": "Entenda os limites legais da cobrança e o que acontece quando há intimidação de parentes."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O limite da lei",
+      "corpo": "Cobrar uma dívida é um direito do credor, mas a forma de cobrança tem limites legais rigorosos. Usar violência, grave ameaça, constrangimento ou exposição a ridículo para forçar o pagamento é proibido."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que diz a lei",
+      "itens": [
+        "O Código de Defesa do Consumidor proíbe ameaça e constrangimento na cobrança de dívidas.",
+        "O Código Penal pune a ameaça com pena de detenção ou multa.",
+        "Ameaçar familiares que não assumiram a dívida agrava a situação jurídica."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A dívida não justifica",
+      "corpo": "A existência de uma dívida, mesmo que alta, não dá o direito de usar métodos ilegais ou violentos para tentar receber os valores. O caminho para cobrar judicialmente é a ação própria na Justiça."
+    },
+    {
+      "tipo": "final",
+      "titulo": "Passos práticos",
+      "itens": [
+        "Guarde provas de qualquer mensagem, áudio ou ligação com ameaças.",
+        "Registre um boletim de ocorrência na delegacia mais próxima.",
+        "Busque orientação jurídica especializada para cada situação."
+      ],
+      "cta": "Compartilhe este post para informar outras pessoas."
+    }
+  ],
+  "legenda": "Cobrar dívidas usando ameaças, intimidação ou fotos de familiares é uma prática ilegal que ultrapassa o direito de cobrança. A lei estabelece limites claros para proteger a integridade das pessoas, independentemente de valores pendentes. Conteúdo informativo. ⚖️ #ParágrafoÚnico",
+  "fontes": [
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/27/apontado-como-pistoleiro-de-faccao-homem-e-preso-apos-ameacar-empresarios-com-fotos-de-familiares.ghtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar a tipificação penal exata aplicada ao caso concreto pela autoridade policial (ameaça, extorsão ou coação no curso do processo, conforme o caso)."
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Legenda: Removido o termo 'pode configurar crime' do texto principal para alinhar com a certeza jurídica da conduta e ajustado o número de emojis para o limite máximo de 2 conforme as regras."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

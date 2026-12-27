@@ -3107,5 +3107,26 @@
     "msg_id": 1491,
     "publicar_em": "2027-01-05T19:30:00-03:00",
     "aprovado_em": "2026-12-26T13:24:50.556129-03:00"
+  },
+  "P20261227-162052-7ad0": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T16:21:15.687380-03:00",
+    "lote": "L20261227-143102-aa41",
+    "indice": 2,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Cobrança de dívida com ameaça a familiares é crime?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "Cobrar dívidas usando ameaças, intimidação ou fotos de familiares é uma prática ilegal que ultrapassa o direito de cobrança. A lei estabelece limites claros para proteger a integridade das pessoas, independentemente de valores pendentes. Conteúdo informativo. ⚖️ #ParágrafoÚnico",
+    "imagens": [
+      "publicacoes/P20261227-162052-7ad0/slide01.png",
+      "publicacoes/P20261227-162052-7ad0/slide02.png",
+      "publicacoes/P20261227-162052-7ad0/slide03.png",
+      "publicacoes/P20261227-162052-7ad0/slide04.png",
+      "publicacoes/P20261227-162052-7ad0/slide05.png"
+    ],
+    "story": "publicacoes/P20261227-162052-7ad0/story.png",
+    "msg_id": 1540
   }
 }
