@@ -1,69 +1,4 @@
 {
-  "L20261220-172139-6598": {
-    "criado_em": "2026-12-20T17:21:39.710003-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Limpeza de banheiros em condomínio e insalubridade",
-        "angulo": "Explicar em que situações o trabalhador que limpa banheiros coletivos tem direito ao adicional de insalubridade em grau máximo, dependendo do tamanho do condomínio e do fluxo de pessoas.",
-        "por_que_agora": "Decisão recente da 4ª Turma do Tribunal Regional do Trabalho abordou o tema da limpeza em áreas comuns de grandes condomínios.",
-        "noticia_ids": [
-          "fb693f4cdb67e38b"
-        ],
-        "noticias": [
-          {
-            "id": "fb693f4cdb67e38b",
-            "fonte": "Conjur",
-            "titulo": "Limpar banheiro em área comum de condomínio de grande porte gera insalubridade",
-            "resumo": "A dimensão do condomínio e a quantidade de unidades habitacionais são circunstâncias que devem ser consideradas na análise do cabimento de adicional de insalubridade em grau máximo ao salário de colaborador encarregado da limpeza de banheiros e da coleta de lixo do edifício. A partir desta observação, a 4ª Turma do Tribunal Regional do Trabalho […] O post Limpar banheiro em área comum de condomíni",
-            "link": "https://conjur.com.br/2026-dez-20/trt-5-admite-insalubridade-na-lavagem-de-banheiros-e-coleta-de-lixo-em-predio/",
-            "data": "2026-12-20T19:02:27+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Bloqueio de contas e a proteção de até 40 salários mínimos",
-        "angulo": "Esclarecer as regras para a proteção de valores em caderneta de poupança ou contas correntes contra bloqueios judiciais em execução fiscal, conforme diretrizes do Superior Tribunal de Justiça.",
-        "por_que_agora": "Debate jurídico recente reforçou a necessidade de garantir que o bloqueio online não atinja verbas protegidas antes da análise do juiz.",
-        "noticia_ids": [
-          "b2ed3241bfff7147"
-        ],
-        "noticias": [
-          {
-            "id": "b2ed3241bfff7147",
-            "fonte": "Conjur",
-            "titulo": "Bloqueio bancário na execução fiscal e a proteção dos 40 salários mínimos",
-            "resumo": "O bloqueio bancário na execução fiscal pode deixar o contribuinte sem acesso ao salário do mês e à poupança da família antes que o juiz examine a natureza do dinheiro. O Tema 1.285 do Superior Tribunal de Justiça esclareceu quais reservas de até 40 salários mínimos estão protegidas. Para que essa proteção funcione, o juízo […] O post Bloqueio bancário na execução fiscal e a proteção dos 40 salário",
-            "link": "https://conjur.com.br/2026-dez-20/bloqueio-bancario-na-execucao-fiscal-e-a-protecao-dos-40-salarios-minimos/",
-            "data": "2026-12-20T18:24:12+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Prisão preventiva e a exoneração de cargos públicos",
-        "angulo": "Mostrar como o afastamento ou a exoneração de investigados de seus cargos reduz o risco de interferência na investigação e pode justificar a revogação da prisão preventiva.",
-        "por_que_agora": "Decisões monocráticas recentes destacaram que a simples gravidade do crime não basta para manter a prisão se o risco processual já foi eliminado.",
-        "noticia_ids": [
-          "6c35093d5e2c71be"
-        ],
-        "noticias": [
-          {
-            "id": "6c35093d5e2c71be",
-            "fonte": "Conjur",
-            "titulo": "Exoneração de cargos reduz risco à instrução e autoriza revogação de prisões",
-            "resumo": "A demonstração de indícios da prática delitiva, ainda que relevantes, não se confunde com a comprovação da imprescindibilidade da prisão preventiva, sobretudo, se os acusados foram afastados das funções nas quais poderiam causar embaraço à instrução processual e continuar exercendo algum tipo de influência. Essa observação sintetiza as decisões monocráticas da ministra Maria Marluce Caldas, […] O ",
-            "link": "https://conjur.com.br/2026-dez-20/stj-solta-secretarios-e-empresario-reus-por-fraude-em-licitacao-bilionaria/",
-            "data": "2026-12-20T19:48:59+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261221-063101-d47a": {
     "criado_em": "2026-12-21T06:31:01.518884-03:00",
     "pautas": [
@@ -1757,6 +1692,71 @@
             "resumo": "O seguro garantia ofertado em execução fiscal não pode ser liquidado antes do trânsito em julgado das ações que contestam a dívida, nem mesmo quando as apelações da devedora não têm efeito suspensivo. Com base nesse entendimento, a 8ª Turma do Tribunal Regional Federal da 1ª Região decidiu, de forma unânime, negar provimento a um […] O post Liquidação de seguro garantia em execução exige trânsito ",
             "link": "https://conjur.com.br/2026-dez-26/liquidacao-de-seguro-garantia-exige-transito-em-julgado-decide-trf-1/",
             "data": "2026-12-26T17:26:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261227-063115-bb7f": {
+    "criado_em": "2026-12-27T06:31:15.597311-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Dívida de clube de futebol e a SAF",
+        "angulo": "Explicar que um acordo trabalhista assinado apenas pela SAF não autoriza bloqueios automáticos nas contas da associação civil do clube, exigindo decisão judicial específica.",
+        "por_que_agora": "Decisão recente do Judiciário abordou os limites de cobrança entre clubes e suas SAFs.",
+        "noticia_ids": [
+          "d4d03066948cba65"
+        ],
+        "noticias": [
+          {
+            "id": "d4d03066948cba65",
+            "fonte": "Conjur",
+            "titulo": "Acordo assinado apenas pela SAF impede bloqueios contra clube de futebol",
+            "resumo": "Um acordo trabalhista só pode ser cobrado de quem assinou o compromisso de pagar a dívida. Para incluir outra instituição na cobrança, o juiz precisa abrir um processo específico para avaliar o caso e dar uma decisão explicando o motivo, sem apenas alegar que os envolvidos pertencem ao mesmo grupo econômico. Com base nesse entendimento, […] O post Acordo assinado apenas pela SAF impede bloqueios c",
+            "link": "https://conjur.com.br/2026-dez-26/relator-barra-novos-bloqueios-em-clube-por-acordo-assinado-so-pela-saf/",
+            "data": "2026-12-26T21:26:59+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Planejamento para compra de imóvel em 2027",
+        "angulo": "Mostrar como o encarecimento do crédito imobiliário e as mudanças na poupança exigem mais planejamento e pesquisa de quem deseja comprar a casa própria.",
+        "por_que_agora": "O início de 2027 traz novos desafios para o financiamento imobiliário e planejamento financeiro das famílias.",
+        "noticia_ids": [
+          "76298d72b222dd81"
+        ],
+        "noticias": [
+          {
+            "id": "76298d72b222dd81",
+            "fonte": "Folha Mercado",
+            "titulo": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
+            "resumo": "Quase metade dos brasileiros manifesta intenção de comprar um imóvel, mas uma parcela menor pretende concluir a aquisição no curto prazo. Com juros ainda elevados, famílias endividadas e mudanças nas regras de uso da poupança , a compra da casa própria exigirá mais planejamento e pesquisa, principalmente para quem depende de financiamento bancário para imóveis de médio e alto padrão. Leia mais (12",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml",
+            "data": "2026-12-27T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Regras nas praias e o que pode gerar multa",
+        "angulo": "Esclarecer as proibições comuns em praias de alta temporada, como caixas de som e animais na areia, e quais regras estão sujeitas a penalidades.",
+        "por_que_agora": "O movimento intenso nas praias durante o verão reacende as dúvidas sobre o que é permitido na faixa de areia.",
+        "noticia_ids": [
+          "1762cc3010638e30"
+        ],
+        "noticias": [
+          {
+            "id": "1762cc3010638e30",
+            "fonte": "g1",
+            "titulo": "Vai à praia em Balneário Camboriú? Conheça sete destinos e saiba o que pode render multa na areia",
+            "resumo": "Conheça as praias de Balneário Camboriú A proibição de caixas de som, churrasqueiras, animais domésticos e até bicicletas na faixa de areia está entre as regras que moradores e turistas devem respeitar ao frequentar as praias de Balneário Camboriú (SC) nesta temporada de verão. 🏖️🌿🏄 Conhecida por arranha-céus imponentes e por ser um dos principais destinos do litoral de Santa Catarina, a cidade ta",
+            "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/vai-praia-balneario-camboriu-conheca-sete-destinos.ghtml",
+            "data": "2026-12-27T07:00:01+00:00"
           }
         ],
         "provedor": "gemini"
