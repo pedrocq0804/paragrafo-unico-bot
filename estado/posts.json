@@ -3155,5 +3155,26 @@
     "msg_id": 1554,
     "publicar_em": "2027-01-06T19:30:00-03:00",
     "aprovado_em": "2026-12-27T16:50:37.103620-03:00"
+  },
+  "P20261227-165115-bdd3": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-27T16:51:45.324797-03:00",
+    "lote": "L20261227-165107-cb02",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Revista para entrar na praia: a Prefeitura do Rio pode fazer isso? Entenda os limites da Operação Tolerância Zero"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "A discussão sobre revistas para acesso a praias envolve o equilíbrio entre a ordem pública e os direitos individuais garantidos pela Constituição. Agentes municipais possuem atribuições administrativas de fiscalização, enquanto a segurança pública e a realização de revistas pessoais seguem regras específicas da legislação.\n\nConteúdo informativo e educativo.\n\n#DireitosFundamentais #SegurançaPública #ParágrafoÚnico #RioDeJaneiro",
+    "imagens": [
+      "publicacoes/P20261227-165115-bdd3/slide01.png",
+      "publicacoes/P20261227-165115-bdd3/slide02.png",
+      "publicacoes/P20261227-165115-bdd3/slide03.png",
+      "publicacoes/P20261227-165115-bdd3/slide04.png",
+      "publicacoes/P20261227-165115-bdd3/slide05.png"
+    ],
+    "story": "publicacoes/P20261227-165115-bdd3/story.png",
+    "msg_id": 1564
   }
 }

@@ -1,0 +1,57 @@
+{
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide 6 (texto): Removido o slide genérico com 'Aviso importante' e frase vaga, substituindo por informações mais diretas sobre a competência das forças de segurança, alinhando com as regras do perfil.",
+    "Slide 7 (final): Removido o slide final redundante que continha itens vazios, consolidando a chamada para ação de forma correta no slide final anterior.",
+    "Legenda: Removidas frases vagas e generalistas, substituindo por uma explicação concisa e direta baseada estritamente no material fornecido, mantendo o aviso informativo obrigatório."
+  ],
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Operação Tolerância Zero",
+      "titulo": "Revista para entrar na praia pode?",
+      "destaque": "praia",
+      "subtitulo": "Entenda os limites da atuação da Prefeitura do Rio e o que diz a lei."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A regra geral da lei",
+      "corpo": "Qualquer revista pessoal precisa respeitar os direitos fundamentais. A Constituição garante a inviolabilidade da intimidade e da vida privada para todas as pessoas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quando a revista é permitida",
+      "corpo": "Em regra, a revista pessoal é atividade de segurança pública exercida pelas policiais, mediante fundada suspeita de crime. Guardas municipais e fiscais têm outras funções."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O que a prefeitura pode fazer",
+      "itens": [
+        "Fiscalizar o comércio ambulante irregular",
+        "Apreender produtos proibidos ou sem licença",
+        "Zelar pela ordem pública e organização urbana"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "Como agir na prática",
+      "itens": [
+        "Mantenha a calma e conheça seus direitos básicos",
+        "Recuse revistas por agentes sem competência legal",
+        "Acione as autoridades competentes em caso de excesso"
+      ],
+      "cta": "Salve este post para consultar depois e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "A discussão sobre revistas para acesso a praias envolve o equilíbrio entre a ordem pública e os direitos individuais garantidos pela Constituição. Agentes municipais possuem atribuições administrativas de fiscalização, enquanto a segurança pública e a realização de revistas pessoais seguem regras específicas da legislação.\n\nConteúdo informativo e educativo.\n\n#DireitosFundamentais #SegurançaPública #ParágrafoÚnico #RioDeJaneiro",
+  "fontes": [],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Verificar se há legislação municipal específica recente da Prefeitura do Rio sobre a Operação Tolerância Zero e suas diretrizes exatas",
+    "Checar se existe decisão judicial recente suspendendo ou regulamentando a atuação da Guarda Municipal em revistas na praia"
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
