@@ -1,17 +1,4 @@
 {
-  "L20261221-191150-89a1": {
-    "criado_em": "2026-12-21T19:11:50.721141-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "1º de janeiro: dia da confraternização universal",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": [],
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261221-201916-a09d": {
     "criado_em": "2026-12-21T20:19:16.869431-03:00",
     "pautas": [
@@ -1731,6 +1718,71 @@
             "resumo": "Neste fim de ano , as agências bancárias estarão abertas normalmente até o dia 30 de dezembro , último dia de 2026 para atendimento presencial ao público, com expediente para a realização de todas as operações bancárias. Leia mais (12/28/2026 - 04h00)",
             "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-horario-de-funcionamento-dos-bancos-nos-proximos-dias.shtml",
             "data": "2026-12-28T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261228-143116-8307": {
+    "criado_em": "2026-12-28T14:31:16.878629-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Falha ao reconhecer suspeito sem regras da lei exige absolvição",
+        "angulo": "Explicar que o reconhecimento de suspeitos por foto ou pessoalmente precisa seguir estritamente o Código de Processo Penal e que falhas sem outras provas levam à absolvição.",
+        "por_que_agora": "Decisão recente da 5ª Câmara Criminal reforça a nulidade de reconhecimentos fora do padrão legal.",
+        "noticia_ids": [
+          "2bbbd005c4d6689d"
+        ],
+        "noticias": [
+          {
+            "id": "2bbbd005c4d6689d",
+            "fonte": "Conjur",
+            "titulo": "Falha ao reconhecer suspeito sem outras provas obriga a absolver réu",
+            "resumo": "Identificar um suspeito por foto ou pessoalmente sem cumprir as regras do artigo 226 do Código de Processo Penal torna o ato inválido, mesmo que a vítima o confirme ao juiz. Se não houver outras provas independentes de que ele cometeu o crime, a dúvida leva à absolvição. Com base nesse entendimento, a 5ª Câmara Criminal […] O post Falha ao reconhecer suspeito sem outras provas obriga a absolver ré",
+            "link": "https://conjur.com.br/2026-dez-28/falha-ao-reconhecer-suspeito-sem-outras-provas-obriga-a-absolver-reu/",
+            "data": "2026-12-28T16:45:57+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Demora para converter bens em dinheiro não autoriza nova penhora",
+        "angulo": "Esclarecer que a lentidão da Justiça em transformar bens já penhorados em dinheiro não permite fazer uma nova penhora se o valor inicial já for suficiente.",
+        "por_que_agora": "Entendimento recente da 2ª Turma Cível estabelece limites para novas constrições de bens.",
+        "noticia_ids": [
+          "1db6edd7e3f5c07c"
+        ],
+        "noticias": [
+          {
+            "id": "1db6edd7e3f5c07c",
+            "fonte": "Conjur",
+            "titulo": "Demora para converter bens em dinheiro não autoriza nova penhora",
+            "resumo": "A demora para converter bens penhorados em dinheiro não autoriza uma segunda constrição se os valores da primeira já são suficientes. A falta de liquidez não justifica fazer uma nova penhora fora das hipóteses do artigo 851 do Código de Processo Civil. Com base neste entendimento, a 2ª Turma Cível do Tribunal de Justiça do […] O post Demora para converter bens em dinheiro não autoriza nova penhora",
+            "link": "https://conjur.com.br/2026-dez-28/demora-para-converter-bens-em-dinheiro-nao-autoriza-nova-penhora/",
+            "data": "2026-12-28T15:50:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "STJ vai lançar ferramenta para calcular novas custas processuais",
+        "angulo": "Avisar que o STJ disponibilizará uma ferramenta online para atualizar o valor da causa e calcular custas pelas novas regras da Lei 15.498/2026.",
+        "por_que_agora": "A nova ferramenta entra em funcionamento a partir de 1º de janeiro de 2027.",
+        "noticia_ids": [
+          "42a3b8b321e48a5f"
+        ],
+        "noticias": [
+          {
+            "id": "42a3b8b321e48a5f",
+            "fonte": "Conjur",
+            "titulo": "STJ vai lançar ferramenta para calcular novas custas processuais",
+            "resumo": "O Superior Tribunal de Justiça vai disponibilizar em seu portal, a partir de 1º de janeiro de 2027, uma ferramenta para atualizar o valor da causa e calcular as custas processuais de acordo com os novos critérios previstos na Lei 15.498/2026. O sistema permitirá que o usuário informe os dados do processo, consulte o valor […] O post STJ vai lançar ferramenta para calcular novas custas processuais ",
+            "link": "https://conjur.com.br/2026-dez-28/stj-vai-lancar-ferramenta-para-calcular-novas-custas-processuais/",
+            "data": "2026-12-28T15:19:25+00:00"
           }
         ],
         "provedor": "gemini"
