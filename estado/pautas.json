@@ -1,17 +1,4 @@
 {
-  "L20261221-191008-ab1d": {
-    "criado_em": "2026-12-21T19:10:08.384066-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "ano novo",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Sugestão do autor",
-        "noticias": [],
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261221-191150-89a1": {
     "criado_em": "2026-12-21T19:11:50.721141-03:00",
     "pautas": [
@@ -1660,6 +1647,89 @@
             "resumo": "Para que fique configurado o regime de sobreaviso, basta que o empregado esteja submetido a escala de plantão, sob controle do empregador e sujeito a ser chamado a qualquer momento durante o período de descanso. Não é necessário que ele permaneça em casa aguardando o chamado. Com esse entendimento, a 4ª Turma do Tribunal Superior […] O post Sobreaviso não exige que empregado fique em casa aguardan",
             "link": "https://conjur.com.br/2026-dez-27/sobreaviso-nao-exige-que-empregado-fique-em-casa-aguardando-chamado/",
             "data": "2026-12-27T19:32:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261228-063054-5b70": {
+    "criado_em": "2026-12-28T06:30:54.342382-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Fim da isenção de IR para LCIs e LCAs",
+        "angulo": "Explicar que títulos emitidos até o último dia útil de 2026 mantêm o benefício fiscal, enquanto as novas regras passam a valer para os papéis emitidos a partir do início de 2027.",
+        "por_que_agora": "O prazo final para garantir a emissão com isenção terminou com o fechamento bancário de fim de ano.",
+        "noticia_ids": [
+          "1c95b846ed666da2"
+        ],
+        "noticias": [
+          {
+            "id": "1c95b846ed666da2",
+            "fonte": "Folha Mercado",
+            "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
+            "resumo": "LCIs e LCAs (letras de crédito imobiliário e do agronegócio ) emitidas a partir desta sexta-feira (1º) perdem a isenção do IR (Imposto de Renda) . Isso significa que títulos emitidos e integralizados até esta quarta-feira (30), último dia útil de funcionamento de bancos e da B3 em 2026, seguem isentos. Leia mais (12/27/2026 - 23h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lcis-e-lcas-emitidas-ou-adquiridas-neste-ano-garantem-isencao-do-imposto-de-renda-entenda.shtml",
+            "data": "2026-12-28T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Mudanças no cálculo de horas extras com a escala 5x2",
+        "angulo": "Explicar que a redução da jornada semanal altera o divisor usado para calcular a hora extra, ponto que envolveu decreto e confirmação pelo STF.",
+        "por_que_agora": "A repercussão sobre os reflexos práticos da nova jornada na folha de pagamento e nas contas das empresas mobiliza trabalhadores e empregadores.",
+        "noticia_ids": [
+          "dd6ed6cea1c3e2c5",
+          "fd0d218adbacf107"
+        ],
+        "noticias": [
+          {
+            "id": "dd6ed6cea1c3e2c5",
+            "fonte": "Folha Mercado",
+            "titulo": "Entenda como fica o pagamento das horas extras com a escala 5x2",
+            "resumo": "O fim da escala 6x1 e a implantação da 5x2, com redução da jornada de trabalho de 44 horas para 42 horas semanais , devem trazer reflexos no pagamento das horas extras. O divisor utilizado para chegar ao valor da hora trabalhada mudou por meio de decreto do governo federal, confirmado pelo STF (Supremo Tribunal Federal). Leia mais (12/28/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-das-horas-extras-com-a-escala-5x2.shtml",
+            "data": "2026-12-28T07:00:00+00:00"
+          },
+          {
+            "id": "fd0d218adbacf107",
+            "fonte": "Folha Mercado",
+            "titulo": "Datafolha: Maioria vê fim da escala 6x1 como ganho para trabalhadores, mas cresce preocupação com empresas",
+            "resumo": "A maioria dos brasileiros vê efeitos positivos do fim da jornada 6x1 para a qualidade de vida dos trabalhadores e para a própria vida. Quando a avaliação se volta para os impactos da mudança sobre as empresas e a economia em geral, cresce a fatia dos que enxergam efeitos negativos, segundo pesquisa Datafolha realizada em 16 e 17 de dezembro. Leia mais (12/27/2026 - 23h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/datafolha-maioria-ve-fim-da-escala-6x1-como-ganho-para-trabalhadores-mas-cresce-preocupacao-com-empresas.shtml",
+            "data": "2026-12-28T02:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Funcionamento dos bancos e saques de fim de ano",
+        "angulo": "Explicar o calendário de atendimento presencial das agências bancárias nos últimos dias do ano e os prazos limite para benefícios trabalhistas.",
+        "por_que_agora": "O encerramento do expediente bancário presencial ocorre nos dias finais de dezembro, exigindo atenção do consumidor para pagamentos e saques.",
+        "noticia_ids": [
+          "01c7844892b760a9",
+          "f540d8d521e6f7e3"
+        ],
+        "noticias": [
+          {
+            "id": "01c7844892b760a9",
+            "fonte": "g1",
+            "titulo": "Trabalhadores do Amapá têm até quarta-feira (30) para sacar PIS/Pasep 2026; veja como consultar",
+            "resumo": "Prazo para saque encerra nesta quarta-feira (30). Jornal Nacional/ Reprodução Trabalhadores da iniciativa privada e servidores públicos do Amapá que têm direito ao abono salarial PIS/Pasep 2026 precisam ficar atentos ao prazo para retirar o benefício, que termina nesta quarta-feira (30). O pagamento é referente ao ano-base 2024 e pode chegar a R$ 1.621, dependendo da quantidade de meses trabalhado",
+            "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/28/trabalhadores-do-amapa-tem-ate-quarta-feira-30-para-sacar-pispasep-2026-veja-como-consultar.ghtml",
+            "data": "2026-12-28T09:00:00+00:00"
+          },
+          {
+            "id": "f540d8d521e6f7e3",
+            "fonte": "Folha Mercado",
+            "titulo": "Veja o horário de funcionamento dos bancos nos próximos dias",
+            "resumo": "Neste fim de ano , as agências bancárias estarão abertas normalmente até o dia 30 de dezembro , último dia de 2026 para atendimento presencial ao público, com expediente para a realização de todas as operações bancárias. Leia mais (12/28/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-horario-de-funcionamento-dos-bancos-nos-proximos-dias.shtml",
+            "data": "2026-12-28T07:00:00+00:00"
           }
         ],
         "provedor": "gemini"
