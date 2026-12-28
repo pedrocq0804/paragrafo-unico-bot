@@ -1,0 +1,46 @@
+{
+  "quadro": "PRAZO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Regra nova",
+      "titulo": "Fim da isenção de IR para LCIs e LCAs",
+      "destaque": "isenção",
+      "subtitulo": "Entenda o que muda para os investimentos a partir de 2027"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a regra",
+      "corpo": "Títulos emitidos até o último dia útil de 2026 mantêm o benefício fiscal do Imposto de Renda. A isenção vale até o vencimento para esses papéis já garantidos."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que muda em 2027",
+      "corpo": "Para novas emissões de LCIs e LCAs feitas a partir do início de 2027, a regra é diferente. Esses novos papéis passam a ter tributação de Imposto de Renda."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Confira a data de emissão dos seus títulos",
+        "Consulte seu extrato na corretora ou banco",
+        "Salve este post para não esquecer a data"
+      ],
+      "cta": "Compartilhe com quem investe em renda fixa."
+    }
+  ],
+  "legenda": "A regra mudou para as famosas LCIs e LCAs. Os títulos emitidos até o fim de 2026 continuam com a isenção de Imposto de Renda garantida até o vencimento. Já para os papéis emitidos a partir do início de 2027, a isenção deixa de valer e passa a incidir a tributação. Vale a pena conferir a data de emissão dos seus investimentos na sua corretora.\n\nConteúdo informativo. Não substitui consulta a um profissional.\n\n#investimentos #impostoderenda",
+  "fontes": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/lcis-e-lcas-emitidas-ou-adquiridas-neste-ano-garantem-isencao-do-imposto-de-renda-entenda.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o ato normativo exato (lei, medida provisória ou decreto) que alterou a tributação das LCIs e LCAs para o ano de 2027",
+    "Verificar se há regras específicas sobre a tributação aplicável aos rendimentos anteriores e posteriores à mudança"
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}
