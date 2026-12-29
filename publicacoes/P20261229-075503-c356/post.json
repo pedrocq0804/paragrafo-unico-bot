@@ -1,0 +1,46 @@
+{
+  "quadro": "SEU_DIREITO",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Banco Central",
+      "titulo": "Novas regras para empréstimo com Pix",
+      "destaque": "Pix",
+      "subtitulo": "Saiba o que muda na transparência e na autorização dessa modalidade de crédito."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Custo total transparente",
+      "corpo": "Segundo o Banco Central, a partir de 1º de julho de 2027, as instituições financeiras serão obrigadas a informar o custo total da operação no momento exato da contratação do empréstimo pelo Pix."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Autorização prévia obrigatória",
+      "corpo": "Antes de receber qualquer oferta de parcelamento ou crédito via Pix, você precisará autorizar expressamente essa modalidade diretamente no seu banco, evitando surpresas e contratações por impulso."
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que você deve fazer",
+      "itens": [
+        "Aguarde a entrada em vigor das regras em julho de 2027",
+        "Verifique as configurações do seu banco para autorizações",
+        "Exija sempre o custo total antes de qualquer crédito"
+      ],
+      "cta": "Compartilhe este post para informar mais pessoas."
+    }
+  ],
+  "legenda": "O Banco Central anunciou novas regras para operações de crédito envolvendo o Pix, com validade a partir de 1º de julho de 2027. O objetivo é ampliar a transparência sobre os custos totais da dívida e exigir autorização prévia do cliente, evitando ofertas por impulso.\n\nConteúdo informativo. #ParagrafoUnico #Pix",
+  "fontes": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/bc-determina-que-bancos-divulguem-custo-total-de-emprestimo-com-pix.shtml",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número da resolução ou norma específica do Banco Central que estabeleceu tais regras, dado que a notícia menciona o anúncio em 28 de dezembro mas não traz o número do ato normativo."
+  ],
+  "veredito": "ok",
+  "revisao": [],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

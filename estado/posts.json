@@ -3319,5 +3319,25 @@
     "msg_id": 1627,
     "publicar_em": "2027-01-08T11:30:00-03:00",
     "aprovado_em": "2026-12-28T07:32:48.621221-03:00"
+  },
+  "P20261229-075503-c356": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-29T07:55:37.201078-03:00",
+    "lote": "L20261228-214925-3b64",
+    "indice": 0,
+    "pauta": {
+      "quadro": "SEU_DIREITO",
+      "titulo": "Empréstimo com Pix: o que muda com as novas regras?"
+    },
+    "quadro": "SEU_DIREITO",
+    "legenda": "O Banco Central anunciou novas regras para operações de crédito envolvendo o Pix, com validade a partir de 1º de julho de 2027. O objetivo é ampliar a transparência sobre os custos totais da dívida e exigir autorização prévia do cliente, evitando ofertas por impulso.\n\nConteúdo informativo. #ParagrafoUnico #Pix",
+    "imagens": [
+      "publicacoes/P20261229-075503-c356/slide01.png",
+      "publicacoes/P20261229-075503-c356/slide02.png",
+      "publicacoes/P20261229-075503-c356/slide03.png",
+      "publicacoes/P20261229-075503-c356/slide04.png"
+    ],
+    "story": "publicacoes/P20261229-075503-c356/story.png",
+    "msg_id": 1643
   }
 }
