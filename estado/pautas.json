@@ -1,38 +1,4 @@
 {
-  "L20261222-143051-4f47": {
-    "criado_em": "2026-12-22T14:30:51.701102-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Plano de saúde e alta médica",
-        "angulo": "Explicar se o plano de saúde é obrigado a cobrir o tratamento continuado ou consultas com o mesmo médico mesmo após a alta hospitalar.",
-        "por_que_agora": "Decisão judicial recente tratou da obrigação do plano de manter o atendimento temporário para evitar riscos à saúde do paciente.",
-        "noticia_ids": [
-          "63412d897423a040"
-        ],
-        "noticias": [
-          {
-            "id": "63412d897423a040",
-            "fonte": "Conjur",
-            "titulo": "Risco à saúde obriga plano a manter tratamento após a alta, diz juíza",
-            "resumo": "Mesmo após a alta hospitalar, o plano de saúde deve manter as consultas e os exames se a troca imediata de médicos trouxer risco à saúde. Essa garantia é temporária e não obriga a operadora a manter o hospital na rede por tempo indeterminado. Com base nesse entendimento, a juíza substituta Fabiana Calil Canfour de […] O post Risco à saúde obriga plano a manter tratamento após a alta, diz juíza apa",
-            "link": "https://conjur.com.br/2026-dez-22/plano-de-saude-nao-pode-cortar-tratamento-apos-alta-se-houver-risco-diz-juiza/",
-            "data": "2026-12-22T16:53:01+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261222-184351-ec3b": {
     "criado_em": "2026-12-22T18:43:51.446612-03:00",
     "pautas": [
@@ -1794,6 +1760,71 @@
         ],
         "provedor": "gemini",
         "apuracao": {}
+      }
+    ]
+  },
+  "L20261229-142957-36c0": {
+    "criado_em": "2026-12-29T14:29:57.013842-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Locador que cancela aluguel na véspera",
+        "angulo": "Explicar que a recusa injustificada em entregar imóvel reservado para festas, exigindo cancelamento para cobrar mais caro, viola a boa-fé e gera o dever de indenizar por danos morais e materiais.",
+        "por_que_agora": "Decisão recente da Justiça condenou locador por barrar família na véspera do Natal.",
+        "noticia_ids": [
+          "0770d29926b14c65"
+        ],
+        "noticias": [
+          {
+            "id": "0770d29926b14c65",
+            "fonte": "Conjur",
+            "titulo": "Juiz condena locador de imóvel por barrar família na véspera do Natal",
+            "resumo": "A recusa injustificada em entregar imóvel já reservado, com exigência de cancelar o ajuste para pagar valor maior, viola a boa-fé objetiva e gera dever de indenizar. A frustração da estadia programada para festejar com familiares ultrapassa o mero aborrecimento e configura dano moral. Com base neste entendimento, o juiz Matheus Amstalden Valarini, da 2ª […] O post Juiz condena locador de imóvel po",
+            "link": "https://conjur.com.br/2026-dez-29/juiz-condena-locador-de-imovel-por-barrar-familia-na-vespera-do-natal/",
+            "data": "2026-12-29T16:46:04+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Isenção de IR para aposentado com câncer",
+        "angulo": "Esclarecer que exames assinados por especialistas bastam para garantir a isenção do Imposto de Renda e a devolução de valores, sem exigir laudo médico oficial do Estado ou sintomas atuais.",
+        "por_que_agora": "Entendimento recente reforçado por Turma Recursal facilita o acesso ao direito por parte de aposentados.",
+        "noticia_ids": [
+          "8cea2699c1b3d8a1"
+        ],
+        "noticias": [
+          {
+            "id": "8cea2699c1b3d8a1",
+            "fonte": "Conjur",
+            "titulo": "Exames bastam para garantir isenção de IR por câncer",
+            "resumo": "A isenção de Imposto de Renda para aposentado com neoplasia maligna independe de laudo médico oficial e da demonstração de sintomas atuais ou recidiva da doença. Exames assinados por especialistas bastam para comprovar o direito ao benefício e à devolução de valores. Com base neste entendimento, a 6ª Turma Recursal de Fazenda Pública do Tribunal […] O post Exames bastam para garantir isenção de IR",
+            "link": "https://conjur.com.br/2026-dez-29/exames-bastam-para-garantir-isencao-de-ir-por-cancer/",
+            "data": "2026-12-29T15:21:40+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Empréstimo no Pix e novas regras do Banco Central",
+        "angulo": "Mostrar que o Banco Central vai exigir autorização prévia e informação clara de valores antes de exibir ofertas de empréstimo no Pix a partir de julho de 2027.",
+        "por_que_agora": "O Banco Central divulgou nesta semana as novas exigências para o crédito vinculado ao Pix.",
+        "noticia_ids": [
+          "6f34014d6c63d402"
+        ],
+        "noticias": [
+          {
+            "id": "6f34014d6c63d402",
+            "fonte": "g1 Economia",
+            "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+            "resumo": "Agora no g1 O Banco Central (BC) divulgou nesta segunda-feira (28) novas regras para a oferta de empréstimos na hora de fazer um PIX. As instituições terão de pedir autorização antes de exibir essas ofertas e informar quanto o cliente vai pagar se contratar o crédito. As exigências deverão ser adotadas a partir de 1º de julho de 2027. 📱Favorite o g1 no Google e acompanhe as principais notícias do ",
+            "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+            "data": "2026-12-29T14:55:53+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
