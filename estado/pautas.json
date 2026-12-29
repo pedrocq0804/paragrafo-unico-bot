@@ -1,70 +1,4 @@
 {
-  "L20261222-063107-6a4a": {
-    "criado_em": "2026-12-22T06:31:07.523096-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Fim da escala 6 por 1 e a fiscalização do trabalho",
-        "angulo": "O Ministério do Trabalho vai fiscalizar a adaptação das empresas ao fim da escala 6 por 1, adotando dupla visita e prazo de orientação nos primeiros 90 dias.",
-        "por_que_agora": "O Ministério do Trabalho e Emprego anunciou as regras de orientação e fiscalização para os primeiros 90 dias da nova fase.",
-        "noticia_ids": [
-          "99d9f2ddb43213c5"
-        ],
-        "noticias": [
-          {
-            "id": "99d9f2ddb43213c5",
-            "fonte": "Folha Mercado",
-            "titulo": "Governo fiscaliza fim da escala 6x1 e orienta empresas nos primeiros 90 dias; entenda",
-            "resumo": "O MTE ( Ministério do Trabalho e Emprego) vai fiscalizar o fim da escala 6x1 nas empresas. Nos primeiros 90 dias, os auditores-fiscais deverão adotar o critério da dupla visita. A primeira delas é de orientação, com prazo para que a companhia se ajuste. Leia mais (12/22/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
-            "data": "2026-12-22T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Trabalhar no Natal e no Ano Novo",
-        "angulo": "Quais são os direitos de quem precisa dar expediente nos feriados de Natal e Ano Novo, incluindo folga compensatória ou pagamento em dobro.",
-        "por_que_agora": "As festas de fim de ano chegam com dúvidas sobre o regime de trabalho nos dias de feriado nacional.",
-        "noticia_ids": [
-          "b8a86714acac473f"
-        ],
-        "noticias": [
-          {
-            "id": "b8a86714acac473f",
-            "fonte": "g1 Economia",
-            "titulo": "Escalado para trabalhar no Natal ou Réveillon? Veja quais são seus direitos",
-            "resumo": "Decoração de Natal no Barra Shopping. Reprodução O Natal, último feriado nacional do ano, será celebrado na próxima sexta-feira (25). Uma semana depois, 2027 começa com outro feriado: o Dia da Confraternização Universal, em 1º de janeiro. Como as duas datas caem em uma sexta-feira, quem não trabalha aos sábados e domingos poderá aproveitar um fim de semana prolongado, com três dias consecutivos de",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml",
-            "data": "2026-12-22T06:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Bancos no fim de ano e boletos",
-        "angulo": "Como ficam os prazos de vencimento de boletos e transferências durante o funcionamento reduzido dos bancos no Natal e no Ano Novo.",
-        "por_que_agora": "O calendário de atendimento bancário é alterado nas vésperas e dias de feriado em dezembro e janeiro.",
-        "noticia_ids": [
-          "96d28ad57e315d08"
-        ],
-        "noticias": [
-          {
-            "id": "96d28ad57e315d08",
-            "fonte": "g1 Economia",
-            "titulo": "Bancos terão horários reduzidos no Natal e no Ano Novo; veja como ficam boletos e transferências",
-            "resumo": "Milhões de brasileiros ainda não resgataram dinheiro esquecido em bancos Jornal Nacional/ Reprodução Os bancos terão horários de funcionamento diferentes durante as festas de fim de ano. As agências funcionarão por apenas duas horas na véspera de Natal (24) e ficarão fechadas nos dias 25 e 31 de dezembro e 1º de janeiro. ➡️ O PIX continuará funcionando normalmente, inclusive nos feriados. Já as tr",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
-            "data": "2026-12-22T08:00:01+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261222-140745-7fe9": {
     "criado_em": "2026-12-22T14:07:45.703660-03:00",
     "pautas": [
@@ -1782,6 +1716,80 @@
             "resumo": "A partir de 1º de janeiro de 2027, o salário mínimo será de R$ 1.743,00. O decreto com o novo valor foi publicado em edição extra do Diário oficial da União, na quarta-feira (23). O valor corresponde a 7,53% de aumento em relação ao salário mínimo atual, de R$ 1.621,00. Além de beneficiar trabalhadores com carteira assinada, o aumento alcança aposentadorias, pensões e auxílios do INSS. As projeçõe",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
             "data": "2026-12-28T16:52:31+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261228-214925-3b64": {
+    "criado_em": "2026-12-28T21:49:25.165994-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Empréstimo com Pix: o que muda com as novas regras?",
+        "angulo": "Explicar a exigência de transparência nos custos e a autorização prévia obrigatória estabelecida pelo Banco Central para operações de crédito via Pix a partir de julho de 2027.",
+        "por_que_agora": "O Banco Central anunciou novas regras para empréstimos via Pix nesta segunda-feira (28).",
+        "noticia_ids": [
+          "eabc4654bc29e7a1",
+          "b235b7da7953e1a8"
+        ],
+        "noticias": [
+          {
+            "id": "eabc4654bc29e7a1",
+            "fonte": "Folha Mercado",
+            "titulo": "BC determina que bancos divulguem custo total de empréstimo com Pix",
+            "resumo": "O Banco Central estabeleceu nesta segunda-feira (28) novas regras para operações de crédito envolvendo o Pix , que terão validade a partir de 1º de julho de 2027. O consumidor deverá ser informado do custo total do empréstimo no momento da contratação e terá que autorizar previamente no seu banco essa modalidade antes de receber ofertas com o pagamento parcelado por meio do sistema instantâneo. Le",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-determina-que-bancos-divulguem-custo-total-de-emprestimo-com-pix.shtml",
+            "data": "2026-12-28T20:34:00+00:00"
+          },
+          {
+            "id": "b235b7da7953e1a8",
+            "fonte": "Agência Brasil",
+            "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+            "resumo": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor. As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida. As medidas foram anunciadas nesta segunda-feira (28) pelo Banc",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+            "data": "2026-12-28T21:08:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Taxa de TV por assinatura: operador pode cobrar ponto extra sem contrato?",
+        "angulo": "Esclarecer que a cobrança de taxas de licenciamento e locação de equipamentos em ponto extra é considerada abusiva pela Justiça quando não há prova de contratação expressa.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça de Minas Gerais condenou operadora a restituir valores cobrados sem comprovação.",
+        "noticia_ids": [
+          "bbd6426a5e1afde4"
+        ],
+        "noticias": [
+          {
+            "id": "bbd6426a5e1afde4",
+            "fonte": "Conjur",
+            "titulo": "Sem prova de contratação, taxas de TV por assinatura são abusivas, diz TJ-MG",
+            "resumo": "Sem contratação expressa, taxas de licenciamento e de locação de equipamento em ponto extra são abusivas. Com esse entendimento, a 10ª Câmara Cível do Tribunal de Justiça de Minas Gerais determinou que uma operadora de TV por assinatura restitua a uma consumidora pagamentos feitos por tais encargos até março de 2021 e em dobro para […] O post Sem prova de contratação, taxas de TV por assinatura sã",
+            "link": "https://conjur.com.br/2026-dez-28/sem-prova-de-contratacao-taxas-de-tv-por-assinatura-sao-abusivas-diz-tj-mg/",
+            "data": "2026-12-28T23:30:56+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Idade máxima para entrar na Polícia Militar: o que diz a nova lei?",
+        "angulo": "Apresentar a nova regra federal que padroniza a idade máxima de 35 anos para ingresso nas Polícias Militares e Corpos de Bombeiros, e de 40 anos para oficiais de saúde.",
+        "por_que_agora": "A Lei número 15.598 foi promulgada em 23 de dezembro de 2026, alterando os requisitos de concurso público.",
+        "noticia_ids": [
+          "a9a385f83c215810"
+        ],
+        "noticias": [
+          {
+            "id": "a9a385f83c215810",
+            "fonte": "Conjur",
+            "titulo": "A União pode impor idade máxima para o ingresso nas Polícias Militares?",
+            "resumo": "A Lei nº 15.598/2026, promulgada em 23 de dezembro, acaba de alterar as regras de ingresso nas Polícias Militares e nos Corpos de Bombeiros militares dos estados e do Distrito Federal. A norma estabelece, como regra, idade máxima de 35 anos e, para oficiais médicos, de saúde ou de outras especialidades, de 40 anos, aferida […] O post A União pode impor idade máxima para o ingresso nas Polícias Mil",
+            "link": "https://conjur.com.br/2026-dez-28/a-uniao-pode-impor-idade-maxima-para-o-ingresso-nas-policias-militares/",
+            "data": "2026-12-28T23:16:33+00:00"
           }
         ],
         "provedor": "gemini"
