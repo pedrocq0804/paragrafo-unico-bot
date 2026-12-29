@@ -1,88 +1,4 @@
 {
-  "L20261223-063125-37fa": {
-    "criado_em": "2026-12-23T06:31:25.018403-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Dados do Pix vazados: quais são os seus direitos?",
-        "angulo": "Explica que a instituição financeira responde por falhas de segurança e que o vazamento de dados cadastrais pode gerar indenização se houver prejuízo, detalhando o que fazer nesses casos.",
-        "por_que_agora": "O Banco Central comunicou um novo incidente de segurança envolvendo centenas de milhares de chaves Pix.",
-        "noticia_ids": [
-          "bde58b5dcc6dd829",
-          "dfa3efbdf127454c"
-        ],
-        "noticias": [
-          {
-            "id": "bde58b5dcc6dd829",
-            "fonte": "g1 Economia",
-            "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
-            "resumo": "O Banco Central (BC) informou nesta terça-feira (22) que ocorreu um incidente de segurança com dados pessoais vinculados a 471.843 chaves Pix sob a responsabilidade da Neon Pagamentos S.A. - Instituição de Pagamento em razão de \"falhas pontuais em sistemas dessa instituição\". Segundo informações do BC, os dados expostos são referentes a nome do usuário, CPF, instituição de relacionamento, número d",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
-            "data": "2026-12-22T21:56:41+00:00"
-          },
-          {
-            "id": "dfa3efbdf127454c",
-            "fonte": "Agência Brasil",
-            "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-            "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CP",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-            "data": "2026-12-22T22:49:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Trabalhar no Natal e no Ano-Novo: quais são as regras?",
-        "angulo": "Esclarece a regra geral de descanso nos feriados e as exceções para atividades essenciais que permitem o trabalho, detalhando o direito à folga compensatória ou pagamento em dobro.",
-        "por_que_agora": "As dúvidas sobre o funcionamento do comércio e serviços aumentam na semana das festas de fim de ano.",
-        "noticia_ids": [
-          "62365b77b2e2a7c8",
-          "3c649547ad83602e"
-        ],
-        "noticias": [
-          {
-            "id": "62365b77b2e2a7c8",
-            "fonte": "Folha Mercado",
-            "titulo": "Veja quais são os direitos dos trabalhadores no Natal e no Ano-novo",
-            "resumo": "O Natal e o Ano-Novo estão chegando, mas nem todo trabalhador terá folga. Isso porque categorias consideradas essenciais são autorizadas por lei a trabalhar em feriados, como é o caso dos profissionais de comércio e serviços, saúde, limpeza, transporte e comunicação, entre outros.7 Leia mais (12/23/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-quais-sao-os-direitos-dos-trabalhadores-no-natal-e-no-ano-novo.shtml",
-            "data": "2026-12-23T07:00:00+00:00"
-          },
-          {
-            "id": "3c649547ad83602e",
-            "fonte": "Folha Mercado",
-            "titulo": "INSS fecha agências no Natal e no Ano-novo e reduz atendimento na véspera; veja como pedir a aposentadoria",
-            "resumo": "O INSS (Instituto Nacional do Seguro Social) vai fechar as agências nos feriados de Natal e Ano-novo , celebrados nos dias 25 de dezembro e 1º de janeiro de 2027. Nas vésperas, dias 24 e 31, o atendimento terá horário reduzido, até 13h. Leia mais (12/23/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inss-fecha-agencias-no-natal-e-no-ano-novo-e-reduz-atendimento-na-vespera-veja-como-pedir-a-aposentadoria.shtml",
-            "data": "2026-12-23T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Responsabilidade de sócio por dívida com consumidor",
-        "angulo": "Explica o entendimento recente de tribunal sobre a desconsideração da personalidade jurídica nas relações de consumo, detalhando que a insolvência da empresa pode atingir o patrimônio do sócio sem exigência de fraude.",
-        "por_que_agora": "Uma decisão recente do Tribunal de Justiça de Minas Gerais reafirmou as regras para a responsabilização de sócios em casos de prejuízos a consumidores.",
-        "noticia_ids": [
-          "5cdc346258401355"
-        ],
-        "noticias": [
-          {
-            "id": "5cdc346258401355",
-            "fonte": "Conjur",
-            "titulo": "Sócio responde por dano ao consumidor mesmo sem prova de fraude, reafirma TJ-MG",
-            "resumo": "Nas relações de consumo, para que os sócios respondam pessoalmente pelos prejuízos causados aos consumidores, não é preciso comprovar fraude ou confusão patrimonial. Basta demonstrar que a insolvência ou o encerramento irregular da empresa impede o ressarcimento. Com esse entendimento, a 20ª Câmara Cível do Tribunal de Justiça de Minas Gerais manteve a sentença da […] O post Sócio responde por dan",
-            "link": "https://conjur.com.br/2026-dez-22/socio-responde-por-dano-ao-consumidor-mesmo-sem-prova-de-fraude-reafirma-tj-mg/",
-            "data": "2026-12-22T23:32:01+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261223-134947-8a37": {
     "criado_em": "2026-12-23T13:49:47.966708-03:00",
     "pautas": [
@@ -1812,6 +1728,71 @@
         "por_que_agora": "Ideia do banco de reserva",
         "noticias": [],
         "ideia_id": "I20261130-113547-569a"
+      }
+    ]
+  },
+  "L20261229-193009-6c76": {
+    "criado_em": "2026-12-29T19:30:09.865984-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Trabalhador contratado por safra e benefícios sociais",
+        "angulo": "Explicar que a remuneração de quem trabalha por safra não entra no cálculo de renda para manutenção de benefícios sociais, como o Bolsa Família.",
+        "por_que_agora": "Foi publicada no Diário Oficial da União a Lei 15.600, de 2026, que garante essa proteção ao trabalhador safrista.",
+        "noticia_ids": [
+          "c6113c183343a9dc"
+        ],
+        "noticias": [
+          {
+            "id": "c6113c183343a9dc",
+            "fonte": "Agência Senado",
+            "titulo": "Lei garante benefício social a trabalhador contratado por safra",
+            "resumo": "A remuneração dos trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais. A medida está prevista na Lei 15.600, de 2026, publicada no Diário Oficial da União (DOU) desta terça-feira (29). Na prática, o texto assegura ao trabalhador safrista o direito de continuar recebendo benefícios sociais, como o Bolsa Família, durante ",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
+            "data": "2026-12-29T17:46:40+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Direito de defesa na sustentação oral em habeas corpus",
+        "angulo": "Esclarecer como a nova lei garante expressamente o direito da defesa de falar diretamente aos juízes antes do julgamento de um habeas corpus.",
+        "por_que_agora": "Uma lei recém-publicada no Diário Oficial da União incluiu oficialmente essa garantia na legislação brasileira.",
+        "noticia_ids": [
+          "664fca1550f9562f"
+        ],
+        "noticias": [
+          {
+            "id": "664fca1550f9562f",
+            "fonte": "Agência Senado",
+            "titulo": "Lei garante fala da defesa no julgamento de habeas corpus",
+            "resumo": "O direito à sustentação oral (fala da defesa aos juízes antes da decisão) no julgamento de habeas corpus agora é garantido na legislação. A regra está em lei publicada nesta terça-feira (29), no Diário Oficial da União. O habeas corpus é uma ação judicial destinada a proteger a liberdade de ir e vir. Segundo o Código de Processo Penal (CPP), esse instrumento pode ser usado quando uma pessoa sofre ",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+            "data": "2026-12-29T18:15:14+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Plataforma de turismo responde por reserva sem quarto",
+        "angulo": "Mostrar que a plataforma de viagens que vende a hospedagem e emite o voucher responde solidariamente se o hotel estiver sem vaga na chegada.",
+        "por_que_agora": "Decisão recente do Conjur destacou a responsabilidade objetiva da intermediadora na cadeia de fornecimento de turismo.",
+        "noticia_ids": [
+          "bbdceb57b83b37d5"
+        ],
+        "noticias": [
+          {
+            "id": "bbdceb57b83b37d5",
+            "fonte": "Conjur",
+            "titulo": "Plataforma responde por hospedagem confirmada e check-in indisponível",
+            "resumo": "A confirmação da reserva da hospedagem por meio de uma plataforma de turismo, com processamento do pagamento e emissão de voucher, insere a intermediadora na cadeia de fornecimento e gera responsabilidade solidária pela indisponibilidade da acomodação. Logo, a empresa responde objetivamente pela falha na prestação do serviço quando o consumidor chega ao destino sem quarto […] O post Plataforma res",
+            "link": "https://conjur.com.br/2026-dez-29/plataforma-responde-por-hospedagem-confirmada-e-check-in-indisponivel/",
+            "data": "2026-12-29T21:30:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
       }
     ]
   }
