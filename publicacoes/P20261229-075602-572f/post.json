@@ -1,0 +1,53 @@
+{
+  "quadro": "POLEMICA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Litoral de SP",
+      "titulo": "Festa lacrada após descumprir ordem judicial",
+      "destaque": "lacrada",
+      "subtitulo": "Entenda as consequências jurídicas de realizar eventos em áreas de proteção ambiental."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que diz a lei",
+      "corpo": "A legislação brasileira protege áreas ambientais e exige autorizações específicas para qualquer evento de grande porte. Descumprir uma ordem judicial de embargo é crime."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Consequências legais",
+      "itens": [
+        "Crime de desobediência por descumprir ordem judicial expressa",
+        "Multas pesadas aplicadas pelos órgãos de fiscalização ambiental",
+        "Responsabilização cível e criminal dos organizadores do evento"
+      ]
+    },
+    {
+      "tipo": "final",
+      "titulo": "O que fazer",
+      "itens": [
+        "Verifique se o local possui licença ambiental válida",
+        "Confirme a regularidade do evento antes de comprar ingressos",
+        "Consulte os órgãos oficiais sobre a licença do evento"
+      ],
+      "cta": "Salve este post para não esquecer e compartilhe com quem precisa saber disso."
+    }
+  ],
+  "legenda": "Uma festa de réveillon no litoral norte de São Paulo foi lacrada após realizar o primeiro dia de programação mesmo com embargo judicial. Descumprir ordens da Justiça gera consequências graves, incluindo crime de desobediência e multas severas para os organizadores, além de riscos aos consumidores. Conteúdo informativo. ⚖️ 🌱 #DireitoAmbiental #ParagrafoUnico",
+  "fontes": [
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/reveillon-para-4000-pessoas-em-area-de-protecao-no-litoral-norte-de-sp-e-lacrado-apos-1o-dia-de-festa.shtml"
+  ],
+  "pontos_a_verificar": [
+    "A apuração na fonte primária não rodou: o texto se baseia só nas notícias.",
+    "Confirmar o número exato do processo judicial e a vara responsável pelo embargo da festa na praia da Boraceia",
+    "Verificar quais os artigos específicos do Código Penal e da lei de crimes ambientais aplicados no caso concreto"
+  ],
+  "veredito": "corrigido",
+  "revisao": [
+    "Slide final: removido o item sobre consultar o perfil para entender direitos como consumidor, substituindo por passo prático adequado e objetivo (regra 19).",
+    "Legenda: removido emoji extra para cumprir o limite de no máximo dois emojis (regra 7)."
+  ],
+  "provedor": "gemini",
+  "formatacao_ajustada": false,
+  "formatacao": []
+}

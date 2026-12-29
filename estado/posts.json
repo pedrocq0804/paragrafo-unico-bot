@@ -3339,5 +3339,25 @@
     ],
     "story": "publicacoes/P20261229-075503-c356/story.png",
     "msg_id": 1643
+  },
+  "P20261229-075602-572f": {
+    "status": "aguardando_aprovacao",
+    "criado_em": "2026-12-29T07:56:03.744517-03:00",
+    "lote": "L20261229-063052-7bac",
+    "indice": 2,
+    "pauta": {
+      "quadro": "POLEMICA",
+      "titulo": "Festa de réveillon embargada e lacrada"
+    },
+    "quadro": "POLEMICA",
+    "legenda": "Uma festa de réveillon no litoral norte de São Paulo foi lacrada após realizar o primeiro dia de programação mesmo com embargo judicial. Descumprir ordens da Justiça gera consequências graves, incluindo crime de desobediência e multas severas para os organizadores, além de riscos aos consumidores. Conteúdo informativo. ⚖️ 🌱 #DireitoAmbiental #ParagrafoUnico",
+    "imagens": [
+      "publicacoes/P20261229-075602-572f/slide01.png",
+      "publicacoes/P20261229-075602-572f/slide02.png",
+      "publicacoes/P20261229-075602-572f/slide03.png",
+      "publicacoes/P20261229-075602-572f/slide04.png"
+    ],
+    "story": "publicacoes/P20261229-075602-572f/story.png",
+    "msg_id": 1650
   }
 }
