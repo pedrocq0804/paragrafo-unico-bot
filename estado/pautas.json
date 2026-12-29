@@ -1,70 +1,4 @@
 {
-  "L20261222-140745-7fe9": {
-    "criado_em": "2026-12-22T14:07:45.703660-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "LGPD e plano de saúde",
-        "angulo": "A operadora de saúde não pode usar a Lei Geral de Proteção de Dados para esconder os relatórios contábeis e os cálculos usados para definir o reajuste da mensalidade.",
-        "por_que_agora": "Decisão recente do STJ definiu que o sigilo não afasta o dever de apresentar a base de cálculo do aumento.",
-        "noticia_ids": [
-          "642bc9cb1e8bdf6d"
-        ],
-        "noticias": [
-          {
-            "id": "642bc9cb1e8bdf6d",
-            "fonte": "Conjur",
-            "titulo": "LGPD não afasta dever de operadora de apresentar cálculo de reajuste",
-            "resumo": "A invocação genérica do sigilo médico e das diretrizes da Lei Geral de Proteção de Dados Pessoais (LGPD) não exime uma operadora de plano de saúde de exibir os seus relatórios contábeis utilizados para fixar a taxa de reajuste do plano. Para apurar os cálculos, é necessário que os dados financeiros e os custos assistenciais […] O post LGPD não afasta dever de operadora de apresentar cálculo de rea",
-            "link": "https://conjur.com.br/2026-dez-22/lgpd-nao-afasta-dever-de-operadora-de-plano-de-saude-de-apresentar-calculos-dos-reajustes/",
-            "data": "2026-12-22T13:57:33+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Indulto dado por erro judicial",
-        "angulo": "Se a Justiça comete um erro e concede um indulto que extingue a punibilidade, o benefício não pode ser retirado se a única apelação veio da defesa.",
-        "por_que_agora": "O Conjur destacou entendimento de que anular o perdão nesses casos agrava a situação do réu indevidamente.",
-        "noticia_ids": [
-          "ae19f3a93ed2f18b"
-        ],
-        "noticias": [
-          {
-            "id": "ae19f3a93ed2f18b",
-            "fonte": "Conjur",
-            "titulo": "Indulto concedido por erro não pode ser revogado em recurso exclusivo da defesa",
-            "resumo": "A concessão do indulto extingue a punibilidade e não pode ser revogada em prejuízo do condenado sem recurso oportuno do Ministério Público. Ainda que o benefício tenha sido concedido por erro judicial, sua retirada em recurso exclusivo da defesa configura reformatio in pejus — agravamento da situação do réu em recurso apresentado apenas pela defesa […] O post Indulto concedido por erro não pode se",
-            "link": "https://conjur.com.br/2026-dez-22/equivoco-na-concessao-nao-permite-revogar-indulto-em-recurso-exclusivo-da-defesa/",
-            "data": "2026-12-22T15:23:55+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Contratos e reforma tributária",
-        "angulo": "A primeira nota fiscal emitida em determinados contratos comerciais antigos pode fixar o regime tributário de forma irretratável até o fim do prazo original.",
-        "por_que_agora": "O Ato Conjunto RFB/CGIBS número 12 de 2026 detalhou os procedimentos para locações e contratos comerciais.",
-        "noticia_ids": [
-          "892c124f716b551a"
-        ],
-        "noticias": [
-          {
-            "id": "892c124f716b551a",
-            "fonte": "Conjur",
-            "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
-            "resumo": "Em determinados contratos comerciais preexistentes, a primeira nota fiscal pode formalizar uma opção tributária irretratável até o término do prazo original. Por isso, locadores e administradoras devem avaliar o regime aplicável e seus efeitos sobre o contrato antes dessa emissão. Publicado em 14 de dezembro, o Ato Conjunto RFB/CGIBS nº 12/2026 detalhou os procedimentos de […] O post Reforma tribu",
-            "link": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
-            "data": "2026-12-22T16:17:11+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261222-143051-4f47": {
     "criado_em": "2026-12-22T14:30:51.701102-03:00",
     "pautas": [
@@ -1790,6 +1724,71 @@
             "resumo": "A Lei nº 15.598/2026, promulgada em 23 de dezembro, acaba de alterar as regras de ingresso nas Polícias Militares e nos Corpos de Bombeiros militares dos estados e do Distrito Federal. A norma estabelece, como regra, idade máxima de 35 anos e, para oficiais médicos, de saúde ou de outras especialidades, de 40 anos, aferida […] O post A União pode impor idade máxima para o ingresso nas Polícias Mil",
             "link": "https://conjur.com.br/2026-dez-28/a-uniao-pode-impor-idade-maxima-para-o-ingresso-nas-policias-militares/",
             "data": "2026-12-28T23:16:33+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261229-063052-7bac": {
+    "criado_em": "2026-12-29T06:30:52.997974-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Licença-paternidade maior a partir de sexta-feira",
+        "angulo": "Explicar as novas regras para o afastamento do trabalho após o nascimento ou adoção, detalhando quantos dias passam a valer e para quem se aplica.",
+        "por_que_agora": "A nova lei de ampliação da licença-paternidade começa a valer nesta sexta-feira (1º).",
+        "noticia_ids": [
+          "96e91984ed7280ab"
+        ],
+        "noticias": [
+          {
+            "id": "96e91984ed7280ab",
+            "fonte": "g1 Economia",
+            "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+            "resumo": "Licença-paternidade ampliada: veja o que muda A lei que amplia a licença-paternidade no Brasil, sancionada pelo presidente Luiz Inácio Lula da Silva (PT) em março, começa a valer nesta sexta-feira (1º). Com a mudança, pais de recém-nascidos, de crianças adotadas ou sob guarda judicial para fins de adoção terão direito a 10 dias de licença, em vez dos cinco atuais, sem redução salarial. 🗒️ Tem algu",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+            "data": "2026-12-29T08:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Multas de trânsito pelo celular em 2027",
+        "angulo": "Esclarecer como funcionará a substituição do aviso em papel pelos alertas digitais no aplicativo da CNH do Brasil e o que o motorista deve verificar.",
+        "por_que_agora": "A mudança nos avisos de infrações entra em vigor em 1º de janeiro de 2027.",
+        "noticia_ids": [
+          "a6f8fa1854ff6844"
+        ],
+        "noticias": [
+          {
+            "id": "a6f8fa1854ff6844",
+            "fonte": "g1 Economia",
+            "titulo": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+            "resumo": "Aplicativo da CNH do Brasil Divulgação / Serpro A partir de 1º de janeiro de 2027, os motoristas cadastrados no aplicativo CNH do Brasil deixarão de receber pelo correio os avisos de infrações e multas de trânsito. Eles passarão a ser enviados diretamente para o app. A mudança está prevista na Lei Federal 14.440, de 2022, e usa o Sistema de Notificação Eletrônica (SNE), que envia esses avisos pela",
+            "link": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+            "data": "2026-12-29T06:00:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Festa de réveillon embargada e lacrada",
+        "angulo": "Explicar as consequências jurídicas de descumprir ordens judiciais e embargos para realização de eventos em áreas de proteção ambiental.",
+        "por_que_agora": "Uma festa de réveillon para milhares de pessoas em área de proteção no litoral de São Paulo foi lacrada após descumprir embargo judicial.",
+        "noticia_ids": [
+          "44c854346e989892"
+        ],
+        "noticias": [
+          {
+            "id": "44c854346e989892",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Réveillon para 4.000 pessoas em área de proteção no litoral norte de SP é lacrado após 1º dia de festa",
+            "resumo": "Após a realização do primeiro dia de programação no domingo (27), mesmo com embargo judicial, uma festa de réveillon de seis noites na praia da Boraceia teve o acesso lacrado nesta segunda-feira (28). Leia mais (12/28/2026 - 23h00)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/reveillon-para-4000-pessoas-em-area-de-protecao-no-litoral-norte-de-sp-e-lacrado-apos-1o-dia-de-festa.shtml",
+            "data": "2026-12-29T02:00:00+00:00"
           }
         ],
         "provedor": "gemini"
