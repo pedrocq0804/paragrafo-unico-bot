@@ -1,70 +1,4 @@
 {
-  "L20261223-143139-86b3": {
-    "criado_em": "2026-12-23T14:31:39.707683-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Novas regras da Lei do Primeiro Emprego",
-        "angulo": "Explicar como ficam as contratações de jovens de 18 a 29 anos após a derrubada de veto presidencial, detalhando a redução prevista no recolhimento do FGTS.",
-        "por_que_agora": "O Congresso Nacional derrubou o veto do presidente da República na última semana, fazendo a lei avançar para promulgação.",
-        "noticia_ids": [
-          "e2fa97077fcec4c6"
-        ],
-        "noticias": [
-          {
-            "id": "e2fa97077fcec4c6",
-            "fonte": "g1 Economia",
-            "titulo": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
-            "resumo": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com derrubada do veto, aprovado na Câmara dos Deputados e no Senado Federal, a lei passará a valer depois da promulgação e publicação no \"Diário Oficial da União\". O PL prevê a reduçã",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
-            "data": "2026-12-23T03:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Vazamento de dados em chaves Pix",
-        "angulo": "Esclarecer quais são os direitos do consumidor quando dados cadastrais vinculados a chaves Pix sofrem exposição por falhas nos sistemas de instituições financeiras.",
-        "por_que_agora": "O Banco Central divulgou recentemente um incidente de segurança que expôs dados cadastrais de centenas de milhares de chaves Pix em uma instituição.",
-        "noticia_ids": [
-          "1241ea5fc3bc840e"
-        ],
-        "noticias": [
-          {
-            "id": "1241ea5fc3bc840e",
-            "fonte": "Folha Mercado",
-            "titulo": "Neon tem dados cadastrais de 471 mil chaves Pix expostos em incidente",
-            "resumo": "Clientes da Neon tiveram dados cadastrais vinculados a 471.843 chaves Pix expostos após falhas nos sistemas da instituição do dia 1º de agosto a 27 de novembro deste ano, informou o Banco Central nesta terça-feira (22). Leia mais (12/22/2026 - 21h31)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/neon-tem-dados-cadastrais-de-471-mil-chaves-pix-expostos-em-incidente.shtml",
-            "data": "2026-12-23T00:31:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Empresa em recuperação judicial e bens em garantia",
-        "angulo": "Explicar a decisão do Superior Tribunal de Justiça sobre a possibilidade de o devedor perder um bem dado em alienação fiduciária mesmo durante o período de blindagem da recuperação judicial.",
-        "por_que_agora": "A 4ª Turma do STJ definiu recentemente que, embora a empresa permaneça na posse, ela não detém mais a propriedade do bem dado em garantia.",
-        "noticia_ids": [
-          "7a0accb019be8c09"
-        ],
-        "noticias": [
-          {
-            "id": "7a0accb019be8c09",
-            "fonte": "Conjur",
-            "titulo": "Devedor pode perder bem dado como garantia no período de blindagem da RJ",
-            "resumo": "A empresa que entra em recuperação judicial pode perder um bem dado como garantia em alienação fiduciária, ainda que esteja no período de blindagem (stay period). Ela permanece na posse, mas já não detém a propriedade. A conclusão é da 4ª Turma do Superior Tribunal de Justiça, que deu provimento a uma distribuidora de combustível, […] O post Devedor pode perder bem dado como garantia no período de",
-            "link": "https://conjur.com.br/2026-dez-23/devedor-pode-perder-bem-dado-como-garantia-no-periodo-de-blindagem-da-rj/",
-            "data": "2026-12-23T16:47:15+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      }
-    ]
-  },
   "L20261223-184046-ab83": {
     "criado_em": "2026-12-23T18:40:46.405719-03:00",
     "pautas": [
@@ -1789,6 +1723,71 @@
             "resumo": "A ordem de indisponibilidade de ativos financeiros pelo Sisbajud, prevista no artigo 854 do Código de Processo Civil, produz efeito imediato sobre o caixa do executado, sem intimação prévia. Durante a última década, consolidou-se na rotina forense a percepção de que qualquer saldo inferior a 40 salários mínimos estaria automaticamente imune à constrição, pouco importando […] O post Bloqueio via Si",
             "link": "https://conjur.com.br/2026-dez-29/bloqueio-via-sisbajud-e-o-teto-de-40-salarios-minimos-o-que-muda-na-pratica-apos-o-tema-1-285-do-stj/",
             "data": "2026-12-29T23:17:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261230-141509-833a": {
+    "criado_em": "2026-12-30T14:15:09.436778-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Multas de trânsito por cartinha",
+        "angulo": "Explicar que a notificação de multas de trânsito passa a ser feita de forma eletrônica a partir de 1º de janeiro, deixando o envio por carta pelos Correios restrito a quem solicitar expressamente.",
+        "por_que_agora": "A mudança nas regras de notificação de trânsito entra em vigor exatamente em 1º de janeiro.",
+        "noticia_ids": [
+          "98a785de202f7e90"
+        ],
+        "noticias": [
+          {
+            "id": "98a785de202f7e90",
+            "fonte": "Folha Mercado",
+            "titulo": "Multas de trânsito deixam de chegar pelos Correios como regra a partir de 1º de janeiro",
+            "resumo": "As notificações de multas de trânsito passam a ser feitas por meio eletrônico em todo o país a partir desta sexta-feira (1º). O envio de carta pelos Correios deixará de ser a regra e fica restrito a proprietários de veículos e condutores que pedirem para receber os avisos por esse meio. Leia mais (12/30/2026 - 08h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/multas-de-transito-deixam-de-chegar-pelos-correios-como-regra-a-partir-de-1o-de-janeiro.shtml",
+            "data": "2026-12-30T11:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Safra e Bolsa Família",
+        "angulo": "Explicar a nova lei que garante que a remuneração de trabalhadores contratados por safra não entra no cálculo de renda para a manutenção de benefícios sociais como o Bolsa Família.",
+        "por_que_agora": "A Lei 15.600 foi recém-publicada no Diário Oficial da União nos últimos dias de dezembro.",
+        "noticia_ids": [
+          "e4b180ed7436b2fe"
+        ],
+        "noticias": [
+          {
+            "id": "e4b180ed7436b2fe",
+            "fonte": "Agência Brasil",
+            "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+            "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na Lei 15.600 , publicada na última terça-feira (29) no Diário Oficial da União, que assegura ao trabalhador o direito de continuar recebendo benefícios sociais mesmo durante o período do contrato de safra.",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+            "data": "2026-12-30T15:54:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Sustentação oral no Habeas Corpus",
+        "angulo": "Explicar como funciona a nova lei que autoriza sustentação oral em julgamentos de Habeas Corpus e agravos internos, ampliando as garantias de defesa no processo penal.",
+        "por_que_agora": "A Lei 15.605 foi sancionada e publicada, gerando debates entre operadores do direito sobre o avanço na defesa.",
+        "noticia_ids": [
+          "fb538f6d901336fd"
+        ],
+        "noticias": [
+          {
+            "id": "fb538f6d901336fd",
+            "fonte": "Conjur",
+            "titulo": "Lei que permite sustentação oral no julgamento do HC é avanço no direito de defesa",
+            "resumo": "O presidente Luiz Inácio Lula da Silva sancionou a Lei 15.605/2026, que permite a sustentação oral tanto no julgamento do Habeas Corpus quanto no agravo interno interposto contra decisão monocrática que extingue o HC ou lhe nega seguimento. Na prática, a nova lei que passou a vigorar nesta segunda-feira (28/12), data de sua publicação, revogou […] O post Lei que permite sustentação oral no julgame",
+            "link": "https://conjur.com.br/2026-dez-30/lei-que-permite-sustentacao-no-julgamento-do-hc-e-avanco-no-direito-de-defesa/",
+            "data": "2026-12-30T11:45:49+00:00"
           }
         ],
         "provedor": "gemini"
