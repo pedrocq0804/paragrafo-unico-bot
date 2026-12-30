@@ -1,79 +1,4 @@
 {
-  "L20261223-134947-8a37": {
-    "criado_em": "2026-12-23T13:49:47.966708-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Taxa para turistas no Rio de Janeiro",
-        "angulo": "Explicar quem precisa pagar a nova taxa de turismo sancionada no Rio de Janeiro, detalhando os valores e as regras de isenção conforme o local de residência do visitante.",
-        "por_que_agora": "A lei que cria a taxa para turistas foi sancionada pelo prefeito e publicada no Diário Oficial.",
-        "noticia_ids": [
-          "219d57196bce821e",
-          "75e52802ab73d617"
-        ],
-        "noticias": [
-          {
-            "id": "219d57196bce821e",
-            "fonte": "g1",
-            "titulo": "Rio sanciona lei que cria taxa para turistas; entenda quem paga, valores e isenções",
-            "resumo": "Fogos em Copacabana Gabriel Monteiro/Riotur O prefeito Eduardo Cavaliere (PSD) sancionou, no Diário Oficial desta quarta-feira (23), a lei que cria uma taxa para turistas que visitam o Rio de Janeiro. A nova cobrança será de R$ 20 por pessoa e por diária para visitantes que moram fora do Brasil e de R$ 10 para aqueles que residem em outros estados brasileiros. Moradores do estado do Rio, independe",
-            "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-sanciona-lei-que-cria-taxa-para-turistas.ghtml",
-            "data": "2026-12-23T16:34:47+00:00"
-          },
-          {
-            "id": "75e52802ab73d617",
-            "fonte": "Agência Brasil",
-            "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-            "resumo": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT). Publicada no Diário Oficial do Município nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor. Notícias relacionadas: Os",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-            "data": "2026-12-23T14:34:00+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Desistência de execução e honorários de sucumbência",
-        "angulo": "Esclarecer que, segundo o Superior Tribunal de Justiça, o credor que desiste da execução por falta de bens do devedor não deve pagar honorários de sucumbência.",
-        "por_que_agora": "A 4ª Turma do STJ definiu recentemente essa regra importante para quem cobra dívidas na Justiça.",
-        "noticia_ids": [
-          "a81d01d209a2aa87"
-        ],
-        "noticias": [
-          {
-            "id": "a81d01d209a2aa87",
-            "fonte": "Conjur",
-            "titulo": "Executado paga honorários em desistência por falta de bens penhoráveis",
-            "resumo": "Quando o credor desiste da execução por ausência de bens penhoráveis para quitar a dívida, não pode ser condenado ao pagamento dos honorários de sucumbência, pois não foi quem deu causa ao processo. Com esse entendimento, a 4ª Turma do Superior Tribunal de Justiça negou provimento ao recurso especial ajuizado por um particular e manteve […] O post Executado paga honorários em desistência por falta",
-            "link": "https://conjur.com.br/2026-dez-23/executado-paga-honorarios-se-credor-desistiu-por-falta-de-bens-penhoraveis/",
-            "data": "2026-12-23T15:16:44+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prazo final para sacar o abono salarial",
-        "angulo": "Lembrar o prazo limite para o saque do abono salarial de 2026 e orientar sobre os locais onde os trabalhadores podem retirar os valores pendentes.",
-        "por_que_agora": "O Ministério do Trabalho e Emprego alertou que centenas de milhares de pessoas ainda não fizeram o saque, que vence nos próximos dias.",
-        "noticia_ids": [
-          "b309e837be38db34"
-        ],
-        "noticias": [
-          {
-            "id": "b309e837be38db34",
-            "fonte": "Agência Brasil",
-            "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
-            "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões. Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
-            "data": "2026-12-23T14:40:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261223-143139-86b3": {
     "criado_em": "2026-12-23T14:31:39.707683-03:00",
     "pautas": [
@@ -1790,6 +1715,80 @@
             "resumo": "A confirmação da reserva da hospedagem por meio de uma plataforma de turismo, com processamento do pagamento e emissão de voucher, insere a intermediadora na cadeia de fornecimento e gera responsabilidade solidária pela indisponibilidade da acomodação. Logo, a empresa responde objetivamente pela falha na prestação do serviço quando o consumidor chega ao destino sem quarto […] O post Plataforma res",
             "link": "https://conjur.com.br/2026-dez-29/plataforma-responde-por-hospedagem-confirmada-e-check-in-indisponivel/",
             "data": "2026-12-29T21:30:19+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261230-063054-2882": {
+    "criado_em": "2026-12-30T06:30:54.069610-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim dos Correios para multas",
+        "angulo": "Explicar que a notificação de multas de trânsito passa a ser prioritariamente por meio eletrônico a partir de 1º de janeiro de 2027, detalhando como o motorista deve acompanhar os avisos para não perder prazos de defesa.",
+        "por_que_agora": "A mudança no Código de Trânsito Brasileiro entra em vigor nesta sexta-feira (1º).",
+        "noticia_ids": [
+          "d58916a3c92a0f71"
+        ],
+        "noticias": [
+          {
+            "id": "d58916a3c92a0f71",
+            "fonte": "Folha Cotidiano",
+            "titulo": "Notificação de multas de trânsito deixa de ser feita por correios a partir do dia 1º; veja o que muda",
+            "resumo": "Os Correios deixarão de enviar as notificações de multas de trânsito como regra a partir desta sexta-feira (1º). Na data, entra em vigor uma alteração no Código de Trânsito Brasileiro que estabelece o meio eletrônico como forma prioritária de comunicação com os proprietários de veículos e condutores autuados. Leia mais (12/30/2026 - 04h15)",
+            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/notificacao-de-multas-de-transito-deixa-de-ser-feita-por-correios-a-partir-do-dia-1o-veja-o-que-muda.shtml",
+            "data": "2026-12-30T07:15:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Saque do PIS/Pasep",
+        "angulo": "Lembrar o prazo final para o saque do abono salarial e explicar quais trabalhadores têm direito e como realizar a consulta e o recebimento dos valores.",
+        "por_que_agora": "O prazo final para o saque termina nesta quarta-feira (30), com centenas de milhares de resgates ainda pendentes.",
+        "noticia_ids": [
+          "6edfe0bb22e28a19",
+          "1d53abcd54d9a6f8"
+        ],
+        "noticias": [
+          {
+            "id": "6edfe0bb22e28a19",
+            "fonte": "g1 Economia",
+            "titulo": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
+            "resumo": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber O prazo para sacar o abono salarial PIS/Pasep termina nesta quarta-feira (30). O abono é pago a trabalhadores da iniciativa privada e servidores públicos que cumprem os requisitos do programa. 💵 O pagamento é feito pela Caixa Econômica Federal, no caso do Programa de Integração Social (PIS), e pelo Banco do Brasil,",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
+            "data": "2026-12-30T03:00:00+00:00"
+          },
+          {
+            "id": "1d53abcd54d9a6f8",
+            "fonte": "Folha Mercado",
+            "titulo": "Prazo do PIS/Pasep termina nesta quarta com 239 mil saques pendentes; veja como consultar e receber",
+            "resumo": "O prazo para sacar o abono salarial do PIS/Pasep de 2026 termina nesta quarta-feira (30), com 239.683 saques ainda pendentes. Segundo o MTE (Ministério do Trabalho e Emprego), cerca de R$ 263,3 milhões estão disponíveis na Caixa Econômica Federal e no Banco do Brasil . Leia mais (12/30/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/prazo-do-pispasep-termina-nesta-quarta-com-239-mil-saques-pendentes-veja-como-consultar-e-receber.shtml",
+            "data": "2026-12-30T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Bloqueio no Sisbajud e os 40 salários",
+        "angulo": "Esclarecer as regras do bloqueio de dinheiro via Sisbajud e desmistificar a ideia de que qualquer valor inferior a 40 salários mínimos é imune de forma automática, conforme recentes debates e entendimentos jurídicos.",
+        "por_que_agora": "O tema ganhou relevo jurídico com análises práticas sobre a aplicação do Tema 1.285 do Superior Tribunal de Justiça.",
+        "noticia_ids": [
+          "7d71d75dc4d0f06a"
+        ],
+        "noticias": [
+          {
+            "id": "7d71d75dc4d0f06a",
+            "fonte": "Conjur",
+            "titulo": "Bloqueio via Sisbajud e o teto de 40 salários mínimos: o que muda na prática após o Tema 1.285 do STJ",
+            "resumo": "A ordem de indisponibilidade de ativos financeiros pelo Sisbajud, prevista no artigo 854 do Código de Processo Civil, produz efeito imediato sobre o caixa do executado, sem intimação prévia. Durante a última década, consolidou-se na rotina forense a percepção de que qualquer saldo inferior a 40 salários mínimos estaria automaticamente imune à constrição, pouco importando […] O post Bloqueio via Si",
+            "link": "https://conjur.com.br/2026-dez-29/bloqueio-via-sisbajud-e-o-teto-de-40-salarios-minimos-o-que-muda-na-pratica-apos-o-tema-1-285-do-stj/",
+            "data": "2026-12-29T23:17:36+00:00"
           }
         ],
         "provedor": "gemini"
