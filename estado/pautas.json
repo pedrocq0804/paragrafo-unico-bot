@@ -1,78 +1,4 @@
 {
-  "L20261224-063054-6a47": {
-    "criado_em": "2026-12-24T06:30:54.865763-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Abono do PIS/Pasep termina em dezembro",
-        "angulo": "Explicar quem tem direito ao saque do abono salarial e qual é o prazo limite para retirar os valores antes de perder o benefício.",
-        "por_que_agora": "O Ministério do Trabalho e Emprego alertou que ainda há milhões em recursos não sacados com prazo final se aproximando.",
-        "noticia_ids": [
-          "9aaa3dd2db489a26",
-          "2f5895d904a226a8"
-        ],
-        "noticias": [
-          {
-            "id": "9aaa3dd2db489a26",
-            "fonte": "g1 Economia",
-            "titulo": "Abono PIS/Pasep 2026: R$ 263 milhões ainda estão disponíveis para saque; veja como retirar",
-            "resumo": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber Mais de 239 mil trabalhadores ainda não tinham sacado o abono salarial PIS/Pasep de 2026 até 22 de dezembro, segundo os dados mais recentes disponíveis. Ao todo, R$ 263,3 milhões ainda estão disponíveis para saque, segundo levantamento do Ministério do Trabalho e Emprego (MTE). 🗒️ Tem alguma sugestão de reportagem?",
-            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/abono-pispasep-2026-veja-como-retirar.ghtml",
-            "data": "2026-12-24T06:00:01+00:00"
-          },
-          {
-            "id": "2f5895d904a226a8",
-            "fonte": "Folha Mercado",
-            "titulo": "Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito",
-            "resumo": "Quase 240 mil abonos salariais do PIS/Pasep ainda não foram sacados, segundo o MTE (Ministério do Trabalho e Emprego). O valor disponível soma cerca de R$ 263,3 milhões, e o prazo para retirar o dinheiro termina na quarta-feira (30). Leia mais (12/24/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
-            "data": "2026-12-24T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Licença-paternidade estendida em 2027",
-        "angulo": "Detalhar as regras para solicitar a licença-paternidade estendida e o salário-paternidade do INSS a partir de janeiro.",
-        "por_que_agora": "O governo federal regulamentou o benefício por decreto com início das regras e pedidos marcados para 1º de janeiro de 2027.",
-        "noticia_ids": [
-          "f075631215b2a571"
-        ],
-        "noticias": [
-          {
-            "id": "f075631215b2a571",
-            "fonte": "Folha Mercado",
-            "titulo": "Lula regulamenta licença-paternidade estendida e INSS libera benefício em 2027; veja como pedir",
-            "resumo": "O presidente Luiz Inácio Lula da Silva (PT) publicou decreto no qual regulamenta a licença-paternidade estendida e o salário-paternidade do INSS (Instituto Nacional do Seguro Social). Com isso, a partir de 1º de janeiro de 2027, segurados poderão pedir o benefício pelo telefone 135 ou pelo Meu INSS. Leia mais (12/23/2026 - 19h18)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-regulamenta-licenca-paternidade-estendida-e-inss-libera-beneficio-em-2027-veja-como-pedir.shtml",
-            "data": "2026-12-23T22:18:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Adiantamento da reforma tributária",
-        "angulo": "Explicar a mudança no cronograma de cobrança dos novos tributos da reforma tributária do consumo e como isso afeta empresas e consumidores.",
-        "por_que_agora": "A Receita Federal e o Comitê Gestor confirmaram oficialmente o adiamento do início da cobrança para março de 2027.",
-        "noticia_ids": [
-          "509b515b89c60d7c"
-        ],
-        "noticias": [
-          {
-            "id": "509b515b89c60d7c",
-            "fonte": "Folha Mercado",
-            "titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
-            "resumo": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
-            "data": "2026-12-24T02:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261224-134542-e045": {
     "criado_em": "2026-12-24T13:45:42.361097-03:00",
     "pautas": [
@@ -1787,6 +1713,71 @@
             "resumo": "A Advocacia-Geral da União (AGU) publicou uma portaria para restringir, por parte do poder público, o uso do incidente de conformidade no Conselho Nacional de Justiça (CNJ) para questionar o pagamento de precatórios. Segundo a normativa, a União, autarquias e fundações só podem pedir a revisão de precatórios diante de indícios concretos de fraude, erro […] O post AGU restringe contestação de preca",
             "link": "https://conjur.com.br/2026-dez-30/agu-restringe-contestacao-de-precatorios-por-parte-do-poder-publico/",
             "data": "2026-12-30T16:48:13+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261230-193401-578a": {
+    "criado_em": "2026-12-30T19:34:01.793603-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Alerta de desaparecimento no celular",
+        "angulo": "Explica como vai funcionar a nova lei que exige envio gratuito de alerta público por celular em casos de desaparecimento de crianças, idosos e pessoas com deficiência.",
+        "por_que_agora": "A Lei 15.619 foi publicada nesta quarta-feira.",
+        "noticia_ids": [
+          "af015bbc0e78412c"
+        ],
+        "noticias": [
+          {
+            "id": "af015bbc0e78412c",
+            "fonte": "Agência Senado",
+            "titulo": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
+            "resumo": "Foi publicada nesta quarta-feira (30) a Lei 15.619, de 2026, que exige alerta público imediato — em celulares — nos casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência (PcDs). Batizado de Alerta Pri, o aviso deve ser enviado de forma gratuita pelas empresas de telefonia móvel aos usuários que estiverem na região do desaparecimento. O governo deverá firmar convênios",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+            "data": "2026-12-30T19:20:20+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prioridade habitacional para famílias de jovens com câncer",
+        "angulo": "Detalha a nova regra que garante precedência no programa Minha Casa, Minha Vida para famílias de crianças e adolescentes com câncer.",
+        "por_que_agora": "A Lei 15.620 foi sancionada e publicada no Diário Oficial.",
+        "noticia_ids": [
+          "0cc0b32d1cfef5c7"
+        ],
+        "noticias": [
+          {
+            "id": "0cc0b32d1cfef5c7",
+            "fonte": "Agência Senado",
+            "titulo": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+            "resumo": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU), a Lei 15.620, de 2026, que dá a essas famílias precedência no acesso ao programa. A Lei 14.620, de 2023, que regula o Minha Casa, Minha Vida, já inclui famílias com crianças e adolescentes e famílias com pessoas c",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+            "data": "2026-12-30T18:39:37+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Regras e limites para incluir sócio em execução fiscal",
+        "angulo": "Explica quando a pessoa física que compõe uma empresa pode ter seus bens atingidos em dívidas fiscais da sociedade.",
+        "por_que_agora": "O tema foi destaque em análise jurídica recente sobre os limites da cobrança.",
+        "noticia_ids": [
+          "06fdcf6166b34c24"
+        ],
+        "noticias": [
+          {
+            "id": "06fdcf6166b34c24",
+            "fonte": "Conjur",
+            "titulo": "Inclusão de sócio na execução fiscal: limites",
+            "resumo": "Não raras vezes, nos deparamos com a inclusão de pessoa física que compõe o quadro societário de determinada pessoa jurídica de direito privado (artigo 44, II, da Lei nº 10.406/2002 — Código Civil) como réu em ação de execução fiscal em curso e proposta contra essa mesma pessoa jurídica. À luz do Direito, contudo, nasce […] O post Inclusão de sócio na execução fiscal: limites apareceu primeiro em ",
+            "link": "https://conjur.com.br/2026-dez-30/inclusao-de-socio-na-execucao-fiscal-limites/",
+            "data": "2026-12-30T21:16:47+00:00"
           }
         ],
         "provedor": "gemini"
