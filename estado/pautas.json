@@ -1,70 +1,4 @@
 {
-  "L20261223-184046-ab83": {
-    "criado_em": "2026-12-23T18:40:46.405719-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Trafegar em área perigosa autoriza revista?",
-        "angulo": "O Superior Tribunal de Justiça definiu que andar perto de locais com atuação policial não basta para justificar abordagem e busca pessoal sem fundada suspeita.",
-        "por_que_agora": "Decisão recente da 5ª Turma do STJ reforçou os limites para revistas policiais na rua.",
-        "noticia_ids": [
-          "c2deb5b74d8f17b4"
-        ],
-        "noticias": [
-          {
-            "id": "c2deb5b74d8f17b4",
-            "fonte": "Conjur",
-            "titulo": "Trafegar em área de ocorrência policial não é motivo para abordagem e revista",
-            "resumo": "O fato de alguém trafegar nas proximidades de local de atuação policial voltada à recuperação de veículo furtado não é suficiente para autorizar busca pessoal e veicular. A conclusão é da 5ª Turma do Superior Tribunal de Justiça, que absolveu um homem condenado por posse irregular e porte ilegal de arma de fogo de uso […] O post Trafegar em área de ocorrência policial não é motivo para abordagem e",
-            "link": "https://conjur.com.br/2026-dez-23/trafegar-em-area-de-ocorrencia-policial-nao-autoriza-abordagem-e-revista/",
-            "data": "2026-12-23T18:52:22+00:00"
-          }
-        ],
-        "provedor": "gemini",
-        "apuracao": {}
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Pensão de filho com deficiência e o Imposto de Renda",
-        "angulo": "Decisão judicial garantiu que o valor pago de pensão a filho maior com deficiência pode ser deduzido do Imposto de Renda, desde que o salário dele não ultrapasse os limites da lei.",
-        "por_que_agora": "Entendimento de vara federal traz clareza sobre deduções no IRPF para dependentes com deficiência.",
-        "noticia_ids": [
-          "02d41046c22a660d"
-        ],
-        "noticias": [
-          {
-            "id": "02d41046c22a660d",
-            "fonte": "Conjur",
-            "titulo": "Pensão a filho com deficiência que trabalha pode ser deduzida do IR, decide juíza",
-            "resumo": "A pensão alimentícia paga a filho com deficiência maior de 21 anos e capacitado para o trabalho é dedutível do Imposto de Renda da Pessoa Física (IRPF) quando a remuneração do dependente não excede as deduções autorizadas por lei. Com base nesse entendimento, a juíza federal Julia Cavalcante Silva Barbosa, da 7ª Vara Cível Federal […] O post Pensão a filho com deficiência que trabalha pode ser ded",
-            "link": "https://conjur.com.br/2026-dez-23/e-dedutivel-do-ir-pensao-a-filho-pcd-maior-de-21-anos-capacitado-ao-trabalho/",
-            "data": "2026-12-23T19:35:02+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Banco deve pagar indenização se validar golpe?",
-        "angulo": "A Justiça entende que o banco falha na segurança ao aprovar transações financeiras totalmente fora do perfil do cliente, tendo que indenizar pelos prejuízos do golpe.",
-        "por_que_agora": "Nova decisão da 3ª Turma do STJ definiu a responsabilidade das instituições financeiras em fraudes.",
-        "noticia_ids": [
-          "c10bcf49bd3829e4"
-        ],
-        "noticias": [
-          {
-            "id": "c10bcf49bd3829e4",
-            "fonte": "Conjur",
-            "titulo": "Banco que valida transações atípicas deve indenizar consumidor por golpe",
-            "resumo": "O banco que valida operações financeiras suspeitas e atípicas para o perfil do consumidor falha no dever de segurança. A falta de mecanismos eficazes de detecção e bloqueio da ação dos golpistas leva ao dever de indenizar pelos prejuízos sofridos pelo correntista. A conclusão é da 3ª Turma do Superior Tribunal de Justiça, que deu […] O post Banco que valida transações atípicas deve indenizar consu",
-            "link": "https://conjur.com.br/2026-dez-23/banco-que-valida-transacoes-atipicas-deve-indenizar-consumidor-por-golpe/",
-            "data": "2026-12-23T17:33:24+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261224-063054-6a47": {
     "criado_em": "2026-12-24T06:30:54.865763-03:00",
     "pautas": [
@@ -1788,6 +1722,71 @@
             "resumo": "O presidente Luiz Inácio Lula da Silva sancionou a Lei 15.605/2026, que permite a sustentação oral tanto no julgamento do Habeas Corpus quanto no agravo interno interposto contra decisão monocrática que extingue o HC ou lhe nega seguimento. Na prática, a nova lei que passou a vigorar nesta segunda-feira (28/12), data de sua publicação, revogou […] O post Lei que permite sustentação oral no julgame",
             "link": "https://conjur.com.br/2026-dez-30/lei-que-permite-sustentacao-no-julgamento-do-hc-e-avanco-no-direito-de-defesa/",
             "data": "2026-12-30T11:45:49+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261230-143121-98e3": {
+    "criado_em": "2026-12-30T14:31:21.741798-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Apagão e falta de luz: quais são os seus direitos?",
+        "angulo": "Explica o direito ao desconto na conta de luz e indenização por danos materiais em caso de eletrodomésticos queimados por queda ou falta de energia.",
+        "por_que_agora": "A sequência de apagões recentes no Rio de Janeiro e as medidas da Justiça contra concessionárias.",
+        "noticia_ids": [
+          "eb5fb77724e51e19"
+        ],
+        "noticias": [
+          {
+            "id": "eb5fb77724e51e19",
+            "fonte": "g1",
+            "titulo": "Apagões no Rio: veja as medidas da Justiça, do MP e da Polícia Civil contra a Light",
+            "resumo": "Comerciantes do Calçadão de Campo Grande reclamam da falta de luz A sequência de apagões que atinge diferentes bairros do Rio de Janeiro desde o Natal, em meio à onda de calor extremo, provocou uma série de medidas judiciais e uma investigação da Polícia Civil contra a Light. A Justiça determinou prazos de quatro a 12 horas para o restabelecimento da energia, com multas que podem chegar a R$ 1 mil",
+            "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/apagoes-rio-medidas-light.ghtml",
+            "data": "2026-12-30T17:27:09+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fogos de artifício irregulares: o que diz a lei?",
+        "angulo": "Esclarece as regras de segurança e comercialização de fogos de artifício e a responsabilidade civil e criminal em caso de acidentes.",
+        "por_que_agora": "Apreensão recente de milhares de fogos irregulares em operações policiais durante o fim de ano.",
+        "noticia_ids": [
+          "6ff276158d64bbd1"
+        ],
+        "noticias": [
+          {
+            "id": "6ff276158d64bbd1",
+            "fonte": "g1",
+            "titulo": "Cerca de 32 mil fogos de artifício irregulares são apreendidos em cinco cidades da Bahia",
+            "resumo": "Apreensão de 32 mil fogos de artifício irregulares acontece no interior da Bahia Estabelecimentos comerciais de Feira de Santana, Cruz das Almas, Sapeaçu, Muritiba e Santo Antônio de Jesus foram alvo da Operação Girândola, realizada pelo Procon-BA em parceria com a Polícia Civil, entre os dias 27 e 30 de dezembro. Durante a ação, cerca de 32 mil fogos de artifício irregulares foram apreendidos nos",
+            "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/30/fogos-de-artificio-irregulares-sao-apreendidos-em-cinco-cidades-da-bahia.ghtml",
+            "data": "2026-12-30T16:57:31+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Precatórios: novas regras para contestação pela União",
+        "angulo": "Explica os limites e prazos para o poder público questionar o pagamento de precatórios, exigindo provas concretas de erro ou fraude.",
+        "por_que_agora": "A nova portaria da Advocacia-Geral da União (AGU) que restringe o uso de contestações no CNJ.",
+        "noticia_ids": [
+          "474bde9f6fc47f53"
+        ],
+        "noticias": [
+          {
+            "id": "474bde9f6fc47f53",
+            "fonte": "Conjur",
+            "titulo": "AGU restringe contestação de precatórios por parte do poder público",
+            "resumo": "A Advocacia-Geral da União (AGU) publicou uma portaria para restringir, por parte do poder público, o uso do incidente de conformidade no Conselho Nacional de Justiça (CNJ) para questionar o pagamento de precatórios. Segundo a normativa, a União, autarquias e fundações só podem pedir a revisão de precatórios diante de indícios concretos de fraude, erro […] O post AGU restringe contestação de preca",
+            "link": "https://conjur.com.br/2026-dez-30/agu-restringe-contestacao-de-precatorios-por-parte-do-poder-publico/",
+            "data": "2026-12-30T16:48:13+00:00"
           }
         ],
         "provedor": "gemini"
