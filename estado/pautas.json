@@ -1,69 +1,4 @@
 {
-  "L20261225-063058-7883": {
-    "criado_em": "2026-12-25T06:30:58.327647-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prisão preventiva longa e tratamento desigual",
-        "angulo": "O que a lei diz sobre a duração máxima da prisão preventiva e quais são os critérios para manter alguém preso sem julgamento.",
-        "por_que_agora": "Notícia sobre o tempo de prisão preventiva de alvos do caso INSS sem julgamento definitivo.",
-        "noticia_ids": [
-          "696dad421698efd0"
-        ],
-        "noticias": [
-          {
-            "id": "696dad421698efd0",
-            "fonte": "Folha Mercado",
-            "titulo": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
-            "resumo": "Apesar de ter determinado a soltura de duas pessoas presas há mais de um ano no caso dos desvios em benefícios do INSS (Instituto Nacional do Seguro Social), o ministro André Mendonça , do STF (Supremo Tribunal Federal), mantém outros alvos detidos preventivamente (sem tempo determinado) há mais de 400 dias. Leia mais (12/25/2026 - 04h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/careca-do-inss-e-ex-chefe-do-orgao-passam-de-400-dias-presos-e-defesas-alegam-tratamento-desigual.shtml",
-            "data": "2026-12-25T07:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Habeas corpus para proteger empresa e sócios",
-        "angulo": "Como funciona o habeas corpus para anular buscas e apreensões ilegais em empresas que possam ameaçar a liberdade dos sócios.",
-        "por_que_agora": "Decisão recente da 5ª Turma do Superior Tribunal de Justiça sobre busca e apreensão.",
-        "noticia_ids": [
-          "e3620b1d332a6994"
-        ],
-        "noticias": [
-          {
-            "id": "e3620b1d332a6994",
-            "fonte": "Conjur",
-            "titulo": "Cabe HC de ofício contra busca e apreensão em empresa investigada",
-            "resumo": "Se a medida de busca e apreensão contra a empresa investigada tem o poder real de refletir na liberdade de locomoção de um de seus sócios, é possível analisá-la e anulá-la em caso de ilicitude flagrante, pela concessão de Habeas Corpus de ofício. A conclusão é da 5ª Turma do Superior Tribunal de Justiça, que […] O post Cabe HC de ofício contra busca e apreensão em empresa investigada apareceu prim",
-            "link": "https://conjur.com.br/2026-dez-24/cabe-hc-de-oficio-contra-busca-e-apreensao-em-empresa-investigada/",
-            "data": "2026-12-24T23:21:06+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Cultivo medicinal de cannabis por associações",
-        "angulo": "Quais são as regras e os limites legais para o cultivo de cannabis por associações, exigindo autorização sanitária.",
-        "por_que_agora": "Entendimento judicial recente sobre a necessidade de aval da Anvisa para cultivo medicinal.",
-        "noticia_ids": [
-          "935e80d83776e53d"
-        ],
-        "noticias": [
-          {
-            "id": "935e80d83776e53d",
-            "fonte": "Conjur",
-            "titulo": "Associações precisam de aval da Anvisa para cultivar cannabis",
-            "resumo": "A existência de regulamentação para o cultivo medicinal de cannabis não autoriza o Judiciário a conceder permissão ampla a associações fora do chamamento público oficial. A proteção à saúde exige o cumprimento dos controles sanitários e da isonomia entre as entidades. Com base nesse entendimento, a relatora, desembargadora federal Monica Autran Machado Nobre, da 4ª […] O post Associações precisam ",
-            "link": "https://conjur.com.br/2026-dez-24/plantio-de-cannabis-por-associacao-exige-aval-da-anvisa-diz-relatora/",
-            "data": "2026-12-24T22:23:50+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261225-134647-a2b1": {
     "criado_em": "2026-12-25T13:46:47.677528-03:00",
     "pautas": [
@@ -1787,6 +1722,71 @@
             "resumo": "Diretor do Hospital IB Gatto denuncia desligamento criminoso de oxigênio O diretor-geral do Hospital Geral Professor Ib Gatto Falcão denunciou, nesta quinta-feira (31), que o sistema de oxigênio da unidade de saúde, localizada em Rio Largo, na região metropolitana de Maceió, foi desligado. Segundo ele, o desligamento foi feito manualmente e de forma criminosa por alguém (confira abaixo). 📱Particip",
             "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/31/diretor-denuncia-desligamento-manual-de-sistema-de-oxigenio-de-hospital-em-rio-largo.ghtml",
             "data": "2026-12-31T17:23:14+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261231-192230-6f0c": {
+    "criado_em": "2026-12-31T19:22:30.613174-03:00",
+    "pautas": [
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo ampliado para biometria em benefícios",
+        "angulo": "O governo federal prorrogou o prazo de dispensa da exigência de cadastro biométrico para benefícios sociais e previdenciários, explicando quem tem direito à medida.",
+        "por_que_agora": "A ampliação do prazo foi divulgada pelo governo federal com nova data limite para regularização.",
+        "noticia_ids": [
+          "727b3a31b66ee478"
+        ],
+        "noticias": [
+          {
+            "id": "727b3a31b66ee478",
+            "fonte": "Agência Brasil",
+            "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+            "resumo": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) informou que a medida contempla pessoas que solicitarem salário-maternidade, salário-paternidade, benefício de afastamento protetivo previs",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+            "data": "2026-12-31T18:47:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Dívidas do MEI perdoadas automaticamente",
+        "angulo": "A partir de 1 de janeiro, microempreendedores individuais com débitos de previdência ganham perdão automático de dívidas, sem precisar pagar taxas ou contratar intermediários.",
+        "por_que_agora": "A medida de perdão automático entra em vigor nesta sexta-feira, dia 1 de janeiro.",
+        "noticia_ids": [
+          "7d27dacb0315c975"
+        ],
+        "noticias": [
+          {
+            "id": "7d27dacb0315c975",
+            "fonte": "Agência Brasil",
+            "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+            "resumo": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado , a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício. Nesta sexta, também entra em vigor a elevação, de",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+            "data": "2026-12-31T17:06:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Contrato de primeiro emprego para jovens",
+        "angulo": "A nova lei que cria uma modalidade de contrato voltada a jovens de 18 a 29 anos sem experiência formal entrou em vigor, trazendo regras e incentivos para a contratação.",
+        "por_que_agora": "A Lei 15.601/26 que institui a novidade entrou em vigor nesta semana.",
+        "noticia_ids": [
+          "badbcd67002f3189"
+        ],
+        "noticias": [
+          {
+            "id": "badbcd67002f3189",
+            "fonte": "Conjur",
+            "titulo": "Lei que institui contrato de primeiro emprego entra em vigor",
+            "resumo": "Entrou em vigor na última terça-feira (29/12) a Lei 15.601/26, que altera a Consolidação das Leis do Trabalho e cria uma modalidade de contrato de emprego voltada a jovens de 18 a 29 anos sem experiência profissional formal. O objetivo é facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, […] O post Lei que institui contrato de primeiro emprego entra",
+            "link": "https://conjur.com.br/2026-dez-31/lei-que-institui-contrato-de-primeiro-emprego-entra-em-vigor/",
+            "data": "2026-12-31T18:54:37+00:00"
           }
         ],
         "provedor": "gemini"
