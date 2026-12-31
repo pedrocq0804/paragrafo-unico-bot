@@ -1,78 +1,4 @@
 {
-  "L20261224-134542-e045": {
-    "criado_em": "2026-12-24T13:45:42.361097-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Salário mínimo de 2027",
-        "angulo": "O post vai explicar que o novo valor do salário mínimo definido para o próximo ano altera diretamente o piso das aposentadorias do INSS e o pagamento do BPC.",
-        "por_que_agora": "O governo publicou o decreto que fixa o novo salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027.",
-        "noticia_ids": [
-          "138c5b76b5edb350",
-          "694dbc9e04c9fe3d"
-        ],
-        "noticias": [
-          {
-            "id": "138c5b76b5edb350",
-            "fonte": "Folha Mercado",
-            "titulo": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
-            "resumo": "O novo salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027, conforme decreto do presidente Luiz Inácio Lula da Silva (PT) publicado nesta quinta-feira (24). O valor altera não apenas o pagamento de salários no mercado formal , mas muda também o piso das aposentadorias do INSS (Instituto Nacional do Seguro Social) e o BPC (Benefício de Prestação Continuada). Leia mais (12/24/2026 - 08",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
-            "data": "2026-12-24T11:56:00+00:00"
-          },
-          {
-            "id": "694dbc9e04c9fe3d",
-            "fonte": "Agência Brasil",
-            "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-            "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Notícias relacionadas: Salário mínimo deve chegar a R$ 1.743 em 2027. Segundo o decreto, o valor diário do sa",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-            "data": "2026-12-24T15:06:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Hospital responde por erro de médico autônomo?",
-        "angulo": "O post vai esclarecer a decisão do STJ que afastou a responsabilidade de um hospital quando a falha técnica é exclusiva de médico sem vínculo com a instituição.",
-        "por_que_agora": "A 3ª Turma do Superior Tribunal de Justiça firmou entendimento unânime sobre o tema recentemente.",
-        "noticia_ids": [
-          "c33cb3b4a5415164"
-        ],
-        "noticias": [
-          {
-            "id": "c33cb3b4a5415164",
-            "fonte": "Conjur",
-            "titulo": "Hospital não responde por falha imputada a médico autônomo",
-            "resumo": "Quando a falha técnica é atribuída exclusivamente ao médico que não tem vínculo nenhum com o hospital, não há como responsabilizá-lo apenas por ter sediado o procedimento de saúde em questão. A conclusão unânime é da 3ª Turma do Superior Tribunal de Justiça, que afastou a condenação de um hospital, em um caso de cirurgia […] O post Hospital não responde por falha imputada a médico autônomo aparece",
-            "link": "https://conjur.com.br/2026-dez-24/hospital-nao-responde-por-falha-imputada-a-medico-autonomo/",
-            "data": "2026-12-24T15:27:11+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Nova licença-paternidade",
-        "angulo": "O post vai detalhar a regulamentação do salário-paternidade e a ampliação gradual dos dias de afastamento para os pais trabalhadores.",
-        "por_que_agora": "O governo publicou o decreto que regulamenta a lei e define o início das novas regras para o dia 1º de janeiro.",
-        "noticia_ids": [
-          "774e9dae8e69fc14"
-        ],
-        "noticias": [
-          {
-            "id": "774e9dae8e69fc14",
-            "fonte": "Agência Brasil",
-            "titulo": "Governo publica decreto que regulamenta salário-paternidade",
-            "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. Atualmente, a licença tem duração de apenas cinco dias. Em 2028, a duração da licença passará a ",
-            "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
-            "data": "2026-12-24T15:43:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261224-143049-e4ba": {
     "criado_em": "2026-12-24T14:30:49.957143-03:00",
     "pautas": [
@@ -1778,6 +1704,80 @@
             "resumo": "Não raras vezes, nos deparamos com a inclusão de pessoa física que compõe o quadro societário de determinada pessoa jurídica de direito privado (artigo 44, II, da Lei nº 10.406/2002 — Código Civil) como réu em ação de execução fiscal em curso e proposta contra essa mesma pessoa jurídica. À luz do Direito, contudo, nasce […] O post Inclusão de sócio na execução fiscal: limites apareceu primeiro em ",
             "link": "https://conjur.com.br/2026-dez-30/inclusao-de-socio-na-execucao-fiscal-limites/",
             "data": "2026-12-30T21:16:47+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261231-063122-8baf": {
+    "criado_em": "2026-12-31T06:31:22.647897-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Novas regras para o MEI em 2027",
+        "angulo": "Explica como ficam o reajuste da contribuição mensal pelo salário mínimo e o novo limite de faturamento anual para o microempreendedor individual.",
+        "por_que_agora": "As novas regras e valores entram em vigor agora em janeiro de 2027.",
+        "noticia_ids": [
+          "4fcf0f807c49e175",
+          "5291350b508445c8"
+        ],
+        "noticias": [
+          {
+            "id": "4fcf0f807c49e175",
+            "fonte": "g1 Economia",
+            "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+            "resumo": "Perdão de dívidas, aumento do teto e mais funcionários no MEI: veja novas regras A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, acompanhando o aumento do salário mínimo para R$ 1.743. A contribuição previdenciária corresponde a 5% do salário mínimo para o MEI em geral e a 12% para o MEI caminhoneiro. Com o reajuste do piso nacional, os valo",
+            "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+            "data": "2026-12-31T08:00:00+00:00"
+          },
+          {
+            "id": "5291350b508445c8",
+            "fonte": "Folha Mercado",
+            "titulo": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
+            "resumo": "Microempreendedores individuais (MEIs) começam 2027 com novas regras. A partir desta sexta-feira (1º), o teto de faturamento anual sobe de R$ 81 mil para R$ 110 mil. Além disso, as dívidas com a União serão perdoadas e o governo prepara o Pix MEI: um auxílio de até R$ 5.000 para a categoria sem necessidade de devolução. Leia mais (12/31/2026 - 04h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
+            "data": "2026-12-31T07:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Cota nacional para produções brasileiras no streaming",
+        "angulo": "Explica a nova lei que exige que plataformas de vídeo sob demanda reservem parte de seu catálogo para conteúdos nacionais e paguem contribuição anual.",
+        "por_que_agora": "A lei que regulamenta o setor de streaming no Brasil foi sancionada recentemente.",
+        "noticia_ids": [
+          "eb64c4af3bd8d120"
+        ],
+        "noticias": [
+          {
+            "id": "eb64c4af3bd8d120",
+            "fonte": "Agência Brasil",
+            "titulo": "Sancionada lei que cria cota nacional nos streamings",
+            "resumo": "O presidente Luiz Inácio Lula da Silva sancionou nesta terça-feira (29) a lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. De acordo com a nova legislação, aprovada neste mês pelo Senado , as plataformas terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras. Além disso, deverão pagar uma contribuição anual de até ",
+            "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
+            "data": "2026-12-30T23:19:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Prazo de inscrições para o concurso da Receita Federal",
+        "angulo": "Orienta sobre o prazo final de inscrições, os cargos disponíveis para quem tem nível superior e os requisitos cobrados no edital.",
+        "por_que_agora": "O concurso com vagas para auditor-fiscal e analista-tributário está com inscrições abertas.",
+        "noticia_ids": [
+          "1d171549a8e8842c"
+        ],
+        "noticias": [
+          {
+            "id": "1d171549a8e8842c",
+            "fonte": "Conjur",
+            "titulo": "Concurso da Receita tem 146 vagas e salário de até R$ 22,9 mil",
+            "resumo": "A Receita Federal está com inscrições abertas para concurso para preencher 146 vagas de auditor-fiscal e analista-tributário. Os cargos exigem diploma de graduação em ensino superior. Os interessados devem acessar o site da FGV Conhecimento até o dia 4 de fevereiro de 2027. As taxas de inscrição são de R$ 230 para o cargo de […] O post Concurso da Receita tem 146 vagas e salário de até R$ 22,9 mil",
+            "link": "https://conjur.com.br/2026-dez-30/concurso-da-receita-tem-146-vagas-e-salario-de-ate-r-229-mil/",
+            "data": "2026-12-30T23:30:59+00:00"
           }
         ],
         "provedor": "gemini"
