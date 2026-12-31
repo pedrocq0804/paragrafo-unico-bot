@@ -1,69 +1,4 @@
 {
-  "L20261224-143049-e4ba": {
-    "criado_em": "2026-12-24T14:30:49.957143-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Prazo para acompanhamento do Bolsa Família",
-        "angulo": "Explicar a importância de cumprir prazos de saúde do programa social e quais são as consequências legais e administrativas da perda do prazo.",
-        "por_que_agora": "O prazo para acompanhamento obrigatório de saúde em Feira de Santana termina em 31 de dezembro de 2026.",
-        "noticia_ids": [
-          "88763e3486e3da07"
-        ],
-        "noticias": [
-          {
-            "id": "88763e3486e3da07",
-            "fonte": "g1",
-            "titulo": "Mais de 138 mil beneficiários do Bolsa Família podem ter Bolsa Família suspenso em Feira de Santana; saiba mais",
-            "resumo": "Mais de 138 mil beneficiários do Bolsa Família podem ter Bolsa Família suspenso em Feira de Santana; saiba mais Jefferson Peixoto/PMS Mais de 138 mil beneficiários do Bolsa Família precisam realizar o acompanhamento obrigatório de saúde referente à segunda vigência de 2026, em Feira de Santana, segunda maior cidade da Bahia. O prazo para realizar o procedimento termina em 31 de dezembro. O não cum",
-            "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/24/bolsa-familia-feira-de-santana-saiba-mais.ghtml",
-            "data": "2026-12-24T17:19:37+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Prisão domiciliar por atraso do presídio em pena curta",
-        "angulo": "Esclarecer em que situações a demora burocrática do sistema prisional autoriza o cumprimento temporário de pena em prisão domiciliar.",
-        "por_que_agora": "Decisão recente do plantão judicial criminal tratou do tema para evitar prejuízo a presos com pena curta.",
-        "noticia_ids": [
-          "30bf74f3e719629d"
-        ],
-        "noticias": [
-          {
-            "id": "30bf74f3e719629d",
-            "fonte": "Conjur",
-            "titulo": "Atraso de presídio em pena curta autoriza prisão domiciliar, diz desembargador",
-            "resumo": "Se o atraso do presídio para entregar documentos puder impedir o preso de cumprir uma pena curta em regime mais brando, ele pode ir para a prisão domiciliar temporária. A medida evita prejuízo ao condenado sem antecipar a mudança de regime. Com base nesse entendimento, o desembargador Otávio de Almeida Toledo, do plantão judicial criminal […] O post Atraso de presídio em pena curta autoriza prisão",
-            "link": "https://conjur.com.br/2026-dez-24/atraso-de-presidio-em-pena-curta-autoriza-prisao-domiciliar-diz-desembargador/",
-            "data": "2026-12-24T16:49:46+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Contestação de acordos judiciais por vítimas",
-        "angulo": "Explicar o direito de partes envolvidas em litígios de contestar acordos coletivos bilionários na Justiça.",
-        "por_que_agora": "Pacientes com câncer recorreram à Justiça nos EUA contra acordo bilionário relacionado a agrotóxico.",
-        "noticia_ids": [
-          "21cd4833108cfbc7"
-        ],
-        "noticias": [
-          {
-            "id": "21cd4833108cfbc7",
-            "fonte": "g1 Economia",
-            "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
-            "resumo": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Os pacientes afirma",
-            "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
-            "data": "2026-12-24T16:45:19+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261224-184238-dfe1": {
     "criado_em": "2026-12-24T18:42:38.249587-03:00",
     "pautas": [
@@ -1778,6 +1713,80 @@
             "resumo": "A Receita Federal está com inscrições abertas para concurso para preencher 146 vagas de auditor-fiscal e analista-tributário. Os cargos exigem diploma de graduação em ensino superior. Os interessados devem acessar o site da FGV Conhecimento até o dia 4 de fevereiro de 2027. As taxas de inscrição são de R$ 230 para o cargo de […] O post Concurso da Receita tem 146 vagas e salário de até R$ 22,9 mil",
             "link": "https://conjur.com.br/2026-dez-30/concurso-da-receita-tem-146-vagas-e-salario-de-ate-r-229-mil/",
             "data": "2026-12-30T23:30:59+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261231-142743-8f58": {
+    "criado_em": "2026-12-31T14:27:43.347481-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Atraso na entrega de presente gera dano moral?",
+        "angulo": "Explicar que o atraso na entrega de compras pela internet que impede o uso do produto em data comemorativa gera dever de indenizar por danos morais, segundo decisão recente.",
+        "por_que_agora": "Decisão da Justiça de São Paulo publicada nesta semana reconheceu o direito de consumidor que sofreu com o atraso em presente natalino.",
+        "noticia_ids": [
+          "e140e4107220f5e9"
+        ],
+        "noticias": [
+          {
+            "id": "e140e4107220f5e9",
+            "fonte": "Conjur",
+            "titulo": "Atraso em entrega de presente de Natal gera indenização por dano moral",
+            "resumo": "O atraso na entrega de compra feita pela internet frustra a expectativa do consumidor quando impede o uso do produto em data comemorativa. Pela responsabilidade objetiva do fornecedor, a falha supera o mero aborrecimento e impõe indenização por danos morais. A partir deste entendimento, o juiz Douglas Augusto dos Santos, da 2ª Vara do Juizado […] O post Atraso em entrega de presente de Natal gera ",
+            "link": "https://conjur.com.br/2026-dez-31/atraso-em-entrega-de-presente-de-natal-gera-indenizacao-por-dano-moral/",
+            "data": "2026-12-31T16:50:55+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Bloqueio de perfil em rede social por algoritmo exige prova?",
+        "angulo": "Esclarecer os limites jurídicos para plataformas derrubarem contas de usuários sob acusações graves sem apresentar provas concretas ou canais claros de defesa.",
+        "por_que_agora": "O aumento expressivo de reclamações de usuários com perfis desativados sem justificativa neste fim de ano levou o tema aos tribunais estaduais.",
+        "noticia_ids": [
+          "82ffaa8905613b81",
+          "3ca37896124c8439"
+        ],
+        "noticias": [
+          {
+            "id": "82ffaa8905613b81",
+            "fonte": "Folha Mercado",
+            "titulo": "Instagram acumula queixas de usuários por perfis derrubados",
+            "resumo": "Centenas de usuários do Instagram têm registrado queixas contra a rede social neste fim de ano, no site Reclame Aqui. Eles afirmam que seus perfis foram desativados sem motivo. Leia mais (12/31/2026 - 13h23)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/instagram-acumula-queixas-de-usuarios-por-perfis-derrubados.shtml",
+            "data": "2026-12-31T16:23:00+00:00"
+          },
+          {
+            "id": "3ca37896124c8439",
+            "fonte": "Conjur",
+            "titulo": "Acusação de exploração infantil feita por algoritmo precisa de prova",
+            "resumo": "Uma pessoa abre o celular e descobre que perdeu a conta em uma rede social. O aviso diz que ela violou a política sobre exploração sexual de crianças. Não aponta foto, mensagem, data nem link. Às vezes, nem oferece recurso. Em 2026, essa situação chegou a tribunais de vários estados, e as respostas permitem desenhar […] O post Acusação de exploração infantil feita por algoritmo precisa de prova ap",
+            "link": "https://conjur.com.br/2026-dez-31/acusacao-de-exploracao-infantil-feita-por-algoritmo-precisa-de-prova/",
+            "data": "2026-12-31T14:15:06+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Prova teórica da CNH em autoescolas: o que muda?",
+        "angulo": "Informar sobre a nova regulamentação estadual que descentraliza a aplicação de exames teóricos de trânsito, facilitando o acesso dos candidatos.",
+        "por_que_agora": "O Detran da Bahia publicou portaria autorizando a realização de provas teóricas e exames de reciclagem diretamente nas autoescolas credenciadas.",
+        "noticia_ids": [
+          "1d7240897d55231a"
+        ],
+        "noticias": [
+          {
+            "id": "1d7240897d55231a",
+            "fonte": "g1",
+            "titulo": "Provas teóricas da CNH poderão ser feitas em autoescolas da Bahia; entenda o que muda",
+            "resumo": "Aplicativo da CNH do Brasil Divulgação / Serpro O Departamento Estadual de Trânsito da Bahia (Detran-BA) publicou, nesta quinta-feira (31), uma portaria que autoriza a realização de provas teóricas da Carteira Nacional de Habilitação (CNH) nas dependências de autoescolas credenciadas. A medida também contempla exames de reciclagem de condutores e avaliações de cursos especializados. A regulamentaç",
+            "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/31/provas-teoricas-da-cnh-poderao-ser-feitas-em-autoescolas-da-bahia.ghtml",
+            "data": "2026-12-31T17:08:36+00:00"
           }
         ],
         "provedor": "gemini"
