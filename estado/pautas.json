@@ -1,69 +1,4 @@
 {
-  "L20261224-184238-dfe1": {
-    "criado_em": "2026-12-24T18:42:38.249587-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Sentença que ignora argumentos da defesa é nula",
-        "angulo": "Explicar que o juiz tem o dever legal de analisar os argumentos principais apresentados no processo e que uma sentença vazia de respostas pode ser anulada pela Justiça.",
-        "por_que_agora": "Decisão recente do Tribunal de Justiça de São Paulo destacou a nulidade de sentenças que ignoram pedidos essenciais.",
-        "noticia_ids": [
-          "d56024761914005f"
-        ],
-        "noticias": [
-          {
-            "id": "d56024761914005f",
-            "fonte": "Conjur",
-            "titulo": "Sentença que ignora argumentos centrais da defesa é nula, decide TJ-SP",
-            "resumo": "O juiz não precisa rebater cada argumento do processo, mas ignorar completamente pedidos prévios relevantes da defesa viola o direito de contestação, a ampla defesa e o dever de explicar as decisões. Com isso, a sentença se torna totalmente nula. Com base nesse entendimento, a 3ª Câmara de Direito Criminal do Tribunal de Justiça de […] O post Sentença que ignora argumentos centrais da defesa é nul",
-            "link": "https://conjur.com.br/2026-dez-24/sentenca-que-ignora-argumentos-centrais-da-defesa-e-nula-decide-tj-sp/",
-            "data": "2026-12-24T20:56:29+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Cremação exige documento assinado em vida?",
-        "angulo": "Mostrar o debate jurídico sobre a necessidade de manifestação expressa e por escrito da pessoa falecida para que a cremação seja autorizada, tema que dividiu a Quarta Turma do Superior Tribunal de Justiça.",
-        "por_que_agora": "O Superior Tribunal de Justiça registrou um empate técnico no julgamento sobre o tema, aguardando voto de desempate.",
-        "noticia_ids": [
-          "bd6b1c5d203e4c7d"
-        ],
-        "noticias": [
-          {
-            "id": "bd6b1c5d203e4c7d",
-            "fonte": "Conjur",
-            "titulo": "STJ julga se cremação exige prova de manifestação em vida",
-            "resumo": "A 4ª Turma do Superior Tribunal de Justiça registrou empate por dois votos a dois no julgamento que vai definir se a cremação de uma pessoa falecida exige prova de que ela manifestou expressamente essa vontade em vida. O recurso especial será resolvido com voto de desempate do ministro Antonio Carlos Ferreira, em 2027. O […] O post STJ julga se cremação exige prova de manifestação em vida apareceu",
-            "link": "https://conjur.com.br/2026-dez-24/stj-julga-se-cremacao-exige-prova-de-manifestacao-em-vida/",
-            "data": "2026-12-24T19:27:15+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Usar o processo judicial para tentar lucro indevido é crime?",
-        "angulo": "Esclarecer a diferença entre agir de má-fé na Justiça e cometer crime de estelionato, detalhando por que a tentativa de induzir o juiz ao erro em uma ação não configura o delito penal.",
-        "por_que_agora": "Decisão individual recente proferida no âmbito do Superior Tribunal de Justiça pacificou entendimento sobre essa absolvição.",
-        "noticia_ids": [
-          "0eb2de6dd3ed304b"
-        ],
-        "noticias": [
-          {
-            "id": "0eb2de6dd3ed304b",
-            "fonte": "Conjur",
-            "titulo": "Usar processo para tentar lucro indevido não é estelionato, diz ministro",
-            "resumo": "Entrar com processos para tentar obter ganho indevido não é crime de estelionato. Como a disputa judicial permite que a outra parte conteste os argumentos e recorra, não há como enganar o juiz para configurar o delito. Com base nesse entendimento, o ministro Reynaldo Soares da Fonseca, do Superior Tribunal de Justiça, absolveu três condenados […] O post Usar processo para tentar lucro indevido não",
-            "link": "https://conjur.com.br/2026-dez-24/usar-processo-para-tentar-lucro-indevido-nao-e-estelionato-diz-ministro/",
-            "data": "2026-12-24T18:48:05+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261225-063058-7883": {
     "criado_em": "2026-12-25T06:30:58.327647-03:00",
     "pautas": [
@@ -1787,6 +1722,71 @@
             "resumo": "Aplicativo da CNH do Brasil Divulgação / Serpro O Departamento Estadual de Trânsito da Bahia (Detran-BA) publicou, nesta quinta-feira (31), uma portaria que autoriza a realização de provas teóricas da Carteira Nacional de Habilitação (CNH) nas dependências de autoescolas credenciadas. A medida também contempla exames de reciclagem de condutores e avaliações de cursos especializados. A regulamentaç",
             "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/31/provas-teoricas-da-cnh-poderao-ser-feitas-em-autoescolas-da-bahia.ghtml",
             "data": "2026-12-31T17:08:36+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20261231-143053-f814": {
+    "criado_em": "2026-12-31T14:30:53.172893-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Condomínio fechado pode barrar convidados?",
+        "angulo": "Explicar os limites do direito de propriedade e das regras de condomínio, esclarecendo se a administração de um loteamento pode impedir a entrada de visitantes autorizados pelo morador.",
+        "por_que_agora": "Morador de residencial de luxo precisou acionar a Justiça três vezes no plantão de fim de ano para garantir o acesso de convidados.",
+        "noticia_ids": [
+          "c0a54c41e3f4eb42"
+        ],
+        "noticias": [
+          {
+            "id": "c0a54c41e3f4eb42",
+            "fonte": "g1",
+            "titulo": "Morador de residencial de luxo aciona Justiça 3 vezes para passar Ano Novo com convidados na própria casa",
+            "resumo": "Problema de acesso em residencial de Porto Feliz (SP) vira caso de polícia Reprodução O proprietário de uma casa no loteamento fechado Residencial Fazenda Alvorada, em Porto Feliz (SP), precisou recorrer à Justiça por três vezes durante o plantão de fim de ano para garantir que amigos e familiares pudessem entrar na propriedade para celebrar o Ano Novo. A terceira decisão, assinada na terça-feira ",
+            "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/morador-de-residencial-de-luxo-aciona-justica-para-para-passar-ano-novo-com-convidados-na-propria-casa.ghtml",
+            "data": "2026-12-31T17:23:10+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Sistema fora do ar na hora da aposta: quem paga o prejuízo?",
+        "angulo": "Discutir a responsabilidade civil de empresas e bancos quando instabilidades em aplicativos impedem o consumidor de realizar uma transação ou compra dentro do prazo.",
+        "por_que_agora": "Aplicativo e site da Caixa ficaram fora do ar no dia da Mega da Virada, gerando filas virtuais e apreensão em cima do prazo final.",
+        "noticia_ids": [
+          "2fbff5e85855231e"
+        ],
+        "noticias": [
+          {
+            "id": "2fbff5e85855231e",
+            "fonte": "g1",
+            "titulo": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+            "resumo": "App da Caixa Reprodução/Caixa O site e o aplicativo da Caixa estão fora do ar na tarde desta quinta-feira (31), a poucas horas do encerramento das apostas da Mega da Virada 2026. O prazo termina às 22h. Mais cedo, o g1 mostrou que quem tentava apostar pelo site ou pelo aplicativo da Caixa enfrentava uma fila virtual. Pela manhã, o tempo estimado de espera variava entre três e quatro minutos. Ao ab",
+            "link": "https://g1.globo.com/tecnologia/noticia/2026/12/31/app-da-caixa-sofre-instabilidade-nesta-quinta-feira.ghtml",
+            "data": "2026-12-31T16:25:22+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Desligar oxigênio de paciente é crime?",
+        "angulo": "Esclarecer as figuras penais aplicáveis em casos de interrupção intencional ou negligente de tratamentos médicos essenciais em hospitais.",
+        "por_que_agora": "Diretor de hospital denunciou o desligamento manual e criminoso do sistema de oxigênio de unidade de saúde em Alagoas.",
+        "noticia_ids": [
+          "5a8ee938a254dda7"
+        ],
+        "noticias": [
+          {
+            "id": "5a8ee938a254dda7",
+            "fonte": "g1",
+            "titulo": "Diretor denuncia desligamento manual de sistema de oxigênio de hospital em Rio Largo",
+            "resumo": "Diretor do Hospital IB Gatto denuncia desligamento criminoso de oxigênio O diretor-geral do Hospital Geral Professor Ib Gatto Falcão denunciou, nesta quinta-feira (31), que o sistema de oxigênio da unidade de saúde, localizada em Rio Largo, na região metropolitana de Maceió, foi desligado. Segundo ele, o desligamento foi feito manualmente e de forma criminosa por alguém (confira abaixo). 📱Particip",
+            "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/31/diretor-denuncia-desligamento-manual-de-sistema-de-oxigenio-de-hospital-em-rio-largo.ghtml",
+            "data": "2026-12-31T17:23:14+00:00"
           }
         ],
         "provedor": "gemini"
