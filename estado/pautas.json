@@ -1,37 +1,4 @@
 {
-  "L20261225-143115-739c": {
-    "criado_em": "2026-12-25T14:31:15.841271-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "O que a Fazenda pode revisar e o que deve preservar",
-        "angulo": "Explicar os limites da revisão de tributos pela Fazenda Pública conforme a Súmula 468 do STJ, detalhando o que pode ser reavaliado e o que é protegido.",
-        "por_que_agora": "Análise jurídica recente sobre a aplicação da Súmula 468 do Superior Tribunal de Justiça publicada na ConJur.",
-        "noticia_ids": [
-          "8e9a4a4dd4f1ddf9"
-        ],
-        "noticias": [
-          {
-            "id": "8e9a4a4dd4f1ddf9",
-            "fonte": "Conjur",
-            "titulo": "Súmula 468 do STJ: o que a Fazenda pode revisar e o que deve preservar",
-            "resumo": "Os dois pareceres anteriores desta série, “PIS semestral: a Súmula 468 do STJ e o fato gerador sem base de cálculo” (Hirose, 2026a) e “Súmula 468 do STJ: erro de premissa que três décadas não corrigiram” (Hirose, 2026b), chegaram, por caminhos distintos, à mesma conclusão. O primeiro examinou, pela regra-matriz de incidência de Paulo de […] O post Súmula 468 do STJ: o que a Fazenda pode revisar e ",
-            "link": "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/",
-            "data": "2026-12-25T16:33:35+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261225-184312-be40": {
     "criado_em": "2026-12-25T18:43:12.638366-03:00",
     "pautas": [
@@ -1814,6 +1781,71 @@
             "resumo": "Agora no g1 O ano de 2027 começa com uma série de mudanças importantes para quem é Microempreendedor Individual (MEI). Entre os principais pontos estão o reajuste da contribuição mensal, o aumento do teto de faturamento e novas regras ligadas à rotina do regime, incluindo perdão de dívidas e a possibilidade de contratar mais funcionários sem necessidade de sair do enquadramento. 🗒️ Tem alguma suge",
             "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
             "data": "2027-01-01T03:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20270101-143114-6684": {
+    "criado_em": "2027-01-01T14:31:14.318104-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Fim da isenção de IR para LCIs e LCAs",
+        "angulo": "Explicar que investimentos em LCI e LCA emitidos a partir de hoje passam a pagar Imposto de Renda, enquanto os anteriores mantêm a isenção.",
+        "por_que_agora": "A nova regra de tributação começou a valer nesta sexta-feira (1º).",
+        "noticia_ids": [
+          "7fd8bec85e4f2376"
+        ],
+        "noticias": [
+          {
+            "id": "7fd8bec85e4f2376",
+            "fonte": "Folha Mercado",
+            "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
+            "resumo": "As LCIs e LCAs (letras de crédito imobiliário e do agronegócio ) emitidas a partir desta sexta-feira (1º) deixam de ter isenção do IR (Imposto de Renda). Os papéis que foram emitidos e integralizados até quarta-feira (30), último dia útil de funcionamento dos bancos e da B3 em 2026, continuam isentos. Leia mais (01/01/2027 - 08h00)",
+            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+            "data": "2027-01-01T11:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "Salário-paternidade pelo INSS",
+        "angulo": "Mostrar quem tem direito a pedir o benefício diretamente pelos canais da Previdência Social e quais situações são cobertas.",
+        "por_que_agora": "O direito de solicitar o salário-paternidade passou a valer nesta sexta-feira (1º).",
+        "noticia_ids": [
+          "d1cbdfe0c0483ed7"
+        ],
+        "noticias": [
+          {
+            "id": "d1cbdfe0c0483ed7",
+            "fonte": "Agência Brasil",
+            "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+            "resumo": "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o período de afastamento do trabalho para cuidar do filho, em casos de nascimento, adoção ou guarda judicial para fins de adoção de criança ou adolescente. Criado pela Lei 15.371 ,",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+            "data": "2027-01-01T13:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Desistência de aluguel e multa para o proprietário",
+        "angulo": "Esclarecer que o contrato assinado vincula as partes e a desistência do dono antes da entrega do imóvel gera obrigação de pagar multa.",
+        "por_que_agora": "Decisão recente do Tribunal de Justiça reforçou essa regra para contratos imobiliários.",
+        "noticia_ids": [
+          "e782f8e77664ba04"
+        ],
+        "noticias": [
+          {
+            "id": "e782f8e77664ba04",
+            "fonte": "Conjur",
+            "titulo": "Dono de imóvel paga multa se desistir de aluguel depois da assinatura",
+            "resumo": "O contrato de locação residencial assinado vincula as partes desde a celebração, ainda que a entrega do imóvel esteja marcada para data futura. A desistência unilateral do proprietário antes do início da ocupação configura inadimplemento e impõe o pagamento de multa. Com base neste entendimento, a 7ª Câmara de Direito Privado do Tribunal de Justiça […] O post Dono de imóvel paga multa se desistir ",
+            "link": "https://conjur.com.br/2027-jan-01/dono-de-imovel-nao-pode-desistir-de-aluguel-depois-de-assinar-contrato/",
+            "data": "2027-01-01T14:48:32+00:00"
           }
         ],
         "provedor": "gemini"
