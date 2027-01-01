@@ -1,69 +1,4 @@
 {
-  "L20261225-184312-be40": {
-    "criado_em": "2026-12-25T18:43:12.638366-03:00",
-    "pautas": [
-      {
-        "quadro": "PRAZO",
-        "titulo": "Perdão de dívidas do MEI",
-        "angulo": "O cancelamento automático de débitos previdenciários para microempreendedores individuais começa em 1º de janeiro de 2027, sem necessidade de pedido formal.",
-        "por_que_agora": "A Procuradoria-Geral da Fazenda Nacional divulgou as regras do perdão que entra em vigor no início do próximo ano.",
-        "noticia_ids": [
-          "b8d822fd75f07fc6"
-        ],
-        "noticias": [
-          {
-            "id": "b8d822fd75f07fc6",
-            "fonte": "Agência Brasil",
-            "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-            "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes , segundo a Procuradoria-Geral da Fazenda Nacional (PGFN). Notícias relacionadas: Microempreendedoras vítimas de violência terão crédito especia",
-            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-            "data": "2026-12-25T20:05:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Locação por curta temporada em condomínio",
-        "angulo": "Explicar se a convenção do condomínio com destinação estritamente residencial pode proibir o aluguel por plataformas como Airbnb, conforme discussões recentes no STJ.",
-        "por_que_agora": "O tema ganhou destaque com o avanço de precedentes da Segunda Seção e a fixação do Tema 1.443 do Superior Tribunal de Justiça.",
-        "noticia_ids": [
-          "a4813eede85692d9"
-        ],
-        "noticias": [
-          {
-            "id": "a4813eede85692d9",
-            "fonte": "Conjur",
-            "titulo": "Locação por curta temporada em condomínio residencial: precedente da 2ª Seção e o Tema 1.443 do STJ",
-            "resumo": "A disseminação de plataformas digitais de hospedagem, como Airbnb e Booking, levou a 2ª Seção do Superior Tribunal de Justiça a enfrentar, em 2026, uma questão recorrente nos condomínios edilícios: a cláusula de destinação residencial prevista na convenção basta, por si só, para impedir a locação de unidades por curtos períodos, ou é necessária vedação […] O post Locação por curta temporada em con",
-            "link": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/",
-            "data": "2026-12-25T18:33:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "POLEMICA",
-        "titulo": "Isenção de Imposto de Renda após cura da tuberculose",
-        "angulo": "Esclarecer se a exigência legal de doença ativa significa que o contribuiente curado perde o direito à isenção na aposentadoria ou pensão, debatendo os limites da Súmula 627 do STJ.",
-        "por_que_agora": "O debate sobre o sentido do termo ativa na legislação tributária segue gerando controvérsias jurídicas para aposentados e pensionistas.",
-        "noticia_ids": [
-          "620818d4aeda5b56"
-        ],
-        "noticias": [
-          {
-            "id": "620818d4aeda5b56",
-            "fonte": "Conjur",
-            "titulo": "Curado da tuberculose, tributado de novo? O que a lei quer dizer com ‘ativa’",
-            "resumo": "O contribuinte que teve tuberculose ativa e obteve a cura deve voltar a pagar Imposto de Renda sobre sua aposentadoria ou pensão? A controvérsia subsiste mesmo após a Súmula 627 do Superior Tribunal de Justiça (STJ): o adjetivo “ativa” identifica a enfermidade que habilita à isenção ou estabelece uma condição de permanência da doença para […] O post Curado da tuberculose, tributado de novo? O que ",
-            "link": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
-            "data": "2026-12-25T20:35:23+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261226-063057-4b9a": {
     "criado_em": "2026-12-26T06:30:57.853471-03:00",
     "pautas": [
@@ -1846,6 +1781,89 @@
             "resumo": "O contrato de locação residencial assinado vincula as partes desde a celebração, ainda que a entrega do imóvel esteja marcada para data futura. A desistência unilateral do proprietário antes do início da ocupação configura inadimplemento e impõe o pagamento de multa. Com base neste entendimento, a 7ª Câmara de Direito Privado do Tribunal de Justiça […] O post Dono de imóvel paga multa se desistir ",
             "link": "https://conjur.com.br/2027-jan-01/dono-de-imovel-nao-pode-desistir-de-aluguel-depois-de-assinar-contrato/",
             "data": "2027-01-01T14:48:32+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20270101-143950-720c": {
+    "criado_em": "2027-01-01T14:39:50.490281-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Bolão da Mega da Virada premiado: quem fica com o dinheiro?",
+        "angulo": "Explicar como funciona a divisão legal de prêmios de loteria em bolões e quais são os cuidados para evitar disputas entre os participantes.",
+        "por_que_agora": "A divulgação dos resultados e dos valores milionários pagos aos ganhadores da Mega da Virada.",
+        "noticia_ids": [
+          "ca7e25420a68fb95",
+          "956b00c53dc3fc67",
+          "1232676e39045608"
+        ],
+        "noticias": [
+          {
+            "id": "ca7e25420a68fb95",
+            "fonte": "g1",
+            "titulo": "Mega da Virada: apostas de 11 cidades da região de Ribeirão Preto batem na trave e levam R$ 366 mil em prêmios",
+            "resumo": "Sorteio da Mega da Virada Reprodução Quatorze apostas feitas em 11 cidades da região de Ribeirão Preto (SP) e Franca (SP) acertaram cinco das seis dezenas da Mega da Virada, sorteada nesta sexta-feira (1º). Juntas, elas ganharam R$ 366.460,13, segundo a Caixa Econômica Federal. O maior prêmio da região é de um bolão de Franca, feito na Lotérica Brasilândia. O jogo tinha oito números e quatro cotas",
+            "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2027/01/01/mega-da-virada-apostas-de-11-cidades-da-regiao-de-ribeirao-preto-batem-na-trave-e-levam-r-366-mil-em-premios.ghtml",
+            "data": "2027-01-01T17:30:31+00:00"
+          },
+          {
+            "id": "956b00c53dc3fc67",
+            "fonte": "g1",
+            "titulo": "Mega da Virada 2026: 73 apostas do Paraná acertam 5 números e chegam perto do prêmio principal; veja lista",
+            "resumo": "Mega da Virada 2026: veja os números sorteados No sorteio da Mega da Virada 2026 desta sexta-feira (1º), 73 apostas paranaenses se aproximaram do prêmio principal e acertaram cinco números. O concurso especial 3100 tem prêmio total de R$ 905.097.557,01. Os jogos paranaenses levaram prêmios entre R$ 20.358,90 e R$ 101.794,50. ✅ Siga o canal do g1 Londrina e região no WhatsApp 🍀 As dezenas sorteadas",
+            "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2027/01/01/mega-da-virada-resultado-parana.ghtml",
+            "data": "2027-01-01T16:46:10+00:00"
+          },
+          {
+            "id": "1232676e39045608",
+            "fonte": "g1",
+            "titulo": "De R$ 1,3 milhão a R$ 12,9 milhões: veja quanto vai receber cada cota das apostas vencedoras na Mega da Virada",
+            "resumo": "Seis bolões e uma aposta simples levam a Mega da Virada 2026 Com diferentes quantidades de cotas, seis das sete apostas que acertaram as dezenas da Mega da Virada 2026 em bolões vão dividir os prêmios de R$ 129,3 milhões. Os valores para cada cota variam de cerca de R$ 1,3 milhão a R$ 12,9 milhões. A única aposta simples vencedora foi registrada em Maceió. Essa pessoa apostou apenas seis números e",
+            "link": "https://g1.globo.com/loterias/noticia/2027/01/01/quanto-cota-apostas-vencedoras-mega-virada.ghtml",
+            "data": "2027-01-01T16:45:21+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Assalto ao embarcar em carro de aplicativo: a plataforma tem culpa?",
+        "angulo": "Esclarecer a responsabilidade civil das empresas de transporte por aplicativo quando o passageiro sofre violência na calçada durante o embarque.",
+        "por_que_agora": "O registro de turistas assaltados por homem armado ao tentarem embarcar em um carro na porta do Maracanã.",
+        "noticia_ids": [
+          "74d58efb6e37738f"
+        ],
+        "noticias": [
+          {
+            "id": "74d58efb6e37738f",
+            "fonte": "g1",
+            "titulo": "Turistas são assaltados por homem armado ao tentarem embarcar em carro na porta do Maracanã; VÍDEO",
+            "resumo": "Turistas são assaltados ao embarcar em carro de aplicativo na porta do Maracanã Um vídeo que circula nas redes sociais mostra uma cena de tensão durante um assalto a um grupo de turistas na calçada do Maracanã, na Zona Norte do Rio de Janeiro, nesta quinta-feira (31). As vítimas foram abordadas por um criminoso armado no momento em que embarcavam em um carro que encosta. 📱Baixe o app do g1 para ve",
+            "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/turistas-sao-assaltados-por-homem-armado-ao-tentarem-embarcar-em-carro-na-porta-do-maracana-video.ghtml",
+            "data": "2027-01-01T16:46:08+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Praias e lagoas impróprias para banho: quais os direitos do consumidor?",
+        "angulo": "Analisar as regras de balneabilidade e a responsabilidade de órgãos públicos e prestadores de serviços turísticos quando há falhas na sinalização ou na qualidade da água.",
+        "por_que_agora": "A divulgação de boletins oficiais apontando pontos impróprios para banho no litoral e em áreas de lazer no início de janeiro.",
+        "noticia_ids": [
+          "c2a9cbd17cb55147"
+        ],
+        "noticias": [
+          {
+            "id": "c2a9cbd17cb55147",
+            "fonte": "g1",
+            "titulo": "Paraná tem seis pontos impróprios para banho, no Litoral e no interior do estado; veja locais",
+            "resumo": "Bandeiras azuis são para locais próprios para banho e vermelhas para impróprios Geraldo Bubniak/AEN O Paraná possui seis pontos impróprios para banho e 60 próprios para balneabilidade (ou 91% dos locais), segundo boletim divulgado pelo Instituto Água e Terra (IAT) nesta sexta-feira (1º). Este é o terceiro levantamento da temporada que, ao todo, terá oito registros, até o dia 5 de fevereiro de 2027",
+            "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2027/01/01/parana-tem-seis-pontos-improprios-para-banho-no-litoral-e-no-interior-do-estado-veja-locais.ghtml",
+            "data": "2027-01-01T16:50:04+00:00"
           }
         ],
         "provedor": "gemini"
