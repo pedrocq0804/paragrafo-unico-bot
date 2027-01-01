@@ -2858,7 +2858,7 @@
     "story_id": "18135925696702302"
   },
   "P20261221-190842-92cb": {
-    "status": "agendado",
+    "status": "publicado",
     "criado_em": "2026-12-21T19:08:43.364969-03:00",
     "lote": "L20261218-125525-1dc1",
     "indice": 0,
@@ -2877,7 +2877,11 @@
     "story": "publicacoes/P20261221-190842-92cb/story.png",
     "msg_id": 1384,
     "publicar_em": "2027-01-01T11:30:00-03:00",
-    "aprovado_em": "2026-12-21T19:09:38.151619-03:00"
+    "aprovado_em": "2026-12-21T19:09:38.151619-03:00",
+    "ig_id": "17936219490429530",
+    "link": "https://www.instagram.com/p/DhqBb84gLOz/",
+    "publicado_em": "2027-01-01T11:31:29.211641-03:00",
+    "story_id": "17971729440208445"
   },
   "P20261221-191024-cc7d": {
     "status": "agendado",
