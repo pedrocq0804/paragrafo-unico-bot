@@ -1,69 +1,4 @@
 {
-  "L20261226-063057-4b9a": {
-    "criado_em": "2026-12-26T06:30:57.853471-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Troca de presentes de Natal",
-        "angulo": "Explicar o que diz o Código de Defesa do Consumidor sobre a troca de presentes em lojas físicas quando o produto não tem defeito, esclarecendo que a troca por cor, tamanho ou gosto não é obrigatória por lei, mas depende da política de cada estabelecimento.",
-        "por_que_agora": "Muitas pessoas ganharam presentes nas festas de fim de ano e buscam as lojas para realizar trocas nesta época.",
-        "noticia_ids": [
-          "0ae150484cc5b392"
-        ],
-        "noticias": [
-          {
-            "id": "0ae150484cc5b392",
-            "fonte": "g1 Economia",
-            "titulo": "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos",
-            "resumo": "Cartão-presente ou cesta? Entenda por que o presente físico vence na memória afetiva Crédito: Divulgação Quem ganhou um presente de Natal e não gostou da cor, do modelo ou do tamanho nem sempre tem direito de trocar o produto. 🎁 Pelo Código de Defesa do Consumidor (CDC), as lojas físicas não são obrigadas a aceitar trocas por preferência pessoal, quando o item não apresenta defeito. Nesses casos, ",
-            "link": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
-            "data": "2026-12-26T08:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "Adiantamento da reforma tributária",
-        "angulo": "Explicar a decisão do governo de conceder um prazo adicional de 60 dias para as empresas se adaptarem às novas regras, detalhando como funcionam prazos de transição em normas fiscais.",
-        "por_que_agora": "O Ministério da Fazenda comentou recentemente sobre o adiamento e a preparação das empresas para a mudança.",
-        "noticia_ids": [
-          "9d3aef6cfb50fea1"
-        ],
-        "noticias": [
-          {
-            "id": "9d3aef6cfb50fea1",
-            "fonte": "Folha Mercado",
-            "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
-            "resumo": "O secretário-executivo do Ministério da Fazenda , Rogério Ceron, disse que a Receita Federal estava pronta para iniciar a implementação da reforma tributária em janeiro, mas o governo Lula decidiu conceder mais 60 dias de prazo para as empresas concluírem sua adaptação como um \"gesto\" aos setores econômicos e para evitar ruídos operacionais na transição. Leia mais (12/25/2026 - 23h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
-            "data": "2026-12-26T02:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Falta de água e serviços essenciais",
-        "angulo": "Esclarecer quais são os direitos do consumidor quando há interrupção no fornecimento de serviços essenciais como água e luz, incluindo o direito a descontos na fatura e pedidos urgentes de regularização na Justiça.",
-        "por_que_agora": "Decisão judicial recente determinou prazo para normalização do abastecimento de água em cidade do interior paulista após falhas na prestação do serviço.",
-        "noticia_ids": [
-          "a7e08614b5fe50bf"
-        ],
-        "noticias": [
-          {
-            "id": "a7e08614b5fe50bf",
-            "fonte": "Folha Cotidiano",
-            "titulo": "Justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP)",
-            "resumo": "O juiz Fábio Fernandes Lima atendeu a um pedido do município de Botucatu , no interior de São Paulo , e determinou nesta sexta-feira (25), em regime de plantão, que a Sabesp (Companhia de Saneamento Básico do Estado de São Paulo ) normalize o abastecimento de água na cidade em até 12 horas. Leia mais (12/25/2026 - 20h38)",
-            "link": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
-            "data": "2026-12-25T23:38:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      }
-    ]
-  },
   "L20261226-125015-7c80": {
     "criado_em": "2026-12-26T12:50:15.839397-03:00",
     "pautas": [
@@ -1864,6 +1799,80 @@
             "resumo": "Bandeiras azuis são para locais próprios para banho e vermelhas para impróprios Geraldo Bubniak/AEN O Paraná possui seis pontos impróprios para banho e 60 próprios para balneabilidade (ou 91% dos locais), segundo boletim divulgado pelo Instituto Água e Terra (IAT) nesta sexta-feira (1º). Este é o terceiro levantamento da temporada que, ao todo, terá oito registros, até o dia 5 de fevereiro de 2027",
             "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2027/01/01/parana-tem-seis-pontos-improprios-para-banho-no-litoral-e-no-interior-do-estado-veja-locais.ghtml",
             "data": "2027-01-01T16:50:04+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      }
+    ]
+  },
+  "L20270101-192914-e15a": {
+    "criado_em": "2027-01-01T19:29:14.920108-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Falta de água prolongada: o que diz a lei?",
+        "angulo": "Explicar que a falta prolongada de abastecimento de água essencial autoriza medidas judiciais urgentes para obrigar a retomada do serviço e o fornecimento por caminhões-pipa.",
+        "por_que_agora": "Moradores de Esmeraldas fizeram protesto após passarem Natal e Réveillon sem água.",
+        "noticia_ids": [
+          "48a70ccb681a0591",
+          "3e6c051a23c6d6bb"
+        ],
+        "noticias": [
+          {
+            "id": "48a70ccb681a0591",
+            "fonte": "g1",
+            "titulo": "Moradores de Esmeraldas fazem protesto com barricadas em via após passarem Natal e Réveillon sem água",
+            "resumo": "Moradores de Esmeraldas fecham vias com barricadas em protesto contra falta de água que se estende por semanas Reprodução/TV Globo Moradores do bairro São Pedro, em Esmeraldas, na Região Metropolitana de Belo Horizonte, fizeram um protesto nesta sexta-feira (1°), primeiro dia do ano, após passarem as comemorações de Natal e Réveillon sem água. Os manifestantes fecharam com barricadas a rua João Gu",
+            "link": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/moradores-de-esmeraldas-fazem-protesto-com-barricadas-em-via-apos-passarem-natal-e-reveillon-sem-agua.ghtml",
+            "data": "2027-01-01T22:08:57+00:00"
+          },
+          {
+            "id": "3e6c051a23c6d6bb",
+            "fonte": "Conjur",
+            "titulo": "Juiz dá 48 horas para retomada de abastecimento de água em Atibaia (SP)",
+            "resumo": "A crise no abastecimento de água potável autoriza medidas liminares emergenciais para garantir o fornecimento mínimo à população, como o envio de caminhões-pipa. Com base neste entendimento, o juiz Fábio Franco de Camargo, da Vara Plantão da Comarca de Bragança Paulista (SP), determinou que a autarquia Saneamento Ambiental de Atibaia (SAAE) e o Município de […] O post Juiz dá 48 horas para retomad",
+            "link": "https://conjur.com.br/2027-jan-01/juiz-da-48-horas-para-retomada-de-abastecimento-de-agua-em-atibaia-sp/",
+            "data": "2027-01-01T20:50:54+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "POLEMICA",
+        "titulo": "Fux propõe fim das turmas do STF",
+        "angulo": "Explicar a proposta de mudança no Regimento Interno do STF para extinguir as turmas, concentrar os julgamentos no plenário e limitar decisões monocráticas.",
+        "por_que_agora": "O ministro Luiz Fux apresentou proposta oficial de alteração no STF.",
+        "noticia_ids": [
+          "4f80fc2f3e3ded30"
+        ],
+        "noticias": [
+          {
+            "id": "4f80fc2f3e3ded30",
+            "fonte": "Conjur",
+            "titulo": "Fux propõe fim das turmas do STF e novos limites às decisões monocráticas",
+            "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal, apresentou proposta de alteração do Regimento Interno da corte para extinguir a 1ª e a 2ª Turmas e concentrar os julgamentos no plenário, estabelecer a maioria absoluta de votos para as decisões colegiadas e restringir a atuação individual dos ministros. Na proposta de 91 páginas, Fux também […] O post Fux propõe fim das turmas do STF e novos limit",
+            "link": "https://conjur.com.br/2027-jan-01/fux-propoe-fim-das-turmas-do-stf-e-novos-limites-as-decisoes-monocraticas/",
+            "data": "2027-01-01T19:42:20+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Particular responde por improbidade administrativa?",
+        "angulo": "Explicar que pessoas que não são servidores públicos também podem responder por improbidade administrativa se agirem em conjunto com agentes públicos para fraudar órgãos públicos.",
+        "por_que_agora": "Decisão recente do TRF-4 manteve condenação de casal sem vínculo público.",
+        "noticia_ids": [
+          "9a1184a6b5e9773d"
+        ],
+        "noticias": [
+          {
+            "id": "9a1184a6b5e9773d",
+            "fonte": "Conjur",
+            "titulo": "Particular também responde por improbidade em fraude no INSS",
+            "resumo": "Particulares que não são servidores públicos nem integram os quadros da administração tamém respondem por ato de improbidade administrativa quando atuam em conluio doloso com agente público para fraudar recursos do erário. Com base neste entendimento, a 4ª Turma do Tribunal Regional Federal da 4ª Região manteve a condenação de um casal por improbidade em […] O post Particular também responde por i",
+            "link": "https://conjur.com.br/2027-jan-01/particular-tambem-responde-por-improbidade-em-fraude-no-inss/",
+            "data": "2027-01-01T17:33:41+00:00"
           }
         ],
         "provedor": "gemini"
