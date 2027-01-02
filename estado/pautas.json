@@ -1,66 +1,4 @@
 {
-  "L20261226-125015-7c80": {
-    "criado_em": "2026-12-26T12:50:15.839397-03:00",
-    "pautas": [
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Troca de presentes de Natal",
-        "angulo": "Quais são os direitos do consumidor na hora de trocar presentes que não serviram ou não agradaram, e quando a troca é obrigatória por lei.",
-        "por_que_agora": "O período pós-Natal movimenta o comércio com consumidores buscando a troca de presentes.",
-        "noticia_ids": [
-          "fd0bcff3448a99c2"
-        ],
-        "noticias": [
-          {
-            "id": "fd0bcff3448a99c2",
-            "fonte": "Folha Mercado",
-            "titulo": "Ganhou presente e não deu certo? Veja os direitos na troca após o Natal",
-            "resumo": "É comum que, após o Natal , consumidores voltem às lojas para trocar presentes que não serviram, não agradaram, vieram repetidos ou apresentaram algum defeito. Porém, cada situação tem uma regra, e nem toda troca é obrigatória. Leia mais (12/26/2026 - 08h00)",
-            "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ganhou-presente-e-nao-deu-certo-veja-os-direitos-na-troca-apos-o-natal.shtml",
-            "data": "2026-12-26T11:00:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "SEU_DIREITO",
-        "titulo": "Falta de luz no calor extremo",
-        "angulo": "O que diz a lei sobre a responsabilidade das concessionárias de energia quando o fornecimento falha durante ondas de calor intenso.",
-        "por_que_agora": "O registro de recordes de temperatura e decisões recentes da Justiça sobre o restabelecimento de energia.",
-        "noticia_ids": [
-          "5bf19dcd50ca9327",
-          "d565a75df31bc157"
-        ],
-        "noticias": [
-          {
-            "id": "5bf19dcd50ca9327",
-            "fonte": "Agência Brasil",
-            "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
-            "resumo": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A decisão é resultado de uma ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, no Plantão Judiciário do",
-            "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
-            "data": "2026-12-26T13:02:00+00:00"
-          },
-          {
-            "id": "d565a75df31bc157",
-            "fonte": "Agência Brasil",
-            "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-            "resumo": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por",
-            "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
-            "data": "2026-12-26T14:55:00+00:00"
-          }
-        ],
-        "provedor": "gemini"
-      },
-      {
-        "quadro": "PRAZO",
-        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
-        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
-        "por_que_agora": "Ideia do banco de reserva",
-        "noticias": [],
-        "ideia_id": "I20261130-113547-569a"
-      }
-    ]
-  },
   "L20261226-143058-24c5": {
     "criado_em": "2026-12-26T14:30:58.620377-03:00",
     "pautas": [
@@ -1876,6 +1814,59 @@
           }
         ],
         "provedor": "gemini"
+      }
+    ]
+  },
+  "L20270102-063101-7d97": {
+    "criado_em": "2027-01-02T06:31:01.552077-03:00",
+    "pautas": [
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Erro de identificação policial gera indenização",
+        "angulo": "Explicar que ser confundido com um criminoso em abordagem policial gera direito a indenização do Estado por danos morais.",
+        "por_que_agora": "A Justiça de São Paulo condenou o governo estadual a indenizar um pedreiro confundido com um foragido.",
+        "noticia_ids": [
+          "6eda7111b5f86a2f"
+        ],
+        "noticias": [
+          {
+            "id": "6eda7111b5f86a2f",
+            "fonte": "g1",
+            "titulo": "Pedreiro confundido pela PM com condenado por estupro será indenizado pelo Governo de SP",
+            "resumo": "Pedreiro confundido pela PM com condenado por estupro será indenizado pelo Governo de SP Reprodução O Tribunal de Justiça de São Paulo (TJ-SP) condenou o Governo do Estado a pagar R$ 10 mil de indenização a um pedreiro, de 48 anos, confundido com um homem condenado por estupro de vulnerável durante uma abordagem em Praia Grande, no litoral paulista. A decisão, da 2ª Câmara de Direito Público, mant",
+            "link": "https://g1.globo.com/sp/santos-regiao/noticia/2027/01/02/pedreiro-confundido-pela-pm-com-condenado-por-estupro-sera-indenizado-pelo-governo-de-sp.ghtml",
+            "data": "2027-01-02T08:33:15+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "SEU_DIREITO",
+        "titulo": "Quem tem direito ao abono salarial do PIS/Pasep?",
+        "angulo": "Esclarecer as regras básicas, o valor e o calendário de pagamento do abono salarial para quem trabalhou com carteira assinada.",
+        "por_que_agora": "O Ministério do Trabalho e Emprego divulgou o calendário oficial de pagamentos do abono para este ano.",
+        "noticia_ids": [
+          "46da8d5cda1b44a5"
+        ],
+        "noticias": [
+          {
+            "id": "46da8d5cda1b44a5",
+            "fonte": "g1 Economia",
+            "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+            "resumo": "Antigo PIS/Pasep: novo lote de dinheiro esquecido começa a ser pago nesta sexta (25) Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 agosto, conforme calendário divulgado nesta quarta-feira (9) pelo Ministério do Trabalho e Emprego (MTE). ➡️ O abono salarial é um benefício de até um salário m",
+            "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+            "data": "2027-01-02T03:00:00+00:00"
+          }
+        ],
+        "provedor": "gemini"
+      },
+      {
+        "quadro": "PRAZO",
+        "titulo": "2ª parcela do 13º salário (vence em 20/12, que em 2026 cai num domingo)",
+        "angulo": "Tema sugerido pelo autor do perfil. Explique de forma simples e prática, com a base legal e o que a pessoa pode fazer.",
+        "por_que_agora": "Ideia do banco de reserva",
+        "noticias": [],
+        "ideia_id": "I20261130-113547-569a"
       }
     ]
   }
